@@ -376,6 +376,83 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "day": 3,
+      "mode": "learn",
+      "title": "Day 3: flips, chunks and a leg up",
+      "file": "editions/2026-12-04.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "gates-x-h",
+          "anchor": "quantum",
+          "title": "A quantum gate is a mirror for the qubit’s arrow",
+          "takeaways": [
+            "A gate is a unitary matrix: it keeps the state at length one, so every gate can be undone.",
+            "X swaps the amplitudes of |0⟩ and |1⟩; H sends |0⟩ to |+⟩ and |1⟩ to |−⟩, and applying H twice does nothing.",
+            "|+⟩ and |−⟩ both measure 50/50, but H turns them into a certain 0 and a certain 1: the signs of amplitudes carry information."
+          ],
+          "sources": [
+            {
+              "title": "Basics of quantum information, lesson 1: Single systems",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "tokens-sampling",
+          "anchor": "ai",
+          "title": "A model reads in chunks, remembers in a window, and picks its words with a weighted die",
+          "takeaways": [
+            "Models read tokens, numbered chunks built by byte-pair encoding; trouble with spelling and arithmetic often comes from this step.",
+            "The context window is working memory measured in tokens: prompt, history, tool results and the reply all count, and quality can drop as it fills.",
+            "Greedy and beam search chase the likeliest text but repeat themselves; sampling with temperature, top-k or top-p trades a little likelihood for variety."
+          ],
+          "sources": [
+            {
+              "title": "How to generate text: using different decoding methods for language generation with Transformers",
+              "by": "Patrick von Platen, Hugging Face",
+              "url": "https://huggingface.co/blog/how-to-generate"
+            },
+            {
+              "title": "Let's build the GPT tokenizer",
+              "by": "Andrej Karpathy, written up by fast.ai",
+              "url": "https://www.fast.ai/posts/2025-10-16-karpathy-tokenizers"
+            },
+            {
+              "title": "Context windows",
+              "by": "Anthropic",
+              "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Two gorillas made a living ladder to get past an electric fence",
+          "takeaways": [
+            "Two adult female gorillas at the Ramat Gan Safari formed a “living ladder”: one braced on a rock, the other stood on her back to reach a branch about 4.5 m up.",
+            "In 2025 the bottom gorilla offered her back unprompted, which is why the researchers call it cooperation rather than one ape using the other as a tool.",
+            "The evidence is three filmed events and two animals, with no audio, so how they coordinate is still unknown."
+          ],
+          "sources": [
+            {
+              "title": "Tel Aviv University's announcement of the gorilla study",
+              "by": "Tel Aviv University, via EurekAlert",
+              "url": "https://www.eurekalert.org/news-releases/1152042"
+            },
+            {
+              "title": "Cooperation in adult female western lowland gorillas",
+              "by": "Levitzky & Hershkovitz, Primates",
+              "url": "https://link.springer.com/article/10.1007/s10329-026-01297-6"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 2, December 3 – Daily Brief</title>
-<meta name="description" content="News day: the NSA's post-quantum push and Anthropic's lattice papers, hybrid key exchange arriving in TLS, Amazon's open-weight Ergo model, and life's phosphate bond found in asteroid dust.">
+<title>Day 3, December 4 – Daily Brief</title>
+<meta name="description" content="Learn day: the NOT and Hadamard gates, tokens, context windows and sampling, and two gorillas who made themselves into a ladder.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,432 +16,469 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Thursday, December 3, 2026</p>
-  <h1>Day 2: the week encryption got a deadline</h1>
-  <p class="lede">A news day, and two of the stories are the same story seen from different floors. The NSA told agencies to move to post-quantum encryption now, the same week Anthropic published a theoretical quantum attack on the new standards. Down in the plumbing, that means a bigger key share in every TLS handshake. Plus Amazon’s first open-weight model, a 1.1-trillion-parameter mixture of experts, and the chemical link that holds DNA together, found in dust from asteroid Bennu.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:11.27%"></i><i class="dot" style="left:19.88%"></i><i class="dot" style="left:28.48%"></i><i class="dot" style="left:37.09%"></i><i class="dot" style="left:45.70%"></i><i class="dot" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/12</span></a><a class="row" href="#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:9.95%"></i><i class="dot" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:10.56%"></i><i class="dot" style="left:18.44%"></i><i class="dot" style="left:26.33%"></i><i class="dot" style="left:34.22%"></i><i class="dot" style="left:42.11%"></i><i class="dot" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done today" style="left:8.7%"></i></span><span class="count">2 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Friday, December 4, 2026</p>
+  <h1>Day 3: flips, chunks and a leg up</h1>
+  <p class="lede">A learn day. On the quantum line you finally move the arrow: the NOT and Hadamard gates, and why a qubit that measures 50/50 can still hide a definite answer. On the AI line, the three things day 1 glossed over: tokens, context windows, and how a model picks one word out of its odds. And in the wildcard, two gorilla half-sisters at a zoo in Israel who turned themselves into a ladder to get past an electric fence.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="33.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done today" style="left:11.27%"></i><i class="dot next" style="left:19.88%"></i><i class="dot" style="left:28.48%"></i><i class="dot" style="left:37.09%"></i><i class="dot" style="left:45.70%"></i><i class="dot" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:9.95%"></i><i class="dot" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="31.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done today" style="left:10.56%"></i><i class="dot next" style="left:18.44%"></i><i class="dot" style="left:26.33%"></i><i class="dot" style="left:34.22%"></i><i class="dot" style="left:42.11%"></i><i class="dot" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done today" style="left:14.7%"></i></span><span class="count">3 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing news</p>
-  <h2>AI just pulled the post-quantum deadline forward</h2>
-  <p class="dek">On Wednesday the NSA told operators of national security systems to switch to quantum-resistant encryption immediately, citing discoveries by frontier AI companies. Within a day Cloudflare moved its own target from 2029 to 2027.</p>
+  <p class="kicker">Quantum computing, stop 2 of 12</p>
+  <h2>A quantum gate is a mirror for the qubit’s arrow</h2>
+  <p class="dek">On day 1 the arrow just sat there. Today you move it: the NOT gate swaps its two amplitudes, and the Hadamard gate turns a certain 0 into a perfect coin flip, then turns the coin flip back into a certain 0.</p>
 
-  <p>Post-quantum cryptography has been a slow, scheduled migration for years: standards in 2024, deadlines around 2030. This week the schedule changed, and the reason wasn’t a new quantum computer. It was AI doing mathematics.</p>
+  <p>Day 1 gave you the object: a qubit’s state is a unit-length vector α|0⟩ + β|1⟩, and measuring it gives 0 or 1 with odds α² and β². A computer also needs verbs, ways to change that state on purpose. In quantum computing the verbs are called <em>gates</em>, and each one is a matrix that multiplies the state vector. Today’s guide is the first lesson of IBM’s free course <em>Basics of quantum information</em>, taught by John Watrous, which builds everything from that one idea.</p>
 
-  <h3>What happened</h3>
-  <p>On December 2 the NSA published an advisory asking agencies and contractors to “immediately accelerate” their move to post-quantum cryptography. It asks them to prioritise the NSA’s required algorithm suite, known as CNSA 2.0, to inventory every place their systems depend on vulnerable cryptography, and to write modernisation plans. The stated reason: frontier AI companies had disclosed to the government discoveries that affect some cryptographic systems in use today.</p>
-  <p>The same day, the NSA, CISA and the White House Office of the National Cyber Director issued a calmer joint statement. It said the recent AI advances don’t pose an immediate and widespread threat to current cryptography, while still calling for upgrades to be done quickly. Britain’s National Cyber Security Centre also called for urgent action but kept its existing timeline, with the most urgent steps due by 2031.</p>
-
-  <h3>Why quantum is in this story at all</h3>
-  <p>On day 1 you learned that a qubit is a unit vector whose amplitudes turn into odds when you measure it. Put enough of those together, reliably, and you can run Shor’s algorithm (stop 9 on this line), which would break RSA and elliptic-curve cryptography: the public-key math under nearly every HTTPS connection. No machine that large is publicly known to exist.</p>
-  <p>Post-quantum cryptography is the fix. Despite the name, it runs on ordinary computers. It swaps RSA and elliptic curves for problems believed to be hard even for quantum computers. The main US standards, ML-KEM for agreeing on keys and ML-DSA for signatures, are both built on <em>lattices</em>: roughly, finding a short vector in a huge, noisy grid of points.</p>
-  <p>The catch is timing. An attacker doesn’t need a quantum computer today to cause trouble later. In its advisory the NSA spelled it out:</p>
-  <figure>
-    <div class="fig">
-      <svg viewBox="0 0 340 196" role="img" aria-label="Harvest now, decrypt later. Today: encrypted traffic is recorded and stored. Years later: once a quantum computer or a new attack exists, the stored traffic is decrypted. Post-quantum key exchange today closes the gap.">
-        <defs><marker id="hn-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
-        <text x="80" y="18" text-anchor="middle" class="svg-ink" font-size="13" font-weight="700">Today</text>
-        <text x="260" y="18" text-anchor="middle" class="svg-ink" font-size="13" font-weight="700">Years later</text>
-        <line x1="170" y1="8" x2="170" y2="150" class="svg-stroke-rule" stroke-width="1" stroke-dasharray="3 4"/>
-        <rect x="14" y="32" width="132" height="34" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
-        <text x="80" y="53" text-anchor="middle" class="svg-ink" font-size="12">Encrypted traffic</text>
-        <line x1="80" y1="66" x2="80" y2="88" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#hn-ah)"/>
-        <rect x="14" y="92" width="132" height="44" rx="8" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <text x="80" y="110" text-anchor="middle" class="svg-ink" font-size="12">Recorded and stored</text>
-        <text x="80" y="126" text-anchor="middle" class="svg-muted" font-size="11">unreadable, for now</text>
-        <path d="M146 114 L188 114" class="svg-stroke-c" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#hn-ah)"/>
-        <rect x="194" y="32" width="132" height="44" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
-        <text x="260" y="50" text-anchor="middle" class="svg-ink" font-size="12">Quantum computer</text>
-        <text x="260" y="66" text-anchor="middle" class="svg-ink" font-size="12">or new attack</text>
-        <line x1="260" y1="76" x2="260" y2="88" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#hn-ah)"/>
-        <rect x="194" y="92" width="132" height="44" rx="8" class="svg-c" opacity=".16"/>
-        <rect x="194" y="92" width="132" height="44" rx="8" fill="none" class="svg-stroke-c" stroke-width="2"/>
-        <text x="260" y="110" text-anchor="middle" class="svg-ink" font-size="12" font-weight="600">Decrypted</text>
-        <text x="260" y="126" text-anchor="middle" class="svg-muted" font-size="11">secrets from years ago</text>
-        <text x="170" y="172" text-anchor="middle" class="svg-c" font-size="12" font-weight="600">The only defence is upgrading before the recording,</text>
-        <text x="170" y="188" text-anchor="middle" class="svg-c" font-size="12" font-weight="600">not before the attacker exists.</text>
-      </svg>
-    </div>
-    <figcaption>“Harvest now, decrypt later.” The NSA: adversaries “are already collecting encrypted information” to decrypt once they can.</figcaption>
-  </figure>
-
-  <h3>Two different discoveries, easy to mix up</h3>
-  <p>The coverage blurred two things together. They are worth keeping apart.</p>
-  <p><b>The one the NSA is reacting to is not public.</b> Neither the NSA nor the AI companies have said which system is affected. Mozilla, in its own response, says it understands it to be a major <em>classical</em> advance, meaning ordinary computers, not quantum ones, against at least one widely used public-key system. Some security firms have guessed elliptic curves. That is speculation.</p>
-  <p><b>The one you can read is quantum, and theoretical.</b> On November 30 Anthropic published four mathematics papers, with proofs checked in the Lean theorem prover, describing a quantum algorithm that an internal Claude model helped find. It targets Module-LWE and Module-SIS, the lattice problems under ML-KEM and ML-DSA. So the replacements got a dent in the same week everyone was told to hurry up and install them.</p>
-  <p>How big a dent? Cloudflare’s cryptographers call it a <em>galactic</em> algorithm: its advantage only shows up at sizes far beyond anything real. Run against the actual standards, it would be slower than the best attacks we already know, with an estimated cost of 2 to the power of more than 1,000 operations, against a security target of 2<sup>128</sup>. Anthropic itself describes the result as purely asymptotic, with no practical threat to deployed encryption.</p>
-  <figure>
-    <div class="fig">
-      <svg viewBox="0 0 340 170" role="img" aria-label="Log-scale chart. Today's quantum computers have on the order of a thousand qubits. A straightforward version of the new lattice attack needs at least a billion logical qubits, six orders of magnitude more.">
-        <g class="svg-stroke-rule" stroke-width="1">
-          <line x1="20" y1="30" x2="20" y2="128"/><line x1="80" y1="30" x2="80" y2="128"/><line x1="140" y1="30" x2="140" y2="128"/><line x1="200" y1="30" x2="200" y2="128"/><line x1="260" y1="30" x2="260" y2="128"/><line x1="320" y1="30" x2="320" y2="128"/>
-        </g>
-        <g class="svg-muted" font-size="10.5" text-anchor="middle">
-          <text x="20" y="144">1</text><text x="80" y="144">100</text><text x="140" y="144">10K</text><text x="200" y="144">1M</text><text x="260" y="144">100M</text><text x="320" y="144" text-anchor="end">10B</text>
-        </g>
-        <text x="20" y="18" class="svg-ink" font-size="12">Today’s machines: thousands of qubits</text>
-        <rect x="20" y="26" width="90" height="22" rx="4" class="svg-c" opacity=".5"/>
-        <text x="20" y="78" class="svg-ink" font-size="12">Lattice attack: billions of <tspan font-weight="700">logical</tspan> qubits</text>
-        <rect x="20" y="86" width="270" height="22" rx="4" class="svg-c"/>
-        <text x="170" y="164" text-anchor="middle" class="svg-muted" font-size="11">each gridline is 100 times the last</text>
-      </svg>
-    </div>
-    <figcaption>Orders of magnitude, from Cloudflare’s analysis. The gap is wider than it looks: each logical (error-corrected) qubit is built from many physical ones, a topic for the last stop on this line.</figcaption>
-  </figure>
-  <p>Some researchers still see a long-term signal: structured lattices, the extra algebraic structure that makes ML-KEM fast, are where the new attack gets its grip. Nobody is advising a retreat from them. The advice from Anthropic and others is to keep migrating, at the strongest security levels available, using hybrids that pair a lattice scheme with a classical one. That’s exactly what the next story is about.</p>
-
-  <h3>Who moved this week</h3>
-  <ol class="timeline">
-    <li><b>November 30</b>Anthropic publishes its lattice papers and Lean proofs.</li>
-    <li><b>December 1</b>Cloudflare’s cryptographers publish an analysis titled “Post-quantum cryptography is still safe.” 73% of human traffic to Cloudflare already uses post-quantum key exchange.</li>
-    <li class="hl"><b>December 2</b>NSA advisory: move “immediately.” The joint NSA, CISA and ONCD statement says there is no immediate and widespread threat.</li>
-    <li class="hl"><b>December 3</b>Cloudflare moves its fully post-quantum target from 2029 to 2027. Mozilla speeds up Firefox’s plans. Germany’s BSI tells organisations to start with an inventory of where they use cryptography.</li>
-  </ol>
-
-  <div class="keep">
-    <h4>Worth keeping</h4>
-    <ul>
-      <li>The NSA now says the post-quantum switch should start immediately, citing undisclosed discoveries by frontier AI companies, not a new quantum computer.</li>
-      <li>Anthropic’s published result is a quantum attack on the lattice problems behind ML-KEM and ML-DSA, but it is “galactic”: slower than known attacks at every real key size.</li>
-      <li>“Harvest now, decrypt later” is why key exchange has to be upgraded before a capable attacker exists.</li>
-    </ul>
-  </div>
-
-  <div class="source">
-    <a class="t" href="https://blog.cloudflare.com/pq-is-still-safe/">Post-quantum cryptography is still safe</a>
-    <span class="by">JP Aumasson, Mari Galicer, Christopher Patton &amp; Bas Westerbaan, Cloudflare, December 1, 2026 (updated December 3)</span>
-    <p>The clearest account of what Anthropic’s papers do and don’t mean, written by people who deploy this cryptography. Read it for the cost estimate and the note on why AI changes the speed of cryptanalysis, not the rules.</p>
-    <p class="more">The NSA advisory and joint statement are covered in <a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095">The Register</a>. For the papers themselves, see <a href="https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/amp/">Quantum Computing Report’s summary</a>.</p>
-  </div>
-</article>
-
-<!-- ============================ SYSTEMS ============================ -->
-<article class="story" id="systems" data-track="systems">
-  <p class="kicker">Software engineering news</p>
-  <h2>Your TLS handshake is getting a post-quantum key share</h2>
-  <p class="dek">Mozilla, Cloudflare and the NSA all pointed the same way this week: servers should turn on the hybrid key exchange called X25519MLKEM768. It slots straight into step 4 of the web request you learned on day 1.</p>
-
-  <p>Remember step 4 of the request stepper: the browser sends “hello + key share,” the server answers with “certificate + key share,” and from those two shares both sides derive the same secret keys. Everything after that is encrypted with them. That key share is exactly what a harvest-now, decrypt-later attacker goes after: record the handshake today, recover the secret from it later, and every byte that followed is readable.</p>
-  <p>On December 3 Mozilla published its response to the NSA advisory, and its main request is aimed at anyone who runs a web server: deploy the post-quantum hybrid key exchange.</p>
-
-  <h3>TLS does two jobs, and only one is urgent</h3>
+  <h3>The one rule: never change the arrow’s length</h3>
+  <p>A state has to stay a unit vector, otherwise the odds would stop adding up to 100%. So the only matrices allowed as gates are the ones that never change the length of any vector. These are called <em>unitary</em> matrices, and Watrous points out they are exactly the operations that always turn a valid quantum state into another valid one.</p>
+  <p>Unitary matrices have a useful side effect: every one has an inverse, so every gate can be undone. That rules out some operations you take for granted on ordinary bits.</p>
   <table class="compare">
-    <thead><tr><th></th><th>Key exchange</th><th>Authentication</th></tr></thead>
+    <thead><tr><th>Operation</th><th>On a bit</th><th>As a qubit gate</th></tr></thead>
     <tbody>
-      <tr><td>What it does</td><td>Agrees on secret keys</td><td>Proves the server is who it says (the certificate)</td></tr>
-      <tr><td>Attack later?</td><td>Yes: recorded traffic can be decrypted years on</td><td>No: a forged signature only matters during the live connection</td></tr>
-      <tr><td>Post-quantum today</td><td>Ready: X25519MLKEM768</td><td>No publicly trusted post-quantum certificates exist yet</td></tr>
+      <tr><td>Do nothing</td><td>Yes</td><td>Yes: the identity, I</td></tr>
+      <tr><td>Flip</td><td>Yes: NOT</td><td>Yes: X</td></tr>
+      <tr><td>Set to 0, or to 1</td><td>Yes</td><td>No: it erases the input, so it can’t be undone. Resetting a qubit takes something other than a gate.</td></tr>
+      <tr><td>Turn a certainty into 50/50, and back</td><td>No</td><td>Yes: H</td></tr>
     </tbody>
   </table>
-  <p>That asymmetry is why the whole industry did key exchange first. Certificates are next: Mozilla says it favours a newer design called Merkle Tree Certificates and will publish its plan in the coming weeks.</p>
 
-  <h3>Hybrid means two locks on one door</h3>
-  <p>X25519MLKEM768 runs two key exchanges side by side. X25519 is the elliptic-curve exchange most HTTPS connections already use. ML-KEM-768 is the lattice scheme from the quantum story. The two secrets are joined into one, so an attacker has to break <em>both</em>. That’s the right hedge for a week in which lattices took a theoretical dent and some classical system apparently took a real one. The scheme was published as RFC 10024 in August.</p>
-  <p>The cost is size. Lattice keys are much bigger than elliptic-curve ones:</p>
+  <h3>X, the NOT gate, swaps the amplitudes</h3>
+  <div class="formula"><span>X = [[0, 1], [1, 0]]</span></div>
+  <p>Multiply it out and X|0⟩ = |1⟩, X|1⟩ = |0⟩: a bit flip, just like NOT. On a superposition it swaps the two amplitudes. Day 1’s running example 0.6|0⟩ + 0.8|1⟩ becomes 0.8|0⟩ + 0.6|1⟩, so the odds go from 36/64 to 64/36. On the circle picture, swapping the two coordinates is a reflection in the diagonal line at 45°.</p>
+
+  <h3>H, the Hadamard gate, makes a coin flip and unmakes it</h3>
+  <div class="formula"><span>H = (1/√2) · [[1, 1], [1, −1]]</span></div>
+  <p>1/√2 is about 0.71. Feed H a |0⟩ and you get 0.71|0⟩ + 0.71|1⟩, a state so common it has its own name, |+⟩. Feed it |1⟩ and you get 0.71|0⟩ − 0.71|1⟩, called |−⟩. Square 0.71 and you get 0.5, so both measure 50/50.</p>
+  <p>H is a mirror too, this time in the line at 22.5°, halfway between |0⟩ and |+⟩. Reflect twice in the same mirror and you’re back where you started, so applying H twice does nothing at all: H turns |+⟩ back into |0⟩ and |−⟩ back into |1⟩. Compare that with a classical randomiser. Shuffle a deck, shuffle it again, and it’s still shuffled. Two Hadamards restore certainty.</p>
+
   <figure>
     <div class="fig">
-      <div class="bars" role="img" aria-label="Key share sizes in bytes. X25519 alone: 32. Hybrid, sent by the browser: 1,216. Hybrid, sent by the server: 1,120.">
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>X25519 alone</span><span class="track"><span class="fill" style="display:block;width:2.6%"></span></span><span class="val">32</span></div>
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Hybrid, browser</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">1,216</span></div>
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Hybrid, server</span><span class="track"><span class="fill" style="display:block;width:92.1%"></span></span><span class="val">1,120</span></div>
-      </div>
+      <svg viewBox="0 0 340 178" role="img" aria-label="Three experiments. Measuring the plus state directly gives 0 or 1, fifty-fifty. Applying H to the plus state and then measuring gives 0 every time. Applying H to the minus state and then measuring gives 1 every time.">
+        <defs><marker id="pm-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <g font-size="13" text-anchor="middle">
+          <!-- row 1 -->
+          <rect x="6" y="14" width="46" height="30" rx="8" class="svg-paper svg-stroke-c" stroke-width="2"/>
+          <text x="29" y="34" class="svg-ink" font-weight="600">|+⟩</text>
+          <line x1="52" y1="29" x2="130" y2="29" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#pm-ah)"/>
+          <rect x="134" y="14" width="72" height="30" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+          <text x="170" y="34" class="svg-ink">measure</text>
+          <text x="216" y="34" text-anchor="start" class="svg-muted" font-size="12.5">0 or 1, 50/50</text>
+          <!-- row 2 -->
+          <rect x="6" y="72" width="46" height="30" rx="8" class="svg-paper svg-stroke-c" stroke-width="2"/>
+          <text x="29" y="92" class="svg-ink" font-weight="600">|+⟩</text>
+          <line x1="52" y1="87" x2="74" y2="87" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#pm-ah)"/>
+          <rect x="78" y="72" width="34" height="30" rx="6" class="svg-c"/>
+          <text x="95" y="92" class="svg-paper" font-weight="700">H</text>
+          <line x1="112" y1="87" x2="130" y2="87" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#pm-ah)"/>
+          <rect x="134" y="72" width="72" height="30" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+          <text x="170" y="92" class="svg-ink">measure</text>
+          <text x="216" y="92" text-anchor="start" class="svg-c" font-size="12.5" font-weight="700">0, every time</text>
+          <!-- row 3 -->
+          <rect x="6" y="130" width="46" height="30" rx="8" class="svg-paper svg-stroke-c" stroke-width="2"/>
+          <text x="29" y="150" class="svg-ink" font-weight="600">|−⟩</text>
+          <line x1="52" y1="145" x2="74" y2="145" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#pm-ah)"/>
+          <rect x="78" y="130" width="34" height="30" rx="6" class="svg-c"/>
+          <text x="95" y="150" class="svg-paper" font-weight="700">H</text>
+          <line x1="112" y1="145" x2="130" y2="145" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#pm-ah)"/>
+          <rect x="134" y="130" width="72" height="30" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+          <text x="170" y="150" class="svg-ink">measure</text>
+          <text x="216" y="150" text-anchor="start" class="svg-c" font-size="12.5" font-weight="700">1, every time</text>
+        </g>
+      </svg>
     </div>
-    <figcaption>Bytes per key share, from RFC 10024. The browser sends an ML-KEM public key (1,184 bytes) plus its X25519 share (32); the server sends back an ML-KEM ciphertext (1,088) plus its own X25519 share (32).</figcaption>
+    <figcaption>|+⟩ and |−⟩ give identical odds when measured, so a measurement alone can’t tell them apart. One Hadamard first, and it can, perfectly.</figcaption>
   </figure>
-  <p>An extra kilobyte sounds trivial for a frontend developer used to megabyte bundles, but it lands in the very first packet of the connection. The hello no longer fits in a single packet, and when browsers first switched this on, some older network boxes that expected a small hello broke. Most of those have since been fixed.</p>
+  <p>That figure is the most important idea today. |+⟩ and |−⟩ differ only in a minus sign, and measuring can’t see the sign. But a gate can turn the sign into a definite answer. Watrous’s takeaway is that the signs (and, in general, the complex phases) of amplitudes carry real information. Day 1 hinted at this when the arrow pointed down and the odds didn’t change. Next stop, interference, is about using that sign on purpose.</p>
 
-  <h3>Try it: what does your server negotiate?</h3>
-  <figure class="stepper" id="kx-sim">
+  <h3>Try it: drive the arrow with gates</h3>
+  <figure id="gates">
     <div class="fig">
-      <p class="readout" style="margin:0 0 6px">Firefox’s planned preference, best first: <b>X25519MLKEM768</b>, then P-384, X25519, P-256. It sends ready-made shares for X25519MLKEM768, X25519 and P-256.</p>
-      <p class="readout" style="margin:0 0 4px">Your server supports:</p>
-      <div class="controls" id="kx-opts" style="margin-top:0">
-        <label><input type="checkbox" value="X25519MLKEM768" checked> X25519MLKEM768</label>
-        <label><input type="checkbox" value="P-384"> P-384</label>
-        <label><input type="checkbox" value="X25519" checked> X25519</label>
-        <label><input type="checkbox" value="P-256" checked> P-256</label>
+      <svg viewBox="0 0 300 300" style="max-width:300px;margin:0 auto" role="img" aria-label="Interactive qubit on a circle. Buttons apply X or H, which reflect the arrow in a mirror line, or measure it.">
+        <circle cx="150" cy="150" r="110" fill="none" class="svg-stroke-rule" stroke-width="1.5"/>
+        <line x1="22" y1="150" x2="278" y2="150" class="svg-stroke-muted" stroke-width="1.2"/>
+        <line x1="150" y1="22" x2="150" y2="278" class="svg-stroke-muted" stroke-width="1.2"/>
+        <g class="halo">
+          <text x="282" y="146" text-anchor="end" class="svg-muted" font-size="13">|0⟩</text>
+          <text x="18" y="146" class="svg-muted" font-size="13">−|0⟩</text>
+          <text x="156" y="30" class="svg-muted" font-size="13">|1⟩</text>
+          <text x="156" y="282" class="svg-muted" font-size="13">−|1⟩</text>
+          <text x="236" y="58" class="svg-muted" font-size="13">|+⟩</text>
+          <text x="236" y="252" class="svg-muted" font-size="13">|−⟩</text>
+        </g>
+        <circle cx="227.8" cy="72.2" r="3" class="svg-muted"/>
+        <circle cx="227.8" cy="227.8" r="3" class="svg-muted"/>
+        <line id="g-mirror" x1="150" y1="150" x2="150" y2="150" class="svg-stroke-c" stroke-width="1.5" stroke-dasharray="6 5" opacity=".7"/>
+        <line id="g-ghost" x1="150" y1="150" x2="260" y2="150" class="svg-stroke-c" stroke-width="3" stroke-linecap="round" opacity="0"/>
+        <line id="g-vec" x1="150" y1="150" x2="260" y2="150" class="svg-stroke-c" stroke-width="4" stroke-linecap="round"/>
+        <circle id="g-tip" cx="260" cy="150" r="7" class="svg-c"/>
+      </svg>
+      <p class="readout" style="margin:8px 0 4px">State: <b id="g-name">|0⟩</b>, α = <b id="g-a">1.00</b>, β = <b id="g-b">0.00</b></p>
+      <p class="readout" style="margin:0 0 10px">Gates so far: <b id="g-hist">none</b></p>
+      <div class="bars">
+        <div class="bar"><span>P(0)</span><span class="track"><span class="fill" id="g-p0" style="width:100%"></span></span><span class="val" id="g-p0v">100%</span></div>
+        <div class="bar"><span>P(1)</span><span class="track"><span class="fill" id="g-p1" style="width:0%"></span></span><span class="val" id="g-p1v">0%</span></div>
       </div>
-      <div class="panel" aria-live="polite">
-        <h4 id="kx-title"></h4>
-        <p id="kx-body"></p>
+      <div class="controls">
+        <button class="btn solid" id="g-x" type="button">Apply X</button>
+        <button class="btn solid" id="g-h" type="button">Apply H</button>
+        <button class="btn" id="g-m" type="button">Measure</button>
+        <button class="btn" id="g-r" type="button">Reset to |0⟩</button>
       </div>
+      <p class="readout" id="g-note" aria-live="polite" style="margin:10px 0 0;min-height:3em">Start: the arrow points at |0⟩. The dashed line shows the mirror of the last gate.</p>
     </div>
-    <figcaption>Simplified: here the server picks the browser’s favourite group that it supports. Real servers may weigh their own preferences, and some will pick a group with a ready share to avoid the extra round trip.</figcaption>
+    <figcaption>Try three things: H then H (back to |0⟩); X then H (you get |−⟩, still 50/50); then H again (a certain 1). Real amplitudes only, as on day 1. An overall minus sign on the whole state, like −|1⟩, measures exactly like |1⟩.</figcaption>
   </figure>
-  <p>The P-384 case is new. Mozilla says that where a server can’t do the hybrid, Firefox will start preferring P-384, a larger elliptic curve, over X25519 and P-256 as a stopgap. It also tells operators who can’t deploy the hybrid to at least switch P-384 on.</p>
 
-  <h3>The gap is on the server side</h3>
-  <figure>
-    <div class="fig">
-      <div class="bars" role="img" aria-label="Share of connections using post-quantum key exchange: Firefox TLS handshakes, 52%. Human traffic to Cloudflare, 73%.">
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Firefox handshakes</span><span class="track"><span class="fill" style="display:block;width:52%"></span></span><span class="val">52%</span></div>
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Cloudflare traffic</span><span class="track"><span class="fill" style="display:block;width:73%"></span></span><span class="val">73%</span></div>
-      </div>
-    </div>
-    <figcaption>Share already using post-quantum key exchange. Firefox: all TLS handshakes it starts (Mozilla, December 3). Cloudflare: human traffic to its network (December 1).</figcaption>
-  </figure>
-  <p>Firefox has supported the hybrid since October 2024, yet only about half its handshakes use it, because a connection is only as strong as the weaker side. Sites behind Cloudflare got it automatically. Everything else depends on someone updating a server, a load balancer or a TLS library, and on that config actually listing the new group.</p>
-
-  <h3>What to actually do</h3>
-  <ul>
-    <li><b>Check.</b> Open your site in Chrome, then DevTools, and look at the connection details in the security panel (called Privacy and security in recent versions), which name the key exchange; X25519MLKEM768 means you’re covered.</li>
-    <li><b>Enable the hybrid</b> on whatever terminates TLS for you: CDN, load balancer or web server. Recent versions of the common TLS libraries support it.</li>
-    <li><b>Automate certificates</b> with ACME, as Let’s Encrypt does, so that when post-quantum certificates arrive, or a key has to be replaced in a hurry, it’s a config change, not a weekend.</li>
-  </ul>
+  <h3>A gate with no classical twin</h3>
+  <p>The lesson ends its single-qubit section with a party trick. Apply H, then a phase gate called S, then H again, and you get a new gate R with a strange property: apply R twice and you get X. R is a square root of NOT. No operation on an ordinary bit can do that, because there is nothing halfway between 0 and 1 for it to stop at. R needs complex amplitudes, which this flat circle can’t draw, so it will come back when the picture grows into a sphere.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>TLS key exchange is the urgent part of the post-quantum move, because recorded traffic can be decrypted later. Certificates can wait a little.</li>
-      <li>X25519MLKEM768 combines a classical and a lattice key exchange, so an attacker has to break both; its key shares are about 1.2 KB instead of 32 bytes.</li>
-      <li>Browsers are ready; servers are the bottleneck. 52% of Firefox handshakes are post-quantum, and turning it on is usually a config change.</li>
+      <li>A gate is a unitary matrix: it keeps the state at length one, so every gate can be undone.</li>
+      <li>X swaps the amplitudes of |0⟩ and |1⟩; H sends |0⟩ to |+⟩ and |1⟩ to |−⟩, and applying H twice does nothing.</li>
+      <li>|+⟩ and |−⟩ both measure 50/50, but H turns them into a certain 0 and a certain 1: the signs of amplitudes carry information.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://blog.mozilla.org/en/mozilla/post-quantum-transition/">Accelerating Mozilla’s post-quantum cryptography transition</a>
-    <span class="by">Dennis Jackson &amp; John Schanck, Mozilla, December 3, 2026</span>
-    <p>Short and practical: what Firefox already does, what changes next, and three concrete requests for website operators.</p>
-    <p class="more">The byte-level details are in <a href="https://www.rfc-editor.org/rfc/rfc10024.html">RFC 10024</a>, the standard for hybrid key exchange in TLS 1.3.</p>
+    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information">Basics of quantum information, lesson 1: Single systems</a>
+    <span class="by">John Watrous, IBM Quantum Learning</span>
+    <p>Read the part on unitary operations. It defines unitaries, walks through X, H and the phase gates with fully worked examples, and builds the square root of NOT step by step.</p>
+    <p class="more">It is more mathematical than Quantum Country, but every matrix product is written out, and there is a video of the same lesson if you prefer listening.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop:</b> interference, where amplitudes add up or cancel out, and the minus sign in |−⟩ starts doing real work.</span></p>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI news</p>
-  <h2>Amazon’s first open model has 1.1 trillion parameters and uses 5% of them at a time</h2>
-  <p class="dek">Ergo, launched at AWS re:Invent on Tuesday, is a mixture-of-experts model built for coding agents, with weights anyone can download. Amazon’s pitch is speed, price and keeping your prompts to yourself.</p>
+  <p class="kicker">AI, stop 2 of 13</p>
+  <h2>A model reads in chunks, remembers in a window, and picks its words with a weighted die</h2>
+  <p class="dek">Day 1’s next-word machine left three things vague: what a “word” is, how much text the model can see at once, and how one word gets chosen from the odds. Tokens, context windows and sampling are the answers.</p>
 
-  <p>Amazon has sold access to other companies’ models for years, and has its own Nova models, but Ergo is the first model it has built in-house and released with open weights. Under Amazon’s licence you can download it, run it on your own machines, fine-tune it and build it into commercial products, as long as you follow its acceptable-use policy. It is also on Amazon Bedrock and in Amazon’s Kiro coding tool, and the weights are on Hugging Face.</p>
+  <p>On day 1 the loop was: turn the prompt into vectors, refine them through the layers, get odds for the next word, pick one, repeat. Almost every noun in that sentence was a simplification. Today’s main source is Patrick von Platen’s Hugging Face guide to decoding, the classic explainer for the “pick one” step, with two supporting reads for the parts before it.</p>
 
-  <h3>A trillion parameters, a fraction awake</h3>
-  <p>On day 1 you saw that every layer of a language model does two things: <em>attention</em> pulls in context from the prompt, then a <em>feed-forward</em> network adds what the model learned in training. The feed-forward part is where most of the parameters, and much of the stored knowledge, live.</p>
-  <p>A <em>mixture of experts</em> (MoE) splits that feed-forward network into many smaller networks, the experts, and adds a tiny <em>router</em> that sends each word to just a few of them. The model can hold an enormous amount of knowledge, but each word only pays for the experts it visits. Ergo has 1.1 trillion parameters in total and uses 55 billion for each token: 5%.</p>
-
-  <figure id="moe">
-    <div class="fig">
-      <p class="readout" style="margin:0 0 8px">Tap a word to route it:</p>
-      <div class="controls" id="moe-words" style="margin-top:0"></div>
-      <svg viewBox="0 0 340 232" role="img" aria-label="Mixture-of-experts layer. A token goes into a router, which lights up two of sixteen expert networks; their outputs are combined into the token's updated vector.">
-        <defs><marker id="moe-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
-        <rect x="120" y="8" width="100" height="30" rx="8" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <text id="moe-tok" x="170" y="28" text-anchor="middle" class="svg-ink" font-size="13" font-weight="600">test</text>
-        <line x1="170" y1="38" x2="170" y2="54" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#moe-ah)"/>
-        <rect x="110" y="58" width="120" height="28" rx="14" class="svg-c" opacity=".16"/>
-        <text x="170" y="77" text-anchor="middle" class="svg-ink" font-size="12" font-weight="600">Router</text>
-        <g id="moe-lines"></g>
-        <g id="moe-experts"></g>
-        <text x="170" y="196" text-anchor="middle" class="svg-muted" font-size="11">16 experts in this layer, 2 run per word</text>
-        <text id="moe-out" x="170" y="220" text-anchor="middle" class="svg-c" font-size="12" font-weight="600"></text>
-      </svg>
-    </div>
-    <figcaption>Illustrative. Amazon hasn’t said how many experts Ergo has or how many each token uses; the 2-of-16 split and the routing here are invented to show the idea. In a real model this happens in every layer, and the router learns its choices during training.</figcaption>
-  </figure>
-
-  <h3>Speed, priced per token</h3>
-  <p>Models read and write in <em>tokens</em>, chunks of text often smaller than a word. That’s the next stop on the learn line, and it’s also how models are priced. Amazon lists Ergo at $1 per million input tokens and $3 per million output tokens on Bedrock, and says it writes more than 400 output tokens a second on Amazon’s own Trainium3 chips. A “turbo mode,” in limited preview on a newer Trainium3SR system and not yet priced, reaches about 2,200.</p>
+  <h3>Tokens: text cut into numbered pieces</h3>
+  <p>A model has a fixed vocabulary of <em>tokens</em>, and each token has an ID number. The word vectors from day 1 are really token vectors: one learned vector per ID. Common words are usually a single token. Rarer words, names and code get split into several pieces.</p>
+  <p>The vocabulary is built by an algorithm called <em>byte-pair encoding</em> (BPE). Start from the raw bytes of text in UTF-8, so there are just 256 starting symbols and any language or emoji can be written. Then find the pair of neighbouring symbols that appears most often, give it a new symbol, and repeat. Andrej Karpathy’s tokenizer lecture, written up by fast.ai, uses this toy string:</p>
   <figure>
     <div class="fig">
-      <div class="bars" role="img" aria-label="Output speed: standard Ergo on Bedrock, over 400 tokens per second; turbo mode, about 2,200 tokens per second. A 2,000-token reply would take about 5 seconds or about 0.9 seconds.">
-        <div class="bar" style="grid-template-columns:96px 1fr 64px"><span>Standard</span><span class="track"><span class="fill" style="display:block;width:18.2%"></span></span><span class="val">400+/s</span></div>
-        <div class="bar" style="grid-template-columns:96px 1fr 64px"><span>Turbo</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">2,200/s</span></div>
-      </div>
-      <p class="readout" style="margin:12px 0 0">A 2,000-token code change: about <b>5 seconds</b> standard, under <b>1 second</b> in turbo.</p>
+      <table class="compare" style="margin:0">
+        <thead><tr><th>Step</th><th>Merge</th><th>Text</th><th>Length</th></tr></thead>
+        <tbody>
+          <tr><td>Start</td><td></td><td><code>aaabdaaabac</code></td><td>11</td></tr>
+          <tr><td>1</td><td><code>aa</code> → <code>Z</code></td><td><code>ZabdZabac</code></td><td>9</td></tr>
+          <tr><td>2</td><td><code>ab</code> → <code>Y</code></td><td><code>ZYdZYac</code></td><td>7</td></tr>
+          <tr><td>3</td><td><code>ZY</code> → <code>X</code></td><td><code>XdXac</code></td><td>5</td></tr>
+        </tbody>
+      </table>
     </div>
-    <figcaption>Output tokens per second, Amazon’s figures, on Amazon’s hardware. The time estimate is simple division.</figcaption>
+    <figcaption>Each merge adds one token to the vocabulary and shortens the text. Real tokenizers run tens of thousands of merges over huge amounts of text: GPT-2 ended up with 50,257 tokens, GPT-4’s tokenizer with about 100,000.</figcaption>
   </figure>
-  <p>For coding agents, which may write and rewrite thousands of tokens per step over hundreds of steps, speed and price per task matter as much as raw intelligence. Amazon quotes one benchmark at 14.3 minutes and $1.41 per software engineering task.</p>
+  <p>The write-up’s striking claim is that much of LLMs’ odd behaviour traces back to this step. The model sees IDs, not letters, so spelling a word backwards or counting its letters is surprisingly hard. Numbers get chopped into uneven chunks, which hurts arithmetic. Languages that were rare in the tokenizer’s training text get cut into more, smaller pieces, so the same sentence costs more tokens. And as a developer you meet tokens on every bill: prices and limits are counted in tokens, not characters.</p>
 
-  <h3>How good is it?</h3>
-  <p>Amazon says Ergo ranks first among open-weight models on all seven coding benchmarks it reports, and that on its own held-out internal tasks it beats GPT-5.5 and Claude Opus 4.8. Those are the company’s own numbers on the company’s own hardware; independent results will take a few weeks. Ron Diamant, who runs AWS’s chip work, told TechCrunch that Amazon’s engineers still use Claude for some work and pick Ergo when time and cost per task matter most.</p>
+  <h3>The context window: working memory, measured in tokens</h3>
+  <p>The <em>context window</em> is all the text a model can refer to while it writes, including what it is writing. Anthropic’s documentation calls it the model’s working memory, separate from everything it absorbed in training. Everything in a request counts: the system prompt, every earlier message (chat apps re-send the whole conversation each turn), tool definitions, tool results, attached documents, and the reply itself, including any thinking.</p>
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="Context window sizes in tokens. GPT-2 in 2019: 1,024. Older Claude models: 200,000. Current Claude models: 1,000,000.">
+        <div class="bar" style="grid-template-columns:118px 1fr 62px"><span>GPT-2, 2019</span><span class="track"><span class="fill" style="display:block;width:0.6%"></span></span><span class="val">1,024</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 62px"><span>Older Claude</span><span class="track"><span class="fill" style="display:block;width:20%"></span></span><span class="val">200K</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 62px"><span>Current Claude</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">1M</span></div>
+      </div>
+    </div>
+    <figcaption>Context window in tokens. GPT-2’s bar is drawn wider than its true size so you can see it; at this scale it would be a thousandth of the bottom bar.</figcaption>
+  </figure>
+  <p>A thousandfold jump in a few years. But Anthropic’s docs are blunt that more is not automatically better: as the token count grows, accuracy and recall degrade, which they call <em>context rot</em>. So what you put in the window matters as much as how big it is. Go over the limit and the request is refused, or the reply stops where the window runs out.</p>
+  <p>Why is there a limit at all? Because of attention, the part of each layer that lets every token look at the others in the window. That is the next stop.</p>
 
-  <h3>The real pitch: your “context exhaust”</h3>
-  <p>The industry term for the prompts, code and documents a company sends to a model is <em>context exhaust</em>. Enterprises increasingly worry that a model provider could learn from it or build competing products. An open-weight model can run entirely inside your own infrastructure, so the exhaust never leaves. TechCrunch notes the obvious catch: Ergo was designed together with Amazon’s chips, after Amazon found that typical model shapes fit its hardware badly, so the headline speeds belong to AWS, and running it yourself may be awkward at first.</p>
+  <h3>Sampling: from odds to one word</h3>
+  <p>The model’s output at each step is a probability for every token in the vocabulary. Turning that into one choice is called <em>decoding</em>, and von Platen’s guide lays out the options with a tiny example tree.</p>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 188" role="img" aria-label="Tree of choices after The. Nice has probability 0.5, then woman 0.4: total 0.20, the path greedy search takes. Dog has probability 0.4, then has 0.9: total 0.36, the better path that beam search finds.">
+        <g font-size="13" text-anchor="middle">
+          <rect x="6" y="78" width="52" height="28" rx="7" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+          <text x="32" y="97" class="svg-ink">The</text>
+          <path d="M58 92 L118 46" class="svg-stroke-muted" stroke-width="1.6" fill="none"/>
+          <path d="M58 92 L118 138" class="svg-stroke-c" stroke-width="2.4" fill="none"/>
+          <text x="80" y="58" class="svg-muted" font-size="12">0.5</text>
+          <text x="80" y="136" class="svg-c" font-size="12" font-weight="600">0.4</text>
+          <rect x="118" y="32" width="58" height="28" rx="7" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+          <text x="147" y="51" class="svg-ink">nice</text>
+          <rect x="118" y="124" width="58" height="28" rx="7" class="svg-paper svg-stroke-c" stroke-width="2"/>
+          <text x="147" y="143" class="svg-ink">dog</text>
+          <line x1="176" y1="46" x2="212" y2="46" class="svg-stroke-muted" stroke-width="1.6"/>
+          <line x1="176" y1="138" x2="212" y2="138" class="svg-stroke-c" stroke-width="2.4"/>
+          <text x="194" y="40" class="svg-muted" font-size="12">0.4</text>
+          <text x="194" y="132" class="svg-c" font-size="12" font-weight="600">0.9</text>
+          <rect x="212" y="32" width="64" height="28" rx="7" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+          <text x="244" y="51" class="svg-ink">woman</text>
+          <rect x="212" y="124" width="64" height="28" rx="7" class="svg-paper svg-stroke-c" stroke-width="2"/>
+          <text x="244" y="143" class="svg-ink">has</text>
+          <text x="306" y="51" class="svg-ink" font-size="12.5" font-weight="600">0.20</text>
+          <text x="306" y="143" class="svg-c" font-size="12.5" font-weight="700">0.36</text>
+          <text x="147" y="20" class="svg-muted" font-size="11.5">greedy: take the top word each step</text>
+          <text x="170" y="178" class="svg-c" font-size="11.5" font-weight="600">beam search: keep 2 paths, find the better total</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>From the guide’s example, other branches omitted. A path’s probability is the product of its steps: 0.5 × 0.4 = 0.20, but 0.4 × 0.9 = 0.36.</figcaption>
+  </figure>
+  <ul>
+    <li><b>Greedy search</b> always takes the single most likely token. It is simple, but it misses good sequences hidden behind a weaker first word, as above, and it loops: in the guide, GPT-2 under greedy decoding soon repeats the same sentence about walking its dog.</li>
+    <li><b>Beam search</b> keeps several candidate sequences (“beams”) and picks the best total. It suits tasks with a predictable output, like translation, but for open-ended writing it is still repetitive and bland. Research the guide cites found that human writing isn’t a string of the most probable words.</li>
+    <li><b>Sampling</b> rolls a weighted die over the odds, which brings variety but can wander into the long tail of unlikely, nonsensical tokens. Three knobs rein it in.</li>
+  </ul>
+  <p><b>Temperature</b>, which you met on day 1, sharpens or flattens the odds; near zero it becomes greedy search. <b>Top-k</b> keeps only the k likeliest tokens, but a fixed k is wrong half the time: too many choices when the model is confident, too few when many words fit. <b>Top-p</b>, or nucleus sampling, fixes that by keeping the smallest set of tokens whose probabilities add up to p. In the guide’s example, p = 0.92 kept nine candidates at one step and only three at the next. Most model APIs expose temperature and top-p as request parameters.</p>
+
+  <figure id="sampler">
+    <div class="fig">
+      <p class="readout" style="margin:0 0 8px">The best part of a long weekend is the …</p>
+      <label class="readout" for="sp-t" style="display:block">Temperature: <b id="sp-tv">1.0</b></label>
+      <input id="sp-t" type="range" min="0.1" max="2" step="0.1" value="1">
+      <label class="readout" for="sp-p" style="display:block;margin-top:6px">Top-p: <b id="sp-pv">0.90</b></label>
+      <input id="sp-p" type="range" min="0.1" max="1" step="0.05" value="0.9">
+      <div class="bars" id="sp-bars" aria-live="polite" style="margin-top:10px"></div>
+      <p class="readout" id="sp-sum" style="margin:10px 0 0"></p>
+      <div class="controls">
+        <button class="btn solid" id="sp-go" type="button">Roll the die</button>
+      </div>
+      <p class="readout" id="sp-out" aria-live="polite" style="margin:8px 0 0;min-height:1.5em"></p>
+    </div>
+    <figcaption>Illustrative odds for eight candidates; a real model scores its whole vocabulary. Temperature reshapes the odds first, then top-p cuts the tail (faded bars) and the survivors are rescaled to add up to 100%.</figcaption>
+  </figure>
+  <p>The guide’s own conclusion is modest: no decoding method wins everywhere, and some of the repetition blamed on decoding really comes from how the model was trained. Pick by task.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Amazon Ergo is an open-weight coding model: 1.1 trillion parameters in total, 55 billion active per token.</li>
-      <li>Mixture of experts splits the feed-forward layers into experts and routes each token to a few, so a huge model costs like a small one per word.</li>
-      <li>The selling points are speed, price per token and privacy; the benchmark wins are Amazon’s own claims, measured on AWS hardware.</li>
+      <li>Models read tokens, numbered chunks built by byte-pair encoding; trouble with spelling and arithmetic often comes from this step.</li>
+      <li>The context window is working memory measured in tokens: prompt, history, tool results and the reply all count, and quality can drop as it fills.</li>
+      <li>Greedy and beam search chase the likeliest text but repeat themselves; sampling with temperature, top-k or top-p trades a little likelihood for variety.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://www.aboutamazon.com/md/amazon-ergo">Introducing Amazon Ergo</a>
-    <span class="by">Amazon, December 1, 2026</span>
-    <p>The announcement, with the architecture, benchmark tables, pricing and licence terms.</p>
-    <p class="more">For context and the catches, read <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch’s report</a>, which includes the interview with Ron Diamant.</p>
+    <a class="t" href="https://huggingface.co/blog/how-to-generate">How to generate text: using different decoding methods for language generation with Transformers</a>
+    <span class="by">Patrick von Platen, Hugging Face, 2020 (updated 2023)</span>
+    <p>The standard walk-through of greedy, beam, top-k and top-p decoding, with small probability trees and runnable code for each.</p>
+    <p class="more">For tokens, read <a href="https://www.fast.ai/posts/2025-10-16-karpathy-tokenizers">Let’s build the GPT tokenizer</a>, fast.ai’s write-up of Andrej Karpathy’s lecture. For the context window, Anthropic’s short <a href="https://platform.claude.com/docs/en/build-with-claude/context-windows">context windows guide</a>.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop:</b> transformers and attention, up close: how each token decides which others in the window matter to it.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>Asteroid dust holds the chemical link that strings DNA together</h2>
-  <p class="dek">Samples from asteroid Bennu contain small molecules with phosphoester bonds, the link in DNA’s backbone. It’s the first time such bonds have been found that formed without life, on Earth or anywhere else.</p>
+  <h2>Two gorillas made a living ladder to get past an electric fence</h2>
+  <p class="dek">At a zoo in Israel, one gorilla braced herself on a rock while her half-sister stood on her back and snapped off a branch about 4.5 metres up. Nobody trained them, and the researchers argue it is genuine cooperation.</p>
 
-  <p>Every living cell runs on one particular chemical joint: a phosphate group attached to a carbon chain through an oxygen atom. Chemists call it a <em>phosphoester</em> bond. It links the units of DNA and RNA into a chain, and it’s how ATP, the cell’s energy currency, holds its phosphates. A paper published in <em>Nature</em> this week reports finding these bonds in rock brought back from asteroid Bennu by NASA’s OSIRIS-REx mission.</p>
+  <p>The two are Amelia and Lisha, adult female western lowland gorillas at the Ramat Gan Safari, the zoo near Tel Aviv. Michael Levitzky and Israel Hershkovitz of Tel Aviv University describe them in a paper in the journal <em>Primates</em>. What makes the case interesting is less the stunt than who did it: two animals that aren’t especially close, taking different roles to solve a problem neither could solve alone.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 214" role="img" aria-label="Top: methyl phosphate found in Bennu, a carbon attached to oxygen attached to phosphorus. Bottom: a piece of DNA backbone, sugar, oxygen, phosphorus, oxygen, sugar. The carbon-oxygen-phosphorus link is highlighted in both.">
-        <text x="12" y="18" class="svg-ink" font-size="13" font-weight="700">Found in Bennu: methyl phosphate</text>
-        <g font-size="15" font-weight="600" text-anchor="middle">
-          <rect x="68" y="44" width="140" height="30" rx="15" class="svg-c" opacity=".16"/>
-          <text x="86" y="67" class="svg-ink">CH₃</text>
-          <text x="140" y="67" class="svg-ink">O</text>
-          <text x="194" y="67" class="svg-ink">P</text>
-          <text x="194" y="38" class="svg-ink">O</text>
-          <text x="194" y="98" class="svg-ink">O⁻</text>
-          <text x="248" y="67" class="svg-ink">O⁻</text>
+      <svg viewBox="0 0 340 256" role="img" aria-label="Schematic. A tree with an electric barrier around its trunk. Beside it, a rock. Lisha stands on all fours on the rock; Amelia stands upright on Lisha's back and reaches a branch about 4.5 metres above the ground.">
+        <line x1="8" y1="226" x2="332" y2="226" class="svg-stroke-muted" stroke-width="1.5"/>
+        <!-- tree -->
+        <rect x="226" y="30" width="22" height="196" rx="4" class="svg-paper svg-stroke-muted" stroke-width="1.4"/>
+        <path d="M228 50 L124 36" class="svg-stroke-ink" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <path d="M150 40 L140 28 M170 42 L166 30 M196 46 L198 34" class="svg-stroke-ink" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <!-- electric barrier -->
+        <polyline points="216,150 222,158 216,166 222,174 216,182 222,190 216,198 222,206 216,214" fill="none" class="svg-stroke-c" stroke-width="2"/>
+        <polyline points="252,150 258,158 252,166 258,174 252,182 258,190 252,198 258,206 252,214" fill="none" class="svg-stroke-c" stroke-width="2"/>
+        <line x1="214" y1="150" x2="260" y2="150" class="svg-stroke-c" stroke-width="2"/>
+        <text x="237" y="246" text-anchor="middle" class="svg-c" font-size="11.5" font-weight="600">electric barrier</text>
+        <!-- rock -->
+        <rect x="66" y="194" width="114" height="32" rx="14" class="svg-muted" opacity=".35"/>
+        <text x="123" y="215" text-anchor="middle" class="svg-ink" font-size="11.5">rock</text>
+        <!-- Lisha on all fours -->
+        <rect x="84" y="160" width="82" height="26" rx="13" class="svg-c" opacity=".55"/>
+        <circle cx="76" cy="168" r="10" class="svg-c" opacity=".55"/>
+        <line x1="96" y1="184" x2="96" y2="195" class="svg-stroke-c" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+        <line x1="154" y1="184" x2="154" y2="195" class="svg-stroke-c" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+        <!-- Amelia standing -->
+        <rect x="114" y="86" width="26" height="74" rx="12" class="svg-c"/>
+        <circle cx="127" cy="75" r="10" class="svg-c"/>
+        <line x1="118" y1="92" x2="132" y2="42" class="svg-stroke-c" stroke-width="5" stroke-linecap="round"/>
+        <line x1="136" y1="92" x2="148" y2="42" class="svg-stroke-c" stroke-width="5" stroke-linecap="round"/>
+        <!-- labels -->
+        <g class="halo">
+          <text x="10" y="104" class="svg-ink" font-size="12" font-weight="600">Amelia</text>
+          <text x="10" y="119" class="svg-muted" font-size="11.5">stands on</text>
+          <text x="10" y="133" class="svg-muted" font-size="11.5">her back</text>
+          <text x="10" y="150" class="svg-ink" font-size="12" font-weight="600">Lisha</text>
+          <text x="10" y="164" class="svg-muted" font-size="11.5">braces</text>
         </g>
-        <g class="svg-stroke-ink" stroke-width="1.6">
-          <line x1="104" y1="62" x2="130" y2="62"/><line x1="150" y1="62" x2="184" y2="62"/>
-          <line x1="191" y1="44" x2="191" y2="52"/><line x1="197" y1="44" x2="197" y2="52"/>
-          <line x1="194" y1="70" x2="194" y2="84"/><line x1="204" y1="62" x2="236" y2="62"/>
+        <!-- height -->
+        <line x1="306" y1="222" x2="306" y2="54" class="svg-stroke-muted" stroke-width="1.2" stroke-dasharray="4 3"/>
+        <path d="M301 60 L306 50 L311 60 M301 216 L306 226 L311 216" class="svg-stroke-muted" stroke-width="1.2" fill="none"/>
+        <line x1="248" y1="50" x2="312" y2="50" class="svg-stroke-rule" stroke-width="1"/>
+        <g class="halo">
+          <text x="300" y="132" text-anchor="end" class="svg-ink" font-size="12" font-weight="600">≈ 4.5 m</text>
+          <text x="124" y="20" class="svg-ink" font-size="12">branch out of reach</text>
         </g>
-        <text x="127" y="94" text-anchor="middle" class="svg-c" font-size="11" font-weight="600">C–O–P</text>
-        <line x1="12" y1="116" x2="328" y2="116" class="svg-stroke-rule" stroke-width="1"/>
-        <text x="12" y="138" class="svg-ink" font-size="13" font-weight="700">In every cell: the DNA backbone</text>
-        <g font-size="13" font-weight="600" text-anchor="middle">
-          <rect x="14" y="160" width="58" height="28" rx="7" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
-          <text x="43" y="179" class="svg-ink">sugar</text>
-          <rect x="268" y="160" width="58" height="28" rx="7" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
-          <text x="297" y="179" class="svg-ink">sugar</text>
-          <rect x="76" y="160" width="106" height="28" rx="14" class="svg-c" opacity=".16"/>
-          <rect x="160" y="160" width="106" height="28" rx="14" class="svg-c" opacity=".16"/>
-          <text x="105" y="179" class="svg-ink">O</text>
-          <text x="170" y="179" class="svg-ink">P</text>
-          <text x="235" y="179" class="svg-ink">O</text>
-                  </g>
-        <g class="svg-stroke-ink" stroke-width="1.6">
-          <line x1="72" y1="174" x2="96" y2="174"/><line x1="114" y1="174" x2="160" y2="174"/><line x1="180" y1="174" x2="226" y2="174"/><line x1="244" y1="174" x2="268" y2="174"/>
-        </g>
-        <text x="170" y="206" text-anchor="middle" class="svg-c" font-size="11" font-weight="600">two C–O–P links per unit</text>
       </svg>
     </div>
-    <figcaption>Simplified structures. The highlighted carbon–oxygen–phosphorus link is the phosphoester bond. The DNA sketch leaves out the phosphate’s two side oxygens. Bennu’s molecules are the simplest possible versions, with one or two carbons.</figcaption>
+    <figcaption>Schematic of the September 2024 event, drawn from the researchers’ description. Not to scale.</figcaption>
   </figure>
 
-  <h3>What they found</h3>
-  <p>The team found methyl phosphate and ethyl phosphate, phosphate groups bonded to one- and two-carbon chains. The amounts are tiny, about 30 to 200 trillionths of a mole per gram of rock, and the bonds were more abundant in the mottled-looking Bennu grains than in the mixed, homogenised material. According to the paper, no phosphoester formed without life had ever been detected before, either on Earth or in meteorites.</p>
-  <p>That matters because making these bonds is one of the awkward steps in theories of how life began. Attaching a phosphate to an organic molecule releases a water molecule, so in water the reaction tends to run backwards. Living cells use enzymes to force it. Before life, something else had to.</p>
-
-  <h3>How the asteroid did it</h3>
-  <p>The authors propose that on Bennu’s parent body, a larger object that broke apart long ago, water rich in phosphate and simple organic molecules seeped through the rock and then evaporated. As the brine dried, the drying itself pulled water out of the reaction and pushed the bonds to form. In the lab they reproduced the step, forming methyl phosphate from inorganic phosphate and methanol under the same drying-out conditions. Drying pools on early Earth have long been proposed for the same job, and Bennu is evidence that this chemistry happens naturally.</p>
-
+  <h3>What the cameras caught</h3>
+  <p>In September 2024, keepers noticed the two gorillas eating bark and leaves from a big branch that should have been out of reach. An electric barrier around the trunk stopped them climbing the tree. Security footage showed the sequence: Amelia walked to a rock under the tree, Lisha joined her and stood on all fours on top of it, and Amelia climbed onto Lisha’s back, stood upright and broke the branch off. They fed peacefully afterwards.</p>
   <ol class="timeline">
-    <li><b>2016</b>OSIRIS-REx launches toward Bennu.</li>
-    <li><b>October 2020</b>The spacecraft touches the surface and grabs a sample.</li>
-    <li><b>September 2023</b>The sample capsule lands in Utah: pristine asteroid material, kept sealed away from Earth’s air and water.</li>
-    <li class="hl"><b>This week</b>The phosphoester result is published in <em>Nature</em>.</li>
+    <li><b>2021</b>The first documented living-ladder event between the same two sisters.</li>
+    <li class="hl"><b>September 2024</b>The best-recorded case: rock, ladder, branch, shared meal.</li>
+    <li class="hl"><b>June 2025</b>Lisha walks up to Amelia and turns her back to her, ready to be climbed, with no sign of being pushed into place. This time only Amelia eats.</li>
+    <li><b>Autumn 2026</b>The paper appears in <em>Primates</em>; Tel Aviv University announces it on November 16.</li>
   </ol>
 
-  <h3>What it doesn’t show</h3>
-  <p>These are the simplest phosphoesters there are, not nucleotides, and there is no hint of anything living. The finding is about chemistry: one of life’s hardest bonds can form on its own, in a setting that also existed on young Earth. Returned samples are what made it possible. Meteorites that fall to Earth soak up terrestrial contamination, which would make a result like this almost impossible to trust.</p>
+  <h3>Cooperation, not a step stool</h3>
+  <p>The 2025 clip is the crux. If Amelia had shoved her sister into position, Lisha would just be a piece of furniture. Instead Lisha volunteered. Levitzky puts the distinction in one line: “This is the difference between using another individual as a tool and true cooperation.”</p>
+  <table class="compare">
+    <thead><tr><th></th><th>Using another as a tool</th><th>Cooperation</th></tr></thead>
+    <tbody>
+      <tr><td>Who decides</td><td>Only the user</td><td>Both</td></tr>
+      <tr><td>The other’s role</td><td>Passive, pushed into place</td><td>Active, a different job toward the same goal</td></tr>
+      <tr><td>What the footage shows</td><td></td><td>Lisha offers her back unprompted, and braces</td></tr>
+    </tbody>
+  </table>
+  <p>The researchers also separate cooperating from sharing. In 2024 both sisters ate; in 2025 only the climber did, and Lisha helped anyway. And the pair don’t look like natural partners: they rarely groom each other, spend little time together and sleep in separate quarters.</p>
+
+  <h3>Why it’s more than a cute video</h3>
+  <p>Gorillas were long seen as less cognitively sophisticated than chimpanzees and other great apes, and observations like this push against that. Hershkovitz goes further, suggesting that this kind of wordless, unplanned cooperation helps explain how early humans survived on the savanna, though he calls it only a partial explanation.</p>
+  <p>The limits are real. This is two animals and three events. The video has no sound, so nobody knows whether the sisters signalled to each other with calls or gestures, or planned the move in advance. The authors want systematic recording, with audio, to find out.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Phosphoester bonds link DNA’s backbone and hold ATP’s phosphates; Bennu samples contain simple versions that formed without life.</li>
-      <li>Forming them gives off water, so the proposed trick is evaporation: drying brines on Bennu’s parent body drove the reaction.</li>
-      <li>It’s the first non-biological phosphoester ever detected, and it was only possible with uncontaminated samples returned from space.</li>
+      <li>Two adult female gorillas at the Ramat Gan Safari formed a “living ladder”: one braced on a rock, the other stood on her back to reach a branch about 4.5 m up.</li>
+      <li>In 2025 the bottom gorilla offered her back unprompted, which is why the researchers call it cooperation rather than one ape using the other as a tool.</li>
+      <li>The evidence is three filmed events and two animals, with no audio, so how they coordinate is still unknown.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/">Evidence of abiotic phosphorylation in samples from asteroid Bennu</a>
-    <span class="by">Astrobiology.com, December 3, 2026</span>
-    <p>Reproduces the paper’s abstract and key passages, including the measured amounts and the proposed evaporation pathway.</p>
-    <p class="more">The open-access paper is in <a href="https://www.nature.com/articles/s41586-026-11329-2"><em>Nature</em></a>.</p>
+    <a class="t" href="https://www.eurekalert.org/news-releases/1152042">Tel Aviv University’s announcement of the gorilla study</a>
+    <span class="by">Tel Aviv University, via EurekAlert, November 16, 2026</span>
+    <p>The full account of all three events, with comments from the two researchers and the zoo’s head of primates.</p>
+    <p class="more">The paper: <a href="https://link.springer.com/article/10.1007/s10329-026-01297-6">Cooperation in adult female western lowland gorillas</a>, Levitzky and Hershkovitz, <em>Primates</em>.</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-10-15.html">Previous: Day 1</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-03.html">Previous: Day 2</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
 
 <script>
 (function () {
   "use strict";
+  var el = function (id) { return document.getElementById(id); };
 
-  /* ---------- key exchange negotiation ---------- */
-  var kx = document.getElementById("kx-sim");
-  if (kx) {
-    var prefs = ["X25519MLKEM768", "P-384", "X25519", "P-256"];
-    var shares = { "X25519MLKEM768": true, "X25519": true, "P-256": true };
-    var notes = {
-      "X25519MLKEM768": "Post-quantum hybrid. Recorded traffic stays safe unless an attacker breaks both the lattice and the elliptic-curve halves.",
-      "P-384": "Classical only, but a larger curve: Mozilla’s interim fallback while the hybrid isn’t available.",
-      "X25519": "Classical only. Fine against today’s attackers, exposed to harvest now, decrypt later.",
-      "P-256": "Classical only, and the smaller curve Mozilla now wants to move away from. Exposed to harvest now, decrypt later."
-    };
-    var boxes = kx.querySelectorAll("input[type=checkbox]");
-    var title = document.getElementById("kx-title"), body = document.getElementById("kx-body");
-    function update() {
-      var on = {};
-      boxes.forEach(function (b) { on[b.value] = b.checked; });
-      var pick = null;
-      for (var i = 0; i < prefs.length; i++) if (on[prefs[i]]) { pick = prefs[i]; break; }
-      if (!pick) {
-        title.textContent = "Handshake fails";
-        body.textContent = "No group in common, so there is no way to agree on keys. The browser shows an error.";
-        return;
-      }
-      var rt = shares[pick] ? "One round trip, as on day 1: the browser already sent a share for this group."
-        : "The browser didn’t send a P-384 share, so the server replies with a HelloRetryRequest and the browser tries again. That costs one extra round trip.";
-      title.textContent = "Negotiated: " + pick;
-      body.textContent = notes[pick] + " " + rt;
+  /* ---------- quantum gate playground ---------- */
+  if (el("gates")) {
+    var C = 150, R = 110, s = Math.SQRT1_2;
+    var st = [1, 0], hist = [], prevSt = null;
+    function pt(v, r) { return [C + (r || R) * v[0], C - (r || R) * v[1]]; }
+    function setLine(id, a, b) { var l = el(id); l.setAttribute("x1", a[0]); l.setAttribute("y1", a[1]); l.setAttribute("x2", b[0]); l.setAttribute("y2", b[1]); }
+    function near(x, y) { return Math.abs(x - y) < 1e-6; }
+    function name(v) {
+      var list = [[[1, 0], "|0⟩"], [[0, 1], "|1⟩"], [[-1, 0], "−|0⟩"], [[0, -1], "−|1⟩"],
+        [[s, s], "|+⟩"], [[s, -s], "|−⟩"], [[-s, -s], "−|+⟩"], [[-s, s], "−|−⟩"]];
+      for (var i = 0; i < list.length; i++) if (near(v[0], list[i][0][0]) && near(v[1], list[i][0][1])) return list[i][1];
+      return "superposition";
     }
-    boxes.forEach(function (b) { b.addEventListener("change", update); });
-    update();
+    function fmt(x) { var t = x.toFixed(2); return t === "-0.00" ? "0.00" : t.replace("-", "−"); }
+    function draw() {
+      var tip = pt(st);
+      setLine("g-vec", [C, C], tip);
+      el("g-tip").setAttribute("cx", tip[0]); el("g-tip").setAttribute("cy", tip[1]);
+      if (prevSt) { setLine("g-ghost", [C, C], pt(prevSt)); el("g-ghost").setAttribute("opacity", ".22"); }
+      else el("g-ghost").setAttribute("opacity", "0");
+      el("g-name").textContent = name(st);
+      el("g-a").textContent = fmt(st[0]); el("g-b").textContent = fmt(st[1]);
+      el("g-hist").textContent = hist.length ? hist.join(" → ") : "none";
+      var p0 = Math.round(st[0] * st[0] * 100), p1 = 100 - p0;
+      el("g-p0").style.width = p0 + "%"; el("g-p1").style.width = p1 + "%";
+      el("g-p0v").textContent = p0 + "%"; el("g-p1v").textContent = p1 + "%";
+    }
+    function mirror(deg) {
+      if (deg === null) { setLine("g-mirror", [C, C], [C, C]); return; }
+      var r = deg * Math.PI / 180, d = [Math.cos(r), Math.sin(r)];
+      setLine("g-mirror", pt([-d[0], -d[1]], 128), pt(d, 128));
+    }
+    function apply(g) {
+      var before = st.slice(), n;
+      if (g === "X") { st = [st[1], st[0]]; mirror(45); }
+      else { st = [s * (st[0] + st[1]), s * (st[0] - st[1])]; mirror(22.5); }
+      var undone = hist.length && hist[hist.length - 1] === g && prevSt && near(st[0], prevSt[0]) && near(st[1], prevSt[1]);
+      prevSt = before; hist.push(g);
+      if (g === "X") n = "X swapped the two amplitudes: a reflection in the 45° line.";
+      else n = "H reflected the arrow in the 22.5° line.";
+      if (undone) n += " Same gate twice: you’re back where you were.";
+      var nm = name(st);
+      if (nm === "|+⟩" || nm === "|−⟩" || nm === "−|+⟩" || nm === "−|−⟩") n += " Measuring now is a 50/50 coin flip, but one more H would give a certain answer.";
+      el("g-note").textContent = n;
+      draw();
+    }
+    el("g-x").addEventListener("click", function () { apply("X"); });
+    el("g-h").addEventListener("click", function () { apply("H"); });
+    el("g-m").addEventListener("click", function () {
+      var p0 = st[0] * st[0], got = Math.random() < p0 ? 0 : 1;
+      var pct = Math.round((got === 0 ? p0 : 1 - p0) * 100);
+      prevSt = st.slice(); st = got === 0 ? [1, 0] : [0, 1]; hist.push("measure"); mirror(null);
+      el("g-note").textContent = "Measured " + got + " (it had a " + pct + "% chance). The qubit is now |" + got + "⟩, and whatever sign it carried is gone.";
+      draw();
+    });
+    el("g-r").addEventListener("click", function () {
+      st = [1, 0]; hist = []; prevSt = null; mirror(null);
+      el("g-note").textContent = "Start: the arrow points at |0⟩. The dashed line shows the mirror of the last gate.";
+      draw();
+    });
+    draw();
   }
 
-  /* ---------- mixture-of-experts router ---------- */
-  var moe = document.getElementById("moe");
-  if (moe) {
-    var ns = "http://www.w3.org/2000/svg";
-    var words = [["Fix", [2, 9]], ["the", [0, 5]], ["failing", [9, 13]], ["test", [6, 13]], ["in", [0, 5]], ["auth", [3, 11]], [".py", [6, 14]]];
-    var expG = document.getElementById("moe-experts"), lineG = document.getElementById("moe-lines");
-    var rects = [], pos = [];
-    for (var i = 0; i < 16; i++) {
-      var row = i < 8 ? 0 : 1, col = i % 8;
-      var x = 18 + col * 38, y = 110 + row * 40;
-      pos.push([x + 16, y]);
-      var r = document.createElementNS(ns, "rect");
-      r.setAttribute("x", x); r.setAttribute("y", y); r.setAttribute("width", 32); r.setAttribute("height", 26); r.setAttribute("rx", 5);
-      r.setAttribute("class", "svg-c");
-      expG.appendChild(r); rects.push(r);
-      var t = document.createElementNS(ns, "text");
-      t.setAttribute("x", x + 16); t.setAttribute("y", y + 17); t.setAttribute("text-anchor", "middle");
-      t.setAttribute("font-size", "10.5"); t.setAttribute("class", "svg-ink");
-      t.textContent = "E" + (i + 1);
-      expG.appendChild(t);
-    }
-    var wrap = document.getElementById("moe-words"), btns = [];
-    function route(k) {
-      var w = words[k];
-      document.getElementById("moe-tok").textContent = w[0];
-      rects.forEach(function (r, i) { r.setAttribute("opacity", w[1].indexOf(i) >= 0 ? "1" : ".14"); });
-      while (lineG.firstChild) lineG.removeChild(lineG.firstChild);
-      w[1].forEach(function (i) {
-        var l = document.createElementNS(ns, "line");
-        l.setAttribute("x1", 170); l.setAttribute("y1", 86); l.setAttribute("x2", pos[i][0]); l.setAttribute("y2", pos[i][1]);
-        l.setAttribute("class", "svg-stroke-c"); l.setAttribute("stroke-width", "1.8"); l.setAttribute("marker-end", "url(#moe-ah)");
-        lineG.appendChild(l);
-      });
-      document.getElementById("moe-out").textContent = "“" + w[0] + "” → experts E" + (w[1][0] + 1) + " and E" + (w[1][1] + 1) + "; the other 14 sit idle";
-      btns.forEach(function (b, i) { b.className = i === k ? "btn solid" : "btn"; b.setAttribute("aria-pressed", i === k ? "true" : "false"); });
-    }
-    words.forEach(function (w, k) {
-      var b = document.createElement("button");
-      b.type = "button"; b.className = "btn"; b.textContent = w[0];
-      b.addEventListener("click", function () { route(k); });
-      wrap.appendChild(b); btns.push(b);
+  /* ---------- sampling: temperature + top-p ---------- */
+  if (el("sampler")) {
+    var toks = ["food", "sleep", "quiet", "freedom", "brunch", "weather", "hike", "silence"];
+    var base = [0.34, 0.22, 0.14, 0.10, 0.08, 0.06, 0.04, 0.02];
+    var wrap = el("sp-bars"), rows = [];
+    toks.forEach(function (t) {
+      var d = document.createElement("div");
+      d.className = "bar"; d.style.gridTemplateColumns = "72px 1fr 52px";
+      d.innerHTML = '<span></span><span class="track"><span class="fill" style="display:block"></span></span><span class="val"></span>';
+      d.firstChild.textContent = t;
+      wrap.appendChild(d); rows.push(d);
     });
-    route(3);
+    var cur = [];
+    function compute() {
+      var T = +el("sp-t").value, P = +el("sp-p").value;
+      el("sp-tv").textContent = T.toFixed(1); el("sp-pv").textContent = P.toFixed(2);
+      var w = base.map(function (p) { return Math.exp(Math.log(p) / T); });
+      var z = w.reduce(function (a, b) { return a + b; }, 0);
+      var q = w.map(function (x) { return x / z; });
+      var cum = 0, keep = [];
+      for (var i = 0; i < q.length; i++) { keep.push(true); cum += q[i]; if (cum >= P - 1e-9) { for (var j = i + 1; j < q.length; j++) keep.push(false); break; } }
+      var kz = 0; q.forEach(function (x, i) { if (keep[i]) kz += x; });
+      cur = q.map(function (x, i) { return keep[i] ? x / kz : 0; });
+      var kept = 0;
+      rows.forEach(function (r, i) {
+        var pct = (keep[i] ? cur[i] : q[i]) * 100;
+        r.querySelector(".fill").style.width = pct.toFixed(1) + "%";
+        r.style.opacity = keep[i] ? "1" : ".35";
+        r.querySelector(".val").textContent = keep[i] ? (cur[i] * 100).toFixed(0) + "%" : "cut";
+        if (keep[i]) kept++;
+      });
+      el("sp-sum").innerHTML = "Top-p keeps <b>" + kept + "</b> of 8 candidates, which held <b>" + (kz * 100).toFixed(0) + "%</b> of the odds. Percentages shown are after rescaling.";
+      el("sp-out").textContent = "";
+    }
+    el("sp-t").addEventListener("input", compute);
+    el("sp-p").addEventListener("input", compute);
+    el("sp-go").addEventListener("click", function () {
+      var r = Math.random(), acc = 0, pick = toks[0];
+      for (var i = 0; i < cur.length; i++) { acc += cur[i]; if (r < acc) { pick = toks[i]; break; } }
+      el("sp-out").innerHTML = "“…is the <b>" + pick + "</b>.”";
+    });
+    compute();
   }
 })();
 </script>
