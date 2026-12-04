@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 2, December 3 – Daily Brief</title>
+<meta name="description" content="News day: the NSA's post-quantum push and Anthropic's lattice papers, hybrid key exchange arriving in TLS, Amazon's open-weight Ergo model, and life's phosphate bond found in asteroid dust.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="../"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="../archive.html">Archive</a><a href="../learned.html">Learned</a></nav><!--NAV:END-->
+<main>
+<header class="masthead">
+  <p class="dateline">Thursday, December 3, 2026</p>
+  <h1>Day 2: the week encryption got a deadline</h1>
+  <p class="lede">A news day, and two of the stories are the same story seen from different floors. The NSA told agencies to move to post-quantum encryption now, the same week Anthropic published a theoretical quantum attack on the new standards. Down in the plumbing, that means a bigger key share in every TLS handshake. Plus Amazon’s first open-weight model, a 1.1-trillion-parameter mixture of experts, and the chemical link that holds DNA together, found in dust from asteroid Bennu.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:11.27%"></i><i class="dot" style="left:19.88%"></i><i class="dot" style="left:28.48%"></i><i class="dot" style="left:37.09%"></i><i class="dot" style="left:45.70%"></i><i class="dot" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/12</span></a><a class="row" href="#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:9.95%"></i><i class="dot" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:10.56%"></i><i class="dot" style="left:18.44%"></i><i class="dot" style="left:26.33%"></i><i class="dot" style="left:34.22%"></i><i class="dot" style="left:42.11%"></i><i class="dot" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done today" style="left:8.7%"></i></span><span class="count">2 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+</header>
+
+<!-- ============================ QUANTUM ============================ -->
+<article class="story" id="quantum" data-track="quantum">
+  <p class="kicker">Quantum computing news</p>
+  <h2>AI just pulled the post-quantum deadline forward</h2>
+  <p class="dek">On Wednesday the NSA told operators of national security systems to switch to quantum-resistant encryption immediately, citing discoveries by frontier AI companies. Within a day Cloudflare moved its own target from 2029 to 2027.</p>
+
+  <p>Post-quantum cryptography has been a slow, scheduled migration for years: standards in 2024, deadlines around 2030. This week the schedule changed, and the reason wasn’t a new quantum computer. It was AI doing mathematics.</p>
+
+  <h3>What happened</h3>
+  <p>On December 2 the NSA published an advisory asking agencies and contractors to “immediately accelerate” their move to post-quantum cryptography. It asks them to prioritise the NSA’s required algorithm suite, known as CNSA 2.0, to inventory every place their systems depend on vulnerable cryptography, and to write modernisation plans. The stated reason: frontier AI companies had disclosed to the government discoveries that affect some cryptographic systems in use today.</p>
+  <p>The same day, the NSA, CISA and the White House Office of the National Cyber Director issued a calmer joint statement. It said the recent AI advances don’t pose an immediate and widespread threat to current cryptography, while still calling for upgrades to be done quickly. Britain’s National Cyber Security Centre also called for urgent action but kept its existing timeline, with the most urgent steps due by 2031.</p>
+
+  <h3>Why quantum is in this story at all</h3>
+  <p>On day 1 you learned that a qubit is a unit vector whose amplitudes turn into odds when you measure it. Put enough of those together, reliably, and you can run Shor’s algorithm (stop 9 on this line), which would break RSA and elliptic-curve cryptography: the public-key math under nearly every HTTPS connection. No machine that large is publicly known to exist.</p>
+  <p>Post-quantum cryptography is the fix. Despite the name, it runs on ordinary computers. It swaps RSA and elliptic curves for problems believed to be hard even for quantum computers. The main US standards, ML-KEM for agreeing on keys and ML-DSA for signatures, are both built on <em>lattices</em>: roughly, finding a short vector in a huge, noisy grid of points.</p>
+  <p>The catch is timing. An attacker doesn’t need a quantum computer today to cause trouble later. In its advisory the NSA spelled it out:</p>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 196" role="img" aria-label="Harvest now, decrypt later. Today: encrypted traffic is recorded and stored. Years later: once a quantum computer or a new attack exists, the stored traffic is decrypted. Post-quantum key exchange today closes the gap.">
+        <defs><marker id="hn-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <text x="80" y="18" text-anchor="middle" class="svg-ink" font-size="13" font-weight="700">Today</text>
+        <text x="260" y="18" text-anchor="middle" class="svg-ink" font-size="13" font-weight="700">Years later</text>
+        <line x1="170" y1="8" x2="170" y2="150" class="svg-stroke-rule" stroke-width="1" stroke-dasharray="3 4"/>
+        <rect x="14" y="32" width="132" height="34" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+        <text x="80" y="53" text-anchor="middle" class="svg-ink" font-size="12">Encrypted traffic</text>
+        <line x1="80" y1="66" x2="80" y2="88" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#hn-ah)"/>
+        <rect x="14" y="92" width="132" height="44" rx="8" class="svg-paper svg-stroke-c" stroke-width="2"/>
+        <text x="80" y="110" text-anchor="middle" class="svg-ink" font-size="12">Recorded and stored</text>
+        <text x="80" y="126" text-anchor="middle" class="svg-muted" font-size="11">unreadable, for now</text>
+        <path d="M146 114 L188 114" class="svg-stroke-c" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#hn-ah)"/>
+        <rect x="194" y="32" width="132" height="44" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+        <text x="260" y="50" text-anchor="middle" class="svg-ink" font-size="12">Quantum computer</text>
+        <text x="260" y="66" text-anchor="middle" class="svg-ink" font-size="12">or new attack</text>
+        <line x1="260" y1="76" x2="260" y2="88" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#hn-ah)"/>
+        <rect x="194" y="92" width="132" height="44" rx="8" class="svg-c" opacity=".16"/>
+        <rect x="194" y="92" width="132" height="44" rx="8" fill="none" class="svg-stroke-c" stroke-width="2"/>
+        <text x="260" y="110" text-anchor="middle" class="svg-ink" font-size="12" font-weight="600">Decrypted</text>
+        <text x="260" y="126" text-anchor="middle" class="svg-muted" font-size="11">secrets from years ago</text>
+        <text x="170" y="172" text-anchor="middle" class="svg-c" font-size="12" font-weight="600">The only defence is upgrading before the recording,</text>
+        <text x="170" y="188" text-anchor="middle" class="svg-c" font-size="12" font-weight="600">not before the attacker exists.</text>
+      </svg>
+    </div>
+    <figcaption>“Harvest now, decrypt later.” The NSA: adversaries “are already collecting encrypted information” to decrypt once they can.</figcaption>
+  </figure>
+
+  <h3>Two different discoveries, easy to mix up</h3>
+  <p>The coverage blurred two things together. They are worth keeping apart.</p>
+  <p><b>The one the NSA is reacting to is not public.</b> Neither the NSA nor the AI companies have said which system is affected. Mozilla, in its own response, says it understands it to be a major <em>classical</em> advance, meaning ordinary computers, not quantum ones, against at least one widely used public-key system. Some security firms have guessed elliptic curves. That is speculation.</p>
+  <p><b>The one you can read is quantum, and theoretical.</b> On November 30 Anthropic published four mathematics papers, with proofs checked in the Lean theorem prover, describing a quantum algorithm that an internal Claude model helped find. It targets Module-LWE and Module-SIS, the lattice problems under ML-KEM and ML-DSA. So the replacements got a dent in the same week everyone was told to hurry up and install them.</p>
+  <p>How big a dent? Cloudflare’s cryptographers call it a <em>galactic</em> algorithm: its advantage only shows up at sizes far beyond anything real. Run against the actual standards, it would be slower than the best attacks we already know, with an estimated cost of 2 to the power of more than 1,000 operations, against a security target of 2<sup>128</sup>. Anthropic itself describes the result as purely asymptotic, with no practical threat to deployed encryption.</p>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 170" role="img" aria-label="Log-scale chart. Today's quantum computers have on the order of a thousand qubits. A straightforward version of the new lattice attack needs at least a billion logical qubits, six orders of magnitude more.">
+        <g class="svg-stroke-rule" stroke-width="1">
+          <line x1="20" y1="30" x2="20" y2="128"/><line x1="80" y1="30" x2="80" y2="128"/><line x1="140" y1="30" x2="140" y2="128"/><line x1="200" y1="30" x2="200" y2="128"/><line x1="260" y1="30" x2="260" y2="128"/><line x1="320" y1="30" x2="320" y2="128"/>
+        </g>
+        <g class="svg-muted" font-size="10.5" text-anchor="middle">
+          <text x="20" y="144">1</text><text x="80" y="144">100</text><text x="140" y="144">10K</text><text x="200" y="144">1M</text><text x="260" y="144">100M</text><text x="320" y="144" text-anchor="end">10B</text>
+        </g>
+        <text x="20" y="18" class="svg-ink" font-size="12">Today’s machines: thousands of qubits</text>
+        <rect x="20" y="26" width="90" height="22" rx="4" class="svg-c" opacity=".5"/>
+        <text x="20" y="78" class="svg-ink" font-size="12">Lattice attack: billions of <tspan font-weight="700">logical</tspan> qubits</text>
+        <rect x="20" y="86" width="270" height="22" rx="4" class="svg-c"/>
+        <text x="170" y="164" text-anchor="middle" class="svg-muted" font-size="11">each gridline is 100 times the last</text>
+      </svg>
+    </div>
+    <figcaption>Orders of magnitude, from Cloudflare’s analysis. The gap is wider than it looks: each logical (error-corrected) qubit is built from many physical ones, a topic for the last stop on this line.</figcaption>
+  </figure>
+  <p>Some researchers still see a long-term signal: structured lattices, the extra algebraic structure that makes ML-KEM fast, are where the new attack gets its grip. Nobody is advising a retreat from them. The advice from Anthropic and others is to keep migrating, at the strongest security levels available, using hybrids that pair a lattice scheme with a classical one. That’s exactly what the next story is about.</p>
+
+  <h3>Who moved this week</h3>
+  <ol class="timeline">
+    <li><b>November 30</b>Anthropic publishes its lattice papers and Lean proofs.</li>
+    <li><b>December 1</b>Cloudflare’s cryptographers publish an analysis titled “Post-quantum cryptography is still safe.” 73% of human traffic to Cloudflare already uses post-quantum key exchange.</li>
+    <li class="hl"><b>December 2</b>NSA advisory: move “immediately.” The joint NSA, CISA and ONCD statement says there is no immediate and widespread threat.</li>
+    <li class="hl"><b>December 3</b>Cloudflare moves its fully post-quantum target from 2029 to 2027. Mozilla speeds up Firefox’s plans. Germany’s BSI tells organisations to start with an inventory of where they use cryptography.</li>
+  </ol>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>The NSA now says the post-quantum switch should start immediately, citing undisclosed discoveries by frontier AI companies, not a new quantum computer.</li>
+      <li>Anthropic’s published result is a quantum attack on the lattice problems behind ML-KEM and ML-DSA, but it is “galactic”: slower than known attacks at every real key size.</li>
+      <li>“Harvest now, decrypt later” is why key exchange has to be upgraded before a capable attacker exists.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://blog.cloudflare.com/pq-is-still-safe/">Post-quantum cryptography is still safe</a>
+    <span class="by">JP Aumasson, Mari Galicer, Christopher Patton &amp; Bas Westerbaan, Cloudflare, December 1, 2026 (updated December 3)</span>
+    <p>The clearest account of what Anthropic’s papers do and don’t mean, written by people who deploy this cryptography. Read it for the cost estimate and the note on why AI changes the speed of cryptanalysis, not the rules.</p>
+    <p class="more">The NSA advisory and joint statement are covered in <a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095">The Register</a>. For the papers themselves, see <a href="https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/amp/">Quantum Computing Report’s summary</a>.</p>
+  </div>
+</article>
+
+<!-- ============================ SYSTEMS ============================ -->
+<article class="story" id="systems" data-track="systems">
+  <p class="kicker">Software engineering news</p>
+  <h2>Your TLS handshake is getting a post-quantum key share</h2>
+  <p class="dek">Mozilla, Cloudflare and the NSA all pointed the same way this week: servers should turn on the hybrid key exchange called X25519MLKEM768. It slots straight into step 4 of the web request you learned on day 1.</p>
+
+  <p>Remember step 4 of the request stepper: the browser sends “hello + key share,” the server answers with “certificate + key share,” and from those two shares both sides derive the same secret keys. Everything after that is encrypted with them. That key share is exactly what a harvest-now, decrypt-later attacker goes after: record the handshake today, recover the secret from it later, and every byte that followed is readable.</p>
+  <p>On December 3 Mozilla published its response to the NSA advisory, and its main request is aimed at anyone who runs a web server: deploy the post-quantum hybrid key exchange.</p>
+
+  <h3>TLS does two jobs, and only one is urgent</h3>
+  <table class="compare">
+    <thead><tr><th></th><th>Key exchange</th><th>Authentication</th></tr></thead>
+    <tbody>
+      <tr><td>What it does</td><td>Agrees on secret keys</td><td>Proves the server is who it says (the certificate)</td></tr>
+      <tr><td>Attack later?</td><td>Yes: recorded traffic can be decrypted years on</td><td>No: a forged signature only matters during the live connection</td></tr>
+      <tr><td>Post-quantum today</td><td>Ready: X25519MLKEM768</td><td>No publicly trusted post-quantum certificates exist yet</td></tr>
+    </tbody>
+  </table>
+  <p>That asymmetry is why the whole industry did key exchange first. Certificates are next: Mozilla says it favours a newer design called Merkle Tree Certificates and will publish its plan in the coming weeks.</p>
+
+  <h3>Hybrid means two locks on one door</h3>
+  <p>X25519MLKEM768 runs two key exchanges side by side. X25519 is the elliptic-curve exchange most HTTPS connections already use. ML-KEM-768 is the lattice scheme from the quantum story. The two secrets are joined into one, so an attacker has to break <em>both</em>. That’s the right hedge for a week in which lattices took a theoretical dent and some classical system apparently took a real one. The scheme was published as RFC 10024 in August.</p>
+  <p>The cost is size. Lattice keys are much bigger than elliptic-curve ones:</p>
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="Key share sizes in bytes. X25519 alone: 32. Hybrid, sent by the browser: 1,216. Hybrid, sent by the server: 1,120.">
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>X25519 alone</span><span class="track"><span class="fill" style="display:block;width:2.6%"></span></span><span class="val">32</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Hybrid, browser</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">1,216</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Hybrid, server</span><span class="track"><span class="fill" style="display:block;width:92.1%"></span></span><span class="val">1,120</span></div>
+      </div>
+    </div>
+    <figcaption>Bytes per key share, from RFC 10024. The browser sends an ML-KEM public key (1,184 bytes) plus its X25519 share (32); the server sends back an ML-KEM ciphertext (1,088) plus its own X25519 share (32).</figcaption>
+  </figure>
+  <p>An extra kilobyte sounds trivial for a frontend developer used to megabyte bundles, but it lands in the very first packet of the connection. The hello no longer fits in a single packet, and when browsers first switched this on, some older network boxes that expected a small hello broke. Most of those have since been fixed.</p>
+
+  <h3>Try it: what does your server negotiate?</h3>
+  <figure class="stepper" id="kx-sim">
+    <div class="fig">
+      <p class="readout" style="margin:0 0 6px">Firefox’s planned preference, best first: <b>X25519MLKEM768</b>, then P-384, X25519, P-256. It sends ready-made shares for X25519MLKEM768, X25519 and P-256.</p>
+      <p class="readout" style="margin:0 0 4px">Your server supports:</p>
+      <div class="controls" id="kx-opts" style="margin-top:0">
+        <label><input type="checkbox" value="X25519MLKEM768" checked> X25519MLKEM768</label>
+        <label><input type="checkbox" value="P-384"> P-384</label>
+        <label><input type="checkbox" value="X25519" checked> X25519</label>
+        <label><input type="checkbox" value="P-256" checked> P-256</label>
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="kx-title"></h4>
+        <p id="kx-body"></p>
+      </div>
+    </div>
+    <figcaption>Simplified: here the server picks the browser’s favourite group that it supports. Real servers may weigh their own preferences, and some will pick a group with a ready share to avoid the extra round trip.</figcaption>
+  </figure>
+  <p>The P-384 case is new. Mozilla says that where a server can’t do the hybrid, Firefox will start preferring P-384, a larger elliptic curve, over X25519 and P-256 as a stopgap. It also tells operators who can’t deploy the hybrid to at least switch P-384 on.</p>
+
+  <h3>The gap is on the server side</h3>
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="Share of connections using post-quantum key exchange: Firefox TLS handshakes, 52%. Human traffic to Cloudflare, 73%.">
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Firefox handshakes</span><span class="track"><span class="fill" style="display:block;width:52%"></span></span><span class="val">52%</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Cloudflare traffic</span><span class="track"><span class="fill" style="display:block;width:73%"></span></span><span class="val">73%</span></div>
+      </div>
+    </div>
+    <figcaption>Share already using post-quantum key exchange. Firefox: all TLS handshakes it starts (Mozilla, December 3). Cloudflare: human traffic to its network (December 1).</figcaption>
+  </figure>
+  <p>Firefox has supported the hybrid since October 2024, yet only about half its handshakes use it, because a connection is only as strong as the weaker side. Sites behind Cloudflare got it automatically. Everything else depends on someone updating a server, a load balancer or a TLS library, and on that config actually listing the new group.</p>
+
+  <h3>What to actually do</h3>
+  <ul>
+    <li><b>Check.</b> Open your site in Chrome, then DevTools, and look at the connection details in the security panel (called Privacy and security in recent versions), which name the key exchange; X25519MLKEM768 means you’re covered.</li>
+    <li><b>Enable the hybrid</b> on whatever terminates TLS for you: CDN, load balancer or web server. Recent versions of the common TLS libraries support it.</li>
+    <li><b>Automate certificates</b> with ACME, as Let’s Encrypt does, so that when post-quantum certificates arrive, or a key has to be replaced in a hurry, it’s a config change, not a weekend.</li>
+  </ul>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>TLS key exchange is the urgent part of the post-quantum move, because recorded traffic can be decrypted later. Certificates can wait a little.</li>
+      <li>X25519MLKEM768 combines a classical and a lattice key exchange, so an attacker has to break both; its key shares are about 1.2 KB instead of 32 bytes.</li>
+      <li>Browsers are ready; servers are the bottleneck. 52% of Firefox handshakes are post-quantum, and turning it on is usually a config change.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://blog.mozilla.org/en/mozilla/post-quantum-transition/">Accelerating Mozilla’s post-quantum cryptography transition</a>
+    <span class="by">Dennis Jackson &amp; John Schanck, Mozilla, December 3, 2026</span>
+    <p>Short and practical: what Firefox already does, what changes next, and three concrete requests for website operators.</p>
+    <p class="more">The byte-level details are in <a href="https://www.rfc-editor.org/rfc/rfc10024.html">RFC 10024</a>, the standard for hybrid key exchange in TLS 1.3.</p>
+  </div>
+</article>
+
+<!-- ============================ AI ============================ -->
+<article class="story" id="ai" data-track="ai">
+  <p class="kicker">AI news</p>
+  <h2>Amazon’s first open model has 1.1 trillion parameters and uses 5% of them at a time</h2>
+  <p class="dek">Ergo, launched at AWS re:Invent on Tuesday, is a mixture-of-experts model built for coding agents, with weights anyone can download. Amazon’s pitch is speed, price and keeping your prompts to yourself.</p>
+
+  <p>Amazon has sold access to other companies’ models for years, and has its own Nova models, but Ergo is the first model it has built in-house and released with open weights. Under Amazon’s licence you can download it, run it on your own machines, fine-tune it and build it into commercial products, as long as you follow its acceptable-use policy. It is also on Amazon Bedrock and in Amazon’s Kiro coding tool, and the weights are on Hugging Face.</p>
+
+  <h3>A trillion parameters, a fraction awake</h3>
+  <p>On day 1 you saw that every layer of a language model does two things: <em>attention</em> pulls in context from the prompt, then a <em>feed-forward</em> network adds what the model learned in training. The feed-forward part is where most of the parameters, and much of the stored knowledge, live.</p>
+  <p>A <em>mixture of experts</em> (MoE) splits that feed-forward network into many smaller networks, the experts, and adds a tiny <em>router</em> that sends each word to just a few of them. The model can hold an enormous amount of knowledge, but each word only pays for the experts it visits. Ergo has 1.1 trillion parameters in total and uses 55 billion for each token: 5%.</p>
+
+  <figure id="moe">
+    <div class="fig">
+      <p class="readout" style="margin:0 0 8px">Tap a word to route it:</p>
+      <div class="controls" id="moe-words" style="margin-top:0"></div>
+      <svg viewBox="0 0 340 232" role="img" aria-label="Mixture-of-experts layer. A token goes into a router, which lights up two of sixteen expert networks; their outputs are combined into the token's updated vector.">
+        <defs><marker id="moe-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <rect x="120" y="8" width="100" height="30" rx="8" class="svg-paper svg-stroke-c" stroke-width="2"/>
+        <text id="moe-tok" x="170" y="28" text-anchor="middle" class="svg-ink" font-size="13" font-weight="600">test</text>
+        <line x1="170" y1="38" x2="170" y2="54" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#moe-ah)"/>
+        <rect x="110" y="58" width="120" height="28" rx="14" class="svg-c" opacity=".16"/>
+        <text x="170" y="77" text-anchor="middle" class="svg-ink" font-size="12" font-weight="600">Router</text>
+        <g id="moe-lines"></g>
+        <g id="moe-experts"></g>
+        <text x="170" y="196" text-anchor="middle" class="svg-muted" font-size="11">16 experts in this layer, 2 run per word</text>
+        <text id="moe-out" x="170" y="220" text-anchor="middle" class="svg-c" font-size="12" font-weight="600"></text>
+      </svg>
+    </div>
+    <figcaption>Illustrative. Amazon hasn’t said how many experts Ergo has or how many each token uses; the 2-of-16 split and the routing here are invented to show the idea. In a real model this happens in every layer, and the router learns its choices during training.</figcaption>
+  </figure>
+
+  <h3>Speed, priced per token</h3>
+  <p>Models read and write in <em>tokens</em>, chunks of text often smaller than a word. That’s the next stop on the learn line, and it’s also how models are priced. Amazon lists Ergo at $1 per million input tokens and $3 per million output tokens on Bedrock, and says it writes more than 400 output tokens a second on Amazon’s own Trainium3 chips. A “turbo mode,” in limited preview on a newer Trainium3SR system and not yet priced, reaches about 2,200.</p>
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="Output speed: standard Ergo on Bedrock, over 400 tokens per second; turbo mode, about 2,200 tokens per second. A 2,000-token reply would take about 5 seconds or about 0.9 seconds.">
+        <div class="bar" style="grid-template-columns:96px 1fr 64px"><span>Standard</span><span class="track"><span class="fill" style="display:block;width:18.2%"></span></span><span class="val">400+/s</span></div>
+        <div class="bar" style="grid-template-columns:96px 1fr 64px"><span>Turbo</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">2,200/s</span></div>
+      </div>
+      <p class="readout" style="margin:12px 0 0">A 2,000-token code change: about <b>5 seconds</b> standard, under <b>1 second</b> in turbo.</p>
+    </div>
+    <figcaption>Output tokens per second, Amazon’s figures, on Amazon’s hardware. The time estimate is simple division.</figcaption>
+  </figure>
+  <p>For coding agents, which may write and rewrite thousands of tokens per step over hundreds of steps, speed and price per task matter as much as raw intelligence. Amazon quotes one benchmark at 14.3 minutes and $1.41 per software engineering task.</p>
+
+  <h3>How good is it?</h3>
+  <p>Amazon says Ergo ranks first among open-weight models on all seven coding benchmarks it reports, and that on its own held-out internal tasks it beats GPT-5.5 and Claude Opus 4.8. Those are the company’s own numbers on the company’s own hardware; independent results will take a few weeks. Ron Diamant, who runs AWS’s chip work, told TechCrunch that Amazon’s engineers still use Claude for some work and pick Ergo when time and cost per task matter most.</p>
+
+  <h3>The real pitch: your “context exhaust”</h3>
+  <p>The industry term for the prompts, code and documents a company sends to a model is <em>context exhaust</em>. Enterprises increasingly worry that a model provider could learn from it or build competing products. An open-weight model can run entirely inside your own infrastructure, so the exhaust never leaves. TechCrunch notes the obvious catch: Ergo was designed together with Amazon’s chips, after Amazon found that typical model shapes fit its hardware badly, so the headline speeds belong to AWS, and running it yourself may be awkward at first.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Amazon Ergo is an open-weight coding model: 1.1 trillion parameters in total, 55 billion active per token.</li>
+      <li>Mixture of experts splits the feed-forward layers into experts and routes each token to a few, so a huge model costs like a small one per word.</li>
+      <li>The selling points are speed, price per token and privacy; the benchmark wins are Amazon’s own claims, measured on AWS hardware.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.aboutamazon.com/md/amazon-ergo">Introducing Amazon Ergo</a>
+    <span class="by">Amazon, December 1, 2026</span>
+    <p>The announcement, with the architecture, benchmark tables, pricing and licence terms.</p>
+    <p class="more">For context and the catches, read <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch’s report</a>, which includes the interview with Ron Diamant.</p>
+  </div>
+</article>
+
+<!-- ============================ WILDCARD ============================ -->
+<article class="story" id="wildcard" data-track="wildcard">
+  <p class="kicker">Wildcard</p>
+  <h2>Asteroid dust holds the chemical link that strings DNA together</h2>
+  <p class="dek">Samples from asteroid Bennu contain small molecules with phosphoester bonds, the link in DNA’s backbone. It’s the first time such bonds have been found that formed without life, on Earth or anywhere else.</p>
+
+  <p>Every living cell runs on one particular chemical joint: a phosphate group attached to a carbon chain through an oxygen atom. Chemists call it a <em>phosphoester</em> bond. It links the units of DNA and RNA into a chain, and it’s how ATP, the cell’s energy currency, holds its phosphates. A paper published in <em>Nature</em> this week reports finding these bonds in rock brought back from asteroid Bennu by NASA’s OSIRIS-REx mission.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 214" role="img" aria-label="Top: methyl phosphate found in Bennu, a carbon attached to oxygen attached to phosphorus. Bottom: a piece of DNA backbone, sugar, oxygen, phosphorus, oxygen, sugar. The carbon-oxygen-phosphorus link is highlighted in both.">
+        <text x="12" y="18" class="svg-ink" font-size="13" font-weight="700">Found in Bennu: methyl phosphate</text>
+        <g font-size="15" font-weight="600" text-anchor="middle">
+          <rect x="68" y="44" width="140" height="30" rx="15" class="svg-c" opacity=".16"/>
+          <text x="86" y="67" class="svg-ink">CH₃</text>
+          <text x="140" y="67" class="svg-ink">O</text>
+          <text x="194" y="67" class="svg-ink">P</text>
+          <text x="194" y="38" class="svg-ink">O</text>
+          <text x="194" y="98" class="svg-ink">O⁻</text>
+          <text x="248" y="67" class="svg-ink">O⁻</text>
+        </g>
+        <g class="svg-stroke-ink" stroke-width="1.6">
+          <line x1="104" y1="62" x2="130" y2="62"/><line x1="150" y1="62" x2="184" y2="62"/>
+          <line x1="191" y1="44" x2="191" y2="52"/><line x1="197" y1="44" x2="197" y2="52"/>
+          <line x1="194" y1="70" x2="194" y2="84"/><line x1="204" y1="62" x2="236" y2="62"/>
+        </g>
+        <text x="127" y="94" text-anchor="middle" class="svg-c" font-size="11" font-weight="600">C–O–P</text>
+        <line x1="12" y1="116" x2="328" y2="116" class="svg-stroke-rule" stroke-width="1"/>
+        <text x="12" y="138" class="svg-ink" font-size="13" font-weight="700">In every cell: the DNA backbone</text>
+        <g font-size="13" font-weight="600" text-anchor="middle">
+          <rect x="14" y="160" width="58" height="28" rx="7" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+          <text x="43" y="179" class="svg-ink">sugar</text>
+          <rect x="268" y="160" width="58" height="28" rx="7" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+          <text x="297" y="179" class="svg-ink">sugar</text>
+          <rect x="76" y="160" width="106" height="28" rx="14" class="svg-c" opacity=".16"/>
+          <rect x="160" y="160" width="106" height="28" rx="14" class="svg-c" opacity=".16"/>
+          <text x="105" y="179" class="svg-ink">O</text>
+          <text x="170" y="179" class="svg-ink">P</text>
+          <text x="235" y="179" class="svg-ink">O</text>
+                  </g>
+        <g class="svg-stroke-ink" stroke-width="1.6">
+          <line x1="72" y1="174" x2="96" y2="174"/><line x1="114" y1="174" x2="160" y2="174"/><line x1="180" y1="174" x2="226" y2="174"/><line x1="244" y1="174" x2="268" y2="174"/>
+        </g>
+        <text x="170" y="206" text-anchor="middle" class="svg-c" font-size="11" font-weight="600">two C–O–P links per unit</text>
+      </svg>
+    </div>
+    <figcaption>Simplified structures. The highlighted carbon–oxygen–phosphorus link is the phosphoester bond. The DNA sketch leaves out the phosphate’s two side oxygens. Bennu’s molecules are the simplest possible versions, with one or two carbons.</figcaption>
+  </figure>
+
+  <h3>What they found</h3>
+  <p>The team found methyl phosphate and ethyl phosphate, phosphate groups bonded to one- and two-carbon chains. The amounts are tiny, about 30 to 200 trillionths of a mole per gram of rock, and the bonds were more abundant in the mottled-looking Bennu grains than in the mixed, homogenised material. According to the paper, no phosphoester formed without life had ever been detected before, either on Earth or in meteorites.</p>
+  <p>That matters because making these bonds is one of the awkward steps in theories of how life began. Attaching a phosphate to an organic molecule releases a water molecule, so in water the reaction tends to run backwards. Living cells use enzymes to force it. Before life, something else had to.</p>
+
+  <h3>How the asteroid did it</h3>
+  <p>The authors propose that on Bennu’s parent body, a larger object that broke apart long ago, water rich in phosphate and simple organic molecules seeped through the rock and then evaporated. As the brine dried, the drying itself pulled water out of the reaction and pushed the bonds to form. In the lab they reproduced the step, forming methyl phosphate from inorganic phosphate and methanol under the same drying-out conditions. Drying pools on early Earth have long been proposed for the same job, and Bennu is evidence that this chemistry happens naturally.</p>
+
+  <ol class="timeline">
+    <li><b>2016</b>OSIRIS-REx launches toward Bennu.</li>
+    <li><b>October 2020</b>The spacecraft touches the surface and grabs a sample.</li>
+    <li><b>September 2023</b>The sample capsule lands in Utah: pristine asteroid material, kept sealed away from Earth’s air and water.</li>
+    <li class="hl"><b>This week</b>The phosphoester result is published in <em>Nature</em>.</li>
+  </ol>
+
+  <h3>What it doesn’t show</h3>
+  <p>These are the simplest phosphoesters there are, not nucleotides, and there is no hint of anything living. The finding is about chemistry: one of life’s hardest bonds can form on its own, in a setting that also existed on young Earth. Returned samples are what made it possible. Meteorites that fall to Earth soak up terrestrial contamination, which would make a result like this almost impossible to trust.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Phosphoester bonds link DNA’s backbone and hold ATP’s phosphates; Bennu samples contain simple versions that formed without life.</li>
+      <li>Forming them gives off water, so the proposed trick is evaporation: drying brines on Bennu’s parent body drove the reaction.</li>
+      <li>It’s the first non-biological phosphoester ever detected, and it was only possible with uncontaminated samples returned from space.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/">Evidence of abiotic phosphorylation in samples from asteroid Bennu</a>
+    <span class="by">Astrobiology.com, December 3, 2026</span>
+    <p>Reproduces the paper’s abstract and key passages, including the measured amounts and the proposed evaporation pathway.</p>
+    <p class="more">The open-access paper is in <a href="https://www.nature.com/articles/s41586-026-11329-2"><em>Nature</em></a>.</p>
+  </div>
+</article>
+
+<!--FOOT:START--><footer class="edfoot"><a href="../editions/2026-10-15.html">Previous: Day 1</a><a href="../archive.html">All editions</a></footer><!--FOOT:END-->
+</main>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- key exchange negotiation ---------- */
+  var kx = document.getElementById("kx-sim");
+  if (kx) {
+    var prefs = ["X25519MLKEM768", "P-384", "X25519", "P-256"];
+    var shares = { "X25519MLKEM768": true, "X25519": true, "P-256": true };
+    var notes = {
+      "X25519MLKEM768": "Post-quantum hybrid. Recorded traffic stays safe unless an attacker breaks both the lattice and the elliptic-curve halves.",
+      "P-384": "Classical only, but a larger curve: Mozilla’s interim fallback while the hybrid isn’t available.",
+      "X25519": "Classical only. Fine against today’s attackers, exposed to harvest now, decrypt later.",
+      "P-256": "Classical only, and the smaller curve Mozilla now wants to move away from. Exposed to harvest now, decrypt later."
+    };
+    var boxes = kx.querySelectorAll("input[type=checkbox]");
+    var title = document.getElementById("kx-title"), body = document.getElementById("kx-body");
+    function update() {
+      var on = {};
+      boxes.forEach(function (b) { on[b.value] = b.checked; });
+      var pick = null;
+      for (var i = 0; i < prefs.length; i++) if (on[prefs[i]]) { pick = prefs[i]; break; }
+      if (!pick) {
+        title.textContent = "Handshake fails";
+        body.textContent = "No group in common, so there is no way to agree on keys. The browser shows an error.";
+        return;
+      }
+      var rt = shares[pick] ? "One round trip, as on day 1: the browser already sent a share for this group."
+        : "The browser didn’t send a P-384 share, so the server replies with a HelloRetryRequest and the browser tries again. That costs one extra round trip.";
+      title.textContent = "Negotiated: " + pick;
+      body.textContent = notes[pick] + " " + rt;
+    }
+    boxes.forEach(function (b) { b.addEventListener("change", update); });
+    update();
+  }
+
+  /* ---------- mixture-of-experts router ---------- */
+  var moe = document.getElementById("moe");
+  if (moe) {
+    var ns = "http://www.w3.org/2000/svg";
+    var words = [["Fix", [2, 9]], ["the", [0, 5]], ["failing", [9, 13]], ["test", [6, 13]], ["in", [0, 5]], ["auth", [3, 11]], [".py", [6, 14]]];
+    var expG = document.getElementById("moe-experts"), lineG = document.getElementById("moe-lines");
+    var rects = [], pos = [];
+    for (var i = 0; i < 16; i++) {
+      var row = i < 8 ? 0 : 1, col = i % 8;
+      var x = 18 + col * 38, y = 110 + row * 40;
+      pos.push([x + 16, y]);
+      var r = document.createElementNS(ns, "rect");
+      r.setAttribute("x", x); r.setAttribute("y", y); r.setAttribute("width", 32); r.setAttribute("height", 26); r.setAttribute("rx", 5);
+      r.setAttribute("class", "svg-c");
+      expG.appendChild(r); rects.push(r);
+      var t = document.createElementNS(ns, "text");
+      t.setAttribute("x", x + 16); t.setAttribute("y", y + 17); t.setAttribute("text-anchor", "middle");
+      t.setAttribute("font-size", "10.5"); t.setAttribute("class", "svg-ink");
+      t.textContent = "E" + (i + 1);
+      expG.appendChild(t);
+    }
+    var wrap = document.getElementById("moe-words"), btns = [];
+    function route(k) {
+      var w = words[k];
+      document.getElementById("moe-tok").textContent = w[0];
+      rects.forEach(function (r, i) { r.setAttribute("opacity", w[1].indexOf(i) >= 0 ? "1" : ".14"); });
+      while (lineG.firstChild) lineG.removeChild(lineG.firstChild);
+      w[1].forEach(function (i) {
+        var l = document.createElementNS(ns, "line");
+        l.setAttribute("x1", 170); l.setAttribute("y1", 86); l.setAttribute("x2", pos[i][0]); l.setAttribute("y2", pos[i][1]);
+        l.setAttribute("class", "svg-stroke-c"); l.setAttribute("stroke-width", "1.8"); l.setAttribute("marker-end", "url(#moe-ah)");
+        lineG.appendChild(l);
+      });
+      document.getElementById("moe-out").textContent = "“" + w[0] + "” → experts E" + (w[1][0] + 1) + " and E" + (w[1][1] + 1) + "; the other 14 sit idle";
+      btns.forEach(function (b, i) { b.className = i === k ? "btn solid" : "btn"; b.setAttribute("aria-pressed", i === k ? "true" : "false"); });
+    }
+    words.forEach(function (w, k) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "btn"; b.textContent = w[0];
+      b.addEventListener("click", function () { route(k); });
+      wrap.appendChild(b); btns.push(b);
+    });
+    route(3);
+  }
+})();
+</script>
+</body>
+</html>

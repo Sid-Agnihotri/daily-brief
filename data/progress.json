@@ -10,18 +10,54 @@
       "name": "Quantum computing",
       "short": "Quantum",
       "syllabus": [
-        {"id": "qubits", "title": "Qubits & superposition"},
-        {"id": "gates-x-h", "title": "Quantum gates: NOT (X) and Hadamard"},
-        {"id": "interference", "title": "Interference: why amplitudes can cancel"},
-        {"id": "multi-qubit", "title": "Multiple qubits & the CNOT gate"},
-        {"id": "entanglement", "title": "Entanglement"},
-        {"id": "circuits", "title": "Reading quantum circuits"},
-        {"id": "deutsch-jozsa", "title": "A first speedup: Deutsch–Jozsa"},
-        {"id": "grover", "title": "Grover's search algorithm"},
-        {"id": "shor", "title": "Shor's algorithm & cryptography"},
-        {"id": "noise", "title": "Noise, decoherence & error correction"},
-        {"id": "hardware", "title": "Hardware: superconducting, ions, atoms, photons"},
-        {"id": "fault-tolerance", "title": "Logical qubits & fault tolerance"}
+        {
+          "id": "qubits",
+          "title": "Qubits & superposition"
+        },
+        {
+          "id": "gates-x-h",
+          "title": "Quantum gates: NOT (X) and Hadamard"
+        },
+        {
+          "id": "interference",
+          "title": "Interference: why amplitudes can cancel"
+        },
+        {
+          "id": "multi-qubit",
+          "title": "Multiple qubits & the CNOT gate"
+        },
+        {
+          "id": "entanglement",
+          "title": "Entanglement"
+        },
+        {
+          "id": "circuits",
+          "title": "Reading quantum circuits"
+        },
+        {
+          "id": "deutsch-jozsa",
+          "title": "A first speedup: Deutsch–Jozsa"
+        },
+        {
+          "id": "grover",
+          "title": "Grover's search algorithm"
+        },
+        {
+          "id": "shor",
+          "title": "Shor's algorithm & cryptography"
+        },
+        {
+          "id": "noise",
+          "title": "Noise, decoherence & error correction"
+        },
+        {
+          "id": "hardware",
+          "title": "Hardware: superconducting, ions, atoms, photons"
+        },
+        {
+          "id": "fault-tolerance",
+          "title": "Logical qubits & fault tolerance"
+        }
       ]
     },
     {
@@ -29,20 +65,62 @@
       "name": "Software engineering",
       "short": "Systems",
       "syllabus": [
-        {"id": "web-request", "title": "Anatomy of a web request"},
-        {"id": "http-apis", "title": "HTTP & APIs: methods, status codes, REST"},
-        {"id": "databases", "title": "Databases: SQL vs NoSQL, indexes"},
-        {"id": "caching", "title": "Caching: browser, CDN, Redis"},
-        {"id": "scaling", "title": "Load balancing & horizontal scaling"},
-        {"id": "queues", "title": "Async work: queues & background jobs"},
-        {"id": "containers", "title": "Containers & Docker"},
-        {"id": "cicd", "title": "CI/CD pipelines"},
-        {"id": "cloud-iac", "title": "Cloud infrastructure & infrastructure as code"},
-        {"id": "kubernetes", "title": "Kubernetes & orchestration"},
-        {"id": "observability", "title": "Observability: logs, metrics, traces"},
-        {"id": "reliability", "title": "Reliability: SLOs, incidents, postmortems"},
-        {"id": "security", "title": "Auth & security basics"},
-        {"id": "system-design", "title": "Putting it together: a system design case study"}
+        {
+          "id": "web-request",
+          "title": "Anatomy of a web request"
+        },
+        {
+          "id": "http-apis",
+          "title": "HTTP & APIs: methods, status codes, REST"
+        },
+        {
+          "id": "databases",
+          "title": "Databases: SQL vs NoSQL, indexes"
+        },
+        {
+          "id": "caching",
+          "title": "Caching: browser, CDN, Redis"
+        },
+        {
+          "id": "scaling",
+          "title": "Load balancing & horizontal scaling"
+        },
+        {
+          "id": "queues",
+          "title": "Async work: queues & background jobs"
+        },
+        {
+          "id": "containers",
+          "title": "Containers & Docker"
+        },
+        {
+          "id": "cicd",
+          "title": "CI/CD pipelines"
+        },
+        {
+          "id": "cloud-iac",
+          "title": "Cloud infrastructure & infrastructure as code"
+        },
+        {
+          "id": "kubernetes",
+          "title": "Kubernetes & orchestration"
+        },
+        {
+          "id": "observability",
+          "title": "Observability: logs, metrics, traces"
+        },
+        {
+          "id": "reliability",
+          "title": "Reliability: SLOs, incidents, postmortems"
+        },
+        {
+          "id": "security",
+          "title": "Auth & security basics"
+        },
+        {
+          "id": "system-design",
+          "title": "Putting it together: a system design case study"
+        }
       ]
     },
     {
@@ -50,19 +128,58 @@
       "name": "AI",
       "short": "AI",
       "syllabus": [
-        {"id": "llm-basics", "title": "How LLMs work: word vectors & next-word prediction"},
-        {"id": "tokens-sampling", "title": "Tokens, context windows & sampling"},
-        {"id": "attention", "title": "Transformers & attention, up close"},
-        {"id": "training-stages", "title": "Pretraining, fine-tuning & RLHF"},
-        {"id": "prompting", "title": "Prompting that works"},
-        {"id": "embeddings-rag", "title": "Embeddings & retrieval (RAG)"},
-        {"id": "tool-use", "title": "Tool use & function calling"},
-        {"id": "mcp", "title": "MCP: the Model Context Protocol"},
-        {"id": "agents", "title": "Agents & agent loops"},
-        {"id": "fine-tuning", "title": "Fine-tuning in practice: LoRA & QLoRA"},
-        {"id": "evals", "title": "Evals: measuring model quality"},
-        {"id": "inference", "title": "Serving models: GPUs, quantization, cost"},
-        {"id": "safety", "title": "Alignment & safety basics"}
+        {
+          "id": "llm-basics",
+          "title": "How LLMs work: word vectors & next-word prediction"
+        },
+        {
+          "id": "tokens-sampling",
+          "title": "Tokens, context windows & sampling"
+        },
+        {
+          "id": "attention",
+          "title": "Transformers & attention, up close"
+        },
+        {
+          "id": "training-stages",
+          "title": "Pretraining, fine-tuning & RLHF"
+        },
+        {
+          "id": "prompting",
+          "title": "Prompting that works"
+        },
+        {
+          "id": "embeddings-rag",
+          "title": "Embeddings & retrieval (RAG)"
+        },
+        {
+          "id": "tool-use",
+          "title": "Tool use & function calling"
+        },
+        {
+          "id": "mcp",
+          "title": "MCP: the Model Context Protocol"
+        },
+        {
+          "id": "agents",
+          "title": "Agents & agent loops"
+        },
+        {
+          "id": "fine-tuning",
+          "title": "Fine-tuning in practice: LoRA & QLoRA"
+        },
+        {
+          "id": "evals",
+          "title": "Evals: measuring model quality"
+        },
+        {
+          "id": "inference",
+          "title": "Serving models: GPUs, quantization, cost"
+        },
+        {
+          "id": "safety",
+          "title": "Alignment & safety basics"
+        }
       ]
     },
     {
@@ -91,7 +208,11 @@
             "Measuring gives 0 or 1 with probabilities |α|² and |β|², and leaves the qubit in that basis state."
           ],
           "sources": [
-            {"title": "Quantum computing for the very curious", "by": "Andy Matuschak & Michael Nielsen", "url": "https://quantum.country/qcvc"}
+            {
+              "title": "Quantum computing for the very curious",
+              "by": "Andy Matuschak & Michael Nielsen",
+              "url": "https://quantum.country/qcvc"
+            }
           ]
         },
         {
@@ -105,7 +226,11 @@
             "Rendering repeats the fetch cycle for every image, script and stylesheet, so most performance work is about skipping steps."
           ],
           "sources": [
-            {"title": "What happens when…", "by": "alex/what-happens-when on GitHub", "url": "https://github.com/alex/what-happens-when"}
+            {
+              "title": "What happens when…",
+              "by": "alex/what-happens-when on GitHub",
+              "url": "https://github.com/alex/what-happens-when"
+            }
           ]
         },
         {
@@ -119,7 +244,11 @@
             "Training is next-word prediction over huge amounts of text, with backpropagation adjusting billions of weights."
           ],
           "sources": [
-            {"title": "Large language models, explained with a minimum of math and jargon", "by": "Timothy B. Lee & Sean Trott", "url": "https://www.understandingai.org/p/large-language-models-explained-with"}
+            {
+              "title": "Large language models, explained with a minimum of math and jargon",
+              "by": "Timothy B. Lee & Sean Trott",
+              "url": "https://www.understandingai.org/p/large-language-models-explained-with"
+            }
           ]
         },
         {
@@ -132,8 +261,118 @@
             "It appears to have formed between 2017 and 2023, and why it formed now is unknown."
           ],
           "sources": [
-            {"title": "NASA's Hubble announcement", "by": "NASA", "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-tracks-new-decagon-encircling-saturns-south-pole/"},
-            {"title": "A decagon wave at Saturn's south pole", "by": "Science Advances", "url": "https://www.science.org/doi/10.1126/sciadv.aee4251"}
+            {
+              "title": "NASA's Hubble announcement",
+              "by": "NASA",
+              "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-tracks-new-decagon-encircling-saturns-south-pole/"
+            },
+            {
+              "title": "A decagon wave at Saturn's south pole",
+              "by": "Science Advances",
+              "url": "https://www.science.org/doi/10.1126/sciadv.aee4251"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "day": 2,
+      "mode": "news",
+      "title": "Day 2: the week encryption got a deadline",
+      "file": "editions/2026-12-03.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "AI just pulled the post-quantum deadline forward",
+          "takeaways": [
+            "The NSA now says the post-quantum switch should start immediately, citing undisclosed discoveries by frontier AI companies, not a new quantum computer.",
+            "Anthropic’s published result is a quantum attack on the lattice problems behind ML-KEM and ML-DSA, but it is “galactic”: slower than known attacks at every real key size.",
+            "“Harvest now, decrypt later” is why key exchange has to be upgraded before a capable attacker exists."
+          ],
+          "sources": [
+            {
+              "title": "Post-quantum cryptography is still safe",
+              "by": "JP Aumasson, Mari Galicer, Christopher Patton & Bas Westerbaan, Cloudflare",
+              "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+            },
+            {
+              "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+              "by": "The Register",
+              "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+            },
+            {
+              "title": "Anthropic publishes AI-discovered quasi-polynomial quantum algorithm for structured lattices",
+              "by": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/amp/"
+            }
+          ]
+        },
+        {
+          "track": "systems",
+          "anchor": "systems",
+          "title": "Your TLS handshake is getting a post-quantum key share",
+          "takeaways": [
+            "TLS key exchange is the urgent part of the post-quantum move, because recorded traffic can be decrypted later. Certificates can wait a little.",
+            "X25519MLKEM768 combines a classical and a lattice key exchange, so an attacker has to break both; its key shares are about 1.2 KB instead of 32 bytes.",
+            "Browsers are ready; servers are the bottleneck. 52% of Firefox handshakes are post-quantum, and turning it on is usually a config change."
+          ],
+          "sources": [
+            {
+              "title": "Accelerating Mozilla's post-quantum cryptography transition",
+              "by": "Dennis Jackson & John Schanck, Mozilla",
+              "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
+            },
+            {
+              "title": "RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+              "by": "IETF",
+              "url": "https://www.rfc-editor.org/rfc/rfc10024.html"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "Amazon’s first open model has 1.1 trillion parameters and uses 5% of them at a time",
+          "takeaways": [
+            "Amazon Ergo is an open-weight coding model: 1.1 trillion parameters in total, 55 billion active per token.",
+            "Mixture of experts splits the feed-forward layers into experts and routes each token to a few, so a huge model costs like a small one per word.",
+            "The selling points are speed, price per token and privacy; the benchmark wins are Amazon’s own claims, measured on AWS hardware."
+          ],
+          "sources": [
+            {
+              "title": "Introducing Amazon Ergo",
+              "by": "Amazon",
+              "url": "https://www.aboutamazon.com/md/amazon-ergo"
+            },
+            {
+              "title": "Amazon releases its first open-weight model, Ergo",
+              "by": "Julie Bort, TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Asteroid dust holds the chemical link that strings DNA together",
+          "takeaways": [
+            "Phosphoester bonds link DNA’s backbone and hold ATP’s phosphates; Bennu samples contain simple versions that formed without life.",
+            "Forming them gives off water, so the proposed trick is evaporation: drying brines on Bennu’s parent body drove the reaction.",
+            "It’s the first non-biological phosphoester ever detected, and it was only possible with uncontaminated samples returned from space."
+          ],
+          "sources": [
+            {
+              "title": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+              "by": "Astrobiology.com",
+              "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/"
+            },
+            {
+              "title": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+              "by": "Nature",
+              "url": "https://www.nature.com/articles/s41586-026-11329-2"
+            }
           ]
         }
       ]
