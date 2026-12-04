@@ -1,7 +1,7 @@
 # Daily Brief
 
-A daily four-story brief: quantum computing, software engineering, AI, and a
-wildcard. Days alternate between **learn days**, which move one stop further
+A daily brief on quantum computing, AI and a wildcard, with software
+engineering about once a week. Days alternate between **learn days**, which move one stop further
 along a curriculum for each topic, and **news days**.
 
 Live at https://sid-agnihotri.github.io/daily-brief/

@@ -17,7 +17,9 @@ reading on his iPhone around 9am Pacific.
 
 ## What an edition is
 
-Four stories, one per track, published as one page:
+Three stories every day, one each for quantum, AI and the wildcard, published as one page.
+Software engineering is a weekly extra: it appears only when `build.py status` lists
+`systems` in `tracks_today` (about once a week, roughly four times a month):
 
 | Track id   | Name                  | Covers |
 |------------|-----------------------|--------|
@@ -28,12 +30,12 @@ Four stories, one per track, published as one page:
 
 Days alternate between two modes:
 
-- **Learn day.** Each of the three main tracks advances to its *next stop* in
+- **Learn day.** Each main track in `tracks_today` advances to its *next stop* in
   `data/progress.json`. Find the single best existing article on that concept,
   read it fully, then explain it in your own words, building on what has
   already been learned. The wildcard is a fascinating piece of recent research
   or a striking fact.
-- **News day.** For each track, find the most significant news since the
+- **News day.** For each track in `tracks_today`, find the most significant news since the
   previous news day (normally the last 48 hours; widen to 7 days if it's
   quiet). Explain what happened, why it matters, and connect it to stops
   already learned. The wildcard is a new research result from the past week
@@ -46,6 +48,8 @@ Days alternate between two modes:
 
 1. **Get the plan.** Run `python3 build.py status`.
    - If `already_published_today` is `true`, stop. Do not publish twice.
+   - Cover exactly the tracks in `tracks_today`, in that order; never add
+     `systems` on a day it isn't listed.
    - Use `next_mode`, `next_day`, `next_stops`, `learned_so_far`,
      `wildcard_titles_so_far` and `recent_source_urls` from the output.
 
@@ -70,8 +74,8 @@ Days alternate between two modes:
    to other site files with relative paths starting with `../`; `build.py`
    rewrites them for the home-page copy.
    - Masthead: `.dateline` with the long date, an `h1` like
-     “Day N: <theme of the day>”, and a one-paragraph `.lede` naming all four
-     stories.
+     “Day N: <theme of the day>”, and a one-paragraph `.lede` naming every
+     story.
    - Each story is `<article class="story" id="<track>" data-track="<track>">`
      with, in order: `.kicker`, `h2`, `.dek`, body, one or more `<figure>`s,
      `.keep` (“Worth keeping”, exactly three bullets), `.source` card, and on

@@ -30,6 +30,7 @@ except ImportError:  # pragma: no cover
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "progress.json"
+SYSTEMS_EVERY_DAYS = 7
 COLOR = {"quantum": "var(--q)", "systems": "var(--s)", "ai": "var(--a)", "wildcard": "var(--w)"}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
@@ -368,6 +369,12 @@ def status():
     today = dt.datetime.now(tz).date().isoformat()
     last = eds[-1] if eds else None
     learned = learned_until(data, "9999-12-31")
+    # Software engineering ("systems") is a weekly track: it appears only when
+    # at least SYSTEMS_EVERY_DAYS have passed since the last edition that had it.
+    sys_dates = [e["date"] for e in eds if any(it["track"] == "systems" for it in e["items"])]
+    last_sys = max(sys_dates) if sys_dates else None
+    systems_due = last_sys is None or (d(today) - d(last_sys)).days >= SYSTEMS_EVERY_DAYS
+    tracks_today = [t["id"] for t in data["tracks"] if t["id"] != "systems" or systems_due]
     out = {
         "today": today,
         "already_published_today": bool(last and last["date"] == today),
@@ -375,6 +382,8 @@ def status():
         "next_day": (last["day"] + 1) if last else 1,
         "next_mode": ("news" if last["mode"] == "learn" else "learn") if last else "learn",
         "next_file": f"editions/{today}.html",
+        "tracks_today": tracks_today,
+        "systems_last_date": last_sys,
         "next_stops": {},
         "learned_so_far": {},
         "wildcard_titles_so_far": [it["title"] for _, it in wildcards_until(data, "9999-12-31")],
@@ -383,10 +392,12 @@ def status():
     for t in data["tracks"]:
         if not t["syllabus"]:
             continue
+        out["learned_so_far"][t["id"]] = [x["title"] for x in t["syllabus"] if x["id"] in learned[t["id"]]]
+        if t["id"] not in tracks_today:
+            continue
         i, s = next_stop(t, learned[t["id"]])
         out["next_stops"][t["id"]] = ({"id": s["id"], "title": s["title"], "stop_number": i + 1,
                                        "of": len(t["syllabus"])} if s else None)
-        out["learned_so_far"][t["id"]] = [x["title"] for x in t["syllabus"] if x["id"] in learned[t["id"]]]
     print(json.dumps(out, indent=2, ensure_ascii=False))
 
 
