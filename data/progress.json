@@ -453,6 +453,91 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "day": 4,
+      "mode": "news",
+      "title": "Day 4: two spins, one network, a 130-year-old fish",
+      "file": "editions/2026-12-05.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "Two spins entangled at room temperature, in a sheet a few atoms thick",
+          "takeaways": [
+            "Purdue entangled an electron spin and a carbon-13 nuclear spin in boron nitride at room temperature; the best Bell state had a fidelity of 0.89.",
+            "An entangled pair has a definite relationship but no definite individual values: H then CNOT gives a pair that always measures 00 or 11.",
+            "Flipping a spin over and over (dynamical decoupling) cancels slow noise; here it stretched coherence from 148 ns to 38 µs."
+          ],
+          "sources": [
+            {
+              "title": "Room-temperature ‘spooky action’ may lead to more efficient quantum sensors",
+              "by": "Cheryl Pierce, Purdue University College of Science",
+              "url": "https://www.physics.purdue.edu/news/2026/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors.html"
+            },
+            {
+              "title": "Room-temperature quantum entanglement in a van der Waals material",
+              "by": "Gao, Ge, Dikshit, Vaidya, Ju & Li (arXiv preprint)",
+              "url": "https://arxiv.org/abs/2509.23170v1"
+            },
+            {
+              "title": "Nature Materials paper",
+              "by": "Tongcang Li's group, Purdue",
+              "url": "https://www.nature.com/articles/s41563-026-02805-1"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "The UK built its hardest hacking test. Two OpenAI models passed on the first try",
+          "takeaways": [
+            "Zero Energy is AISI’s hardest cyber range: a hardened fake company network with no planted path in. AISI didn’t expect any 2026 model to solve it.",
+            "GPT-6.2 Astra broke in on all 12 runs, with safeguards off, at a median cost of $168; the fastest took 5 hours 18 minutes.",
+            "Big caveats: a misconfiguration gave a head start and no defenders were watching. AISI still calls the results a floor, not a ceiling."
+          ],
+          "sources": [
+            {
+              "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+              "by": "UK AI Security Institute",
+              "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+            },
+            {
+              "title": "UK’s hardest AI hacking test doesn’t survive its first round",
+              "by": "SecurityWeek",
+              "url": "https://securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A Montana river fish lives 130 years, and the old ones are hiding a problem",
+          "takeaways": [
+            "Blue suckers in Montana’s Missouri River live about 130 years, not 40; more than 60% of those studied were over 90.",
+            "Ear-stone bands are counted like tree rings, then checked against the carbon-14 spike left by 1950s and 1960s bomb tests.",
+            "Almost no young fish have joined in decades, possibly because of dams, so a population of old survivors may be quietly failing."
+          ],
+          "sources": [
+            {
+              "title": "Blue suckers in Montana’s Missouri River can live over 130 years",
+              "by": "University of Minnesota Duluth, via ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+            },
+            {
+              "title": "University of Minnesota Duluth news release",
+              "by": "EurekAlert",
+              "url": "https://www.eurekalert.org/news-releases/1152855"
+            },
+            {
+              "title": "Bomb-radiocarbon validated otoliths reveal 130-year lifespans and declining recruitment for blue sucker",
+              "by": "Lackmann, Andrews, Holmquist et al., Communications Biology",
+              "url": "https://www.nature.com/articles/s42003-026-11219-3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
