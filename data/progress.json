@@ -538,6 +538,83 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "day": 5,
+      "mode": "learn",
+      "title": "Day 5: paths that cancel, words that look back, eagles that aim high",
+      "file": "editions/2026-12-06.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "interference",
+          "anchor": "quantum",
+          "title": "Interference: probability with minus signs",
+          "takeaways": [
+            "Quantum mechanics is probability with amplitudes that can be negative or complex; their squares, not the numbers themselves, sum to 1.",
+            "For each outcome, add the amplitudes of all paths leading to it, then square: same-sign paths reinforce, opposite-sign paths cancel.",
+            "Learning which path was taken destroys interference; quantum algorithms work by making paths to wrong answers cancel."
+          ],
+          "sources": [
+            {
+              "title": "PHYS771 Lecture 9: Quantum",
+              "by": "Scott Aaronson, Quantum Computing Since Democritus",
+              "url": "https://scottaaronson.com/democritus/lec9.html"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "attention",
+          "anchor": "ai",
+          "title": "Attention: every word asks a question of the words before it",
+          "takeaways": [
+            "Attention lets each token’s vector absorb context: its query is scored against earlier tokens’ keys, and it adds in a weighted sum of their values.",
+            "Scores are scaled, masked so no token sees the future, and passed through softmax, giving weights that sum to 1: the attention pattern.",
+            "Many heads run in parallel across many layers, and each pattern grows with the square of context length, which is why long windows cost so much."
+          ],
+          "sources": [
+            {
+              "title": "Attention in transformers, step-by-step",
+              "by": "Grant Sanderson, 3Blue1Brown",
+              "url": "https://www.3blue1brown.com/lessons/attention"
+            },
+            {
+              "title": "Attention Is All You Need",
+              "by": "Vaswani et al., 2017",
+              "url": "https://arxiv.org/abs/1706.03762"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Eagles in the Sahara are killing baboons as heavy as early humans",
+          "takeaways": [
+            "Skulls from Chad’s Ennedi Plateau suggest Verreaux’s eagles kill adult male baboons of about 22 kg on average, up to roughly 26, far above the old 13 kg record.",
+            "The baboons sound alarms only for Verreaux’s eagles, not other large birds, which supports the eagles as the real threat.",
+            "Several early human relatives weighed about as much, so eagles may have threatened adults, not just children like the Taung child. Some experts doubt the kills were kills."
+          ],
+          "sources": [
+            {
+              "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+              "by": "University of St Andrews, via ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+            },
+            {
+              "title": "Eagles hunt baboons weighing up to 60 pounds",
+              "by": "Owen Jarus, Live Science",
+              "url": "https://www.livescience.com/archaeology/human-evolution/eagles-hunt-baboons-weighing-up-to-60-pounds-raising-questions-about-whether-birds-of-prey-hunted-ancient-humans"
+            },
+            {
+              "title": "Signs of eagle predation on a 22-kg adult primate",
+              "by": "Hobaiter, Akpona, Kopp and Dominy, American Journal of Biological Anthropology",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajpa.70377"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
