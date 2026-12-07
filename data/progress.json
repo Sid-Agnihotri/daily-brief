@@ -615,6 +615,96 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "day": 6,
+      "mode": "news",
+      "title": "Day 6: eleven bets on the qubit, cracks in old math, a squid’s neural fountains",
+      "file": "editions/2026-12-07.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "Britain splits £140 million across five ways to build a qubit",
+          "takeaways": [
+            "The UK’s ProQure programme gave more than £140 million to eleven companies building superconducting, trapped-ion, neutral-atom, photonic and silicon-spin testbeds.",
+            "The machines will face the same independent evaluation; phase 1 results decide who competes for phase 2 awards of up to £75 million each.",
+            "Qubit counts aren’t comparable; gate accuracy is what matters, because a clean run of n gates succeeds roughly f^n of the time. That is why error correction runs through the list."
+          ],
+          "sources": [
+            {
+              "title": "Britain’s quantum pioneers backed to kickstart new era of reindustrialisation",
+              "by": "UK Department for Business and Trade, Innovate UK and UKRI",
+              "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation"
+            },
+            {
+              "title": "UK government awards over £140 million across 11 quantum computing firms under ProQure phase 1",
+              "by": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/"
+            },
+            {
+              "title": "IonQ wins £12.9 million UK ProQure contract to build 256-qubit OCTET system at NQCC",
+              "by": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc/"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "OpenAI and Anthropic confirm their models found the cracks in internet cryptography",
+          "takeaways": [
+            "OpenAI and Anthropic say their unreleased models separately found weaknesses in the math behind some internet cryptography; these are the discoveries behind the December 2 US warning.",
+            "The labs say NIST’s post-quantum standards are unaffected and there is no immediate public threat, but they won’t name the algorithms or publish methods.",
+            "A flaw in the math weakens every existing key at once, so the fix is migration, not a patch: Chrome drops P-256 certificate authority keys on March 15, 2027."
+          ],
+          "sources": [
+            {
+              "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+              "by": "Anthropic and OpenAI",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            },
+            {
+              "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+              "by": "Office of the National Cyber Director, NSA and CISA",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+            },
+            {
+              "title": "Keeping HTTPS connections safe in Chrome",
+              "by": "Google",
+              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Squid grow their brains from neurons made outside the brain",
+          "takeaways": [
+            "In hummingbird bobtail squid, almost all new brain neurons are born in organs beside the eyes, not in the brain, and migrate in.",
+            "The team proved it three ways: tracking marked dividing cells, removing the organ, and transplanting marked tissue into another squid.",
+            "The organs, known since the 1950s, are renamed “neural fountains”; nobody knows another animal that builds its brain this way, and other species are untested."
+          ],
+          "sources": [
+            {
+              "title": "Scientists discover a new organ that supports rapid brain growth in squid",
+              "by": "Johns Hopkins Medicine",
+              "url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/12/scientists-discover-a-new-organ-that-supports-rapid-brain-growth-in-squid"
+            },
+            {
+              "title": "How did squid and octopuses get so smart? Answer found outside their brains",
+              "by": "Kermit Pattison, Harvard FAS Current",
+              "url": "https://current.fas.harvard.edu/stories/how-did-squid-and-octopuses-get-so-smart-answer-found-outside-their-brains"
+            },
+            {
+              "title": "Science paper",
+              "by": "Stock, Hally et al.",
+              "url": "https://www.science.org/doi/10.1126/science.aee8374"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
