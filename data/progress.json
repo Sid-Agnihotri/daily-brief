@@ -705,6 +705,83 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "day": 7,
+      "mode": "learn",
+      "title": "Day 7: one qubit steers another, a model learns manners, a lock gives up its code",
+      "file": "editions/2026-12-08.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "multi-qubit",
+          "anchor": "quantum",
+          "title": "Two qubits, four amplitudes, and a gate that makes one qubit listen to another",
+          "takeaways": [
+            "n qubits are described by 2ⁿ amplitudes, one per combination of 0s and 1s; independent qubits combine by multiplying amplitudes (the tensor product).",
+            "CNOT flips the target when the control is 1: it swaps the 10 and 11 amplitudes, is its own inverse, and acts as XOR on plain bits.",
+            "With a control in superposition, CNOT can produce a state that is not a product of single-qubit states, such as (|00⟩ + |11⟩)/√2: entanglement."
+          ],
+          "sources": [
+            {
+              "title": "Multiple systems: quantum information",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/multiple-systems/quantum-information"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "training-stages",
+          "anchor": "ai",
+          "title": "From text predictor to assistant: pretraining, fine-tuning and RLHF",
+          "takeaways": [
+            "Pretraining is next-token prediction on trillions of tokens and takes most of the compute; it produces a base model that continues text rather than helps.",
+            "Supervised fine-tuning on thousands of written demonstrations teaches the assistant format; RLHF then trains a reward model on human comparisons and optimises against it with RL.",
+            "A KL leash keeps RL from reward hacking; newer recipes add DPO, which skips the reward model, and RL with verifiable rewards, which trains reasoning."
+          ],
+          "sources": [
+            {
+              "title": "RLHF: Reinforcement Learning from Human Feedback",
+              "by": "Chip Huyen",
+              "url": "https://huyenchip.com/2023/05/02/rlhf"
+            },
+            {
+              "title": "Reinforcement Learning from Human Feedback",
+              "by": "Nathan Lambert",
+              "url": "https://arxiv.org/html/2504.12501v7"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A padlock from a 1583 shipwreck gave up its code to a bone scanner: ANCE",
+          "takeaways": [
+            "A brass letter-dial padlock from the Ann Francis, wrecked off south Wales on December 28, 1583, opens with the code ANCE.",
+            "Rather than risk guessing through more than 1,000 combinations on gritty dials, Cardiff researchers used micro-CT to match each ring’s internal notch to its letter.",
+            "The ship’s owner was a known smuggler trading wheat to Spain; what the lock secured, and what ANCE meant, are unknown."
+          ],
+          "sources": [
+            {
+              "title": "CT scans help unlock 400-year-old mystery",
+              "by": "Cardiff University",
+              "url": "https://www.cardiff.ac.uk/news/view/3118948-ct-scans-help-unlock-400-year-old-mystery"
+            },
+            {
+              "title": "Cryptic padlock from a 400-year-old shipwreck finally opened, but it leaves a mystery",
+              "by": "Live Science",
+              "url": "https://www.livescience.com/archaeology/cryptic-padlock-from-a-400-year-old-shipwreck-finally-opened-but-it-leaves-a-mystery"
+            },
+            {
+              "title": "Shipwreck padlock code cracked with CT scanning",
+              "by": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

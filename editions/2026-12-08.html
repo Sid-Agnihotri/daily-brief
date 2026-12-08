@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 7, December 8 – Daily Brief</title>
+<meta name="description" content="Learn day: two qubits and the CNOT gate, how a raw text predictor is trained into an assistant with pretraining, fine-tuning and RLHF, and a padlock from a 1583 shipwreck whose code was read with a micro-CT scanner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="../"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="../archive.html">Archive</a><a href="../learned.html">Learned</a></nav><!--NAV:END-->
+<main>
+<header class="masthead">
+  <p class="dateline">Tuesday, December 8, 2026</p>
+  <h1>Day 7: one qubit steers another, a model learns manners, a lock gives up its code</h1>
+  <p class="lede">A learn day. On the quantum line, the jump from one qubit to two: four amplitudes instead of two, and the CNOT gate, which lets one qubit decide whether another flips. A workbench below lets you try it on every input, including one where the “control” is the qubit that changes. On the AI line, where all those attention matrices get their numbers: pretraining on a mountain of text, fine-tuning on worked examples, then learning from people’s preferences. And in the wildcard, a scanner built for studying bones read the four-letter code of a brass padlock that went down with a ship off Wales in 1583.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="85.5" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done today" style="left:28.48%"></i><i class="dot next" style="left:37.09%"></i><i class="dot" style="left:45.70%"></i><i class="dot" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">4/12</span></a><a class="row" href="../learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:9.95%"></i><i class="dot" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="79.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done today" style="left:26.33%"></i><i class="dot next" style="left:34.22%"></i><i class="dot" style="left:42.11%"></i><i class="dot" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">4/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done today" style="left:38.7%"></i></span><span class="count">7 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+</header>
+
+<!-- ============================ QUANTUM ============================ -->
+<article class="story" id="quantum" data-track="quantum">
+  <p class="kicker">Quantum computing, stop 4 of 12</p>
+  <h2>Two qubits, four amplitudes, and a gate that makes one qubit listen to another</h2>
+  <p class="dek">Add a second qubit and the state doubles in size. The CNOT gate, “flip the second qubit if the first is 1,” is the simplest way to make the two interact, and it is the doorway to entanglement.</p>
+
+  <p>So far every stop on this line has been about a single qubit: an arrow with two amplitudes (day 1), gates that reflect and rotate it (day 3), and interference, where paths with opposite signs cancel (day 5). One qubit, however clever, can’t compute much. Real algorithms need many qubits that affect each other. Today’s stop covers the two ideas that make that possible: how to describe several qubits at once, and the CNOT gate, the workhorse two-qubit gate on almost every quantum computer.</p>
+  <p>Today’s guide is the “Multiple systems” lesson in IBM Quantum Learning’s <em>Basics of quantum information</em> course, written and presented by John Watrous. It is careful and precise, and it builds everything from the single-qubit rules you already know.</p>
+
+  <h3>Two qubits means four amplitudes</h3>
+  <p>Start classically. Two bits can be in four states: 00, 01, 10 and 11. The lesson’s rule is that a group of systems is just one bigger system whose classical states are all the combinations. So a two-qubit quantum state is a list of four amplitudes, one for each of 00, 01, 10 and 11, and as before their squares add up to 1. Measure both qubits and you get each pair with probability equal to its amplitude squared.</p>
+  <p>Each extra qubit doubles the list. Three qubits need 8 amplitudes, ten need 1,024, and fifty need about a quadrillion. That doubling is why simulating quantum computers on ordinary ones gets hard so fast, and it is where the room for quantum speedups comes from.</p>
+
+  <table class="compare">
+    <thead><tr><th>Qubits</th><th>Amplitudes in the state</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>2</td></tr>
+      <tr><td>2</td><td>4: for 00, 01, 10, 11</td></tr>
+      <tr><td>10</td><td>1,024</td></tr>
+      <tr><td>50</td><td>About 1.1 quadrillion (2⁵⁰)</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Independent qubits multiply</h3>
+  <p>If the two qubits have nothing to do with each other, you can build the pair’s state from the two single-qubit states. The rule is the <em>tensor product</em>, written ⊗, and in practice it is just multiplication: the amplitude for “A is a, B is b” is A’s amplitude for a times B’s amplitude for b. Watrous calls this a <em>product state</em>.</p>
+  <p>Take A in day 3’s |+⟩, with amplitude 0.71 on each of 0 and 1, and B in |0⟩. Multiplying gives 0.71 on 00, 0.71 on 10, and zero on 01 and 11. Order matters: |0⟩|1⟩ and |1⟩|0⟩ are different states, so you have to keep track of which qubit is written first. Here A always comes first. (Qiskit, IBM’s software, numbers qubits from the right, a classic source of confusion when you start running code.)</p>
+  <p>Applying a gate to just one qubit works the same way. H on A and nothing on B is H ⊗ I, where I is the do-nothing gate. Gates built like this can never make the qubits depend on each other. For that you need a gate that genuinely acts on both.</p>
+
+  <h3>The CNOT gate</h3>
+  <p>CNOT, short for controlled-NOT and also written CX, takes two qubits: a <em>control</em> and a <em>target</em>. If the control is 0, nothing happens. If the control is 1, the target gets day 3’s X gate: it flips. Watrous writes it as “do nothing to B if A is 0, plus apply X to B if A is 1,” and the two branches add, just like paths did on day 5.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 168" role="img" aria-label="Circuit diagram of the CNOT gate. Qubit A, the control, enters as a and leaves as a. Qubit B, the target, enters as b and leaves as b XOR a. A solid dot on A's wire connects by a vertical line to a circle with a plus on B's wire.">
+        <g class="svg-muted" font-size="11">
+          <text x="8" y="22">control</text>
+          <text x="8" y="140">target</text>
+        </g>
+        <line x1="70" y1="48" x2="270" y2="48" class="svg-stroke-ink" stroke-width="2"/>
+        <line x1="70" y1="114" x2="270" y2="114" class="svg-stroke-ink" stroke-width="2"/>
+        <line x1="170" y1="48" x2="170" y2="128" class="svg-stroke-c" stroke-width="2.4"/>
+        <circle cx="170" cy="48" r="7" class="svg-c"/>
+        <circle cx="170" cy="114" r="15" class="svg-paper svg-stroke-c" stroke-width="2.4"/>
+        <line x1="155" y1="114" x2="185" y2="114" class="svg-stroke-c" stroke-width="2.4"/>
+        <g font-size="14" font-weight="600" class="svg-ink">
+          <text x="8" y="53">A: |a⟩</text>
+          <text x="8" y="119">B: |b⟩</text>
+          <text x="278" y="53">|a⟩</text>
+          <text x="278" y="119">|b⊕a⟩</text>
+        </g>
+        <text x="170" y="160" text-anchor="middle" class="svg-muted" font-size="11">⊕ means XOR: B flips exactly when A is 1</text>
+      </svg>
+    </div>
+    <figcaption>The circuit symbol. The dot marks the control, the circled plus marks the target. On ordinary 0s and 1s it is the XOR you know from code: the target becomes b XOR a.</figcaption>
+  </figure>
+
+  <table class="compare">
+    <thead><tr><th>Input (A B)</th><th>Output (A B)</th><th>What happened</th></tr></thead>
+    <tbody>
+      <tr><td>00</td><td>00</td><td>Control is 0: nothing</td></tr>
+      <tr><td>01</td><td>01</td><td>Control is 0: nothing</td></tr>
+      <tr><td>10</td><td>11</td><td>Control is 1: B flips</td></tr>
+      <tr><td>11</td><td>10</td><td>Control is 1: B flips</td></tr>
+    </tbody>
+  </table>
+
+  <p>In amplitude terms, CNOT does one simple thing: it swaps the amplitudes of 10 and 11 and leaves 00 and 01 alone. Two facts follow. It is reversible, since doing it twice swaps them back, which every quantum gate must be (day 3’s unitary rule). And on plain 0s and 1s it copies: start B at 0 and it ends up equal to A. Programmers will recognise the XOR trick.</p>
+
+  <h3>Where it gets interesting: a control in superposition</h3>
+  <p>Now feed CNOT a control that is neither 0 nor 1. Put A in |+⟩ and B in |0⟩. Before the gate, the amplitudes are 0.71 on 00 and 0.71 on 10. CNOT moves the 10 amplitude to 11. After: 0.71 on 00, 0.71 on 11, nothing on 01 or 10.</p>
+  <p>Try to write that as A’s state times B’s state and you can’t. To get a nonzero amplitude on 00, A needs some 0 and B needs some 0. To get one on 11, A needs some 1 and B needs some 1. But then A’s 0 times B’s 1 would put something on 01, and it is zero. No pair of single-qubit states multiplies out to this. Watrous calls any state like that <em>entangled</em>; this one is the Bell state you met in day 4’s news story. Measured, the two qubits always agree, though each one alone is a coin toss. Entanglement is the next stop, so for now, notice where it came from: one superposition and one CNOT.</p>
+  <p>It also means the copying trick has limits. CNOT copies 0 and 1 perfectly, but feeding it |+⟩ didn’t produce two independent copies of |+⟩, which would have equal amplitudes on all four outcomes. It produced an entangled pair instead. That is a first glimpse of a deep rule called no-cloning: no gate can copy an unknown quantum state.</p>
+
+  <h3>Try it: the CNOT workbench</h3>
+  <p>Pick a starting state for each qubit, then apply CNOT. The bars show the chance of each two-qubit outcome; the numbers are the amplitudes, with their signs. The verdict below tells you whether the result is still a product of two single-qubit states.</p>
+
+  <figure class="stepper" id="cx">
+    <div class="fig">
+      <p class="readout" style="margin:0 0 4px">A (control) starts as:</p>
+      <div class="controls" style="margin-top:0" id="cx-a">
+        <button type="button" class="btn" data-v="0">|0⟩</button>
+        <button type="button" class="btn" data-v="1">|1⟩</button>
+        <button type="button" class="btn" data-v="+">|+⟩</button>
+        <button type="button" class="btn" data-v="-">|−⟩</button>
+      </div>
+      <p class="readout" style="margin:10px 0 4px">B (target) starts as:</p>
+      <div class="controls" style="margin-top:0" id="cx-b">
+        <button type="button" class="btn" data-v="0">|0⟩</button>
+        <button type="button" class="btn" data-v="1">|1⟩</button>
+        <button type="button" class="btn" data-v="+">|+⟩</button>
+        <button type="button" class="btn" data-v="-">|−⟩</button>
+      </div>
+      <div class="controls">
+        <button type="button" class="btn solid" id="cx-go" aria-pressed="false">Apply CNOT</button>
+      </div>
+      <div class="bars" id="cx-bars" role="img" aria-label="Probability and amplitude of each two-qubit outcome" style="margin-top:12px"></div>
+      <div class="panel" aria-live="polite">
+        <h4 id="cx-title"></h4>
+        <p id="cx-note"></p>
+      </div>
+    </div>
+    <figcaption>Things to try: A = |1⟩, B = |0⟩ (a plain flip); A = |+⟩, B = |0⟩ (entanglement); and A = |+⟩, B = |−⟩, where the target doesn’t change but the control does.</figcaption>
+  </figure>
+
+  <p>That last case surprises almost everyone. With B in |−⟩, flipping B only multiplies its state by −1, so CNOT just puts a minus sign on the half of the state where A is 1. That minus sign lands on A, turning |+⟩ into |−⟩. In quantum circuits, “control” and “target” describe the gate’s behaviour on 0s and 1s, not a one-way flow of influence. This effect, called <em>phase kickback</em>, is the engine of the Deutsch–Jozsa algorithm three stops from now.</p>
+
+  <h3>The rest of the family, and why the hardware cares</h3>
+  <p>CNOT is one member of a family of <em>controlled</em> gates: apply some gate to the target only when the control is 1. Controlled-Z puts a minus sign on 11 and nothing else. The Toffoli gate has two controls and flips the target only when both are 1; it can compute AND, so any classical circuit can be rebuilt from Toffolis. Single-qubit gates plus CNOT are enough to build any quantum computation.</p>
+  <p>This is also why day 6’s news story said two-qubit gate accuracy is the number to watch. Making two physical qubits interact on demand, and only on demand, is much harder than nudging one, so two-qubit gates are usually the noisiest step on any machine. When a company quotes a “two-qubit gate fidelity,” it is usually telling you how reliably it can run something like CNOT.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>n qubits are described by 2ⁿ amplitudes, one per combination of 0s and 1s; independent qubits combine by multiplying amplitudes (the tensor product).</li>
+      <li>CNOT flips the target when the control is 1: it swaps the 10 and 11 amplitudes, is its own inverse, and acts as XOR on plain bits.</li>
+      <li>With a control in superposition, CNOT can produce a state that is not a product of single-qubit states, such as (|00⟩ + |11⟩)/√2: entanglement.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/multiple-systems/quantum-information">Multiple systems: quantum information</a>
+    <span class="by">John Watrous, IBM Quantum Learning, Basics of quantum information</span>
+    <p>Read the sections on quantum state vectors of multiple systems, product states, and unitary operations, including the controlled-NOT and controlled-Z gates. It is the most careful free treatment of the notation you’ll find.</p>
+    <p class="more">The Bell, GHZ and W states and the section on partial measurement are good preparation for tomorrow’s topic on this line. Each lesson also has a video version presented by Watrous.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> entanglement: what it means for two qubits to share one state, and why it isn’t a way to send messages faster than light.</span></p>
+</article>
+
+<!-- ============================ AI ============================ -->
+<article class="story" id="ai" data-track="ai">
+  <p class="kicker">AI, stop 4 of 13</p>
+  <h2>From text predictor to assistant: pretraining, fine-tuning and RLHF</h2>
+  <p class="dek">A model learns language by guessing the next word trillions of times. It learns to be helpful from a few thousand worked examples and from people picking the better of two answers.</p>
+
+  <p>Day 5’s attention stop described the machinery: query, key and value matrices in every head of every layer, billions of numbers in all. It skipped the obvious question. Who chose those numbers? Nobody did, directly. They are learned, and the learning happens in stages that do very different jobs. Knowing them explains a lot of everyday model behaviour, from why base models ramble to why assistants sometimes sound confident and wrong.</p>
+  <p>Today’s guide is Chip Huyen’s essay “RLHF: Reinforcement Learning from Human Feedback,” written in 2023, which walks through how ChatGPT-style models were built. It opens with a popular meme: a tentacled monster wearing a smiley-face mask. The monster is the pretrained model, trained on whatever the internet contains. Fine-tuning makes it presentable; RLHF is the smiley face.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 362" role="img" aria-label="The training pipeline as four boxes, top to bottom. Pretraining: next-token prediction on trillions of tokens, about 98 percent of the compute, produces a base model. Supervised fine-tuning: about 13,000 written demonstrations, produces an assistant draft. Reward model: people rank answers, and a model learns to score them. Reinforcement learning with PPO: the model writes answers, the reward model scores them, and a leash keeps it close to the fine-tuned model.">
+        <defs><marker id="tr-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-muted"/></marker></defs>
+        <rect x="8" y="8" width="324" height="70" rx="10" class="svg-c" opacity=".16"/>
+        <text x="20" y="30" class="svg-ink" font-size="13" font-weight="700">1. Pretraining</text>
+        <text x="20" y="49" class="svg-ink" font-size="11.5">Guess the next token, trillions of times</text>
+        <text x="20" y="66" class="svg-muted" font-size="11">Raw text · about 98% of InstructGPT’s compute</text>
+        <text x="324" y="30" text-anchor="end" class="svg-c" font-size="11" font-weight="600">base model</text>
+        <line x1="170" y1="78" x2="170" y2="96" class="svg-stroke-muted" stroke-width="1.5" marker-end="url(#tr-ah)"/>
+        <rect x="8" y="100" width="324" height="70" rx="10" class="svg-paper svg-stroke-c" stroke-width="2"/>
+        <text x="20" y="122" class="svg-ink" font-size="13" font-weight="700">2. Supervised fine-tuning</text>
+        <text x="20" y="141" class="svg-ink" font-size="11.5">Copy good answers written by people</text>
+        <text x="20" y="158" class="svg-muted" font-size="11">About 13,000 demonstrations for InstructGPT</text>
+        <text x="324" y="122" text-anchor="end" class="svg-c" font-size="11" font-weight="600">SFT model</text>
+        <line x1="170" y1="170" x2="170" y2="188" class="svg-stroke-muted" stroke-width="1.5" marker-end="url(#tr-ah)"/>
+        <rect x="8" y="192" width="324" height="70" rx="10" class="svg-paper svg-stroke-c" stroke-width="2"/>
+        <text x="20" y="214" class="svg-ink" font-size="13" font-weight="700">3a. Reward model</text>
+        <text x="20" y="233" class="svg-ink" font-size="11.5">People rank answers; a model learns to score</text>
+        <text x="20" y="250" class="svg-muted" font-size="11">Hundreds of thousands of comparisons</text>
+        <line x1="170" y1="262" x2="170" y2="280" class="svg-stroke-muted" stroke-width="1.5" marker-end="url(#tr-ah)"/>
+        <rect x="8" y="284" width="324" height="70" rx="10" class="svg-paper svg-stroke-c" stroke-width="2"/>
+        <text x="20" y="306" class="svg-ink" font-size="13" font-weight="700">3b. Reinforcement learning</text>
+        <text x="20" y="325" class="svg-ink" font-size="11.5">Write, get scored, adjust; stay on a leash</text>
+        <text x="20" y="342" class="svg-muted" font-size="11">PPO on about 40,000 prompts</text>
+        <text x="324" y="306" text-anchor="end" class="svg-c" font-size="11" font-weight="600">assistant</text>
+      </svg>
+    </div>
+    <figcaption>The recipe as OpenAI described it for InstructGPT in 2022, ChatGPT’s direct ancestor. Figures as summarised by Huyen. Stages 3a and 3b together are what “RLHF” means.</figcaption>
+  </figure>
+
+  <h3>Stage 1: pretraining builds the monster</h3>
+  <p>Pretraining is the next-word prediction from day 1, done at enormous scale. Show the model a stretch of text, ask it for the next token, compare its probabilities (day 2) with the token that really came next, and nudge every number in the network slightly so the right token becomes a bit more likely. The nudging is gradient descent, and the measure of wrongness is called <em>cross-entropy loss</em>. No labels are needed; the text is its own answer key.</p>
+  <p>Huyen’s 2023 figures give the scale: GPT-3 trained on about 0.5 trillion tokens, Meta’s LLaMa on 1.4 trillion. A trillion tokens is roughly 15 million books. Current frontier models use far more. For InstructGPT this stage took about 98% of all the compute and data.</p>
+  <p>The result is a <em>base model</em>. It knows an astonishing amount, but its only goal is to continue text the way the internet would. Ask it a question and it might answer, or it might add three more questions, as if it were completing a forum thread or a quiz. That is the monster: capable, but not trying to help you.</p>
+
+  <h3>Stage 2: supervised fine-tuning teaches the format</h3>
+  <p>Next, the model is trained on <em>demonstrations</em>: pairs of a prompt and a good response, written by people. The mechanics are identical to pretraining, next-token prediction with cross-entropy, except the loss counts only the response tokens. The model learns that after a question comes an answer, in a helpful shape. OpenAI calls this <em>behaviour cloning</em>.</p>
+  <p>It takes surprisingly little data. InstructGPT used about 14,500 pairs: around 13,000 written by roughly 40 hired labelers, most with college degrees, plus about 1,500 from customers. Open projects like Alpaca (52,000 instructions) and Databricks’ Dolly (about 15,000) used similar orders of magnitude. Thousands of examples steer what trillions of tokens built.</p>
+
+  <h3>Stage 3a: a reward model learns what people prefer</h3>
+  <p>Writing perfect answers is slow, and people often can’t agree on a score out of ten for one. Picking the better of two answers is much easier and more consistent. So for RLHF, labelers see a prompt and several model answers and rank them. Ranking four answers yields six “A beat B” pairs, which makes the labeling efficient. InstructGPT used 50,000 prompts with four to nine answers each.</p>
+  <p>Those pairs train a separate <em>reward model</em>, usually started from the SFT model, that reads a prompt and answer and outputs a single score. Its training goal is simple: the winner should score higher than the loser.</p>
+  <div class="formula"><span>loss = −log σ(score of winner − score of loser)</span></div>
+  <p>σ squashes the gap into a probability, so the loss is small when the winner leads comfortably and large when the loser scores higher. One sobering detail: InstructGPT’s labelers agreed with each other only about 73% of the time. The reward model learns a fuzzy average of human taste.</p>
+
+  <h3>Stage 3b: reinforcement learning against the reward model</h3>
+  <p>Now the language model practises. It gets a prompt, writes an answer token by token, and the reward model scores it. A reinforcement learning algorithm, PPO (released by OpenAI in 2017), adjusts the model to make high-scoring answers more likely. In RL terms, the model is the <em>policy</em>, each token is an <em>action</em>, and the score is the <em>reward</em>.</p>
+  <p>There is a catch. The reward model is only an imitation of human judgement, and a model optimised hard enough will find its blind spots, producing text that scores well but is nonsense. This is called <em>reward hacking</em>. The fix is a leash: a penalty, measured as <em>KL divergence</em>, for drifting too far from the SFT model’s word choices. InstructGPT also mixed some pretraining text back in, so the model wouldn’t forget how to write.</p>
+  <p>It worked. OpenAI reported that people preferred answers from a 1.3-billion-parameter InstructGPT model over those from the 175-billion-parameter GPT-3, a model more than 100 times larger.</p>
+
+  <h3>Why the extra stage helps, and where it doesn’t</h3>
+  <p>Huyen admits no explanation fully convinces her, and summarises hypotheses from researcher Yoav Goldberg. Demonstrations punish any answer that differs from the one written down, even a valid one; preferences allow many good answers. Demonstrations only show good behaviour; comparisons also show the model what bad looks like. On hallucination, the honest picture is mixed: she notes that in the InstructGPT paper, the RLHF model made things up more often than the model with fine-tuning alone, even though people preferred it overall. A model rewarded for answers people like can learn to sound sure.</p>
+
+  <h3>What changed after 2023</h3>
+  <p>Nathan Lambert’s open textbook on RLHF, updated this year, shows how the recipe has grown. <em>DPO</em> (direct preference optimisation), introduced in 2023, skips the separate reward model and trains directly on the preference pairs; by late that year it was a standard way to release a good open model. The biggest new stage is <em>reinforcement learning with verifiable rewards</em>: instead of a learned judge of taste, the reward is a checker, such as whether the maths answer is right or the code passes its tests. That is how reasoning models are trained.</p>
+  <table class="compare">
+    <thead><tr><th>Stage</th><th>InstructGPT era</th><th>Tülu 3 (Ai2’s open recipe)</th></tr></thead>
+    <tbody>
+      <tr><td>Fine-tuning examples</td><td>About 10,000</td><td>About 1 million</td></tr>
+      <tr><td>Preference pairs</td><td>About 100,000</td><td>About 1 million</td></tr>
+      <tr><td>RL prompts</td><td>About 100,000, scored by a reward model</td><td>About 10,000, scored by a checker</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Rough orders of magnitude, as given by Lambert. Frontier labs run many more rounds and don’t publish their exact recipes.</p>
+  <p>Pretraining still dominates the bill, though RL’s share has grown; Lambert puts DeepSeek R1’s post-training at about 5% of its total compute. He also argues against the idea that post-training only teaches style: the knowledge comes from pretraining, but later stages can change behaviour a lot by drawing out what the base model can already do.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Pretraining is next-token prediction on trillions of tokens and takes most of the compute; it produces a base model that continues text rather than helps.</li>
+      <li>Supervised fine-tuning on thousands of written demonstrations teaches the assistant format; RLHF then trains a reward model on human comparisons and optimises against it with RL.</li>
+      <li>A KL leash keeps RL from reward hacking; newer recipes add DPO, which skips the reward model, and RL with verifiable rewards, which trains reasoning.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://huyenchip.com/2023/05/02/rlhf">RLHF: Reinforcement Learning from Human Feedback</a>
+    <span class="by">Chip Huyen, May 2, 2023</span>
+    <p>Read it all: the three phases with real data sizes, the reward model’s maths explained gently, and an honest section on why RLHF works and its link to hallucination.</p>
+    <p class="more">For how the recipe has evolved since, including DPO and RL with verifiable rewards, see Nathan Lambert’s free book <a href="https://arxiv.org/html/2504.12501v7">Reinforcement Learning from Human Feedback</a>. Its introduction and overview chapters are readable on their own.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> prompting that works: now that you know what a model was trained to do, how to ask it for what you want.</span></p>
+</article>
+
+<!-- ============================ WILDCARD ============================ -->
+<article class="story" id="wildcard" data-track="wildcard">
+  <p class="kicker">Wildcard</p>
+  <h2>A padlock from a 1583 shipwreck gave up its code to a bone scanner: ANCE</h2>
+  <p class="dek">Nobody wanted to guess at a fragile 400-year-old lock with grit in its dials. So researchers looked inside it with X-rays and read the combination off the notches.</p>
+
+  <p>Combination locks feel modern, but letter-dial padlocks were around in Elizabethan England. One of them, a small brass lock recovered from a Tudor shipwreck on the south Wales coast, has now been opened without anyone touching its mechanism. Researchers at Amgueddfa Cymru (Museum Wales) and Cardiff University used micro-CT scanning to see the inside of the lock and work out its four-letter code: <b>ANCE</b>. What it meant to the owner is anyone’s guess.</p>
+
+  <h3>The ship and the smuggler</h3>
+  <p>The lock comes from the <em>Ann Francis</em>, a merchant ship wrecked in a storm off Margam beach, near Port Talbot, on December 28, 1583. According to Live Science, her owner, a merchant named Francis Shaxton, was a known smuggler. He claimed the ship was sailing between English ports, but she was really carrying wheat to Spain, which paid in silver and gold, and was wrecked on the way home. A parish register records 14 sailors lost that month, deaths that locals blamed on a supposed witch. People looted the wreck, and a Welsh lord impounded what was left, including three chests with broken locks.</p>
+  <ol class="timeline">
+    <li><b>December 28, 1583</b>The <em>Ann Francis</em> is wrecked off Margam beach on her way back from Spain.</li>
+    <li><b>1996 to 2017</b>Metal detectorist Peter Hughes recovers most of the hoard as storms and dredging uncover it: Spanish silver, rare gold coins from the reign of Ferdinand and Isabella, coin weights, a boatswain’s whistle and the padlock.</li>
+    <li class="hl"><b>November 2026</b>Cardiff University announces the code; the story spreads widely in early December.</li>
+    <li><b>Until September 2027</b>The lock is on show in the <em>Tides of Treasure</em> exhibition at the National Waterfront Museum in Swansea.</li>
+  </ol>
+
+  <h3>How a letter lock works</h3>
+  <p>A ring-dial padlock hides a simple idea. Each ring has letters on the outside and a notch on the inside. The shackle carries a bar with a stud for each ring. Only when every ring is turned so its notch lines up with its stud can the bar slide out. Read from the outside, the correct letters are just the ones that sit on the reading line when all the notches align.</p>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 236" role="img" aria-label="Simplified cross-section of a four-ring letter lock, shown twice. Top: wrong code. The notches inside the rings are at different positions, so the studs on the bar hit solid ring and the bar cannot move. Bottom: code ANCE. All four notches line up with the studs, and the bar slides out.">
+        <defs><marker id="lk-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-muted"/></marker></defs>
+        <text x="8" y="16" class="svg-ink" font-size="12" font-weight="700">Wrong code: locked</text>
+        <g font-size="13" font-weight="600" text-anchor="middle" class="svg-muted">
+          <text x="76" y="40">B</text><text x="136" y="40">N</text><text x="196" y="40">R</text><text x="256" y="40">E</text>
+        </g>
+        <g class="svg-paper svg-stroke-muted" stroke-width="1.6">
+          <rect x="52" y="48" width="48" height="56" rx="6"/><rect x="112" y="48" width="48" height="56" rx="6"/>
+          <rect x="172" y="48" width="48" height="56" rx="6"/><rect x="232" y="48" width="48" height="56" rx="6"/>
+        </g>
+        <line x1="40" y1="76" x2="300" y2="76" class="svg-stroke-ink" stroke-width="3"/>
+        <g class="svg-ink">
+          <rect x="70" y="68" width="12" height="8" rx="1"/><rect x="130" y="68" width="12" height="8" rx="1"/>
+          <rect x="190" y="68" width="12" height="8" rx="1"/><rect x="250" y="68" width="12" height="8" rx="1"/>
+        </g>
+        <g fill="none" class="svg-stroke-c" stroke-width="2">
+          <path d="M56 64 h12"/><path d="M144 64 h12"/><path d="M176 64 h12"/><path d="M250 64 h12"/>
+        </g>
+        <text x="306" y="80" class="svg-muted" font-size="11">stuck</text>
+
+        <text x="8" y="136" class="svg-ink" font-size="12" font-weight="700">ANCE: open</text>
+        <g font-size="13" font-weight="700" text-anchor="middle" class="svg-c">
+          <text x="76" y="160">A</text><text x="136" y="160">N</text><text x="196" y="160">C</text><text x="256" y="160">E</text>
+        </g>
+        <g class="svg-paper svg-stroke-muted" stroke-width="1.6">
+          <rect x="52" y="168" width="48" height="56" rx="6"/><rect x="112" y="168" width="48" height="56" rx="6"/>
+          <rect x="172" y="168" width="48" height="56" rx="6"/><rect x="232" y="168" width="48" height="56" rx="6"/>
+        </g>
+        <g fill="none" class="svg-stroke-c" stroke-width="2">
+          <path d="M70 184 h12"/><path d="M130 184 h12"/><path d="M190 184 h12"/><path d="M250 184 h12"/>
+        </g>
+        <line x1="20" y1="196" x2="280" y2="196" class="svg-stroke-ink" stroke-width="3" marker-start="url(#lk-ah)"/>
+        <g class="svg-ink">
+          <rect x="70" y="188" width="12" height="8" rx="1"/><rect x="130" y="188" width="12" height="8" rx="1"/>
+          <rect x="190" y="188" width="12" height="8" rx="1"/><rect x="250" y="188" width="12" height="8" rx="1"/>
+        </g>
+        <text x="290" y="200" class="svg-muted" font-size="11">slides</text>
+      </svg>
+    </div>
+    <figcaption>Simplified and illustrative, not the real lock’s internals. Coloured ticks are the notches inside each ring, dark blocks are the studs on the bar. Wrong letters leave notches out of line; ANCE lines up all four, and the bar slides free.</figcaption>
+  </figure>
+  <p>With four rings, Live Science reports more than 1,000 possible combinations. To a programmer that sounds like nothing: a brute-force loop would finish instantly. But each guess on a real 400-year-old object means turning corroded brass dials, and museum staff could hear grit moving inside them. A thousand twists risked damaging the lock for good. Hughes, who found it, had spent years trying to work out the code himself.</p>
+
+  <h3>Reading it with X-rays</h3>
+  <p>The solution came from an unexpected lab. David Williams, a research associate in Cardiff’s Musculoskeletal Biomechanics Research Facility, normally scans bones. Micro-CT takes thousands of X-ray images of an object from different angles and a computer reconstructs them into a 3D model, at a much finer scale than a hospital scanner. Williams used that model to see each ring’s internal notch and match it to the letter on the outside. Where all four notches pointed the same way, the letters read A, N, C, E. Williams says it was a first for a team used to skeletons.</p>
+  <p>The method is the same one that lets researchers read rolled-up scrolls or look inside fossils without breaking them: you don’t open the box, you compute a picture of it.</p>
+
+  <h3>What it locked, and what ANCE means</h3>
+  <p>The lock was found near Spanish silver coins and two coin weights, so it may have secured a small chest of valuables. The museum also suggests the chest could have held perishables such as documents or textiles that have long since rotted away. Live Science raises the tempting possibility that it fastened one of the three chests the Welsh lord impounded. Alastair Willis, the museum’s senior curator for numismatics, says the lock is unusual because it is so well preserved and is tied to a wreck with an exact date. Nobody knows whether ANCE was a name, a word, or just four letters.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>A brass letter-dial padlock from the <em>Ann Francis</em>, wrecked off south Wales on December 28, 1583, opens with the code ANCE.</li>
+      <li>Rather than risk guessing through more than 1,000 combinations on gritty dials, Cardiff researchers used micro-CT to match each ring’s internal notch to its letter.</li>
+      <li>The ship’s owner was a known smuggler trading wheat to Spain; what the lock secured, and what ANCE meant, are unknown.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.cardiff.ac.uk/news/view/3118948-ct-scans-help-unlock-400-year-old-mystery">CT scans help unlock 400-year-old mystery</a>
+    <span class="by">Cardiff University news</span>
+    <p>The researchers’ own announcement: how the scan worked, and comments from Williams, Willis and Hughes.</p>
+    <p class="more">For the ship’s smuggling backstory, the witch accusation and the impounded chests, read <a href="https://www.livescience.com/archaeology/cryptic-padlock-from-a-400-year-old-shipwreck-finally-opened-but-it-leaves-a-mystery">Live Science’s report</a>. ScienceDaily also carried the story on <a href="https://www.sciencedaily.com/releases/2026/12/261201005910.htm">December 5</a>.</p>
+  </div>
+</article>
+
+<!--FOOT:START--><footer class="edfoot"><a href="../editions/2026-12-07.html">Previous: Day 6</a><a href="../archive.html">All editions</a></footer><!--FOOT:END-->
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var el = function (id) { return document.getElementById(id); };
+
+  /* ---------- CNOT workbench ---------- */
+  if (el("cx")) {
+    var s = Math.SQRT1_2;
+    var STATES = { "0": [1, 0], "1": [0, 1], "+": [s, s], "-": [s, -s] };
+    var NAMES = { "0": "|0⟩", "1": "|1⟩", "+": "|+⟩", "-": "|−⟩" };
+    var LABELS = ["00", "01", "10", "11"];
+    var a = "+", b = "0", applied = false;
+
+    function tensor(x, y) { return [x[0] * y[0], x[0] * y[1], x[1] * y[0], x[1] * y[1]]; }
+    function close(u, v) { return Math.abs(u - v) < 1e-9; }
+    function factor(v) {
+      for (var ka in STATES) for (var kb in STATES) {
+        var t = tensor(STATES[ka], STATES[kb]);
+        for (var sg = -1; sg <= 1; sg += 2) {
+          if (t.every(function (x, i) { return close(sg * x, v[i]); })) return [ka, kb, sg];
+        }
+      }
+      return null;
+    }
+    function fmt(x) {
+      if (close(x, 0)) return "0";
+      var r = Math.abs(x).toFixed(2).replace(/^0/, "");
+      return (x < 0 ? "−" : "+") + r.replace(/^\./, "0.");
+    }
+
+    var bars = el("cx-bars");
+    bars.innerHTML = LABELS.map(function (l, i) {
+      return '<div class="bar" style="grid-template-columns:40px 1fr 56px"><span>' + l + '</span><span class="track"><span class="fill" id="cx-f' + i + '" style="display:block;width:0%"></span></span><span class="val" id="cx-v' + i + '"></span></div>';
+    }).join("");
+
+    function mark(groupId, v) {
+      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
+        var on = btn.getAttribute("data-v") === v;
+        btn.classList.toggle("solid", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function draw() {
+      var v = tensor(STATES[a], STATES[b]);
+      if (applied) { var t = v[2]; v[2] = v[3]; v[3] = t; }
+      v.forEach(function (x, i) {
+        el("cx-f" + i).style.width = Math.round(x * x * 100) + "%";
+        el("cx-v" + i).textContent = fmt(x);
+      });
+      mark("cx-a", a); mark("cx-b", b);
+      var go = el("cx-go");
+      go.textContent = applied ? "Undo CNOT" : "Apply CNOT";
+      go.setAttribute("aria-pressed", applied ? "true" : "false");
+
+      var title, note, f = factor(v);
+      var start = "A = " + NAMES[a] + ", B = " + NAMES[b];
+      if (!applied) {
+        title = "Before the gate: " + start;
+        note = "A product state: each amplitude is A’s amplitude times B’s. Now press Apply CNOT.";
+      } else if (!f) {
+        title = "Entangled";
+        note = "No pair of single-qubit states multiplies out to these amplitudes: the 00 and 11 amplitudes multiplied don’t equal the 01 and 10 amplitudes multiplied. Measured, the two qubits are linked. Entanglement is the next stop.";
+      } else {
+        title = "Still a product: A = " + NAMES[f[0]] + ", B = " + NAMES[f[1]];
+        if (f[0] !== a && f[1] === b) note = "The control changed and the target didn’t. Flipping |−⟩ only multiplies it by −1, and that minus sign lands on A’s |1⟩ half: phase kickback.";
+        else if (f[0] === a && f[1] !== b) note = "The control was 1, so the target flipped, exactly like XOR on ordinary bits.";
+        else if (f[0] === a && f[1] === b && (b === "+" || b === "-") && a !== "0") note = (b === "+" ? "Flipping |+⟩ leaves it unchanged, so" : "Here") + " CNOT has no visible effect on this input.";
+        else if (f[0] === a && f[1] === b) note = "The control was 0, so nothing happened.";
+        else note = "Both qubits’ descriptions changed, but the pair is still a product of two independent states.";
+      }
+      el("cx-title").textContent = title;
+      el("cx-note").textContent = note;
+    }
+
+    function wire(groupId, setter) {
+      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
+        btn.addEventListener("click", function () { setter(btn.getAttribute("data-v")); applied = false; draw(); });
+      });
+    }
+    wire("cx-a", function (v) { a = v; });
+    wire("cx-b", function (v) { b = v; });
+    el("cx-go").addEventListener("click", function () { applied = !applied; draw(); });
+    draw();
+  }
+})();
+</script>
+</body>
+</html>
