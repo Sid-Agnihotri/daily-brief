@@ -782,6 +782,91 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "day": 8,
+      "mode": "news",
+      "title": "Day 8: an agent that tunes qubits, a trial that counts papers, four raptors in one",
+      "file": "editions/2026-12-09.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "An AI agent now claims to calibrate a quantum chip on its own",
+          "takeaways": [
+            "Quantum Machines launched Quanta, an AI agent it says can take an uncharacterized chip with tens of qubits to calibrated gates without human intervention.",
+            "Calibration means tuning each pulse so gates like X and CNOT rotate exactly right; qubits drift, so it never ends, and it gets harder as chips grow.",
+            "The reported 99.9% one-qubit and 98.7% two-qubit fidelities are the company’s own early figures, with no published baseline."
+          ],
+          "sources": [
+            {
+              "title": "Quantum Machines launches Quanta AI system for autonomous quantum processor calibration",
+              "by": "Quantum Machines, via The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/"
+            },
+            {
+              "title": "Quantum Machines and Rigetti announce successful AI-powered calibration of a quantum computer",
+              "by": "Quantum Machines",
+              "url": "https://www.quantum-machines.co/press-release/quantum-machines-and-rigetti-announce-successful-ai-powered-calibration-of-a-quantum-computer/"
+            },
+            {
+              "title": "Daily Quantum Update for Tuesday, December 8, 2026",
+              "by": "Bob Sutor",
+              "url": "https://drbobsutor.substack.com/p/daily-quantum-update-for-tuesday-625"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "A randomized trial gave 400 researchers Claude Code: more projects, not more papers",
+          "takeaways": [
+            "In a randomized trial of 960 social scientists, free Claude Code raised projects started by 14% but had no detectable effect on papers out or paper quality after six months.",
+            "Self-selected early adopters looked far better (+27% papers), which shows why only randomized comparisons can tell a tool’s effect from who chooses it.",
+            "Treated researchers used AI mainly for coding, cleaning and robustness checks; the authors argue larger gains need changed workflows, not single automated tasks."
+          ],
+          "sources": [
+            {
+              "title": "Can coding agents accelerate social science?",
+              "by": "Thomas Lyttelton, Maxim Massenkoff and Nathan Wilmers, Anthropic",
+              "url": "https://anthropic.com/research/social-science-rct"
+            },
+            {
+              "title": "Coding agents in the social sciences (working paper 2026-03)",
+              "by": "Lyttelton, Massenkoff and Wilmers",
+              "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "The most famous Velociraptor was four species all along",
+          "takeaways": [
+            "A PNAS study splits the fossils filed as Velociraptor mongoliensis into four species, including the new genus Pterolestes, “feather thief.”",
+            "The method ignores traits that change with growth and compares early-fixed ones: nerve and vessel openings and how skull bones join.",
+            "It was built on alligator data; critics want it tested on more living animals to rule out false species."
+          ],
+          "sources": [
+            {
+              "title": "New study finds that there were multiple species of Velociraptor",
+              "by": "American Museum of Natural History and Stony Brook University",
+              "url": "https://www.eurekalert.org/news-releases/1154783"
+            },
+            {
+              "title": "The most famous Velociraptor was never just one species",
+              "by": "Asher Elbein, National Geographic",
+              "url": "https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species"
+            },
+            {
+              "title": "More than one way to be a Velociraptor, study finds",
+              "by": "American Museum of Natural History",
+              "url": "https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

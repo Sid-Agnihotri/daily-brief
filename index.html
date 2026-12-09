@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 7, December 8 – Daily Brief</title>
-<meta name="description" content="Learn day: two qubits and the CNOT gate, how a raw text predictor is trained into an assistant with pretraining, fine-tuning and RLHF, and a padlock from a 1583 shipwreck whose code was read with a micro-CT scanner.">
+<title>Day 8, December 9 – Daily Brief</title>
+<meta name="description" content="News day: an AI agent that calibrates quantum chips on its own, Anthropic’s randomized trial of coding agents for social scientists, and the Velociraptor that turned out to be four animals.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,323 +16,291 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Tuesday, December 8, 2026</p>
-  <h1>Day 7: one qubit steers another, a model learns manners, a lock gives up its code</h1>
-  <p class="lede">A learn day. On the quantum line, the jump from one qubit to two: four amplitudes instead of two, and the CNOT gate, which lets one qubit decide whether another flips. A workbench below lets you try it on every input, including one where the “control” is the qubit that changes. On the AI line, where all those attention matrices get their numbers: pretraining on a mountain of text, fine-tuning on worked examples, then learning from people’s preferences. And in the wildcard, a scanner built for studying bones read the four-letter code of a brass padlock that went down with a ship off Wales in 1583.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="85.5" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done today" style="left:28.48%"></i><i class="dot next" style="left:37.09%"></i><i class="dot" style="left:45.70%"></i><i class="dot" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">4/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:9.95%"></i><i class="dot" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="79.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done today" style="left:26.33%"></i><i class="dot next" style="left:34.22%"></i><i class="dot" style="left:42.11%"></i><i class="dot" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">4/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done today" style="left:38.7%"></i></span><span class="count">7 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Wednesday, December 9, 2026</p>
+  <h1>Day 8: an agent that tunes qubits, a trial that counts papers, four raptors in one</h1>
+  <p class="lede">A news day. Quantum Machines launched Quanta, an AI agent it says can take a never-seen quantum chip and calibrate its gates without a physicist at the controls; a slider below lets you do one calibration step by hand. Anthropic published a randomized trial that gave 400 social scientists Claude Code: they started more projects, but didn’t finish more papers. And the fossils long filed as one Velociraptor species turn out, by a new statistical test, to be four.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="85.5" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot next" style="left:37.09%"></i><i class="dot" style="left:45.70%"></i><i class="dot" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">4/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:9.95%"></i><i class="dot" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="79.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot next" style="left:34.22%"></i><i class="dot" style="left:42.11%"></i><i class="dot" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">4/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done today" style="left:44.7%"></i></span><span class="count">8 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing, stop 4 of 12</p>
-  <h2>Two qubits, four amplitudes, and a gate that makes one qubit listen to another</h2>
-  <p class="dek">Add a second qubit and the state doubles in size. The CNOT gate, “flip the second qubit if the first is 1,” is the simplest way to make the two interact, and it is the doorway to entanglement.</p>
+  <p class="kicker">Quantum computing news</p>
+  <h2>An AI agent now claims to calibrate a quantum chip on its own</h2>
+  <p class="dek">Before a quantum computer can run a single gate, someone has to tune every qubit by hand, and keep tuning it. Quantum Machines says its new agent, Quanta, can do that from scratch while the physicist goes for coffee.</p>
 
-  <p>So far every stop on this line has been about a single qubit: an arrow with two amplitudes (day 1), gates that reflect and rotate it (day 3), and interference, where paths with opposite signs cancel (day 5). One qubit, however clever, can’t compute much. Real algorithms need many qubits that affect each other. Today’s stop covers the two ideas that make that possible: how to describe several qubits at once, and the CNOT gate, the workhorse two-qubit gate on almost every quantum computer.</p>
-  <p>Today’s guide is the “Multiple systems” lesson in IBM Quantum Learning’s <em>Basics of quantum information</em> course, written and presented by John Watrous. It is careful and precise, and it builds everything from the single-qubit rules you already know.</p>
+  <p>So far on this line you have treated gates as perfect: X flips the arrow, H tips it to the equator, CNOT flips a target only when the control is 1. On Monday’s news day you saw why “perfect” is the whole game: if each gate succeeds with probability <i>f</i>, a run of <i>n</i> gates comes out clean about <i>f</i><sup>n</sup> of the time. Today’s story is about the unglamorous job that decides <i>f</i> in the first place: calibration.</p>
 
-  <h3>Two qubits means four amplitudes</h3>
-  <p>Start classically. Two bits can be in four states: 00, 01, 10 and 11. The lesson’s rule is that a group of systems is just one bigger system whose classical states are all the combinations. So a two-qubit quantum state is a list of four amplitudes, one for each of 00, 01, 10 and 11, and as before their squares add up to 1. Measure both qubits and you get each pair with probability equal to its amplitude squared.</p>
-  <p>Each extra qubit doubles the list. Three qubits need 8 amplitudes, ten need 1,024, and fifty need about a quadrillion. That doubling is why simulating quantum computers on ordinary ones gets hard so fast, and it is where the room for quantum speedups comes from.</p>
+  <h3>What happened</h3>
+  <p>On December 8, at the Q2B conference in Chicago, the control-systems company Quantum Machines launched <em>Quanta</em>, which it calls an agentic AI system built into its control hardware and software. Quantum Machines doesn’t make qubits; it makes the electronics and software that drive them, the boxes that send precisely shaped microwave pulses into the chip. Its pitch for Quanta is that you can connect a processor whose properties nobody has measured yet, ask the agent to bring it up, and get back calibrated gates without human intervention.</p>
+  <p>According to the company’s release, the agent:</p>
+  <ul>
+    <li><b>Starts from nothing.</b> It takes processors with tens of qubits from an uncharacterized state to working gates.</li>
+    <li><b>Reasons about failures.</b> When a calibration step fails, it works out why and changes the plan while running, instead of stopping like a fixed script.</li>
+    <li><b>Learns per chip.</b> Each run on a given chip is meant to make the next one better.</li>
+    <li><b>Is built on outside models.</b> It combines third-party AI reasoning models with the company’s own physics know-how and live access to the hardware. Quantum Machines says it works across qubit types and alongside coding tools like Claude Code or Cursor.</li>
+  </ul>
+  <p>It is running now at the Illinois Quantum Computing Center, the Illinois Quantum and Microelectronics Park, Academia Sinica in Taiwan and on the company’s own systems, with Seoul National University due to start this month. Other customers get it in early 2027.</p>
 
-  <table class="compare">
-    <thead><tr><th>Qubits</th><th>Amplitudes in the state</th></tr></thead>
-    <tbody>
-      <tr><td>1</td><td>2</td></tr>
-      <tr><td>2</td><td>4: for 00, 01, 10, 11</td></tr>
-      <tr><td>10</td><td>1,024</td></tr>
-      <tr><td>50</td><td>About 1.1 quadrillion (2⁵⁰)</td></tr>
-    </tbody>
-  </table>
+  <h3>What calibration actually is</h3>
+  <p>Remember the X gate from stop 2: a rotation that carries the arrow from the north pole (|0⟩) to the south pole (|1⟩). On a superconducting chip, that rotation is a microwave pulse. How far the arrow turns depends on the pulse’s strength and length. Too weak and it stops short of the pole; too strong and it overshoots. Either way you get a little bit of |0⟩ left over, which is an error.</p>
+  <p>Nobody can compute the right pulse from a blueprint, because every qubit comes out of the factory slightly different: its own frequency, its own response. So you measure. You sweep the pulse strength, see where the arrow lands, fit a curve, pick the best value, then check it. Then you do the same for every qubit, every gate type and every pair of qubits that need a CNOT, in a careful order, because some settings depend on others. Try one step yourself.</p>
 
-  <h3>Independent qubits multiply</h3>
-  <p>If the two qubits have nothing to do with each other, you can build the pair’s state from the two single-qubit states. The rule is the <em>tensor product</em>, written ⊗, and in practice it is just multiplication: the amplitude for “A is a, B is b” is A’s amplitude for a times B’s amplitude for b. Watrous calls this a <em>product state</em>.</p>
-  <p>Take A in day 3’s |+⟩, with amplitude 0.71 on each of 0 and 1, and B in |0⟩. Multiplying gives 0.71 on 00, 0.71 on 10, and zero on 01 and 11. Order matters: |0⟩|1⟩ and |1⟩|0⟩ are different states, so you have to keep track of which qubit is written first. Here A always comes first. (Qiskit, IBM’s software, numbers qubits from the right, a classic source of confusion when you start running code.)</p>
-  <p>Applying a gate to just one qubit works the same way. H on A and nothing on B is H ⊗ I, where I is the do-nothing gate. Gates built like this can never make the qubits depend on each other. For that you need a gate that genuinely acts on both.</p>
+  <figure id="cal">
+    <div class="fig">
+      <label class="readout" for="cal-a" style="display:block;margin:0 0 4px">Pulse strength: <b id="cal-av">0.500</b> (arbitrary units)</label>
+      <input id="cal-a" type="range" min="0" max="1.2" step="0.005" value="0.5">
+      <div class="bars" style="margin-top:10px">
+        <div class="bar" style="grid-template-columns:96px 1fr 58px"><span>Ends in |1⟩</span><span class="track"><span class="fill" id="cal-p" style="display:block;width:50%"></span></span><span class="val" id="cal-pv">50%</span></div>
+        <div class="bar picked" style="grid-template-columns:96px 1fr 58px"><span>X gate error</span><span class="track"><span class="fill" id="cal-e" style="display:block;width:50%"></span></span><span class="val" id="cal-ev">50%</span></div>
+      </div>
+      <div class="controls">
+        <button type="button" class="btn" id="cal-auto">Auto-calibrate</button>
+        <button type="button" class="btn" id="cal-drift">Let the chip drift</button>
+      </div>
+      <p class="readout" id="cal-note" aria-live="polite" style="margin:10px 0 0;min-height:3em"></p>
+    </div>
+    <figcaption>Illustrative model of a single X-gate calibration. The arrow turns by an angle proportional to pulse strength, and the chance of ending in |1⟩ is sin²(angle/2). The right strength is hidden, as it is on a real chip. The error bar is stretched so small errors stay visible: full width is 1%.</figcaption>
+  </figure>
 
-  <h3>The CNOT gate</h3>
-  <p>CNOT, short for controlled-NOT and also written CX, takes two qubits: a <em>control</em> and a <em>target</em>. If the control is 0, nothing happens. If the control is 1, the target gets day 3’s X gate: it flips. Watrous writes it as “do nothing to B if A is 0, plus apply X to B if A is 1,” and the two branches add, just like paths did on day 5.</p>
+  <p>Two things in that toy carry over to the real thing. First, near the right value the error is tiny but very sensitive: a few percent off in pulse strength already costs a few tenths of a percent of fidelity, which is the difference between 99.9% and 99.7%. Second, the right value moves. Real qubits drift as temperature, stray charges and nearby materials change, so a chip calibrated in the morning may need retuning by afternoon. Calibration is not a setup step; it is maintenance that never ends.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 168" role="img" aria-label="Circuit diagram of the CNOT gate. Qubit A, the control, enters as a and leaves as a. Qubit B, the target, enters as b and leaves as b XOR a. A solid dot on A's wire connects by a vertical line to a circle with a plus on B's wire.">
-        <g class="svg-muted" font-size="11">
-          <text x="8" y="22">control</text>
-          <text x="8" y="140">target</text>
-        </g>
-        <line x1="70" y1="48" x2="270" y2="48" class="svg-stroke-ink" stroke-width="2"/>
-        <line x1="70" y1="114" x2="270" y2="114" class="svg-stroke-ink" stroke-width="2"/>
-        <line x1="170" y1="48" x2="170" y2="128" class="svg-stroke-c" stroke-width="2.4"/>
-        <circle cx="170" cy="48" r="7" class="svg-c"/>
-        <circle cx="170" cy="114" r="15" class="svg-paper svg-stroke-c" stroke-width="2.4"/>
-        <line x1="155" y1="114" x2="185" y2="114" class="svg-stroke-c" stroke-width="2.4"/>
-        <g font-size="14" font-weight="600" class="svg-ink">
-          <text x="8" y="53">A: |a⟩</text>
-          <text x="8" y="119">B: |b⟩</text>
-          <text x="278" y="53">|a⟩</text>
-          <text x="278" y="119">|b⊕a⟩</text>
-        </g>
-        <text x="170" y="160" text-anchor="middle" class="svg-muted" font-size="11">⊕ means XOR: B flips exactly when A is 1</text>
+      <svg viewBox="0 0 340 246" role="img" aria-label="Diagram of the calibration loop: measure, fit, adjust, check, and back to measure. Each turn tunes one setting on one qubit or pair. Beside it, three ways the loop has been run: by a physicist by hand, taking weeks to months for a modest chip; by fixed scripts, which stop when something unexpected happens; and by an agent, which Quantum Machines claims can diagnose failures and adapt.">
+        <defs><marker id="cl-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <rect x="64" y="6" width="88" height="34" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="108" y="28" text-anchor="middle" class="svg-ink" font-size="12.5" font-weight="700">measure</text>
+        <rect x="128" y="74" width="88" height="34" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="172" y="96" text-anchor="middle" class="svg-ink" font-size="12.5" font-weight="700">fit a curve</text>
+        <rect x="64" y="138" width="88" height="34" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="108" y="160" text-anchor="middle" class="svg-ink" font-size="12.5" font-weight="700">adjust pulse</text>
+        <rect x="0" y="74" width="88" height="34" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="44" y="96" text-anchor="middle" class="svg-ink" font-size="12.5" font-weight="700">check gate</text>
+        <path d="M152 24 C 170 30 176 50 176 70" class="svg-stroke-c" stroke-width="2" fill="none" marker-end="url(#cl-ah)"/>
+        <path d="M176 112 C 176 132 170 150 156 154" class="svg-stroke-c" stroke-width="2" fill="none" marker-end="url(#cl-ah)"/>
+        <path d="M64 154 C 46 150 40 132 40 112" class="svg-stroke-c" stroke-width="2" fill="none" marker-end="url(#cl-ah)"/>
+        <path d="M40 70 C 40 50 46 30 60 25" class="svg-stroke-c" stroke-width="2" fill="none" marker-end="url(#cl-ah)"/>
+                <text x="236" y="22" class="svg-ink" font-size="11.5" font-weight="700">Who runs it</text>
+        <text x="236" y="44" class="svg-ink" font-size="11.5">physicist:</text>
+        <text x="236" y="58" class="svg-muted" font-size="10.5">weeks to months</text>
+        <text x="236" y="72" class="svg-muted" font-size="10.5">for a modest chip</text>
+        <text x="236" y="98" class="svg-ink" font-size="11.5">fixed script:</text>
+        <text x="236" y="112" class="svg-muted" font-size="10.5">fast, but stops on</text>
+        <text x="236" y="126" class="svg-muted" font-size="10.5">a surprise</text>
+        <text x="236" y="152" class="svg-c" font-size="11.5" font-weight="700">agent:</text>
+        <text x="236" y="166" class="svg-muted" font-size="10.5">diagnoses and</text>
+        <text x="236" y="180" class="svg-muted" font-size="10.5">adapts (claimed)</text>
+        <line x1="226" y1="34" x2="226" y2="186" class="svg-stroke-rule" stroke-width="1.2"/>
+        <text x="108" y="196" text-anchor="middle" class="svg-muted" font-size="11">repeat for every qubit, gate and pair</text>
+        <text x="170" y="222" text-anchor="middle" class="svg-ink" font-size="11.5">Drift means the loop never really stops:</text>
+        <text x="170" y="238" text-anchor="middle" class="svg-ink" font-size="11.5">settings that were right this morning slip.</text>
       </svg>
     </div>
-    <figcaption>The circuit symbol. The dot marks the control, the circled plus marks the target. On ordinary 0s and 1s it is the XOR you know from code: the target becomes b XOR a.</figcaption>
+    <figcaption>Schematic. The “weeks to months” figure is from a 2024 Quantum Machines and Rigetti release describing manual calibration; the agent’s abilities are the company’s claims.</figcaption>
   </figure>
 
-  <table class="compare">
-    <thead><tr><th>Input (A B)</th><th>Output (A B)</th><th>What happened</th></tr></thead>
-    <tbody>
-      <tr><td>00</td><td>00</td><td>Control is 0: nothing</td></tr>
-      <tr><td>01</td><td>01</td><td>Control is 0: nothing</td></tr>
-      <tr><td>10</td><td>11</td><td>Control is 1: B flips</td></tr>
-      <tr><td>11</td><td>10</td><td>Control is 1: B flips</td></tr>
-    </tbody>
-  </table>
+  <h3>The numbers, and what they don’t say</h3>
+  <p>In early demonstrations in its lab at the Illinois center, Quantum Machines reports a median single-qubit gate fidelity of 99.9% and a two-qubit fidelity of 98.7%, and says these beat fixed calibration workflows. Put the two-qubit number into Monday’s rule: at 98.7% per gate, a clean run becomes a coin toss after about 53 CNOTs. That is respectable for a lab chip and far from useful computation, which is why error correction keeps coming up on this line.</p>
+  <p>Treat the figures with care. They are the company’s own, from its own lab, and the release gives no baseline for the comparison, no details of the chips and no independent check. For context, the same company ran a contest with Rigetti in December 2024 where outside teams used AI to calibrate a 9-qubit chip; one reported 99.9% single-qubit and 98.5% two-qubit fidelity. Quanta’s numbers are in the same range. What’s new is the claim that a general-purpose agent, not a purpose-built optimizer, can run the whole bring-up and handle surprises.</p>
 
-  <p>In amplitude terms, CNOT does one simple thing: it swaps the amplitudes of 10 and 11 and leaves 00 and 01 alone. Two facts follow. It is reversible, since doing it twice swaps them back, which every quantum gate must be (day 3’s unitary rule). And on plain 0s and 1s it copies: start B at 0 and it ends up equal to A. Programmers will recognise the XOR trick.</p>
+  <h3>Why it matters</h3>
+  <p>Calibration is one of the quiet reasons qubit counts grow slowly. Every new qubit adds settings to tune, and every pair that needs a CNOT adds more, and they interact. Tomorrow’s learn stop is <em>entanglement</em>, the thing a CNOT creates when its control qubit is in superposition. Entangling gates are exactly the ones that are hardest to tune: the two-qubit error rate above is about thirteen times the one-qubit one. If software can take that tuning off physicists’ hands, labs can build and test chips faster. It is also a neat crossover with the AI line: the same kind of agent that writes code is now being trusted with lab instruments, and Quantum Machines says every step it takes is visible and reviewable.</p>
 
-  <h3>Where it gets interesting: a control in superposition</h3>
-  <p>Now feed CNOT a control that is neither 0 nor 1. Put A in |+⟩ and B in |0⟩. Before the gate, the amplitudes are 0.71 on 00 and 0.71 on 10. CNOT moves the 10 amplitude to 11. After: 0.71 on 00, 0.71 on 11, nothing on 01 or 10.</p>
-  <p>Try to write that as A’s state times B’s state and you can’t. To get a nonzero amplitude on 00, A needs some 0 and B needs some 0. To get one on 11, A needs some 1 and B needs some 1. But then A’s 0 times B’s 1 would put something on 01, and it is zero. No pair of single-qubit states multiplies out to this. Watrous calls any state like that <em>entangled</em>; this one is the Bell state you met in day 4’s news story. Measured, the two qubits always agree, though each one alone is a coin toss. Entanglement is the next stop, so for now, notice where it came from: one superposition and one CNOT.</p>
-  <p>It also means the copying trick has limits. CNOT copies 0 and 1 perfectly, but feeding it |+⟩ didn’t produce two independent copies of |+⟩, which would have equal amplitudes on all four outcomes. It produced an entangled pair instead. That is a first glimpse of a deep rule called no-cloning: no gate can copy an unknown quantum state.</p>
-
-  <h3>Try it: the CNOT workbench</h3>
-  <p>Pick a starting state for each qubit, then apply CNOT. The bars show the chance of each two-qubit outcome; the numbers are the amplitudes, with their signs. The verdict below tells you whether the result is still a product of two single-qubit states.</p>
-
-  <figure class="stepper" id="cx">
-    <div class="fig">
-      <p class="readout" style="margin:0 0 4px">A (control) starts as:</p>
-      <div class="controls" style="margin-top:0" id="cx-a">
-        <button type="button" class="btn" data-v="0">|0⟩</button>
-        <button type="button" class="btn" data-v="1">|1⟩</button>
-        <button type="button" class="btn" data-v="+">|+⟩</button>
-        <button type="button" class="btn" data-v="-">|−⟩</button>
-      </div>
-      <p class="readout" style="margin:10px 0 4px">B (target) starts as:</p>
-      <div class="controls" style="margin-top:0" id="cx-b">
-        <button type="button" class="btn" data-v="0">|0⟩</button>
-        <button type="button" class="btn" data-v="1">|1⟩</button>
-        <button type="button" class="btn" data-v="+">|+⟩</button>
-        <button type="button" class="btn" data-v="-">|−⟩</button>
-      </div>
-      <div class="controls">
-        <button type="button" class="btn solid" id="cx-go" aria-pressed="false">Apply CNOT</button>
-      </div>
-      <div class="bars" id="cx-bars" role="img" aria-label="Probability and amplitude of each two-qubit outcome" style="margin-top:12px"></div>
-      <div class="panel" aria-live="polite">
-        <h4 id="cx-title"></h4>
-        <p id="cx-note"></p>
-      </div>
-    </div>
-    <figcaption>Things to try: A = |1⟩, B = |0⟩ (a plain flip); A = |+⟩, B = |0⟩ (entanglement); and A = |+⟩, B = |−⟩, where the target doesn’t change but the control does.</figcaption>
-  </figure>
-
-  <p>That last case surprises almost everyone. With B in |−⟩, flipping B only multiplies its state by −1, so CNOT just puts a minus sign on the half of the state where A is 1. That minus sign lands on A, turning |+⟩ into |−⟩. In quantum circuits, “control” and “target” describe the gate’s behaviour on 0s and 1s, not a one-way flow of influence. This effect, called <em>phase kickback</em>, is the engine of the Deutsch–Jozsa algorithm three stops from now.</p>
-
-  <h3>The rest of the family, and why the hardware cares</h3>
-  <p>CNOT is one member of a family of <em>controlled</em> gates: apply some gate to the target only when the control is 1. Controlled-Z puts a minus sign on 11 and nothing else. The Toffoli gate has two controls and flips the target only when both are 1; it can compute AND, so any classical circuit can be rebuilt from Toffolis. Single-qubit gates plus CNOT are enough to build any quantum computation.</p>
-  <p>This is also why day 6’s news story said two-qubit gate accuracy is the number to watch. Making two physical qubits interact on demand, and only on demand, is much harder than nudging one, so two-qubit gates are usually the noisiest step on any machine. When a company quotes a “two-qubit gate fidelity,” it is usually telling you how reliably it can run something like CNOT.</p>
+  <h3>Also this week</h3>
+  <ol class="timeline">
+    <li class="hl"><b>December 8</b>Quantum Machines launches Quanta at Q2B in Chicago.</li>
+    <li><b>December 8</b>Atom Computing, which builds neutral-atom machines, announces a $355 million Series D at a $6 billion valuation.</li>
+    <li><b>December 8</b>France’s Quobly expands its Series A to €140 million for silicon-spin qubits, the same family as Diraq and Quantum Motion in Monday’s UK story.</li>
+    <li><b>Early 2027</b>Quanta due for Quantum Machines’ wider customer base.</li>
+  </ol>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>n qubits are described by 2ⁿ amplitudes, one per combination of 0s and 1s; independent qubits combine by multiplying amplitudes (the tensor product).</li>
-      <li>CNOT flips the target when the control is 1: it swaps the 10 and 11 amplitudes, is its own inverse, and acts as XOR on plain bits.</li>
-      <li>With a control in superposition, CNOT can produce a state that is not a product of single-qubit states, such as (|00⟩ + |11⟩)/√2: entanglement.</li>
+      <li>Quantum Machines launched Quanta, an AI agent it says can take an uncharacterized chip with tens of qubits to calibrated gates without human intervention.</li>
+      <li>Calibration means tuning each pulse so gates like X and CNOT rotate exactly right; qubits drift, so it never ends, and it gets harder as chips grow.</li>
+      <li>The reported 99.9% one-qubit and 98.7% two-qubit fidelities are the company’s own early figures, with no published baseline.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/multiple-systems/quantum-information">Multiple systems: quantum information</a>
-    <span class="by">John Watrous, IBM Quantum Learning, Basics of quantum information</span>
-    <p>Read the sections on quantum state vectors of multiple systems, product states, and unitary operations, including the controlled-NOT and controlled-Z gates. It is the most careful free treatment of the notation you’ll find.</p>
-    <p class="more">The Bell, GHZ and W states and the section on partial measurement are good preparation for tomorrow’s topic on this line. Each lesson also has a video version presented by Watrous.</p>
+    <a class="t" href="https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/">Quantum Machines launches Quanta AI system for autonomous quantum processor calibration</a>
+    <span class="by">Quantum Machines, via The Quantum Insider, December 8, 2026</span>
+    <p>The company’s release: what the agent does, where it runs, the fidelity figures and the founders’ pitch.</p>
+    <p class="more">For the 2024 contest and the manual-calibration baseline, see <a href="https://www.quantum-machines.co/press-release/quantum-machines-and-rigetti-announce-successful-ai-powered-calibration-of-a-quantum-computer/">Quantum Machines and Rigetti’s 2024 release</a>. The week’s other funding news is collected in <a href="https://drbobsutor.substack.com/p/daily-quantum-update-for-tuesday-625">Bob Sutor’s daily quantum update</a>.</p>
   </div>
-  <p class="nextstop"><span><b>Next stop:</b> entanglement: what it means for two qubits to share one state, and why it isn’t a way to send messages faster than light.</span></p>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI, stop 4 of 13</p>
-  <h2>From text predictor to assistant: pretraining, fine-tuning and RLHF</h2>
-  <p class="dek">A model learns language by guessing the next word trillions of times. It learns to be helpful from a few thousand worked examples and from people picking the better of two answers.</p>
+  <p class="kicker">AI news</p>
+  <h2>A randomized trial gave 400 researchers Claude Code: more projects, not more papers</h2>
+  <p class="dek">Anthropic’s economists ran a proper experiment on whether coding agents speed up science. Six months in, the researchers who got free access started 14% more projects, but their finished output and its quality didn’t measurably change.</p>
 
-  <p>Day 5’s attention stop described the machinery: query, key and value matrices in every head of every layer, billions of numbers in all. It skipped the obvious question. Who chose those numbers? Nobody did, directly. They are learned, and the learning happens in stages that do very different jobs. Knowing them explains a lot of everyday model behaviour, from why base models ramble to why assistants sometimes sound confident and wrong.</p>
-  <p>Today’s guide is Chip Huyen’s essay “RLHF: Reinforcement Learning from Human Feedback,” written in 2023, which walks through how ChatGPT-style models were built. It opens with a popular meme: a tentacled monster wearing a smiley-face mask. The monster is the pretrained model, trained on whatever the internet contains. Fine-tuning makes it presentable; RLHF is the smiley face.</p>
+  <p>Almost every claim you hear about AI productivity comes from people who chose to use it. That is a problem: the people who adopt a tool early tend to be the ones who would have done well anyway. The only clean way around it is the method medicine uses for drugs, a randomized controlled trial. On December 7 Anthropic published one, on its own product, aimed at quantitative social scientists: economists, sociologists, political scientists and psychologists who spend much of their time cleaning data and writing analysis code.</p>
+
+  <h3>How the trial worked</h3>
+  <p>The authors, Thomas Lyttelton (University of Kentucky), Maxim Massenkoff (Anthropic) and Nathan Wilmers (MIT and Anthropic), recruited 1,208 research-active academics in the US and Canada in February and March. 248 of them already used coding agents; they were set aside as “early adopters” and followed, but not randomized. The other 960 were split by department: 400 got two months of free Claude Max, which includes Claude Code, plus a tutorial, starting March 26. The 560 controls got nothing. Everyone answered surveys at the start, three months and six months, the last in October.</p>
+  <p>The outcomes: how many empirical projects each person started, how many papers they sent out (submitted, resubmitted or posted), and the quality and effort of a recent draft, scored by Claude Opus 5.5 on six dimensions such as research design and whether the evidence supports the claims. The authors checked that the grader’s scores track real signals like journal placement. The main analyses were registered in advance, which stops researchers from picking the flattering result afterwards.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 362" role="img" aria-label="The training pipeline as four boxes, top to bottom. Pretraining: next-token prediction on trillions of tokens, about 98 percent of the compute, produces a base model. Supervised fine-tuning: about 13,000 written demonstrations, produces an assistant draft. Reward model: people rank answers, and a model learns to score them. Reinforcement learning with PPO: the model writes answers, the reward model scores them, and a leash keeps it close to the fine-tuned model.">
-        <defs><marker id="tr-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-muted"/></marker></defs>
-        <rect x="8" y="8" width="324" height="70" rx="10" class="svg-c" opacity=".16"/>
-        <text x="20" y="30" class="svg-ink" font-size="13" font-weight="700">1. Pretraining</text>
-        <text x="20" y="49" class="svg-ink" font-size="11.5">Guess the next token, trillions of times</text>
-        <text x="20" y="66" class="svg-muted" font-size="11">Raw text · about 98% of InstructGPT’s compute</text>
-        <text x="324" y="30" text-anchor="end" class="svg-c" font-size="11" font-weight="600">base model</text>
-        <line x1="170" y1="78" x2="170" y2="96" class="svg-stroke-muted" stroke-width="1.5" marker-end="url(#tr-ah)"/>
-        <rect x="8" y="100" width="324" height="70" rx="10" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <text x="20" y="122" class="svg-ink" font-size="13" font-weight="700">2. Supervised fine-tuning</text>
-        <text x="20" y="141" class="svg-ink" font-size="11.5">Copy good answers written by people</text>
-        <text x="20" y="158" class="svg-muted" font-size="11">About 13,000 demonstrations for InstructGPT</text>
-        <text x="324" y="122" text-anchor="end" class="svg-c" font-size="11" font-weight="600">SFT model</text>
-        <line x1="170" y1="170" x2="170" y2="188" class="svg-stroke-muted" stroke-width="1.5" marker-end="url(#tr-ah)"/>
-        <rect x="8" y="192" width="324" height="70" rx="10" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <text x="20" y="214" class="svg-ink" font-size="13" font-weight="700">3a. Reward model</text>
-        <text x="20" y="233" class="svg-ink" font-size="11.5">People rank answers; a model learns to score</text>
-        <text x="20" y="250" class="svg-muted" font-size="11">Hundreds of thousands of comparisons</text>
-        <line x1="170" y1="262" x2="170" y2="280" class="svg-stroke-muted" stroke-width="1.5" marker-end="url(#tr-ah)"/>
-        <rect x="8" y="284" width="324" height="70" rx="10" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <text x="20" y="306" class="svg-ink" font-size="13" font-weight="700">3b. Reinforcement learning</text>
-        <text x="20" y="325" class="svg-ink" font-size="11.5">Write, get scored, adjust; stay on a leash</text>
-        <text x="20" y="342" class="svg-muted" font-size="11">PPO on about 40,000 prompts</text>
-        <text x="324" y="306" text-anchor="end" class="svg-c" font-size="11" font-weight="600">assistant</text>
+      <svg viewBox="0 0 340 262" role="img" aria-label="Chart of estimated effects, in percent, with 95% intervals where published. Projects started, all treated: plus 14 percent, statistically significant. Papers out, all treated: plus 3.5 percent, interval from minus 6.4 to plus 14.5, includes zero. Papers out, researchers who coded more than they wrote: plus 23.6 percent, interval 4.7 to 45.8. Papers out, everyone else: minus 5.2 percent, interval minus 16.5 to plus 7.7. Early adopters, not randomized: plus 27 percent papers out.">
+        <g class="svg-stroke-rule" stroke-width="1">
+          <line x1="40" y1="16" x2="40" y2="226"/><line x1="200" y1="16" x2="200" y2="226"/><line x1="280" y1="16" x2="280" y2="226"/>
+        </g>
+        <line x1="120" y1="16" x2="120" y2="226" class="svg-stroke-ink" stroke-width="1.4"/>
+        <text x="40" y="242" text-anchor="middle" class="svg-muted" font-size="10.5">−20%</text>
+        <text x="120" y="242" text-anchor="middle" class="svg-muted" font-size="10.5">0</text>
+        <text x="200" y="242" text-anchor="middle" class="svg-muted" font-size="10.5">+20%</text>
+        <text x="280" y="242" text-anchor="middle" class="svg-muted" font-size="10.5">+40%</text>
+        <text x="170" y="258" text-anchor="middle" class="svg-muted" font-size="10.5">change versus the control group</text>
+
+        <text x="6" y="26" class="svg-ink" font-size="11.5" font-weight="700" stroke="var(--surface)" stroke-width="4" paint-order="stroke">Projects started (randomized)</text>
+        <circle cx="176" cy="38" r="5.5" class="svg-c"/>
+        <text x="186" y="42" class="svg-ink" font-size="11">+14%, p = 0.005</text>
+
+        <text x="6" y="68" class="svg-ink" font-size="11.5" font-weight="700" stroke="var(--surface)" stroke-width="4" paint-order="stroke">Papers out (randomized)</text>
+        <line x1="94.4" y1="80" x2="178" y2="80" class="svg-stroke-c" stroke-width="2.4"/>
+        <circle cx="134" cy="80" r="5.5" class="svg-c"/>
+        <text x="186" y="84" class="svg-ink" font-size="11">+3.5%</text>
+
+        <text x="6" y="110" class="svg-muted" font-size="11" stroke="var(--surface)" stroke-width="4" paint-order="stroke">…researchers who coded more than wrote</text>
+        <line x1="138.8" y1="122" x2="303.2" y2="122" class="svg-stroke-c" stroke-width="2.4"/>
+        <circle cx="214.4" cy="122" r="5.5" class="svg-c"/>
+        <text x="306" y="126" class="svg-ink" font-size="11">+24%</text>
+
+        <text x="6" y="152" class="svg-muted" font-size="11" stroke="var(--surface)" stroke-width="4" paint-order="stroke">…everyone else</text>
+        <line x1="54" y1="164" x2="150.8" y2="164" class="svg-stroke-c" stroke-width="2.4"/>
+        <circle cx="99.2" cy="164" r="5.5" class="svg-c"/>
+        <text x="158" y="168" class="svg-ink" font-size="11">−5%</text>
+
+        <text x="6" y="194" class="svg-ink" font-size="11.5" font-weight="700" stroke="var(--surface)" stroke-width="4" paint-order="stroke">Papers out, early adopters (self-selected)</text>
+        <circle cx="228" cy="208" r="5.5" class="svg-paper svg-stroke-ink" stroke-width="1.8"/>
+        <text x="238" y="212" class="svg-ink" font-size="11">+27%</text>
       </svg>
     </div>
-    <figcaption>The recipe as OpenAI described it for InstructGPT in 2022, ChatGPT’s direct ancestor. Figures as summarised by Huyen. Stages 3a and 3b together are what “RLHF” means.</figcaption>
+    <figcaption>Effects after six months, with 95% intervals where the paper reports them. A line crossing zero means “can’t tell from no effect.” The two sub-rows are exploratory, not part of the pre-registered plan. The hollow dot isn’t a causal estimate: early adopters chose themselves.</figcaption>
   </figure>
 
-  <h3>Stage 1: pretraining builds the monster</h3>
-  <p>Pretraining is the next-word prediction from day 1, done at enormous scale. Show the model a stretch of text, ask it for the next token, compare its probabilities (day 2) with the token that really came next, and nudge every number in the network slightly so the right token becomes a bit more likely. The nudging is gradient descent, and the measure of wrongness is called <em>cross-entropy loss</em>. No labels are needed; the text is its own answer key.</p>
-  <p>Huyen’s 2023 figures give the scale: GPT-3 trained on about 0.5 trillion tokens, Meta’s LLaMa on 1.4 trillion. A trillion tokens is roughly 15 million books. Current frontier models use far more. For InstructGPT this stage took about 98% of all the compute and data.</p>
-  <p>The result is a <em>base model</em>. It knows an astonishing amount, but its only goal is to continue text the way the internet would. Ask it a question and it might answer, or it might add three more questions, as if it were completing a forum thread or a quiz. That is the monster: capable, but not trying to help you.</p>
+  <h3>What it found</h3>
+  <p>Treated researchers started 14% more empirical projects than controls, a result unlikely to be chance. But papers out rose only 3.5%, with an interval from −6.4% to +14.5%: no detectable change. Quality moved by 0.02 standard deviations and effort by 0.05, both indistinguishable from zero. In plain terms, Claude Code got people to begin more work without, within six months, producing more or better finished work.</p>
+  <p>The usage data hints at why. Treated researchers leaned on AI for the later, coding-heavy steps: data cleaning (34% versus 25% of controls), analysis and coding (42% versus 35%), robustness checks (39% versus 28%) and revising. For the early steps, ideas, literature, research design, they used it no more than controls did. The authors’ summary is that the treated group used AI more like the controls than like the early adopters, who spread it across the whole research cycle.</p>
 
-  <h3>Stage 2: supervised fine-tuning teaches the format</h3>
-  <p>Next, the model is trained on <em>demonstrations</em>: pairs of a prompt and a good response, written by people. The mechanics are identical to pretraining, next-token prediction with cross-entropy, except the loss counts only the response tokens. The model learns that after a question comes an answer, in a helpful shape. OpenAI calls this <em>behaviour cloning</em>.</p>
-  <p>It takes surprisingly little data. InstructGPT used about 14,500 pairs: around 13,000 written by roughly 40 hired labelers, most with college degrees, plus about 1,500 from customers. Open projects like Alpaca (52,000 instructions) and Databricks’ Dolly (about 15,000) used similar orders of magnitude. Thousands of examples steer what trillions of tokens built.</p>
-
-  <h3>Stage 3a: a reward model learns what people prefer</h3>
-  <p>Writing perfect answers is slow, and people often can’t agree on a score out of ten for one. Picking the better of two answers is much easier and more consistent. So for RLHF, labelers see a prompt and several model answers and rank them. Ranking four answers yields six “A beat B” pairs, which makes the labeling efficient. InstructGPT used 50,000 prompts with four to nine answers each.</p>
-  <p>Those pairs train a separate <em>reward model</em>, usually started from the SFT model, that reads a prompt and answer and outputs a single score. Its training goal is simple: the winner should score higher than the loser.</p>
-  <div class="formula"><span>loss = −log σ(score of winner − score of loser)</span></div>
-  <p>σ squashes the gap into a probability, so the loss is small when the winner leads comfortably and large when the loser scores higher. One sobering detail: InstructGPT’s labelers agreed with each other only about 73% of the time. The reward model learns a fuzzy average of human taste.</p>
-
-  <h3>Stage 3b: reinforcement learning against the reward model</h3>
-  <p>Now the language model practises. It gets a prompt, writes an answer token by token, and the reward model scores it. A reinforcement learning algorithm, PPO (released by OpenAI in 2017), adjusts the model to make high-scoring answers more likely. In RL terms, the model is the <em>policy</em>, each token is an <em>action</em>, and the score is the <em>reward</em>.</p>
-  <p>There is a catch. The reward model is only an imitation of human judgement, and a model optimised hard enough will find its blind spots, producing text that scores well but is nonsense. This is called <em>reward hacking</em>. The fix is a leash: a penalty, measured as <em>KL divergence</em>, for drifting too far from the SFT model’s word choices. InstructGPT also mixed some pretraining text back in, so the model wouldn’t forget how to write.</p>
-  <p>It worked. OpenAI reported that people preferred answers from a 1.3-billion-parameter InstructGPT model over those from the 175-billion-parameter GPT-3, a model more than 100 times larger.</p>
-
-  <h3>Why the extra stage helps, and where it doesn’t</h3>
-  <p>Huyen admits no explanation fully convinces her, and summarises hypotheses from researcher Yoav Goldberg. Demonstrations punish any answer that differs from the one written down, even a valid one; preferences allow many good answers. Demonstrations only show good behaviour; comparisons also show the model what bad looks like. On hallucination, the honest picture is mixed: she notes that in the InstructGPT paper, the RLHF model made things up more often than the model with fine-tuning alone, even though people preferred it overall. A model rewarded for answers people like can learn to sound sure.</p>
-
-  <h3>What changed after 2023</h3>
-  <p>Nathan Lambert’s open textbook on RLHF, updated this year, shows how the recipe has grown. <em>DPO</em> (direct preference optimisation), introduced in 2023, skips the separate reward model and trains directly on the preference pairs; by late that year it was a standard way to release a good open model. The biggest new stage is <em>reinforcement learning with verifiable rewards</em>: instead of a learned judge of taste, the reward is a checker, such as whether the maths answer is right or the code passes its tests. That is how reasoning models are trained.</p>
   <table class="compare">
-    <thead><tr><th>Stage</th><th>InstructGPT era</th><th>Tülu 3 (Ai2’s open recipe)</th></tr></thead>
+    <thead><tr><th></th><th>Given access (randomized)</th><th>Early adopters (self-selected)</th></tr></thead>
     <tbody>
-      <tr><td>Fine-tuning examples</td><td>About 10,000</td><td>About 1 million</td></tr>
-      <tr><td>Preference pairs</td><td>About 100,000</td><td>About 1 million</td></tr>
-      <tr><td>RL prompts</td><td>About 100,000, scored by a reward model</td><td>About 10,000, scored by a checker</td></tr>
+      <tr><td>Projects started</td><td>+14%</td><td>+24%</td></tr>
+      <tr><td>Papers out</td><td>+3.5%, not significant</td><td>+27%</td></tr>
+      <tr><td>Paper quality</td><td>+0.02 SD, not significant</td><td>+0.28 SD</td></tr>
+      <tr><td>Can you read it as cause?</td><td>Yes</td><td>No: they chose the tool</td></tr>
     </tbody>
   </table>
-  <p class="note">Rough orders of magnitude, as given by Lambert. Frontier labs run many more rounds and don’t publish their exact recipes.</p>
-  <p>Pretraining still dominates the bill, though RL’s share has grown; Lambert puts DeepSeek R1’s post-training at about 5% of its total compute. He also argues against the idea that post-training only teaches style: the knowledge comes from pretraining, but later stages can change behaviour a lot by drawing out what the base model can already do.</p>
+
+  <h3>Why the right-hand column is the trap</h3>
+  <p>The early adopters look spectacular: 27% more papers and noticeably higher quality. If Anthropic had only surveyed users, that would be the headline. The trial shows why you shouldn’t trust it: the people who reach for a tool first are different, and the authors say outright that early adopters selected positively into using coding agents. Handing the same tool to a random group produced a much smaller effect. Keep that in mind the next time a vendor reports how much faster its users ship.</p>
+  <p>There is one exploratory hint in the other direction. Among researchers who spent more of their time coding than writing at the start, papers out rose about 24% (interval 4.7% to 45.8%); for everyone else, nothing. That fits the obvious story: an agent that writes code helps most where code is the bottleneck. It wasn’t pre-registered, so treat it as a lead.</p>
+
+  <h3>How this connects to what you’ve learned</h3>
+  <p>On stop 4 you saw how fine-tuning and RLHF turn a raw next-token predictor into a helpful assistant. A coding agent is that assistant given tools: it can run code, read the error, and try again, a loop the AI line will reach in its tool-use and agent stops. This trial measures what that loop does for real people. Tomorrow’s learn stop is <em>prompting that works</em>, and the paper’s conclusion lands there: the authors argue that bigger gains likely need people to change their whole workflow, not just automate single coding tasks. How you ask matters as much as what the model can do.</p>
+
+  <h3>The caveats</h3>
+  <p>Anthropic studied its own product, two authors are its employees, and it supplied the free accounts, though the design was pre-registered and the headline result is unflattering. Outcomes are self-reported counts, quality is graded by a model, the sample volunteered for a study offering free AI, and six months may be too short for faster projects to become submitted papers. Adoption kept spreading regardless: regular coding-agent use among untreated researchers doubled from 20% in March to 40% by the fall, and 31% of treated researchers paid for Claude Max after the free period, against 14% of controls.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Pretraining is next-token prediction on trillions of tokens and takes most of the compute; it produces a base model that continues text rather than helps.</li>
-      <li>Supervised fine-tuning on thousands of written demonstrations teaches the assistant format; RLHF then trains a reward model on human comparisons and optimises against it with RL.</li>
-      <li>A KL leash keeps RL from reward hacking; newer recipes add DPO, which skips the reward model, and RL with verifiable rewards, which trains reasoning.</li>
+      <li>In a randomized trial of 960 social scientists, free Claude Code raised projects started by 14% but had no detectable effect on papers out or paper quality after six months.</li>
+      <li>Self-selected early adopters looked far better (+27% papers), which shows why only randomized comparisons can tell a tool’s effect from who chooses it.</li>
+      <li>Treated researchers used AI mainly for coding, cleaning and robustness checks; the authors argue larger gains need changed workflows, not single automated tasks.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://huyenchip.com/2023/05/02/rlhf">RLHF: Reinforcement Learning from Human Feedback</a>
-    <span class="by">Chip Huyen, May 2, 2023</span>
-    <p>Read it all: the three phases with real data sizes, the reward model’s maths explained gently, and an honest section on why RLHF works and its link to hallucination.</p>
-    <p class="more">For how the recipe has evolved since, including DPO and RL with verifiable rewards, see Nathan Lambert’s free book <a href="https://arxiv.org/html/2504.12501v7">Reinforcement Learning from Human Feedback</a>. Its introduction and overview chapters are readable on their own.</p>
+    <a class="t" href="https://anthropic.com/research/social-science-rct">Can coding agents accelerate social science?</a>
+    <span class="by">Thomas Lyttelton, Maxim Massenkoff and Nathan Wilmers, Anthropic, December 7, 2026</span>
+    <p>The readable write-up: design, adoption curves, output and quality results, and the authors’ own limitations.</p>
+    <p class="more">The full numbers, intervals and pre-registration details are in the <a href="https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf">working paper</a>.</p>
   </div>
-  <p class="nextstop"><span><b>Next stop:</b> prompting that works: now that you know what a model was trained to do, how to ask it for what you want.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>A padlock from a 1583 shipwreck gave up its code to a bone scanner: ANCE</h2>
-  <p class="dek">Nobody wanted to guess at a fragile 400-year-old lock with grit in its dials. So researchers looked inside it with X-rays and read the combination off the notches.</p>
+  <h2>The most famous Velociraptor was four species all along</h2>
+  <p class="dek">For a century, the raptor bones from Mongolia’s Gobi Desert were filed under one name. A new statistical test that reads a skull’s “anatomical fingerprints” splits them into four animals, one of them a new genus.</p>
 
-  <p>Combination locks feel modern, but letter-dial padlocks were around in Elizabethan England. One of them, a small brass lock recovered from a Tudor shipwreck on the south Wales coast, has now been opened without anyone touching its mechanism. Researchers at Amgueddfa Cymru (Museum Wales) and Cardiff University used micro-CT scanning to see the inside of the lock and work out its four-letter code: <b>ANCE</b>. What it meant to the owner is anyone’s guess.</p>
+  <p><i>Velociraptor mongoliensis</i> is probably the best-known small dinosaur in the world. Its type specimen was found in the Gobi in 1923, and decades of American Museum of Natural History and Mongolian Academy of Sciences expeditions, most in the 1990s, added more skulls and skeletons to the same species. So did the famous “Fighting Dinosaurs” fossil, a Velociraptor locked in combat with a Protoceratops. A paper published in <em>PNAS</em> on December 7 argues that this pile of bones holds at least four different species.</p>
 
-  <h3>The ship and the smuggler</h3>
-  <p>The lock comes from the <em>Ann Francis</em>, a merchant ship wrecked in a storm off Margam beach, near Port Talbot, on December 28, 1583. According to Live Science, her owner, a merchant named Francis Shaxton, was a known smuggler. He claimed the ship was sailing between English ports, but she was really carrying wheat to Spain, which paid in silver and gold, and was wrecked on the way home. A parish register records 14 sailors lost that month, deaths that locals blamed on a supposed witch. People looted the wreck, and a Welsh lord impounded what was left, including three chests with broken locks.</p>
-  <ol class="timeline">
-    <li><b>December 28, 1583</b>The <em>Ann Francis</em> is wrecked off Margam beach on her way back from Spain.</li>
-    <li><b>1996 to 2017</b>Metal detectorist Peter Hughes recovers most of the hoard as storms and dredging uncover it: Spanish silver, rare gold coins from the reign of Ferdinand and Isabella, coin weights, a boatswain’s whistle and the padlock.</li>
-    <li class="hl"><b>November 2026</b>Cardiff University announces the code; the story spreads widely in early December.</li>
-    <li><b>Until September 2027</b>The lock is on show in the <em>Tides of Treasure</em> exhibition at the National Waterfront Museum in Swansea.</li>
-  </ol>
+  <h3>The problem with naming fossil species</h3>
+  <p>For a living animal, a species is roughly a group that can interbreed. You can’t test that on a fossil, so paleontologists judge by anatomy, and anatomy is slippery. A young animal and an adult can look very different. Individuals vary. Two species can look almost identical, which biologists call cryptic species. Giraffes and orangutans, long treated as one species each, are now thought to be several. Lead author James Napoli of Stony Brook University points out that the call has historically been subjective, and argues that the field has overcorrected: so wary of naming too many species that real differences got written off as variation within one.</p>
 
-  <h3>How a letter lock works</h3>
-  <p>A ring-dial padlock hides a simple idea. Each ring has letters on the outside and a notch on the inside. The shackle carries a bar with a stud for each ring. Only when every ring is turned so its notch lines up with its stud can the bar slide out. Read from the outside, the correct letters are just the ones that sit on the reading line when all the notches align.</p>
+  <h3>Fingerprints that don’t grow</h3>
+  <p>Napoli’s idea is to ignore features that change as an animal grows, like overall size or snout length, and look at ones that are laid down early and stay put: where the cranial nerves and blood vessels pass through the skull, and how the skull bones join each other. Within one species these barely vary; between species they differ. He first built the approach from data on American and Chinese alligators, then turned it into a statistical algorithm that looks for species boundaries in the patterns of variation. In 2025 the same approach was used to argue that <i>Nanotyrannus</i> was its own dinosaur, not a young <i>T. rex</i>.</p>
+
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 236" role="img" aria-label="Simplified cross-section of a four-ring letter lock, shown twice. Top: wrong code. The notches inside the rings are at different positions, so the studs on the bar hit solid ring and the bar cannot move. Bottom: code ANCE. All four notches line up with the studs, and the bar slides out.">
-        <defs><marker id="lk-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-muted"/></marker></defs>
-        <text x="8" y="16" class="svg-ink" font-size="12" font-weight="700">Wrong code: locked</text>
-        <g font-size="13" font-weight="600" text-anchor="middle" class="svg-muted">
-          <text x="76" y="40">B</text><text x="136" y="40">N</text><text x="196" y="40">R</text><text x="256" y="40">E</text>
-        </g>
-        <g class="svg-paper svg-stroke-muted" stroke-width="1.6">
-          <rect x="52" y="48" width="48" height="56" rx="6"/><rect x="112" y="48" width="48" height="56" rx="6"/>
-          <rect x="172" y="48" width="48" height="56" rx="6"/><rect x="232" y="48" width="48" height="56" rx="6"/>
-        </g>
-        <line x1="40" y1="76" x2="300" y2="76" class="svg-stroke-ink" stroke-width="3"/>
-        <g class="svg-ink">
-          <rect x="70" y="68" width="12" height="8" rx="1"/><rect x="130" y="68" width="12" height="8" rx="1"/>
-          <rect x="190" y="68" width="12" height="8" rx="1"/><rect x="250" y="68" width="12" height="8" rx="1"/>
-        </g>
-        <g fill="none" class="svg-stroke-c" stroke-width="2">
-          <path d="M56 64 h12"/><path d="M144 64 h12"/><path d="M176 64 h12"/><path d="M250 64 h12"/>
-        </g>
-        <text x="306" y="80" class="svg-muted" font-size="11">stuck</text>
-
-        <text x="8" y="136" class="svg-ink" font-size="12" font-weight="700">ANCE: open</text>
-        <g font-size="13" font-weight="700" text-anchor="middle" class="svg-c">
-          <text x="76" y="160">A</text><text x="136" y="160">N</text><text x="196" y="160">C</text><text x="256" y="160">E</text>
-        </g>
-        <g class="svg-paper svg-stroke-muted" stroke-width="1.6">
-          <rect x="52" y="168" width="48" height="56" rx="6"/><rect x="112" y="168" width="48" height="56" rx="6"/>
-          <rect x="172" y="168" width="48" height="56" rx="6"/><rect x="232" y="168" width="48" height="56" rx="6"/>
-        </g>
-        <g fill="none" class="svg-stroke-c" stroke-width="2">
-          <path d="M70 184 h12"/><path d="M130 184 h12"/><path d="M190 184 h12"/><path d="M250 184 h12"/>
-        </g>
-        <line x1="20" y1="196" x2="280" y2="196" class="svg-stroke-ink" stroke-width="3" marker-start="url(#lk-ah)"/>
-        <g class="svg-ink">
-          <rect x="70" y="188" width="12" height="8" rx="1"/><rect x="130" y="188" width="12" height="8" rx="1"/>
-          <rect x="190" y="188" width="12" height="8" rx="1"/><rect x="250" y="188" width="12" height="8" rx="1"/>
-        </g>
-        <text x="290" y="200" class="svg-muted" font-size="11">slides</text>
+      <svg viewBox="0 0 340 236" role="img" aria-label="Schematic of a small young skull and a larger adult skull of the same species. The outline, size and snout length change with growth. Marked points for nerve and blood-vessel openings and the lines where bones join stay in the same relative positions in both. These fixed points are the anatomical fingerprints the method compares.">
+        <defs><marker id="vr-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-muted"/></marker></defs>
+        <text x="58" y="20" text-anchor="middle" class="svg-ink" font-size="12" font-weight="700">young</text>
+        <path d="M20 80 C 22 56 60 46 86 56 C 98 62 104 72 106 82 C 90 92 50 100 26 96 Z" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+        <circle cx="76" cy="70" r="9" fill="none" class="svg-stroke-muted" stroke-width="1.2"/>
+        <line x1="54" y1="58" x2="50" y2="96" class="svg-stroke-c" stroke-width="1.6" stroke-dasharray="3 2"/>
+        <circle cx="90" cy="84" r="3.4" class="svg-c"/><circle cx="62" cy="88" r="3.4" class="svg-c"/>
+        <path d="M118 76 L 150 76" class="svg-stroke-muted" stroke-width="1.6" marker-end="url(#vr-ah)"/>
+        <text x="134" y="68" text-anchor="middle" class="svg-muted" font-size="10.5">grows</text>
+        <text x="246" y="20" text-anchor="middle" class="svg-ink" font-size="12" font-weight="700">adult</text>
+        <path d="M160 92 C 162 52 228 34 286 50 C 312 58 328 74 332 92 C 300 112 220 122 172 114 Z" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+        <circle cx="294" cy="74" r="13" fill="none" class="svg-stroke-muted" stroke-width="1.2"/>
+        <line x1="246" y1="46" x2="240" y2="116" class="svg-stroke-c" stroke-width="1.6" stroke-dasharray="3 2"/>
+        <circle cx="314" cy="94" r="3.4" class="svg-c"/><circle cx="258" cy="104" r="3.4" class="svg-c"/>
+        <text x="8" y="150" class="svg-ink" font-size="11.5" font-weight="700">Changes with growth</text>
+        <text x="8" y="166" class="svg-muted" font-size="11">size, snout length, outline</text>
+        <text x="8" y="182" class="svg-muted" font-size="11">→ unreliable for telling species</text>
+        <text x="180" y="150" class="svg-c" font-size="11.5" font-weight="700">Fixed early</text>
+        <text x="180" y="166" class="svg-muted" font-size="11">nerve and vessel openings (dots),</text>
+        <text x="180" y="182" class="svg-muted" font-size="11">bone joins (dashed)</text>
+        <text x="170" y="214" text-anchor="middle" class="svg-ink" font-size="11.5">If those fingerprints differ between skulls,</text>
+        <text x="170" y="230" text-anchor="middle" class="svg-ink" font-size="11.5">the algorithm flags a species boundary.</text>
       </svg>
     </div>
-    <figcaption>Simplified and illustrative, not the real lock’s internals. Coloured ticks are the notches inside each ring, dark blocks are the studs on the bar. Wrong letters leave notches out of line; ANCE lines up all four, and the bar slides free.</figcaption>
+    <figcaption>Schematic of the idea, not real skulls or real landmark positions. The paper’s algorithm works on many such traits at once and asks whether the differences exceed what one species shows.</figcaption>
   </figure>
-  <p>With four rings, Live Science reports more than 1,000 possible combinations. To a programmer that sounds like nothing: a brute-force loop would finish instantly. But each guess on a real 400-year-old object means turning corroded brass dials, and museum staff could hear grit moving inside them. A thousand twists risked damaging the lock for good. Hughes, who found it, had spent years trying to work out the code himself.</p>
 
-  <h3>Reading it with X-rays</h3>
-  <p>The solution came from an unexpected lab. David Williams, a research associate in Cardiff’s Musculoskeletal Biomechanics Research Facility, normally scans bones. Micro-CT takes thousands of X-ray images of an object from different angles and a computer reconstructs them into a 3D model, at a much finer scale than a hospital scanner. Williams used that model to see each ring’s internal notch and match it to the letter on the outside. Where all four notches pointed the same way, the letters read A, N, C, E. Williams says it was a first for a team used to skeletons.</p>
-  <p>The method is the same one that lets researchers read rolled-up scrolls or look inside fossils without breaking them: you don’t open the box, you compute a picture of it.</p>
+  <h3>The four raptors</h3>
+  <p>Run on the museum’s Velociraptor material, the algorithm sorted it into four groups, which the team named:</p>
+  <table class="compare">
+    <thead><tr><th>Name</th><th>What it is</th></tr></thead>
+    <tbody>
+      <tr><td><i>Velociraptor mongoliensis</i></td><td>Keeps the old name, the 1923 type specimen and the Fighting Dinosaurs fossil</td></tr>
+      <tr><td><i>Velociraptor galtuul</i></td><td>New; “galtuul” is Mongolian for volcano, after where it was found. Known from a skull once filed as <i>mongoliensis</i></td></tr>
+      <tr><td><i>Velociraptor djadokhtari</i></td><td>New; named for the Djadokhta Formation, echoing the name originally intended for Velociraptor itself</td></tr>
+      <tr><td><i>Pterolestes fenex</i></td><td>A new genus, “feather thief,” from a fragmentary jaw and an arm with quill knobs, the bumps where feathers anchor</td></tr>
+    </tbody>
+  </table>
+  <p>A fifth species, <i>V. osmolskae</i>, was already named in 2008 from slightly older rocks. The two new Velociraptor species come from two Mongolian sites of similar Late Cretaceous age, so they probably lived at the same time. Napoli compared the old lumping to mistaking lions, tigers and leopards for one species.</p>
 
-  <h3>What it locked, and what ANCE means</h3>
-  <p>The lock was found near Spanish silver coins and two coin weights, so it may have secured a small chest of valuables. The museum also suggests the chest could have held perishables such as documents or textiles that have long since rotted away. Live Science raises the tempting possibility that it fastened one of the three chests the Welsh lord impounded. Alastair Willis, the museum’s senior curator for numismatics, says the lock is unusual because it is so well preserved and is tied to a wreck with an exact date. Nobody knows whether ANCE was a name, a word, or just four letters.</p>
+  <h3>Not everyone is convinced yet</h3>
+  <p>Outside reaction, as reported by National Geographic, is mixed in a healthy way. Michael Pittman of the Chinese University of Hong Kong called the work innovative and said the differences match what his team has seen among other Gobi raptors. Christopher Brochu of the University of Iowa found the evidence convincing. Thomas Holtz of the University of Maryland is more cautious: the method rests on variation data from one group of living animals, alligators, and needs testing on more modern species to show it doesn’t invent species that aren’t there. Napoli himself says whether it’s the ultimate solution “remains to be seen,” and the team plans those modern-animal tests next. If it holds up, it could become a routine check before anyone names a new dinosaur.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>A brass letter-dial padlock from the <em>Ann Francis</em>, wrecked off south Wales on December 28, 1583, opens with the code ANCE.</li>
-      <li>Rather than risk guessing through more than 1,000 combinations on gritty dials, Cardiff researchers used micro-CT to match each ring’s internal notch to its letter.</li>
-      <li>The ship’s owner was a known smuggler trading wheat to Spain; what the lock secured, and what ANCE meant, are unknown.</li>
+      <li>A PNAS study splits the fossils filed as <i>Velociraptor mongoliensis</i> into four species, including the new genus <i>Pterolestes</i>, “feather thief.”</li>
+      <li>The method ignores traits that change with growth and compares early-fixed ones: nerve and vessel openings and how skull bones join.</li>
+      <li>It was built on alligator data; critics want it tested on more living animals to rule out false species.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://www.cardiff.ac.uk/news/view/3118948-ct-scans-help-unlock-400-year-old-mystery">CT scans help unlock 400-year-old mystery</a>
-    <span class="by">Cardiff University news</span>
-    <p>The researchers’ own announcement: how the scan worked, and comments from Williams, Willis and Hughes.</p>
-    <p class="more">For the ship’s smuggling backstory, the witch accusation and the impounded chests, read <a href="https://www.livescience.com/archaeology/cryptic-padlock-from-a-400-year-old-shipwreck-finally-opened-but-it-leaves-a-mystery">Live Science’s report</a>. ScienceDaily also carried the story on <a href="https://www.sciencedaily.com/releases/2026/12/261201005910.htm">December 5</a>.</p>
+    <a class="t" href="https://www.eurekalert.org/news-releases/1154783">New study finds that there were multiple species of Velociraptor</a>
+    <span class="by">American Museum of Natural History and Stony Brook University, December 7, 2026</span>
+    <p>The institutions’ release: the method, the four names and their meanings, and the authors’ next steps.</p>
+    <p class="more">For outside experts’ views, including the skeptics, read <a href="https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species">National Geographic’s story</a>; the museum’s own write-up is <a href="https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis">on its blog</a>.</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-07.html">Previous: Day 6</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-08.html">Previous: Day 7</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
 
 <script>
@@ -340,84 +308,52 @@
   "use strict";
   var el = function (id) { return document.getElementById(id); };
 
-  /* ---------- CNOT workbench ---------- */
-  if (el("cx")) {
-    var s = Math.SQRT1_2;
-    var STATES = { "0": [1, 0], "1": [0, 1], "+": [s, s], "-": [s, -s] };
-    var NAMES = { "0": "|0⟩", "1": "|1⟩", "+": "|+⟩", "-": "|−⟩" };
-    var LABELS = ["00", "01", "10", "11"];
-    var a = "+", b = "0", applied = false;
-
-    function tensor(x, y) { return [x[0] * y[0], x[0] * y[1], x[1] * y[0], x[1] * y[1]]; }
-    function close(u, v) { return Math.abs(u - v) < 1e-9; }
-    function factor(v) {
-      for (var ka in STATES) for (var kb in STATES) {
-        var t = tensor(STATES[ka], STATES[kb]);
-        for (var sg = -1; sg <= 1; sg += 2) {
-          if (t.every(function (x, i) { return close(sg * x, v[i]); })) return [ka, kb, sg];
-        }
-      }
-      return null;
-    }
-    function fmt(x) {
-      if (close(x, 0)) return "0";
-      var r = Math.abs(x).toFixed(2).replace(/^0/, "");
-      return (x < 0 ? "−" : "+") + r.replace(/^\./, "0.");
-    }
-
-    var bars = el("cx-bars");
-    bars.innerHTML = LABELS.map(function (l, i) {
-      return '<div class="bar" style="grid-template-columns:40px 1fr 56px"><span>' + l + '</span><span class="track"><span class="fill" id="cx-f' + i + '" style="display:block;width:0%"></span></span><span class="val" id="cx-v' + i + '"></span></div>';
-    }).join("");
-
-    function mark(groupId, v) {
-      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
-        var on = btn.getAttribute("data-v") === v;
-        btn.classList.toggle("solid", on);
-        btn.setAttribute("aria-pressed", on ? "true" : "false");
-      });
-    }
-
+  /* ---------- One-qubit X-gate calibration ---------- */
+  if (el("cal")) {
+    var slider = el("cal-a");
+    var target = 0.62;          /* hidden right pulse strength (illustrative) */
+    var anim = null;
     function draw() {
-      var v = tensor(STATES[a], STATES[b]);
-      if (applied) { var t = v[2]; v[2] = v[3]; v[3] = t; }
-      v.forEach(function (x, i) {
-        el("cx-f" + i).style.width = Math.round(x * x * 100) + "%";
-        el("cx-v" + i).textContent = fmt(x);
-      });
-      mark("cx-a", a); mark("cx-b", b);
-      var go = el("cx-go");
-      go.textContent = applied ? "Undo CNOT" : "Apply CNOT";
-      go.setAttribute("aria-pressed", applied ? "true" : "false");
-
-      var title, note, f = factor(v);
-      var start = "A = " + NAMES[a] + ", B = " + NAMES[b];
-      if (!applied) {
-        title = "Before the gate: " + start;
-        note = "A product state: each amplitude is A’s amplitude times B’s. Now press Apply CNOT.";
-      } else if (!f) {
-        title = "Entangled";
-        note = "No pair of single-qubit states multiplies out to these amplitudes: the 00 and 11 amplitudes multiplied don’t equal the 01 and 10 amplitudes multiplied. Measured, the two qubits are linked. Entanglement is the next stop.";
-      } else {
-        title = "Still a product: A = " + NAMES[f[0]] + ", B = " + NAMES[f[1]];
-        if (f[0] !== a && f[1] === b) note = "The control changed and the target didn’t. Flipping |−⟩ only multiplies it by −1, and that minus sign lands on A’s |1⟩ half: phase kickback.";
-        else if (f[0] === a && f[1] !== b) note = "The control was 1, so the target flipped, exactly like XOR on ordinary bits.";
-        else if (f[0] === a && f[1] === b && (b === "+" || b === "-") && a !== "0") note = (b === "+" ? "Flipping |+⟩ leaves it unchanged, so" : "Here") + " CNOT has no visible effect on this input.";
-        else if (f[0] === a && f[1] === b) note = "The control was 0, so nothing happened.";
-        else note = "Both qubits’ descriptions changed, but the pair is still a product of two independent states.";
+      var a = +slider.value;
+      var theta = Math.PI * a / target;
+      var p1 = Math.pow(Math.sin(theta / 2), 2);
+      var err = 1 - p1;
+      el("cal-av").textContent = a.toFixed(3);
+      el("cal-p").style.width = (p1 * 100).toFixed(1) + "%";
+      el("cal-pv").textContent = (p1 * 100 >= 99.95 ? (p1 * 100).toFixed(2) : (p1 * 100).toFixed(1)) + "%";
+      el("cal-e").style.width = Math.min(100, err * 100 / 1 * 100).toFixed(1) + "%";
+      el("cal-ev").textContent = err < 0.0001 ? "<0.01%" : (err * 100 < 1 ? (err * 100).toFixed(2) : (err * 100).toFixed(1)) + "%";
+      var note;
+      if (err < 0.001) note = "Calibrated: under 0.1% error, a 99.9% gate. Now try letting the chip drift.";
+      else if (err < 0.01) note = "Close. The arrow lands just short of or past the south pole; a few tenths of a percent of |0⟩ is left over.";
+      else if (theta < Math.PI) note = "Too weak: the arrow stops short of |1⟩. Turn the strength up.";
+      else note = "Too strong: the arrow overshoots the pole and comes back up. Turn it down.";
+      el("cal-note").textContent = note;
+    }
+    function stop() { if (anim) { clearInterval(anim); anim = null; } }
+    slider.addEventListener("input", function () { stop(); draw(); });
+    el("cal-auto").addEventListener("click", function () {
+      stop();
+      /* coarse scan, then step toward the best point, as a real routine would */
+      var best = 0, bestP = -1;
+      for (var a = 0; a <= 1.2; a += 0.005) {
+        var p = Math.pow(Math.sin(Math.PI * a / target / 2), 2);
+        if (p > bestP) { bestP = p; best = a; }
       }
-      el("cx-title").textContent = title;
-      el("cx-note").textContent = note;
-    }
-
-    function wire(groupId, setter) {
-      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
-        btn.addEventListener("click", function () { setter(btn.getAttribute("data-v")); applied = false; draw(); });
-      });
-    }
-    wire("cx-a", function (v) { a = v; });
-    wire("cx-b", function (v) { b = v; });
-    el("cx-go").addEventListener("click", function () { applied = !applied; draw(); });
+      var start = +slider.value, steps = 24, i = 0;
+      anim = setInterval(function () {
+        i++;
+        slider.value = (start + (best - start) * i / steps).toFixed(3);
+        draw();
+        if (i >= steps) stop();
+      }, 30);
+    });
+    el("cal-drift").addEventListener("click", function () {
+      stop();
+      target = target * (Math.random() < 0.5 ? 0.97 : 1.03);
+      draw();
+      el("cal-note").textContent = "The chip drifted by 3%. The setting that was right is now off: " + el("cal-ev").textContent + " error. Recalibrate.";
+    });
     draw();
   }
 })();
