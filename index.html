@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 8, December 9 – Daily Brief</title>
-<meta name="description" content="News day: an AI agent that calibrates quantum chips on its own, Anthropic’s randomized trial of coding agents for social scientists, and the Velociraptor that turned out to be four animals.">
+<title>Day 9, December 10 – Daily Brief</title>
+<meta name="description" content="Learn day: entanglement and why it can't send messages, HTTP methods, status codes and REST, how to write prompts that work, and volcanic rocks 6 km down the Mariana Trench that record the deepest explosive eruption yet found.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,291 +16,387 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Wednesday, December 9, 2026</p>
-  <h1>Day 8: an agent that tunes qubits, a trial that counts papers, four raptors in one</h1>
-  <p class="lede">A news day. Quantum Machines launched Quanta, an AI agent it says can take a never-seen quantum chip and calibrate its gates without a physicist at the controls; a slider below lets you do one calibration step by hand. Anthropic published a randomized trial that gave 400 social scientists Claude Code: they started more projects, but didn’t finish more papers. And the fossils long filed as one Velociraptor species turn out, by a new statistical test, to be four.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="85.5" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot next" style="left:37.09%"></i><i class="dot" style="left:45.70%"></i><i class="dot" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">4/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="8.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot next" style="left:9.95%"></i><i class="dot" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">1/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="79.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot next" style="left:34.22%"></i><i class="dot" style="left:42.11%"></i><i class="dot" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">4/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done today" style="left:44.7%"></i></span><span class="count">8 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Thursday, December 10, 2026</p>
+  <h1>Day 9: qubits that agree too well, the grammar of the web, how to brief a model, an eruption 6 km down</h1>
+  <p class="lede">A learn day, and a full one: software engineering makes its weekly appearance. On the quantum line, entanglement itself: what it means for two qubits to share one state, why that is stranger than a pair of matched gloves, and why it still can’t carry a message. A simulator lets you measure a few hundred pairs yourself. On the systems line, the request and response from stop 1 up close: HTTP methods, status codes, and what makes an API “RESTful.” On the AI line, now that you know how assistants are trained, how to ask one for what you want. And in the wildcard, a robot sub found volcanic rocks 6,148 metres down the wall of the Mariana Trench, from an eruption the pressure there should have smothered.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="111.3" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done today" style="left:37.09%"></i><i class="dot next" style="left:45.70%"></i><i class="dot" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">5/12</span></a><a class="row" href="#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done today" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="102.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done today" style="left:34.22%"></i><i class="dot next" style="left:42.11%"></i><i class="dot" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">5/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done today" style="left:50.7%"></i></span><span class="count">9 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing news</p>
-  <h2>An AI agent now claims to calibrate a quantum chip on its own</h2>
-  <p class="dek">Before a quantum computer can run a single gate, someone has to tune every qubit by hand, and keep tuning it. Quantum Machines says its new agent, Quanta, can do that from scratch while the physicist goes for coffee.</p>
+  <p class="kicker">Quantum computing, stop 5 of 12</p>
+  <h2>Entanglement: two qubits that agree no matter how you ask, and still can’t send a message</h2>
+  <p class="dek">Correlation by itself is ordinary; a pair of gloves has it. What makes entanglement quantum is that the agreement holds for questions that can’t both have answers at once.</p>
 
-  <p>So far on this line you have treated gates as perfect: X flips the arrow, H tips it to the equator, CNOT flips a target only when the control is 1. On Monday’s news day you saw why “perfect” is the whole game: if each gate succeeds with probability <i>f</i>, a run of <i>n</i> gates comes out clean about <i>f</i><sup>n</sup> of the time. Today’s story is about the unglamorous job that decides <i>f</i> in the first place: calibration.</p>
+  <p>Day 7 ended with a recipe. Put one qubit in |+⟩, apply CNOT with a second qubit in |0⟩, and you get (|00⟩ + |11⟩)/√2, a state that can’t be split into “this qubit’s state” times “that qubit’s state.” That is entanglement, and it is the resource behind teleportation, quantum cryptography and most quantum speedups. It is also the part of quantum mechanics Einstein found hardest to accept, which he called spooky action at a distance.</p>
+  <p>Today’s guide is “Entanglement Made Simple,” a 2016 column for Quanta Magazine by Frank Wilczek, a Nobel laureate in physics at MIT. Instead of qubits he uses imaginary cakes that come out of the oven either square or round, and it turns out that is all you need to see what is strange and what isn’t.</p>
 
-  <h3>What happened</h3>
-  <p>On December 8, at the Q2B conference in Chicago, the control-systems company Quantum Machines launched <em>Quanta</em>, which it calls an agentic AI system built into its control hardware and software. Quantum Machines doesn’t make qubits; it makes the electronics and software that drive them, the boxes that send precisely shaped microwave pulses into the chip. Its pitch for Quanta is that you can connect a processor whose properties nobody has measured yet, ask the agent to bring it up, and get back calibrated gates without human intervention.</p>
-  <p>According to the company’s release, the agent:</p>
-  <ul>
-    <li><b>Starts from nothing.</b> It takes processors with tens of qubits from an uncharacterized state to working gates.</li>
-    <li><b>Reasons about failures.</b> When a calibration step fails, it works out why and changes the plan while running, instead of stopping like a fixed script.</li>
-    <li><b>Learns per chip.</b> Each run on a given chip is meant to make the next one better.</li>
-    <li><b>Is built on outside models.</b> It combines third-party AI reasoning models with the company’s own physics know-how and live access to the hardware. Quantum Machines says it works across qubit types and alongside coding tools like Claude Code or Cursor.</li>
-  </ul>
-  <p>It is running now at the Illinois Quantum Computing Center, the Illinois Quantum and Microelectronics Park, Academia Sinica in Taiwan and on the company’s own systems, with Seoul National University due to start this month. Other customers get it in early 2027.</p>
+  <h3>Entangled just means “not independent”</h3>
+  <p>Wilczek starts with ordinary objects. Two things are <em>independent</em> if learning about one tells you nothing about the other. They are <em>entangled</em>, in his plain sense, if it does. Bake cakes in pairs from one batch of dough and check their shapes: if they always match, seeing one tells you the other. Nothing spooky there. Interacting things become correlated all the time; the electrons and nuclei in a molecule are entangled in exactly this sense.</p>
+  <p>In the notation from day 7, independence is the product rule: two qubits with nothing to do with each other have amplitudes that multiply. Entanglement is when no such factoring exists. Wilczek writes the independent pair as (A■ + A●)(B■ + B●) and the entangled pair as A■B■ + A●B●: only “both square” and “both round” are possible, each half the time.</p>
+  <p>Mail one glove of a pair to Vancouver and the other to Sydney, and whoever opens a box learns instantly which glove the other person has. No influence travels; the answer was in the boxes all along. If entanglement were only that, there would be nothing to explain. The question is whether the qubit version is just gloves.</p>
 
-  <h3>What calibration actually is</h3>
-  <p>Remember the X gate from stop 2: a rotation that carries the arrow from the north pole (|0⟩) to the south pole (|1⟩). On a superconducting chip, that rotation is a microwave pulse. How far the arrow turns depends on the pulse’s strength and length. Too weak and it stops short of the pole; too strong and it overshoots. Either way you get a little bit of |0⟩ left over, which is an error.</p>
-  <p>Nobody can compute the right pulse from a blueprint, because every qubit comes out of the factory slightly different: its own frequency, its own response. So you measure. You sweep the pulse strength, see where the arrow lands, fit a curve, pick the best value, then check it. Then you do the same for every qubit, every gate type and every pair of qubits that need a CNOT, in a careful order, because some settings depend on others. Try one step yourself.</p>
+  <h3>The twist: questions that exclude each other</h3>
+  <p>Wilczek’s cakes have a second property, colour, red or blue. In the quantum version, which he calls q-ons, you can ask a cake its shape or its colour, but not both. Asking one scrambles the answer to the other. This is <em>complementarity</em>, and for a qubit it is something you have already met: measuring in the 0/1 basis versus the +/− basis. A qubit in |0⟩ has a definite answer to “0 or 1?” and a coin-toss answer to “+ or −?”. Day 3’s Hadamard gate swaps which question gets the definite answer.</p>
+  <p>He draws two lessons that are worth memorising. A property nobody measured need not have a value. And measuring is an action that changes the thing measured, not a passive peek.</p>
+  <p>Now the Bell pair. Measure both qubits in the 0/1 basis and they always agree. Rewrite the same state in the +/− basis and you get (|++⟩ + |−−⟩)/√2: measure both that way and they <em>also</em> always agree. Measure one each way and there is no correlation at all. Each qubit alone is a fair coin every time.</p>
 
-  <figure id="cal">
+  <table class="compare">
+    <thead><tr><th>How each side measures</th><th>Bell pair</th><th>Glove pair (pre-set 00 or 11)</th></tr></thead>
+    <tbody>
+      <tr><td>Both 0/1</td><td>Always agree</td><td>Always agree</td></tr>
+      <tr><td>Both +/−</td><td>Always agree</td><td>Agree half the time</td></tr>
+      <tr><td>One each way</td><td>Agree half the time</td><td>Agree half the time</td></tr>
+    </tbody>
+  </table>
+  <p class="note">The glove pair is a classical mixture: each pair is secretly 00 or 11, chosen at random. Asked the +/− question, a definite 0 or 1 gives a coin toss, so the two sides stop agreeing.</p>
+
+  <p>The glove pair can match on one question. The Bell pair matches on two questions that, for any single qubit, can’t both have definite answers. That is what gloves can’t fake, and it is why entanglement is a genuinely quantum thing rather than shared bookkeeping.</p>
+
+  <h3>Try it: measure a few hundred pairs</h3>
+  <p>Choose a pair, choose how each side measures, then run 200 pairs. Watch two numbers: how often the two sides agree, and what Alice sees on her own.</p>
+
+  <figure class="stepper" id="ent">
     <div class="fig">
-      <label class="readout" for="cal-a" style="display:block;margin:0 0 4px">Pulse strength: <b id="cal-av">0.500</b> (arbitrary units)</label>
-      <input id="cal-a" type="range" min="0" max="1.2" step="0.005" value="0.5">
-      <div class="bars" style="margin-top:10px">
-        <div class="bar" style="grid-template-columns:96px 1fr 58px"><span>Ends in |1⟩</span><span class="track"><span class="fill" id="cal-p" style="display:block;width:50%"></span></span><span class="val" id="cal-pv">50%</span></div>
-        <div class="bar picked" style="grid-template-columns:96px 1fr 58px"><span>X gate error</span><span class="track"><span class="fill" id="cal-e" style="display:block;width:50%"></span></span><span class="val" id="cal-ev">50%</span></div>
+      <p class="readout" style="margin:0 0 4px">Source makes:</p>
+      <div class="controls" style="margin-top:0" id="ent-pair">
+        <button type="button" class="btn" data-v="bell">Bell pairs</button>
+        <button type="button" class="btn" data-v="glove">Glove pairs</button>
+      </div>
+      <p class="readout" style="margin:10px 0 4px">Alice measures:</p>
+      <div class="controls" style="margin-top:0" id="ent-a">
+        <button type="button" class="btn" data-v="z">0 or 1?</button>
+        <button type="button" class="btn" data-v="x">+ or −?</button>
+      </div>
+      <p class="readout" style="margin:10px 0 4px">Bob measures:</p>
+      <div class="controls" style="margin-top:0" id="ent-b">
+        <button type="button" class="btn" data-v="z">0 or 1?</button>
+        <button type="button" class="btn" data-v="x">+ or −?</button>
       </div>
       <div class="controls">
-        <button type="button" class="btn" id="cal-auto">Auto-calibrate</button>
-        <button type="button" class="btn" id="cal-drift">Let the chip drift</button>
+        <button type="button" class="btn solid" id="ent-go">Measure 200 pairs</button>
       </div>
-      <p class="readout" id="cal-note" aria-live="polite" style="margin:10px 0 0;min-height:3em"></p>
+      <div class="bars" id="ent-bars" role="img" aria-label="Share of pairs where Alice and Bob agree, and share of Alice's results that came out 0 or plus" style="margin-top:12px">
+        <div class="bar" style="grid-template-columns:96px 1fr 48px"><span>Agree</span><span class="track"><span class="fill" id="ent-f0" style="display:block;width:0%"></span></span><span class="val" id="ent-v0">–</span></div>
+        <div class="bar" style="grid-template-columns:96px 1fr 48px"><span>Alice: 0 or +</span><span class="track"><span class="fill" id="ent-f1" style="display:block;width:0%"></span></span><span class="val" id="ent-v1">–</span></div>
+      </div>
+      <p class="readout" id="ent-log" style="margin:10px 0 0;font-variant-numeric:tabular-nums"></p>
+      <div class="panel" aria-live="polite">
+        <h4 id="ent-title">Press measure</h4>
+        <p id="ent-note">Each run draws fresh random results, so the numbers wobble a little around the true values.</p>
+      </div>
     </div>
-    <figcaption>Illustrative model of a single X-gate calibration. The arrow turns by an angle proportional to pulse strength, and the chance of ending in |1⟩ is sin²(angle/2). The right strength is hidden, as it is on a real chip. The error bar is stretched so small errors stay visible: full width is 1%.</figcaption>
+    <figcaption>A simulation using the rules in the table above. Try Bell pairs with both sides on + or −, then glove pairs with the same settings. Then notice that Alice’s own bar never moves far from 50%, whatever Bob does.</figcaption>
   </figure>
 
-  <p>Two things in that toy carry over to the real thing. First, near the right value the error is tiny but very sensitive: a few percent off in pulse strength already costs a few tenths of a percent of fidelity, which is the difference between 99.9% and 99.7%. Second, the right value moves. Real qubits drift as temperature, stray charges and nearby materials change, so a chip calibrated in the morning may need retuning by afternoon. Calibration is not a setup step; it is maintenance that never ends.</p>
+  <h3>Why it can’t send a message</h3>
+  <p>Here is the worry. Alice measures her qubit in Vancouver and instantly knows what Bob in Sydney will get if he asks the same question. Has something travelled faster than light? Wilczek’s answer is no, and the simulator shows why. Alice’s results on their own are a fair coin whatever Bob chooses to do. Bob can’t pick Alice’s outcome, and nothing Bob does shifts her 50/50. The agreement only appears when they put their two lists side by side, and to do that one of them has to send the list by phone, email or post, no faster than light. Entanglement gives you correlation, not communication.</p>
+  <p>That has a practical consequence you will meet in a few stops. Quantum teleportation, which moves a qubit’s state using a shared Bell pair, also needs two ordinary bits sent the slow way. Without them, the receiver holds noise.</p>
 
-  <figure>
-    <div class="fig">
-      <svg viewBox="0 0 340 246" role="img" aria-label="Diagram of the calibration loop: measure, fit, adjust, check, and back to measure. Each turn tunes one setting on one qubit or pair. Beside it, three ways the loop has been run: by a physicist by hand, taking weeks to months for a modest chip; by fixed scripts, which stop when something unexpected happens; and by an agent, which Quantum Machines claims can diagnose failures and adapt.">
-        <defs><marker id="cl-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
-        <rect x="64" y="6" width="88" height="34" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="108" y="28" text-anchor="middle" class="svg-ink" font-size="12.5" font-weight="700">measure</text>
-        <rect x="128" y="74" width="88" height="34" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="172" y="96" text-anchor="middle" class="svg-ink" font-size="12.5" font-weight="700">fit a curve</text>
-        <rect x="64" y="138" width="88" height="34" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="108" y="160" text-anchor="middle" class="svg-ink" font-size="12.5" font-weight="700">adjust pulse</text>
-        <rect x="0" y="74" width="88" height="34" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="44" y="96" text-anchor="middle" class="svg-ink" font-size="12.5" font-weight="700">check gate</text>
-        <path d="M152 24 C 170 30 176 50 176 70" class="svg-stroke-c" stroke-width="2" fill="none" marker-end="url(#cl-ah)"/>
-        <path d="M176 112 C 176 132 170 150 156 154" class="svg-stroke-c" stroke-width="2" fill="none" marker-end="url(#cl-ah)"/>
-        <path d="M64 154 C 46 150 40 132 40 112" class="svg-stroke-c" stroke-width="2" fill="none" marker-end="url(#cl-ah)"/>
-        <path d="M40 70 C 40 50 46 30 60 25" class="svg-stroke-c" stroke-width="2" fill="none" marker-end="url(#cl-ah)"/>
-                <text x="236" y="22" class="svg-ink" font-size="11.5" font-weight="700">Who runs it</text>
-        <text x="236" y="44" class="svg-ink" font-size="11.5">physicist:</text>
-        <text x="236" y="58" class="svg-muted" font-size="10.5">weeks to months</text>
-        <text x="236" y="72" class="svg-muted" font-size="10.5">for a modest chip</text>
-        <text x="236" y="98" class="svg-ink" font-size="11.5">fixed script:</text>
-        <text x="236" y="112" class="svg-muted" font-size="10.5">fast, but stops on</text>
-        <text x="236" y="126" class="svg-muted" font-size="10.5">a surprise</text>
-        <text x="236" y="152" class="svg-c" font-size="11.5" font-weight="700">agent:</text>
-        <text x="236" y="166" class="svg-muted" font-size="10.5">diagnoses and</text>
-        <text x="236" y="180" class="svg-muted" font-size="10.5">adapts (claimed)</text>
-        <line x1="226" y1="34" x2="226" y2="186" class="svg-stroke-rule" stroke-width="1.2"/>
-        <text x="108" y="196" text-anchor="middle" class="svg-muted" font-size="11">repeat for every qubit, gate and pair</text>
-        <text x="170" y="222" text-anchor="middle" class="svg-ink" font-size="11.5">Drift means the loop never really stops:</text>
-        <text x="170" y="238" text-anchor="middle" class="svg-ink" font-size="11.5">settings that were right this morning slip.</text>
-      </svg>
-    </div>
-    <figcaption>Schematic. The “weeks to months” figure is from a 2024 Quantum Machines and Rigetti release describing manual calibration; the agent’s abilities are the company’s claims.</figcaption>
-  </figure>
+  <h3>Could the answers have been pre-set all along?</h3>
+  <p>Einstein’s hope was that each particle carries hidden instructions, like a glove that “knows” it is a left. Wilczek’s cleanest argument against that uses three entangled q-ons, a GHZ state, named after Greenberger, Horne and Zeilinger. Call a round or blue result “odd one out” and count them. Quantum mechanics predicts, and experiments confirm:</p>
+  <ul>
+    <li>When any two sides ask shape and the third asks colour, the count is always even (0 or 2).</li>
+    <li>When all three ask colour, the count is always odd (1 or 3).</li>
+  </ul>
+  <p>Suppose each cake secretly carries a shape answer and a colour answer. There are three ways to pick which side asks colour in the first rule, so add those three counts. Every shape answer appears twice, which adds an even amount, and each colour answer appears once. Three even counts sum to an even number, so the three colour answers together must be even. The second rule says they are odd. A programmer would call it a parity contradiction: no assignment of hidden values satisfies all four rules, so the answers can’t have existed before anyone asked. Physicist Sidney Coleman’s phrase for this, quoted by Wilczek: “quantum mechanics in your face.”</p>
+  <p>The two-particle version of this argument is John Bell’s inequality from the 1960s, a limit on how strongly pre-set instructions could ever correlate. Experiments by John Clauser and later Alain Aspect showed real entangled photons break that limit, and Anton Zeilinger’s group built on them, including teleporting a quantum state from one particle to another. The three shared the 2022 Nobel Prize in Physics for it.</p>
 
-  <h3>The numbers, and what they don’t say</h3>
-  <p>In early demonstrations in its lab at the Illinois center, Quantum Machines reports a median single-qubit gate fidelity of 99.9% and a two-qubit fidelity of 98.7%, and says these beat fixed calibration workflows. Put the two-qubit number into Monday’s rule: at 98.7% per gate, a clean run becomes a coin toss after about 53 CNOTs. That is respectable for a lab chip and far from useful computation, which is why error correction keeps coming up on this line.</p>
-  <p>Treat the figures with care. They are the company’s own, from its own lab, and the release gives no baseline for the comparison, no details of the chips and no independent check. For context, the same company ran a contest with Rigetti in December 2024 where outside teams used AI to calibrate a 9-qubit chip; one reported 99.9% single-qubit and 98.5% two-qubit fidelity. Quanta’s numbers are in the same range. What’s new is the claim that a general-purpose agent, not a purpose-built optimizer, can run the whole bring-up and handle surprises.</p>
-
-  <h3>Why it matters</h3>
-  <p>Calibration is one of the quiet reasons qubit counts grow slowly. Every new qubit adds settings to tune, and every pair that needs a CNOT adds more, and they interact. Tomorrow’s learn stop is <em>entanglement</em>, the thing a CNOT creates when its control qubit is in superposition. Entangling gates are exactly the ones that are hardest to tune: the two-qubit error rate above is about thirteen times the one-qubit one. If software can take that tuning off physicists’ hands, labs can build and test chips faster. It is also a neat crossover with the AI line: the same kind of agent that writes code is now being trusted with lab instruments, and Quantum Machines says every step it takes is visible and reviewable.</p>
-
-  <h3>Also this week</h3>
-  <ol class="timeline">
-    <li class="hl"><b>December 8</b>Quantum Machines launches Quanta at Q2B in Chicago.</li>
-    <li><b>December 8</b>Atom Computing, which builds neutral-atom machines, announces a $355 million Series D at a $6 billion valuation.</li>
-    <li><b>December 8</b>France’s Quobly expands its Series A to €140 million for silicon-spin qubits, the same family as Diraq and Quantum Motion in Monday’s UK story.</li>
-    <li><b>Early 2027</b>Quanta due for Quantum Machines’ wider customer base.</li>
-  </ol>
+  <h3>Why the hardware people care</h3>
+  <p>For a quantum computer, entanglement is the point. Day 7 showed that n qubits need 2ⁿ amplitudes; if the qubits stayed in product states, you could describe them with just two amplitudes each, and an ordinary computer could keep up easily. Entangled states are what fill the full exponential space. They are also fragile: any stray interaction with the environment entangles the qubits with it, and the delicate correlations leak away. That leak, decoherence, is the subject of the noise stop later on this line, and it is why companies quote how faithfully they can make a Bell pair.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Quantum Machines launched Quanta, an AI agent it says can take an uncharacterized chip with tens of qubits to calibrated gates without human intervention.</li>
-      <li>Calibration means tuning each pulse so gates like X and CNOT rotate exactly right; qubits drift, so it never ends, and it gets harder as chips grow.</li>
-      <li>The reported 99.9% one-qubit and 98.7% two-qubit fidelities are the company’s own early figures, with no published baseline.</li>
+      <li>Two qubits are entangled when their joint state can’t be written as one state per qubit; measuring one tells you about the other, yet each alone looks like a fair coin.</li>
+      <li>What gloves can’t fake: a Bell pair agrees whether both sides measure 0/1 or both measure +/−, and Bell and GHZ tests rule out answers set in advance.</li>
+      <li>Entanglement can’t send messages: one side’s results stay 50/50 whatever the other does, and the correlation only shows once the lists are compared over an ordinary channel.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/">Quantum Machines launches Quanta AI system for autonomous quantum processor calibration</a>
-    <span class="by">Quantum Machines, via The Quantum Insider, December 8, 2026</span>
-    <p>The company’s release: what the agent does, where it runs, the fidelity figures and the founders’ pitch.</p>
-    <p class="more">For the 2024 contest and the manual-calibration baseline, see <a href="https://www.quantum-machines.co/press-release/quantum-machines-and-rigetti-announce-successful-ai-powered-calibration-of-a-quantum-computer/">Quantum Machines and Rigetti’s 2024 release</a>. The week’s other funding news is collected in <a href="https://drbobsutor.substack.com/p/daily-quantum-update-for-tuesday-625">Bob Sutor’s daily quantum update</a>.</p>
+    <a class="t" href="https://www.quantamagazine.org/entanglement-made-simple-20160428/">Entanglement Made Simple</a>
+    <span class="by">Frank Wilczek, Quanta Magazine, April 28, 2016</span>
+    <p>Read sections one to three: classical entanglement and complementarity with cakes, the EPR effect and why it isn’t signalling, and the GHZ argument. The last section, on entangled histories and many worlds, is optional and more speculative.</p>
+    <p class="more">For the experiments that settled it, see the Nobel committee’s <a href="https://nobelprize.org/prizes/physics/2022/press-release/">2022 press release</a> on Aspect, Clauser and Zeilinger.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop:</b> reading quantum circuits: the wire diagrams every algorithm is drawn in, and how to trace a state through one.</span></p>
+</article>
+
+<!-- ============================ SYSTEMS ============================ -->
+<article class="story" id="systems" data-track="systems">
+  <p class="kicker">Software engineering, stop 2 of 14</p>
+  <h2>HTTP up close: the verbs, the status codes, and what “RESTful” really means</h2>
+  <p class="dek">Every request is a short text message with a verb and a path, and every response starts with a three-digit code. Learn the rules behind them and most API design decisions make themselves.</p>
+
+  <p>Stop 1 traced a page load from typing a URL to pixels on the screen. Two of its steps, “send the request” and “build the response,” were black boxes. Today opens them. Whether you are calling <code>fetch()</code> from a React component or designing the endpoint it calls, you are writing and reading HTTP messages, and the protocol has opinions about how they should look.</p>
+  <p>Today’s main guide is MDN’s “Overview of HTTP,” the clearest short introduction to the protocol, paired with Microsoft’s Azure guide to web API design for the REST half.</p>
+
+  <h3>A message you could type by hand</h3>
+  <p>HTTP was designed to be human-readable. A request is a <em>start line</em> (method, path, version), then <em>headers</em>, one per line, then a blank line and an optional <em>body</em>. A response has the same shape, except its start line carries a status code. HTTP/2 and HTTP/3 send these as compressed binary frames, but the meaning of each part is unchanged, which is why your browser’s network tab can still show them like this.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 318" role="img" aria-label="An example HTTP request and response. Request: start line GET /api/orders?status=shipped HTTP/1.1, then headers Host, Accept and Authorization, then no body. Response: start line HTTP/1.1 200 OK, headers Content-Type and Cache-Control, a blank line, and a JSON body.">
+        <g font-size="11" class="svg-muted">
+          <text x="10" y="16">Request · start line</text>
+          <text x="10" y="58">headers</text>
+          <text x="10" y="150">Response · start line</text>
+          <text x="10" y="192">headers</text>
+          <text x="10" y="258">blank line, then body</text>
+        </g>
+        <rect x="8" y="22" width="324" height="22" rx="5" class="svg-c" opacity=".16"/>
+        <rect x="8" y="64" width="324" height="58" rx="5" class="svg-paper svg-stroke-rule" stroke-width="1.2"/>
+        <rect x="8" y="156" width="324" height="22" rx="5" class="svg-c" opacity=".16"/>
+        <rect x="8" y="198" width="324" height="40" rx="5" class="svg-paper svg-stroke-rule" stroke-width="1.2"/>
+        <rect x="8" y="264" width="324" height="44" rx="5" class="svg-paper svg-stroke-rule" stroke-width="1.2"/>
+        <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" class="svg-ink">
+          <text x="16" y="37"><tspan class="svg-c" font-weight="700">GET</tspan> /api/orders?status=shipped HTTP/1.1</text>
+          <text x="16" y="80">Host: api.example.com</text>
+          <text x="16" y="96">Accept: application/json</text>
+          <text x="16" y="112">Authorization: Bearer eyJhbGci…</text>
+          <text x="16" y="171">HTTP/1.1 <tspan class="svg-c" font-weight="700">200</tspan> OK</text>
+          <text x="16" y="214">Content-Type: application/json</text>
+          <text x="16" y="230">Cache-Control: max-age=60</text>
+          <text x="16" y="282">[{"id":3,"status":"shipped"},</text>
+          <text x="16" y="298"> {"id":7,"status":"shipped"}]</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>An illustrative request and response. A GET carries no body; the response’s body is the data. Headers are where almost every HTTP feature lives: caching, authentication, content negotiation, cookies.</figcaption>
+  </figure>
+
+  <p>MDN stresses two design choices. HTTP is <em>extensible</em>: headers arrived with HTTP/1.0, and any client and server can agree on a new one, which is how features like CORS were added without changing the protocol. And HTTP is <em>stateless, but not sessionless</em>: each request stands alone, and the server remembers nothing between them unless you build that in. Cookies are the classic way, a header the server sets and the browser sends back on later requests, which is how a shopping basket survives a page change.</p>
+
+  <h3>Methods: what the verb promises</h3>
+  <p>The method tells the server what you intend. The everyday five are GET (read), POST (submit or create), PUT (replace), PATCH (partly update) and DELETE. The HTTP standard attaches two promises to them that matter more than the names.</p>
+  <p>A <em>safe</em> method doesn’t change anything on the server; it only reads. Browsers, crawlers and prefetchers assume they can call safe methods freely, which is why a “delete” link that uses GET is a classic bug. An <em>idempotent</em> method gives the same end result whether you send it once or five times. Deleting order 7 twice leaves it just as deleted; replacing it with the same content twice leaves the same content. That makes idempotent requests safe to retry after a timeout, when you don’t know whether the first one arrived.</p>
+
+  <table class="compare">
+    <thead><tr><th>Method</th><th>Safe</th><th>Idempotent</th><th>Typical use</th></tr></thead>
+    <tbody>
+      <tr><td>GET</td><td>Yes</td><td>Yes</td><td>Read a resource</td></tr>
+      <tr><td>HEAD</td><td>Yes</td><td>Yes</td><td>GET without the body</td></tr>
+      <tr><td>PUT</td><td>No</td><td>Yes</td><td>Replace a whole resource</td></tr>
+      <tr><td>DELETE</td><td>No</td><td>Yes</td><td>Remove a resource</td></tr>
+      <tr><td>POST</td><td>No</td><td>No</td><td>Create, or submit for processing</td></tr>
+      <tr><td>PATCH</td><td>No</td><td>No</td><td>Change part of a resource</td></tr>
+    </tbody>
+  </table>
+  <p class="note">From MDN’s method reference, which also lists OPTIONS (used by CORS preflight), TRACE, CONNECT, and a newer QUERY method: a GET that is allowed to carry a body.</p>
+  <p>POST is the one to respect. Send “create an order” twice and you may get two orders, which is why checkout buttons disable themselves after a click and why payment APIs commonly let you attach a unique key so the server can spot a repeat.</p>
+
+  <h3>Status codes: the first digit tells you who to blame</h3>
+  <p>The response’s three-digit code is grouped by its first digit. Stop 1 met two of them: 200, and 304 Not Modified, the cache saying “your copy is still good.”</p>
+  <table class="compare">
+    <thead><tr><th>Class</th><th>Meaning</th><th>Ones you’ll see</th></tr></thead>
+    <tbody>
+      <tr><td>1xx</td><td>Informational</td><td>101 Switching Protocols (WebSockets)</td></tr>
+      <tr><td>2xx</td><td>It worked</td><td>200 OK, 201 Created, 204 No Content</td></tr>
+      <tr><td>3xx</td><td>Look elsewhere</td><td>301 Moved Permanently, 304 Not Modified</td></tr>
+      <tr><td>4xx</td><td>The client got it wrong</td><td>400, 401, 403, 404, 409 Conflict, 429 Too Many Requests</td></tr>
+      <tr><td>5xx</td><td>The server got it wrong</td><td>500, 502 Bad Gateway, 503 Unavailable</td></tr>
+    </tbody>
+  </table>
+  <p>The split between 4xx and 5xx is the useful part. A 4xx means retrying the same request won’t help; fix the request. A 5xx means the request may be fine and the server failed, so a retry, of an idempotent request, might work. One frontend trap: <code>fetch()</code> only rejects on a network failure. A 404 or a 500 still resolves normally, so always check <code>response.ok</code>, which is true only for 200 to 299.</p>
+
+  <h3>REST: an API made of nouns</h3>
+  <p>REST is an architectural style described by Roy Fielding in his 2000 dissertation. Fielding was one of the authors of the HTTP specification, and REST is essentially “design your API the way the web already works.” The Azure guide boils it down to a few rules:</p>
+  <ul>
+    <li><b>Resources, named by nouns.</b> URLs name things, not actions: <code>/orders</code>, not <code>/create-order</code>. The method already says what to do.</li>
+    <li><b>A uniform interface.</b> The same handful of methods and status codes work on every resource, so a client that knows one endpoint can guess the rest.</li>
+    <li><b>Stateless requests.</b> Each request carries everything needed to handle it, so any server in a pool can answer, which is what makes load balancing (a later stop) easy.</li>
+  </ul>
+  <table class="compare">
+    <thead><tr><th>Request</th><th>What it does</th><th>Good reply</th></tr></thead>
+    <tbody>
+      <tr><td>GET /customers/5/orders</td><td>List customer 5’s orders</td><td>200 with the list</td></tr>
+      <tr><td>POST /orders</td><td>Create an order; the server picks its ID</td><td>201, with a Location header naming the new URL</td></tr>
+      <tr><td>PUT /orders/7</td><td>Replace order 7 with the full new version</td><td>200, or 204 with no body</td></tr>
+      <tr><td>PATCH /orders/7</td><td>Change only the fields sent</td><td>200; 409 if it clashes with the current state</td></tr>
+      <tr><td>DELETE /orders/7</td><td>Remove order 7</td><td>204; 404 if it never existed</td></tr>
+    </tbody>
+  </table>
+  <p>Some advice from the guide that saves pain later: keep URLs no deeper than collection, item, collection; don’t mirror your database tables, expose the business objects instead; return 202 Accepted with a status URL for slow jobs rather than holding the connection open; and page large lists with query parameters such as <code>?limit=25&amp;offset=50</code>, with a server-side maximum so nobody can ask for a million rows at once.</p>
+
+  <h3>How RESTful is your API, really?</h3>
+  <p>Leonard Richardson’s 2008 maturity model is a handy yardstick. Level 0 sends everything as POSTs to one URL, as SOAP services did. Level 1 gives each resource its own URL. Level 2 uses the HTTP methods and status codes properly; the guide notes that many published APIs sit around here. Level 3 adds <em>hypermedia</em>: responses include links to what you can do next, so the client follows links instead of hard-coding URLs, the way a browser follows links in HTML. That last level is what Fielding meant by REST, and it is rare in practice. Day to day, “RESTful” usually means level 2.</p>
+  <p>REST isn’t the only option. GraphQL sends one query to one endpoint and lets the client pick fields; gRPC uses binary messages for fast service-to-service calls. Both still usually travel over HTTP, so everything above about headers and status codes keeps paying off.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>An HTTP request is a method, path, headers and optional body; a response is a status code, headers and body. Each request stands alone, and cookies layer sessions on top.</li>
+      <li>GET and HEAD are safe; PUT and DELETE are idempotent and can be retried; POST and PATCH are neither, so repeats need care. 4xx means fix the request, 5xx means the server failed.</li>
+      <li>REST models an API as resources named by nouns, such as /customers/5/orders, acted on with standard methods: POST returns 201 with a Location header, DELETE returns 204.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://developer.mozilla.org/docs/Web/HTTP/Guides/Overview">Overview of HTTP</a>
+    <span class="by">MDN Web Docs, Mozilla</span>
+    <p>A short read covering the client, server and proxies, why HTTP is simple, extensible and stateless, the request–response flow, and the anatomy of both messages.</p>
+    <p class="more">For the API half, read Microsoft’s <a href="https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design">RESTful web API design</a> guide, especially the sections on resource URIs, method semantics and status codes. MDN’s <a href="https://developer.mozilla.org/en/docs/Web/HTTP/Reference/Methods">HTTP request methods</a> page has the full safe and idempotent table.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> databases: SQL versus NoSQL, and how an index turns a full scan into a quick lookup.</span></p>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI news</p>
-  <h2>A randomized trial gave 400 researchers Claude Code: more projects, not more papers</h2>
-  <p class="dek">Anthropic’s economists ran a proper experiment on whether coding agents speed up science. Six months in, the researchers who got free access started 14% more projects, but their finished output and its quality didn’t measurably change.</p>
+  <p class="kicker">AI, stop 5 of 13</p>
+  <h2>Prompting that works: brief the model like a brilliant new colleague</h2>
+  <p class="dek">A model only knows what is in its context window. Good prompts supply the context a smart newcomer would lack, show what good looks like, and put things where the model reads them best.</p>
 
-  <p>Almost every claim you hear about AI productivity comes from people who chose to use it. That is a problem: the people who adopt a tool early tend to be the ones who would have done well anyway. The only clean way around it is the method medicine uses for drugs, a randomized controlled trial. On December 7 Anthropic published one, on its own product, aimed at quantitative social scientists: economists, sociologists, political scientists and psychologists who spend much of their time cleaning data and writing analysis code.</p>
+  <p>Day 7 explained how a text predictor becomes an assistant: thousands of written examples of instructions and good answers, then training on people’s preferences. The result is a model that does what the text in front of it asks. That sounds like prompting should be easy, and mostly it is. But the model still works the way day 1 described: it predicts what comes next given everything in its context window (day 2). Everything you put in, and leave out, shifts those predictions. Prompting is the craft of putting in the right things.</p>
+  <p>Today’s guide is Anthropic’s “Prompting best practices,” the reference page in the Claude documentation. It is written for Claude but nearly all of it carries over to other models, and unlike many prompt-trick lists it explains why each technique helps.</p>
 
-  <h3>How the trial worked</h3>
-  <p>The authors, Thomas Lyttelton (University of Kentucky), Maxim Massenkoff (Anthropic) and Nathan Wilmers (MIT and Anthropic), recruited 1,208 research-active academics in the US and Canada in February and March. 248 of them already used coding agents; they were set aside as “early adopters” and followed, but not randomized. The other 960 were split by department: 400 got two months of free Claude Max, which includes Claude Code, plus a tutorial, starting March 26. The 560 controls got nothing. Everyone answered surveys at the start, three months and six months, the last in October.</p>
-  <p>The outcomes: how many empirical projects each person started, how many papers they sent out (submitted, resubmitted or posted), and the quality and effort of a recent draft, scored by Claude Opus 5.5 on six dimensions such as research design and whether the evidence supports the claims. The authors checked that the grader’s scores track real signals like journal placement. The main analyses were registered in advance, which stops researchers from picking the flattering result afterwards.</p>
+  <h3>The core idea: you are briefing a newcomer</h3>
+  <p>The guide’s central image is a “brilliant but new employee”: very capable, but with no idea of your norms, your project or your reasons. It even offers a test. Show your prompt to a colleague who knows nothing about the task. If they would be confused, the model will be too.</p>
+  <p>Two habits follow. First, be explicit about what you want, including the ambitious parts. Its example: “Create an analytics dashboard” gets you something basic, while adding “include as many relevant features and interactions as possible; go beyond the basics” gets you more, because the model doesn’t guess that you wanted more. Second, say <em>why</em>. A bare “NEVER use ellipses” works less well than explaining that the text will be read aloud by a speech engine that can’t pronounce them. With the reason, the model can generalise, and avoid other things the speech engine would stumble on.</p>
+
+  <table class="compare">
+    <thead><tr><th>Less effective</th><th>More effective</th></tr></thead>
+    <tbody>
+      <tr><td>Create an analytics dashboard</td><td>Same, plus: include many relevant features and interactions; go beyond the basics</td></tr>
+      <tr><td>NEVER use ellipses</td><td>The reply will be read aloud by text-to-speech, so never use ellipses; it can’t pronounce them</td></tr>
+      <tr><td>Do not use markdown</td><td>Write in smoothly flowing prose paragraphs</td></tr>
+      <tr><td>Question first, then 50 pages of documents</td><td>Documents first, question last, and ask for relevant quotes before the answer</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Paraphrased from the guide’s examples. The third row is its advice to say what to do rather than what not to do.</p>
+
+  <h3>Show, then structure</h3>
+  <p>The guide calls examples one of the most reliable ways to steer format, tone and structure. This is <em>few-shot</em> or <em>multishot</em> prompting, and it works for the reason day 7 gave for fine-tuning: models learn patterns from demonstrations, and a few in the prompt act like a tiny fine-tune for this one request. Its advice is 3 to 5 examples that are relevant to the real task and <em>diverse</em>, so the model doesn’t copy an accident, such as every example happening to be three sentences long.</p>
+  <p>Once a prompt mixes instructions, background, examples and user data, the model can blur them together. The fix is labelling. The guide suggests wrapping each kind of content in its own XML-style tag, such as <code>&lt;instructions&gt;</code>, <code>&lt;context&gt;</code>, <code>&lt;example&gt;</code> or <code>&lt;document&gt;</code>. The tag names aren’t magic keywords; they are just clear, consistent labels, the way well-named variables make code easier to read. They also help in the other direction: ask for the answer inside <code>&lt;summary&gt;</code> tags and your code can pull it out reliably. Finally, a one-sentence role in the system prompt, such as “You are a coding assistant specialising in Python,” focuses tone and expertise.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 262" role="img" aria-label="Chart of estimated effects, in percent, with 95% intervals where published. Projects started, all treated: plus 14 percent, statistically significant. Papers out, all treated: plus 3.5 percent, interval from minus 6.4 to plus 14.5, includes zero. Papers out, researchers who coded more than they wrote: plus 23.6 percent, interval 4.7 to 45.8. Papers out, everyone else: minus 5.2 percent, interval minus 16.5 to plus 7.7. Early adopters, not randomized: plus 27 percent papers out.">
-        <g class="svg-stroke-rule" stroke-width="1">
-          <line x1="40" y1="16" x2="40" y2="226"/><line x1="200" y1="16" x2="200" y2="226"/><line x1="280" y1="16" x2="280" y2="226"/>
-        </g>
-        <line x1="120" y1="16" x2="120" y2="226" class="svg-stroke-ink" stroke-width="1.4"/>
-        <text x="40" y="242" text-anchor="middle" class="svg-muted" font-size="10.5">−20%</text>
-        <text x="120" y="242" text-anchor="middle" class="svg-muted" font-size="10.5">0</text>
-        <text x="200" y="242" text-anchor="middle" class="svg-muted" font-size="10.5">+20%</text>
-        <text x="280" y="242" text-anchor="middle" class="svg-muted" font-size="10.5">+40%</text>
-        <text x="170" y="258" text-anchor="middle" class="svg-muted" font-size="10.5">change versus the control group</text>
-
-        <text x="6" y="26" class="svg-ink" font-size="11.5" font-weight="700" stroke="var(--surface)" stroke-width="4" paint-order="stroke">Projects started (randomized)</text>
-        <circle cx="176" cy="38" r="5.5" class="svg-c"/>
-        <text x="186" y="42" class="svg-ink" font-size="11">+14%, p = 0.005</text>
-
-        <text x="6" y="68" class="svg-ink" font-size="11.5" font-weight="700" stroke="var(--surface)" stroke-width="4" paint-order="stroke">Papers out (randomized)</text>
-        <line x1="94.4" y1="80" x2="178" y2="80" class="svg-stroke-c" stroke-width="2.4"/>
-        <circle cx="134" cy="80" r="5.5" class="svg-c"/>
-        <text x="186" y="84" class="svg-ink" font-size="11">+3.5%</text>
-
-        <text x="6" y="110" class="svg-muted" font-size="11" stroke="var(--surface)" stroke-width="4" paint-order="stroke">…researchers who coded more than wrote</text>
-        <line x1="138.8" y1="122" x2="303.2" y2="122" class="svg-stroke-c" stroke-width="2.4"/>
-        <circle cx="214.4" cy="122" r="5.5" class="svg-c"/>
-        <text x="306" y="126" class="svg-ink" font-size="11">+24%</text>
-
-        <text x="6" y="152" class="svg-muted" font-size="11" stroke="var(--surface)" stroke-width="4" paint-order="stroke">…everyone else</text>
-        <line x1="54" y1="164" x2="150.8" y2="164" class="svg-stroke-c" stroke-width="2.4"/>
-        <circle cx="99.2" cy="164" r="5.5" class="svg-c"/>
-        <text x="158" y="168" class="svg-ink" font-size="11">−5%</text>
-
-        <text x="6" y="194" class="svg-ink" font-size="11.5" font-weight="700" stroke="var(--surface)" stroke-width="4" paint-order="stroke">Papers out, early adopters (self-selected)</text>
-        <circle cx="228" cy="208" r="5.5" class="svg-paper svg-stroke-ink" stroke-width="1.8"/>
-        <text x="238" y="212" class="svg-ink" font-size="11">+27%</text>
+      <svg viewBox="0 0 340 300" role="img" aria-label="A recommended layout for a long prompt, top to bottom. System prompt: a one-line role. Documents, wrapped in document tags with their sources, placed first. Examples: three to five varied ones in example tags. Instructions: what to do and why. The question, placed last.">
+        <defs><marker id="pr-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-muted"/></marker></defs>
+        <rect x="8" y="8" width="324" height="44" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <text x="20" y="27" class="svg-ink" font-size="12.5" font-weight="700">System prompt: a role</text>
+        <text x="20" y="43" class="svg-muted" font-size="11">“You are a billing-support engineer for Acme.”</text>
+        <rect x="8" y="62" width="324" height="70" rx="8" class="svg-c" opacity=".16"/>
+        <text x="20" y="82" class="svg-ink" font-size="12.5" font-weight="700">&lt;documents&gt; first</text>
+        <text x="20" y="99" class="svg-ink" font-size="11">Long inputs go at the top, each in a</text>
+        <text x="20" y="114" class="svg-ink" font-size="11">&lt;document&gt; with its &lt;source&gt;</text>
+        <text x="324" y="82" text-anchor="end" class="svg-c" font-size="11" font-weight="600">biggest part</text>
+        <rect x="8" y="142" width="324" height="44" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="20" y="161" class="svg-ink" font-size="12.5" font-weight="700">&lt;examples&gt;</text>
+        <text x="20" y="177" class="svg-muted" font-size="11">3 to 5, relevant and varied</text>
+        <rect x="8" y="196" width="324" height="44" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="20" y="215" class="svg-ink" font-size="12.5" font-weight="700">&lt;instructions&gt;</text>
+        <text x="20" y="231" class="svg-muted" font-size="11">What to do, in steps, and why it matters</text>
+        <rect x="8" y="250" width="324" height="44" rx="8" class="svg-c" opacity=".32"/>
+        <text x="20" y="269" class="svg-ink" font-size="12.5" font-weight="700">The question, last</text>
+        <text x="20" y="285" class="svg-ink" font-size="11">“Quote the relevant parts, then answer.”</text>
       </svg>
     </div>
-    <figcaption>Effects after six months, with 95% intervals where the paper reports them. A line crossing zero means “can’t tell from no effect.” The two sub-rows are exploratory, not part of the pre-registered plan. The hollow dot isn’t a causal estimate: early adopters chose themselves.</figcaption>
+    <figcaption>One sensible layout for a long, data-heavy prompt, following the guide’s advice. Short prompts need none of this scaffolding; a clear sentence or two is fine.</figcaption>
   </figure>
 
-  <h3>What it found</h3>
-  <p>Treated researchers started 14% more empirical projects than controls, a result unlikely to be chance. But papers out rose only 3.5%, with an interval from −6.4% to +14.5%: no detectable change. Quality moved by 0.02 standard deviations and effort by 0.05, both indistinguishable from zero. In plain terms, Claude Code got people to begin more work without, within six months, producing more or better finished work.</p>
-  <p>The usage data hints at why. Treated researchers leaned on AI for the later, coding-heavy steps: data cleaning (34% versus 25% of controls), analysis and coding (42% versus 35%), robustness checks (39% versus 28%) and revising. For the early steps, ideas, literature, research design, they used it no more than controls did. The authors’ summary is that the treated group used AI more like the controls than like the early adopters, who spread it across the whole research cycle.</p>
+  <h3>Where things go in a long prompt</h3>
+  <p>Context windows now hold hundreds of thousands of tokens, but position still matters. For inputs above roughly 20,000 tokens, the guide says to put the long documents at the top and the question and instructions at the end. In Anthropic’s tests, a query at the end improved answers by up to 30%, especially with several documents. A second trick: ask the model to first pull out quotes relevant to the question, then answer from those quotes. That makes it focus on the parts that matter, and it lets you check where an answer came from.</p>
 
-  <table class="compare">
-    <thead><tr><th></th><th>Given access (randomized)</th><th>Early adopters (self-selected)</th></tr></thead>
-    <tbody>
-      <tr><td>Projects started</td><td>+14%</td><td>+24%</td></tr>
-      <tr><td>Papers out</td><td>+3.5%, not significant</td><td>+27%</td></tr>
-      <tr><td>Paper quality</td><td>+0.02 SD, not significant</td><td>+0.28 SD</td></tr>
-      <tr><td>Can you read it as cause?</td><td>Yes</td><td>No: they chose the tool</td></tr>
-    </tbody>
-  </table>
+  <h3>Format: say what you want, and write like it</h3>
+  <p>Negative instructions are weak. “Don’t use markdown” tells the model what to avoid but not what to aim for; “write in flowing prose paragraphs” gives it a target. The guide also notes that a prompt’s own style rubs off: a prompt full of bullet points and headings tends to get bullet points and headings back, so if you want prose, write the prompt in prose.</p>
+  <p>One older trick is going away. Developers used to <em>prefill</em> the start of the model’s answer, for example by writing an opening curly brace to force JSON. The guide says that from the Claude 4.6 generation onward, a prefilled final assistant turn returns an error. The replacement for formats is <em>structured outputs</em>, which constrain the reply to a schema you supply, and for preambles, a plain instruction to answer directly.</p>
 
-  <h3>Why the right-hand column is the trap</h3>
-  <p>The early adopters look spectacular: 27% more papers and noticeably higher quality. If Anthropic had only surveyed users, that would be the headline. The trial shows why you shouldn’t trust it: the people who reach for a tool first are different, and the authors say outright that early adopters selected positively into using coding agents. Handing the same tool to a random group produced a much smaller effect. Keep that in mind the next time a vendor reports how much faster its users ship.</p>
-  <p>There is one exploratory hint in the other direction. Among researchers who spent more of their time coding than writing at the start, papers out rose about 24% (interval 4.7% to 45.8%); for everyone else, nothing. That fits the obvious story: an agent that writes code helps most where code is the bottleneck. It wasn’t pre-registered, so treat it as a lead.</p>
+  <h3>Let it think, and chain the hard parts</h3>
+  <p>In 2022, Jason Wei and colleagues at Google showed that adding worked, step-by-step examples to a prompt sharply improved maths word problems: eight such examples took their 540-billion-parameter model to a state-of-the-art score on the GSM8K benchmark. That technique, <em>chain-of-thought prompting</em>, is now built in. Day 7’s RL with verifiable rewards trained reasoning models to think before answering, and current Claude models decide for themselves how much to think. You can still steer it: the guide suggests asking the model to reflect on tool results before choosing its next step, or telling it to commit to an approach rather than going back and forth.</p>
+  <p>For work you need to inspect, split it into separate calls. The guide’s most common pattern is self-correction: one call drafts, a second reviews the draft against your criteria, a third revises. Each step can be logged and tested on its own, which is how prompt changes stop being guesswork. That testing has a name, <em>evals</em>, and gets its own stop on this line.</p>
 
-  <h3>How this connects to what you’ve learned</h3>
-  <p>On stop 4 you saw how fine-tuning and RLHF turn a raw next-token predictor into a helpful assistant. A coding agent is that assistant given tools: it can run code, read the error, and try again, a loop the AI line will reach in its tool-use and agent stops. This trial measures what that loop does for real people. Tomorrow’s learn stop is <em>prompting that works</em>, and the paper’s conclusion lands there: the authors argue that bigger gains likely need people to change their whole workflow, not just automate single coding tasks. How you ask matters as much as what the model can do.</p>
-
-  <h3>The caveats</h3>
-  <p>Anthropic studied its own product, two authors are its employees, and it supplied the free accounts, though the design was pre-registered and the headline result is unflattering. Outcomes are self-reported counts, quality is graded by a model, the sample volunteered for a study offering free AI, and six months may be too short for faster projects to become submitted papers. Adoption kept spreading regardless: regular coding-agent use among untreated researchers doubled from 20% in March to 40% by the fall, and 31% of treated researchers paid for Claude Max after the free period, against 14% of controls.</p>
+  <h3>What prompting can’t do</h3>
+  <p>A prompt can only draw on what the model learned in training and what you put in the window. It can’t make the model know your company’s documents, and long prompts cost tokens on every call. When the knowledge you need is too big to paste in, the answer is to fetch just the relevant pieces automatically, which is tomorrow’s topic on this line.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>In a randomized trial of 960 social scientists, free Claude Code raised projects started by 14% but had no detectable effect on papers out or paper quality after six months.</li>
-      <li>Self-selected early adopters looked far better (+27% papers), which shows why only randomized comparisons can tell a tool’s effect from who chooses it.</li>
-      <li>Treated researchers used AI mainly for coding, cleaning and robustness checks; the authors argue larger gains need changed workflows, not single automated tasks.</li>
+      <li>Write for a brilliant new colleague with no context: be specific about the output you want, and say why a rule exists so the model can generalise it.</li>
+      <li>3 to 5 relevant, varied examples steer format and tone best; XML-style tags keep instructions, documents and inputs from blurring together.</li>
+      <li>For long inputs, put documents first and the question last (up to 30% better in Anthropic’s tests), say what to do rather than what not to do, and chain draft, review and revise for hard tasks.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://anthropic.com/research/social-science-rct">Can coding agents accelerate social science?</a>
-    <span class="by">Thomas Lyttelton, Maxim Massenkoff and Nathan Wilmers, Anthropic, December 7, 2026</span>
-    <p>The readable write-up: design, adoption curves, output and quality results, and the authors’ own limitations.</p>
-    <p class="more">The full numbers, intervals and pre-registration details are in the <a href="https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf">working paper</a>.</p>
+    <a class="t" href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Prompting best practices</a>
+    <span class="by">Anthropic, Claude Platform documentation</span>
+    <p>Read the “General principles” and “Long context prompting” sections first, then “Control the format of responses” and “Chain complex prompts.” Skip the model-specific notes and agentic sections for now; they will make more sense after the agents stop.</p>
+    <p class="more">The paper that made step-by-step prompting famous is Wei and colleagues’ <a href="https://arxiv.org/abs/2201.11903v5">Chain-of-Thought Prompting Elicits Reasoning in Large Language Models</a> (2022). Its first two pages and figure 1 are enough.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop:</b> embeddings and retrieval (RAG): turning text into vectors so a model can look up the right documents before it answers.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>The most famous Velociraptor was four species all along</h2>
-  <p class="dek">For a century, the raptor bones from Mongolia’s Gobi Desert were filed under one name. A new statistical test that reads a skull’s “anatomical fingerprints” splits them into four animals, one of them a new genus.</p>
+  <h2>Rocks 6 km down the Mariana Trench record the deepest explosive eruption yet found</h2>
+  <p class="dek">At that depth the water pressure should keep gas locked inside magma, so eruptions ought to ooze, not burst. A robot sub found the remains of a pyroclastic flow anyway.</p>
 
-  <p><i>Velociraptor mongoliensis</i> is probably the best-known small dinosaur in the world. Its type specimen was found in the Gobi in 1923, and decades of American Museum of Natural History and Mongolian Academy of Sciences expeditions, most in the 1990s, added more skulls and skeletons to the same species. So did the famous “Fighting Dinosaurs” fossil, a Velociraptor locked in combat with a Protoceratops. A paper published in <em>PNAS</em> on December 7 argues that this pile of bones holds at least four different species.</p>
+  <p>A pyroclastic flow is the deadliest thing a volcano does: an avalanche of hot rock, ash and gas, like the one that buried Pompeii. Geologists did not expect to find one on the floor of the deepest ocean trench on Earth. Yet a team led by Robert Stern of the University of Texas at Dallas has described thin layers of heat-welded volcanic rock lying 6,148 metres below the surface on the wall of the Mariana Trench, near Challenger Deep. Stern calls them the deepest pyroclastic rocks documented anywhere in the ocean, and told National Geographic the find was “completely unexpected.”</p>
 
-  <h3>The problem with naming fossil species</h3>
-  <p>For a living animal, a species is roughly a group that can interbreed. You can’t test that on a fossil, so paleontologists judge by anatomy, and anatomy is slippery. A young animal and an adult can look very different. Individuals vary. Two species can look almost identical, which biologists call cryptic species. Giraffes and orangutans, long treated as one species each, are now thought to be several. Lead author James Napoli of Stony Brook University points out that the call has historically been subjective, and argues that the field has overcorrected: so wary of naming too many species that real differences got written off as variation within one.</p>
-
-  <h3>Fingerprints that don’t grow</h3>
-  <p>Napoli’s idea is to ignore features that change as an animal grows, like overall size or snout length, and look at ones that are laid down early and stay put: where the cranial nerves and blood vessels pass through the skull, and how the skull bones join each other. Within one species these barely vary; between species they differ. He first built the approach from data on American and Chinese alligators, then turned it into a statistical algorithm that looks for species boundaries in the patterns of variation. In 2025 the same approach was used to argue that <i>Nanotyrannus</i> was its own dinosaur, not a young <i>T. rex</i>.</p>
+  <h3>How they got there</h3>
+  <p>The rocks came from an expedition in late 2024, cruise TN438, funded by the U.S. National Science Foundation. The team used <em>Jason</em>, the remotely operated vehicle run by the Woods Hole Oceanographic Institution, which dives tethered to a second unit called <em>Medea</em>. Over seven dives the robot surveyed about 300 kilometres of the trench’s inner wall, along a 550-kilometre stretch of the forearc, the slab of crust on the overriding plate just above where the Pacific plate dives under. The results appear in <em>Frontiers in Earth Science</em>.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 236" role="img" aria-label="Schematic of a small young skull and a larger adult skull of the same species. The outline, size and snout length change with growth. Marked points for nerve and blood-vessel openings and the lines where bones join stay in the same relative positions in both. These fixed points are the anatomical fingerprints the method compares.">
-        <defs><marker id="vr-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-muted"/></marker></defs>
-        <text x="58" y="20" text-anchor="middle" class="svg-ink" font-size="12" font-weight="700">young</text>
-        <path d="M20 80 C 22 56 60 46 86 56 C 98 62 104 72 106 82 C 90 92 50 100 26 96 Z" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
-        <circle cx="76" cy="70" r="9" fill="none" class="svg-stroke-muted" stroke-width="1.2"/>
-        <line x1="54" y1="58" x2="50" y2="96" class="svg-stroke-c" stroke-width="1.6" stroke-dasharray="3 2"/>
-        <circle cx="90" cy="84" r="3.4" class="svg-c"/><circle cx="62" cy="88" r="3.4" class="svg-c"/>
-        <path d="M118 76 L 150 76" class="svg-stroke-muted" stroke-width="1.6" marker-end="url(#vr-ah)"/>
-        <text x="134" y="68" text-anchor="middle" class="svg-muted" font-size="10.5">grows</text>
-        <text x="246" y="20" text-anchor="middle" class="svg-ink" font-size="12" font-weight="700">adult</text>
-        <path d="M160 92 C 162 52 228 34 286 50 C 312 58 328 74 332 92 C 300 112 220 122 172 114 Z" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
-        <circle cx="294" cy="74" r="13" fill="none" class="svg-stroke-muted" stroke-width="1.2"/>
-        <line x1="246" y1="46" x2="240" y2="116" class="svg-stroke-c" stroke-width="1.6" stroke-dasharray="3 2"/>
-        <circle cx="314" cy="94" r="3.4" class="svg-c"/><circle cx="258" cy="104" r="3.4" class="svg-c"/>
-        <text x="8" y="150" class="svg-ink" font-size="11.5" font-weight="700">Changes with growth</text>
-        <text x="8" y="166" class="svg-muted" font-size="11">size, snout length, outline</text>
-        <text x="8" y="182" class="svg-muted" font-size="11">→ unreliable for telling species</text>
-        <text x="180" y="150" class="svg-c" font-size="11.5" font-weight="700">Fixed early</text>
-        <text x="180" y="166" class="svg-muted" font-size="11">nerve and vessel openings (dots),</text>
-        <text x="180" y="182" class="svg-muted" font-size="11">bone joins (dashed)</text>
-        <text x="170" y="214" text-anchor="middle" class="svg-ink" font-size="11.5">If those fingerprints differ between skulls,</text>
-        <text x="170" y="230" text-anchor="middle" class="svg-ink" font-size="11.5">the algorithm flags a species boundary.</text>
+      <svg viewBox="0 0 340 262" role="img" aria-label="Depth chart from sea level to 11,000 metres. Earlier record for explosive volcanism, found in 2008: about 4,000 metres. New pyroclastic deposit: 6,148 metres. Limit of the Jason robot: about 6,500 metres. Floor of Challenger Deep: about 10,935 metres.">
+        <line x1="60" y1="20" x2="60" y2="240" class="svg-stroke-rule" stroke-width="1"/>
+        <g font-size="10.5" class="svg-muted" text-anchor="end">
+          <text x="54" y="24">0 m</text>
+          <text x="54" y="84">3,000</text>
+          <text x="54" y="144">6,000</text>
+          <text x="54" y="204">9,000</text>
+        </g>
+        <path d="M60 20 L120 22 C170 40 190 90 215 130 C235 165 255 200 280 239 L300 239 L332 236 L332 20 Z" class="svg-c" opacity=".10"/>
+        <path d="M60 20 L120 22 C170 40 190 90 215 130 C235 165 255 200 280 239 L300 239 L332 236" fill="none" class="svg-stroke-c" stroke-width="2"/>
+        <g class="svg-stroke-muted" stroke-width="1" stroke-dasharray="4 4">
+          <line x1="60" y1="99" x2="200" y2="99"/>
+          <line x1="60" y1="150" x2="226" y2="150"/>
+        </g>
+        <line x1="60" y1="143" x2="221" y2="143" class="svg-stroke-c" stroke-width="2"/>
+        <circle cx="221" cy="143" r="5" class="svg-c"/>
+        <g font-size="11">
+          <text x="66" y="94" class="svg-muted">2008 record: about 4,000 m</text>
+          <text x="66" y="138" class="svg-ink" font-weight="700">New deposit: 6,148 m</text>
+          <text x="66" y="164" class="svg-muted">Jason’s limit: about 6,500 m</text>
+          <text x="244" y="230" class="svg-muted" text-anchor="end">Challenger Deep</text>
+          <text x="244" y="244" class="svg-muted" text-anchor="end">about 10,935 m</text>
+        </g>
       </svg>
     </div>
-    <figcaption>Schematic of the idea, not real skulls or real landmark positions. The paper’s algorithm works on many such traits at once and asks whether the differences exceed what one species shows.</figcaption>
+    <figcaption>Depths to scale; the trench wall’s shape is a sketch, not a survey. The 2008 figure is National Geographic’s, given as about 13,000 feet.</figcaption>
   </figure>
 
-  <h3>The four raptors</h3>
-  <p>Run on the museum’s Velociraptor material, the algorithm sorted it into four groups, which the team named:</p>
-  <table class="compare">
-    <thead><tr><th>Name</th><th>What it is</th></tr></thead>
-    <tbody>
-      <tr><td><i>Velociraptor mongoliensis</i></td><td>Keeps the old name, the 1923 type specimen and the Fighting Dinosaurs fossil</td></tr>
-      <tr><td><i>Velociraptor galtuul</i></td><td>New; “galtuul” is Mongolian for volcano, after where it was found. Known from a skull once filed as <i>mongoliensis</i></td></tr>
-      <tr><td><i>Velociraptor djadokhtari</i></td><td>New; named for the Djadokhta Formation, echoing the name originally intended for Velociraptor itself</td></tr>
-      <tr><td><i>Pterolestes fenex</i></td><td>A new genus, “feather thief,” from a fragmentary jaw and an arm with quill knobs, the bumps where feathers anchor</td></tr>
-    </tbody>
-  </table>
-  <p>A fifth species, <i>V. osmolskae</i>, was already named in 2008 from slightly older rocks. The two new Velociraptor species come from two Mongolian sites of similar Late Cretaceous age, so they probably lived at the same time. Napoli compared the old lumping to mistaking lions, tigers and leopards for one species.</p>
+  <h3>Why it shouldn’t happen</h3>
+  <p>Volcanoes explode for the same reason a shaken soda bottle does. Magma holds dissolved gas, mostly water vapour and carbon dioxide. As it rises and the pressure drops, the gas comes out of solution, the bubbles expand violently, and the magma shatters into fragments. Under 6 kilometres of seawater, the pressure is roughly 600 times that at the surface by a simple calculation, and more than 1,000 times at the bottom of Challenger Deep. Most of the gas should stay dissolved, so the expected eruption is lava that oozes into pillows, not one that tears itself apart. The previous record for explosive volcanism, found in 2008, was at about 4,000 metres.</p>
+  <p>There is a second puzzle. Forearcs are normally cold, because the sinking plate below chills the mantle above it. Fresh magma there is rare in the first place.</p>
 
-  <h3>Not everyone is convinced yet</h3>
-  <p>Outside reaction, as reported by National Geographic, is mixed in a healthy way. Michael Pittman of the Chinese University of Hong Kong called the work innovative and said the differences match what his team has seen among other Gobi raptors. Christopher Brochu of the University of Iowa found the evidence convincing. Thomas Holtz of the University of Maryland is more cautious: the method rests on variation data from one group of living animals, alligators, and needs testing on more modern species to show it doesn’t invent species that aren’t there. Napoli himself says whether it’s the ultimate solution “remains to be seen,” and the team plans those modern-animal tests next. If it holds up, it could become a routine check before anyone names a new dinosaur.</p>
+  <h3>What might explain it</h3>
+  <p>Nobody is sure yet, and the researchers say so. The vent hasn’t been found. The rocks’ welded texture, formed while they were still hot, suggests the flows travelled only short distances down the slope. Volcanologist David Pyle told National Geographic it may not have been an explosion in the usual sense, more a shattering of magma squeezed out of the seafloor, a little like toothpaste.</p>
+  <p>The team’s bigger idea is about why there is magma at all. Older rocks in the eastern part of the survey suggest the forearc is being pulled apart mechanically, while the young volcanic rocks in the west suggest magma rising from the mantle to fill the gap. Stern’s group thinks both are happening, and that a weakly attached, sharply bending Pacific plate may help explain why Challenger Deep is so deep. They expect the widening zone to affect plate motions in the western Pacific, an expectation, not a measurement. Confirming any of it needs more samples and radiometric dates.</p>
+
+  <h3>The last frontier</h3>
+  <p>Perhaps the most striking detail is how little of this place anyone has seen. <em>Jason</em> can’t go below about 6,500 metres, so the team could not survey the trench between there and the bottom near 11,000 metres. Robots that can reach full ocean depth exist but are scarce, so the deepest parts of trenches remain among the least-explored terrain on Earth.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>A PNAS study splits the fossils filed as <i>Velociraptor mongoliensis</i> into four species, including the new genus <i>Pterolestes</i>, “feather thief.”</li>
-      <li>The method ignores traits that change with growth and compares early-fixed ones: nerve and vessel openings and how skull bones join.</li>
-      <li>It was built on alligator data; critics want it tested on more living animals to rule out false species.</li>
+      <li>A robot sub found heat-welded rock from a pyroclastic flow 6,148 m down the Mariana Trench’s wall near Challenger Deep, the deepest such rocks documented in any ocean.</li>
+      <li>Water pressure there, roughly 600 times the surface’s, should keep gas dissolved in magma and prevent explosive eruptions; how this one fragmented is unresolved.</li>
+      <li>The vent hasn’t been found and the rocks aren’t dated; the team thinks the forearc is being stretched apart and fed by rising magma at the same time.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://www.eurekalert.org/news-releases/1154783">New study finds that there were multiple species of Velociraptor</a>
-    <span class="by">American Museum of Natural History and Stony Brook University, December 7, 2026</span>
-    <p>The institutions’ release: the method, the four names and their meanings, and the authors’ next steps.</p>
-    <p class="more">For outside experts’ views, including the skeptics, read <a href="https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species">National Geographic’s story</a>; the museum’s own write-up is <a href="https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis">on its blog</a>.</p>
+    <a class="t" href="https://nationalgeographic.com/science/article/challenger-deep-explosive-volcanic-eruption-discovery">World’s deepest explosive volcanic eruption just discovered in an oceanic trench</a>
+    <span class="by">National Geographic</span>
+    <p>The clearest account of why an explosive eruption at this depth is a surprise, with comments from Stern and from volcanologists outside the study.</p>
+    <p class="more">For the expedition details, the two-process explanation and the caveats, see <a href="https://scitechdaily.com/robot-submarine-uncovers-unprecedented-volcanic-activity-in-earths-deepest-ocean-trench/">SciTechDaily’s report</a> on the paper, “ROVing in the deep,” in <em>Frontiers in Earth Science</em>.</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-08.html">Previous: Day 7</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-09.html">Previous: Day 8</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
 
 <script>
@@ -308,53 +404,70 @@
   "use strict";
   var el = function (id) { return document.getElementById(id); };
 
-  /* ---------- One-qubit X-gate calibration ---------- */
-  if (el("cal")) {
-    var slider = el("cal-a");
-    var target = 0.62;          /* hidden right pulse strength (illustrative) */
-    var anim = null;
-    function draw() {
-      var a = +slider.value;
-      var theta = Math.PI * a / target;
-      var p1 = Math.pow(Math.sin(theta / 2), 2);
-      var err = 1 - p1;
-      el("cal-av").textContent = a.toFixed(3);
-      el("cal-p").style.width = (p1 * 100).toFixed(1) + "%";
-      el("cal-pv").textContent = (p1 * 100 >= 99.95 ? (p1 * 100).toFixed(2) : (p1 * 100).toFixed(1)) + "%";
-      el("cal-e").style.width = Math.min(100, err * 100 / 1 * 100).toFixed(1) + "%";
-      el("cal-ev").textContent = err < 0.0001 ? "<0.01%" : (err * 100 < 1 ? (err * 100).toFixed(2) : (err * 100).toFixed(1)) + "%";
-      var note;
-      if (err < 0.001) note = "Calibrated: under 0.1% error, a 99.9% gate. Now try letting the chip drift.";
-      else if (err < 0.01) note = "Close. The arrow lands just short of or past the south pole; a few tenths of a percent of |0⟩ is left over.";
-      else if (theta < Math.PI) note = "Too weak: the arrow stops short of |1⟩. Turn the strength up.";
-      else note = "Too strong: the arrow overshoots the pole and comes back up. Turn it down.";
-      el("cal-note").textContent = note;
-    }
-    function stop() { if (anim) { clearInterval(anim); anim = null; } }
-    slider.addEventListener("input", function () { stop(); draw(); });
-    el("cal-auto").addEventListener("click", function () {
-      stop();
-      /* coarse scan, then step toward the best point, as a real routine would */
-      var best = 0, bestP = -1;
-      for (var a = 0; a <= 1.2; a += 0.005) {
-        var p = Math.pow(Math.sin(Math.PI * a / target / 2), 2);
-        if (p > bestP) { bestP = p; best = a; }
+  /* ---------- Entanglement simulator ---------- */
+  if (el("ent")) {
+    var pair = "bell", ba = "z", bb = "z";
+    var SYM = { z: ["0", "1"], x: ["+", "−"] };
+
+    function coin() { return Math.random() < 0.5 ? 0 : 1; }
+    function onePair() {
+      var a, b;
+      if (pair === "bell") {
+        a = coin();
+        b = (ba === bb) ? a : coin();
+      } else {
+        var hidden = coin(); /* secretly 00 or 11 */
+        a = (ba === "z") ? hidden : coin();
+        b = (bb === "z") ? hidden : coin();
       }
-      var start = +slider.value, steps = 24, i = 0;
-      anim = setInterval(function () {
-        i++;
-        slider.value = (start + (best - start) * i / steps).toFixed(3);
-        draw();
-        if (i >= steps) stop();
-      }, 30);
-    });
-    el("cal-drift").addEventListener("click", function () {
-      stop();
-      target = target * (Math.random() < 0.5 ? 0.97 : 1.03);
-      draw();
-      el("cal-note").textContent = "The chip drifted by 3%. The setting that was right is now off: " + el("cal-ev").textContent + " error. Recalibrate.";
-    });
-    draw();
+      return [a, b];
+    }
+
+    function mark(groupId, v) {
+      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
+        var on = btn.getAttribute("data-v") === v;
+        btn.classList.toggle("solid", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+    function sync() { mark("ent-pair", pair); mark("ent-a", ba); mark("ent-b", bb); }
+
+    function explain(agreePct) {
+      var same = ba === bb;
+      if (pair === "bell" && same) return ["Perfect agreement", "Both sides asked the same question, so a Bell pair always agrees, in either basis. Yet Alice’s own results are still a coin toss."];
+      if (pair === "bell") return ["No correlation", "Different questions on the two sides: the Bell pair’s answers are unrelated, and agreement drops to about half."];
+      if (ba === "z" && bb === "z") return ["Perfect agreement, the boring way", "Glove pairs were secretly made as 00 or 11, so asking 0 or 1 on both sides always matches. So far they look just like Bell pairs."];
+      if (same) return ["Gloves can’t do this", "Asked + or − on both sides, pre-set 00 or 11 pairs give independent coin tosses, so agreement falls to about half. A Bell pair would agree every time."];
+      return ["No correlation", "One side asked a question the hidden 0 or 1 can’t answer, so the results are unrelated."];
+    }
+
+    function run() {
+      var n = 200, agree = 0, aFirst = 0, log = [];
+      for (var i = 0; i < n; i++) {
+        var r = onePair();
+        if (r[0] === r[1]) agree++;
+        if (r[0] === 0) aFirst++;
+        if (i < 10) log.push(SYM[ba][r[0]] + SYM[bb][r[1]]);
+      }
+      var ap = Math.round(agree / n * 100), af = Math.round(aFirst / n * 100);
+      el("ent-f0").style.width = ap + "%"; el("ent-v0").textContent = ap + "%";
+      el("ent-f1").style.width = af + "%"; el("ent-v1").textContent = af + "%";
+      el("ent-log").textContent = "First 10 pairs (Alice, Bob): " + log.join("  ");
+      var t = explain(ap);
+      el("ent-title").textContent = t[0];
+      el("ent-note").textContent = t[1];
+    }
+
+    function wire(groupId, setter) {
+      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
+        btn.addEventListener("click", function () { setter(btn.getAttribute("data-v")); sync(); run(); });
+      });
+    }
+    wire("ent-pair", function (v) { pair = v; });
+    wire("ent-a", function (v) { ba = v; });
+    wire("ent-b", function (v) { bb = v; });
+    el("ent-go").addEventListener("click", run);
+    sync();
   }
 })();
 </script>

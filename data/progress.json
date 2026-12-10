@@ -867,6 +867,111 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "day": 9,
+      "mode": "learn",
+      "title": "Day 9: qubits that agree too well, the grammar of the web, how to brief a model, an eruption 6 km down",
+      "file": "editions/2026-12-10.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "entanglement",
+          "anchor": "quantum",
+          "title": "Entanglement: two qubits that agree no matter how you ask, and still can’t send a message",
+          "takeaways": [
+            "Two qubits are entangled when their joint state can’t be written as one state per qubit; measuring one tells you about the other, yet each alone looks like a fair coin.",
+            "What gloves can’t fake: a Bell pair agrees whether both sides measure 0/1 or both measure +/−, and Bell and GHZ tests rule out answers set in advance.",
+            "Entanglement can’t send messages: one side’s results stay 50/50 whatever the other does, and the correlation only shows once the lists are compared over an ordinary channel."
+          ],
+          "sources": [
+            {
+              "title": "Entanglement Made Simple",
+              "by": "Frank Wilczek, Quanta Magazine",
+              "url": "https://www.quantamagazine.org/entanglement-made-simple-20160428/"
+            },
+            {
+              "title": "The Nobel Prize in Physics 2022: press release",
+              "by": "The Royal Swedish Academy of Sciences",
+              "url": "https://nobelprize.org/prizes/physics/2022/press-release/"
+            }
+          ]
+        },
+        {
+          "track": "systems",
+          "stop": "http-apis",
+          "anchor": "systems",
+          "title": "HTTP up close: the verbs, the status codes, and what “RESTful” really means",
+          "takeaways": [
+            "An HTTP request is a method, path, headers and optional body; a response is a status code, headers and body. Each request stands alone, and cookies layer sessions on top.",
+            "GET and HEAD are safe; PUT and DELETE are idempotent and can be retried; POST and PATCH are neither, so repeats need care. 4xx means fix the request, 5xx means the server failed.",
+            "REST models an API as resources named by nouns, such as /customers/5/orders, acted on with standard methods: POST returns 201 with a Location header, DELETE returns 204."
+          ],
+          "sources": [
+            {
+              "title": "Overview of HTTP",
+              "by": "MDN Web Docs",
+              "url": "https://developer.mozilla.org/docs/Web/HTTP/Guides/Overview"
+            },
+            {
+              "title": "RESTful web API design",
+              "by": "Microsoft Azure Architecture Center",
+              "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+            },
+            {
+              "title": "HTTP request methods",
+              "by": "MDN Web Docs",
+              "url": "https://developer.mozilla.org/en/docs/Web/HTTP/Reference/Methods"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "prompting",
+          "anchor": "ai",
+          "title": "Prompting that works: brief the model like a brilliant new colleague",
+          "takeaways": [
+            "Write for a brilliant new colleague with no context: be specific about the output you want, and say why a rule exists so the model can generalise it.",
+            "3 to 5 relevant, varied examples steer format and tone best; XML-style tags keep instructions, documents and inputs from blurring together.",
+            "For long inputs, put documents first and the question last (up to 30% better in Anthropic’s tests), say what to do rather than what not to do, and chain draft, review and revise for hard tasks."
+          ],
+          "sources": [
+            {
+              "title": "Prompting best practices",
+              "by": "Anthropic, Claude Platform docs",
+              "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+            },
+            {
+              "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+              "by": "Jason Wei et al., 2022",
+              "url": "https://arxiv.org/abs/2201.11903v5"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Rocks 6 km down the Mariana Trench record the deepest explosive eruption yet found",
+          "takeaways": [
+            "A robot sub found heat-welded rock from a pyroclastic flow 6,148 m down the Mariana Trench’s wall near Challenger Deep, the deepest such rocks documented in any ocean.",
+            "Water pressure there, roughly 600 times the surface’s, should keep gas dissolved in magma and prevent explosive eruptions; how this one fragmented is unresolved.",
+            "The vent hasn’t been found and the rocks aren’t dated; the team thinks the forearc is being stretched apart and fed by rising magma at the same time."
+          ],
+          "sources": [
+            {
+              "title": "World's deepest explosive volcanic eruption just discovered in an oceanic trench",
+              "by": "National Geographic",
+              "url": "https://nationalgeographic.com/science/article/challenger-deep-explosive-volcanic-eruption-discovery"
+            },
+            {
+              "title": "Robot submarine uncovers unprecedented volcanic activity in Earth's deepest ocean trench",
+              "by": "SciTechDaily",
+              "url": "https://scitechdaily.com/robot-submarine-uncovers-unprecedented-volcanic-activity-in-earths-deepest-ocean-trench/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

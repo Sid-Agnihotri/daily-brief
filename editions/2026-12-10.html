@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 9, December 10 – Daily Brief</title>
+<meta name="description" content="Learn day: entanglement and why it can't send messages, HTTP methods, status codes and REST, how to write prompts that work, and volcanic rocks 6 km down the Mariana Trench that record the deepest explosive eruption yet found.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="../"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="../archive.html">Archive</a><a href="../learned.html">Learned</a></nav><!--NAV:END-->
+<main>
+<header class="masthead">
+  <p class="dateline">Thursday, December 10, 2026</p>
+  <h1>Day 9: qubits that agree too well, the grammar of the web, how to brief a model, an eruption 6 km down</h1>
+  <p class="lede">A learn day, and a full one: software engineering makes its weekly appearance. On the quantum line, entanglement itself: what it means for two qubits to share one state, why that is stranger than a pair of matched gloves, and why it still can’t carry a message. A simulator lets you measure a few hundred pairs yourself. On the systems line, the request and response from stop 1 up close: HTTP methods, status codes, and what makes an API “RESTful.” On the AI line, now that you know how assistants are trained, how to ask one for what you want. And in the wildcard, a robot sub found volcanic rocks 6,148 metres down the wall of the Mariana Trench, from an eruption the pressure there should have smothered.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="111.3" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done today" style="left:37.09%"></i><i class="dot next" style="left:45.70%"></i><i class="dot" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">5/12</span></a><a class="row" href="#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done today" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="102.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done today" style="left:34.22%"></i><i class="dot next" style="left:42.11%"></i><i class="dot" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">5/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done today" style="left:50.7%"></i></span><span class="count">9 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+</header>
+
+<!-- ============================ QUANTUM ============================ -->
+<article class="story" id="quantum" data-track="quantum">
+  <p class="kicker">Quantum computing, stop 5 of 12</p>
+  <h2>Entanglement: two qubits that agree no matter how you ask, and still can’t send a message</h2>
+  <p class="dek">Correlation by itself is ordinary; a pair of gloves has it. What makes entanglement quantum is that the agreement holds for questions that can’t both have answers at once.</p>
+
+  <p>Day 7 ended with a recipe. Put one qubit in |+⟩, apply CNOT with a second qubit in |0⟩, and you get (|00⟩ + |11⟩)/√2, a state that can’t be split into “this qubit’s state” times “that qubit’s state.” That is entanglement, and it is the resource behind teleportation, quantum cryptography and most quantum speedups. It is also the part of quantum mechanics Einstein found hardest to accept, which he called spooky action at a distance.</p>
+  <p>Today’s guide is “Entanglement Made Simple,” a 2016 column for Quanta Magazine by Frank Wilczek, a Nobel laureate in physics at MIT. Instead of qubits he uses imaginary cakes that come out of the oven either square or round, and it turns out that is all you need to see what is strange and what isn’t.</p>
+
+  <h3>Entangled just means “not independent”</h3>
+  <p>Wilczek starts with ordinary objects. Two things are <em>independent</em> if learning about one tells you nothing about the other. They are <em>entangled</em>, in his plain sense, if it does. Bake cakes in pairs from one batch of dough and check their shapes: if they always match, seeing one tells you the other. Nothing spooky there. Interacting things become correlated all the time; the electrons and nuclei in a molecule are entangled in exactly this sense.</p>
+  <p>In the notation from day 7, independence is the product rule: two qubits with nothing to do with each other have amplitudes that multiply. Entanglement is when no such factoring exists. Wilczek writes the independent pair as (A■ + A●)(B■ + B●) and the entangled pair as A■B■ + A●B●: only “both square” and “both round” are possible, each half the time.</p>
+  <p>Mail one glove of a pair to Vancouver and the other to Sydney, and whoever opens a box learns instantly which glove the other person has. No influence travels; the answer was in the boxes all along. If entanglement were only that, there would be nothing to explain. The question is whether the qubit version is just gloves.</p>
+
+  <h3>The twist: questions that exclude each other</h3>
+  <p>Wilczek’s cakes have a second property, colour, red or blue. In the quantum version, which he calls q-ons, you can ask a cake its shape or its colour, but not both. Asking one scrambles the answer to the other. This is <em>complementarity</em>, and for a qubit it is something you have already met: measuring in the 0/1 basis versus the +/− basis. A qubit in |0⟩ has a definite answer to “0 or 1?” and a coin-toss answer to “+ or −?”. Day 3’s Hadamard gate swaps which question gets the definite answer.</p>
+  <p>He draws two lessons that are worth memorising. A property nobody measured need not have a value. And measuring is an action that changes the thing measured, not a passive peek.</p>
+  <p>Now the Bell pair. Measure both qubits in the 0/1 basis and they always agree. Rewrite the same state in the +/− basis and you get (|++⟩ + |−−⟩)/√2: measure both that way and they <em>also</em> always agree. Measure one each way and there is no correlation at all. Each qubit alone is a fair coin every time.</p>
+
+  <table class="compare">
+    <thead><tr><th>How each side measures</th><th>Bell pair</th><th>Glove pair (pre-set 00 or 11)</th></tr></thead>
+    <tbody>
+      <tr><td>Both 0/1</td><td>Always agree</td><td>Always agree</td></tr>
+      <tr><td>Both +/−</td><td>Always agree</td><td>Agree half the time</td></tr>
+      <tr><td>One each way</td><td>Agree half the time</td><td>Agree half the time</td></tr>
+    </tbody>
+  </table>
+  <p class="note">The glove pair is a classical mixture: each pair is secretly 00 or 11, chosen at random. Asked the +/− question, a definite 0 or 1 gives a coin toss, so the two sides stop agreeing.</p>
+
+  <p>The glove pair can match on one question. The Bell pair matches on two questions that, for any single qubit, can’t both have definite answers. That is what gloves can’t fake, and it is why entanglement is a genuinely quantum thing rather than shared bookkeeping.</p>
+
+  <h3>Try it: measure a few hundred pairs</h3>
+  <p>Choose a pair, choose how each side measures, then run 200 pairs. Watch two numbers: how often the two sides agree, and what Alice sees on her own.</p>
+
+  <figure class="stepper" id="ent">
+    <div class="fig">
+      <p class="readout" style="margin:0 0 4px">Source makes:</p>
+      <div class="controls" style="margin-top:0" id="ent-pair">
+        <button type="button" class="btn" data-v="bell">Bell pairs</button>
+        <button type="button" class="btn" data-v="glove">Glove pairs</button>
+      </div>
+      <p class="readout" style="margin:10px 0 4px">Alice measures:</p>
+      <div class="controls" style="margin-top:0" id="ent-a">
+        <button type="button" class="btn" data-v="z">0 or 1?</button>
+        <button type="button" class="btn" data-v="x">+ or −?</button>
+      </div>
+      <p class="readout" style="margin:10px 0 4px">Bob measures:</p>
+      <div class="controls" style="margin-top:0" id="ent-b">
+        <button type="button" class="btn" data-v="z">0 or 1?</button>
+        <button type="button" class="btn" data-v="x">+ or −?</button>
+      </div>
+      <div class="controls">
+        <button type="button" class="btn solid" id="ent-go">Measure 200 pairs</button>
+      </div>
+      <div class="bars" id="ent-bars" role="img" aria-label="Share of pairs where Alice and Bob agree, and share of Alice's results that came out 0 or plus" style="margin-top:12px">
+        <div class="bar" style="grid-template-columns:96px 1fr 48px"><span>Agree</span><span class="track"><span class="fill" id="ent-f0" style="display:block;width:0%"></span></span><span class="val" id="ent-v0">–</span></div>
+        <div class="bar" style="grid-template-columns:96px 1fr 48px"><span>Alice: 0 or +</span><span class="track"><span class="fill" id="ent-f1" style="display:block;width:0%"></span></span><span class="val" id="ent-v1">–</span></div>
+      </div>
+      <p class="readout" id="ent-log" style="margin:10px 0 0;font-variant-numeric:tabular-nums"></p>
+      <div class="panel" aria-live="polite">
+        <h4 id="ent-title">Press measure</h4>
+        <p id="ent-note">Each run draws fresh random results, so the numbers wobble a little around the true values.</p>
+      </div>
+    </div>
+    <figcaption>A simulation using the rules in the table above. Try Bell pairs with both sides on + or −, then glove pairs with the same settings. Then notice that Alice’s own bar never moves far from 50%, whatever Bob does.</figcaption>
+  </figure>
+
+  <h3>Why it can’t send a message</h3>
+  <p>Here is the worry. Alice measures her qubit in Vancouver and instantly knows what Bob in Sydney will get if he asks the same question. Has something travelled faster than light? Wilczek’s answer is no, and the simulator shows why. Alice’s results on their own are a fair coin whatever Bob chooses to do. Bob can’t pick Alice’s outcome, and nothing Bob does shifts her 50/50. The agreement only appears when they put their two lists side by side, and to do that one of them has to send the list by phone, email or post, no faster than light. Entanglement gives you correlation, not communication.</p>
+  <p>That has a practical consequence you will meet in a few stops. Quantum teleportation, which moves a qubit’s state using a shared Bell pair, also needs two ordinary bits sent the slow way. Without them, the receiver holds noise.</p>
+
+  <h3>Could the answers have been pre-set all along?</h3>
+  <p>Einstein’s hope was that each particle carries hidden instructions, like a glove that “knows” it is a left. Wilczek’s cleanest argument against that uses three entangled q-ons, a GHZ state, named after Greenberger, Horne and Zeilinger. Call a round or blue result “odd one out” and count them. Quantum mechanics predicts, and experiments confirm:</p>
+  <ul>
+    <li>When any two sides ask shape and the third asks colour, the count is always even (0 or 2).</li>
+    <li>When all three ask colour, the count is always odd (1 or 3).</li>
+  </ul>
+  <p>Suppose each cake secretly carries a shape answer and a colour answer. There are three ways to pick which side asks colour in the first rule, so add those three counts. Every shape answer appears twice, which adds an even amount, and each colour answer appears once. Three even counts sum to an even number, so the three colour answers together must be even. The second rule says they are odd. A programmer would call it a parity contradiction: no assignment of hidden values satisfies all four rules, so the answers can’t have existed before anyone asked. Physicist Sidney Coleman’s phrase for this, quoted by Wilczek: “quantum mechanics in your face.”</p>
+  <p>The two-particle version of this argument is John Bell’s inequality from the 1960s, a limit on how strongly pre-set instructions could ever correlate. Experiments by John Clauser and later Alain Aspect showed real entangled photons break that limit, and Anton Zeilinger’s group built on them, including teleporting a quantum state from one particle to another. The three shared the 2022 Nobel Prize in Physics for it.</p>
+
+  <h3>Why the hardware people care</h3>
+  <p>For a quantum computer, entanglement is the point. Day 7 showed that n qubits need 2ⁿ amplitudes; if the qubits stayed in product states, you could describe them with just two amplitudes each, and an ordinary computer could keep up easily. Entangled states are what fill the full exponential space. They are also fragile: any stray interaction with the environment entangles the qubits with it, and the delicate correlations leak away. That leak, decoherence, is the subject of the noise stop later on this line, and it is why companies quote how faithfully they can make a Bell pair.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Two qubits are entangled when their joint state can’t be written as one state per qubit; measuring one tells you about the other, yet each alone looks like a fair coin.</li>
+      <li>What gloves can’t fake: a Bell pair agrees whether both sides measure 0/1 or both measure +/−, and Bell and GHZ tests rule out answers set in advance.</li>
+      <li>Entanglement can’t send messages: one side’s results stay 50/50 whatever the other does, and the correlation only shows once the lists are compared over an ordinary channel.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.quantamagazine.org/entanglement-made-simple-20160428/">Entanglement Made Simple</a>
+    <span class="by">Frank Wilczek, Quanta Magazine, April 28, 2016</span>
+    <p>Read sections one to three: classical entanglement and complementarity with cakes, the EPR effect and why it isn’t signalling, and the GHZ argument. The last section, on entangled histories and many worlds, is optional and more speculative.</p>
+    <p class="more">For the experiments that settled it, see the Nobel committee’s <a href="https://nobelprize.org/prizes/physics/2022/press-release/">2022 press release</a> on Aspect, Clauser and Zeilinger.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> reading quantum circuits: the wire diagrams every algorithm is drawn in, and how to trace a state through one.</span></p>
+</article>
+
+<!-- ============================ SYSTEMS ============================ -->
+<article class="story" id="systems" data-track="systems">
+  <p class="kicker">Software engineering, stop 2 of 14</p>
+  <h2>HTTP up close: the verbs, the status codes, and what “RESTful” really means</h2>
+  <p class="dek">Every request is a short text message with a verb and a path, and every response starts with a three-digit code. Learn the rules behind them and most API design decisions make themselves.</p>
+
+  <p>Stop 1 traced a page load from typing a URL to pixels on the screen. Two of its steps, “send the request” and “build the response,” were black boxes. Today opens them. Whether you are calling <code>fetch()</code> from a React component or designing the endpoint it calls, you are writing and reading HTTP messages, and the protocol has opinions about how they should look.</p>
+  <p>Today’s main guide is MDN’s “Overview of HTTP,” the clearest short introduction to the protocol, paired with Microsoft’s Azure guide to web API design for the REST half.</p>
+
+  <h3>A message you could type by hand</h3>
+  <p>HTTP was designed to be human-readable. A request is a <em>start line</em> (method, path, version), then <em>headers</em>, one per line, then a blank line and an optional <em>body</em>. A response has the same shape, except its start line carries a status code. HTTP/2 and HTTP/3 send these as compressed binary frames, but the meaning of each part is unchanged, which is why your browser’s network tab can still show them like this.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 318" role="img" aria-label="An example HTTP request and response. Request: start line GET /api/orders?status=shipped HTTP/1.1, then headers Host, Accept and Authorization, then no body. Response: start line HTTP/1.1 200 OK, headers Content-Type and Cache-Control, a blank line, and a JSON body.">
+        <g font-size="11" class="svg-muted">
+          <text x="10" y="16">Request · start line</text>
+          <text x="10" y="58">headers</text>
+          <text x="10" y="150">Response · start line</text>
+          <text x="10" y="192">headers</text>
+          <text x="10" y="258">blank line, then body</text>
+        </g>
+        <rect x="8" y="22" width="324" height="22" rx="5" class="svg-c" opacity=".16"/>
+        <rect x="8" y="64" width="324" height="58" rx="5" class="svg-paper svg-stroke-rule" stroke-width="1.2"/>
+        <rect x="8" y="156" width="324" height="22" rx="5" class="svg-c" opacity=".16"/>
+        <rect x="8" y="198" width="324" height="40" rx="5" class="svg-paper svg-stroke-rule" stroke-width="1.2"/>
+        <rect x="8" y="264" width="324" height="44" rx="5" class="svg-paper svg-stroke-rule" stroke-width="1.2"/>
+        <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" class="svg-ink">
+          <text x="16" y="37"><tspan class="svg-c" font-weight="700">GET</tspan> /api/orders?status=shipped HTTP/1.1</text>
+          <text x="16" y="80">Host: api.example.com</text>
+          <text x="16" y="96">Accept: application/json</text>
+          <text x="16" y="112">Authorization: Bearer eyJhbGci…</text>
+          <text x="16" y="171">HTTP/1.1 <tspan class="svg-c" font-weight="700">200</tspan> OK</text>
+          <text x="16" y="214">Content-Type: application/json</text>
+          <text x="16" y="230">Cache-Control: max-age=60</text>
+          <text x="16" y="282">[{"id":3,"status":"shipped"},</text>
+          <text x="16" y="298"> {"id":7,"status":"shipped"}]</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>An illustrative request and response. A GET carries no body; the response’s body is the data. Headers are where almost every HTTP feature lives: caching, authentication, content negotiation, cookies.</figcaption>
+  </figure>
+
+  <p>MDN stresses two design choices. HTTP is <em>extensible</em>: headers arrived with HTTP/1.0, and any client and server can agree on a new one, which is how features like CORS were added without changing the protocol. And HTTP is <em>stateless, but not sessionless</em>: each request stands alone, and the server remembers nothing between them unless you build that in. Cookies are the classic way, a header the server sets and the browser sends back on later requests, which is how a shopping basket survives a page change.</p>
+
+  <h3>Methods: what the verb promises</h3>
+  <p>The method tells the server what you intend. The everyday five are GET (read), POST (submit or create), PUT (replace), PATCH (partly update) and DELETE. The HTTP standard attaches two promises to them that matter more than the names.</p>
+  <p>A <em>safe</em> method doesn’t change anything on the server; it only reads. Browsers, crawlers and prefetchers assume they can call safe methods freely, which is why a “delete” link that uses GET is a classic bug. An <em>idempotent</em> method gives the same end result whether you send it once or five times. Deleting order 7 twice leaves it just as deleted; replacing it with the same content twice leaves the same content. That makes idempotent requests safe to retry after a timeout, when you don’t know whether the first one arrived.</p>
+
+  <table class="compare">
+    <thead><tr><th>Method</th><th>Safe</th><th>Idempotent</th><th>Typical use</th></tr></thead>
+    <tbody>
+      <tr><td>GET</td><td>Yes</td><td>Yes</td><td>Read a resource</td></tr>
+      <tr><td>HEAD</td><td>Yes</td><td>Yes</td><td>GET without the body</td></tr>
+      <tr><td>PUT</td><td>No</td><td>Yes</td><td>Replace a whole resource</td></tr>
+      <tr><td>DELETE</td><td>No</td><td>Yes</td><td>Remove a resource</td></tr>
+      <tr><td>POST</td><td>No</td><td>No</td><td>Create, or submit for processing</td></tr>
+      <tr><td>PATCH</td><td>No</td><td>No</td><td>Change part of a resource</td></tr>
+    </tbody>
+  </table>
+  <p class="note">From MDN’s method reference, which also lists OPTIONS (used by CORS preflight), TRACE, CONNECT, and a newer QUERY method: a GET that is allowed to carry a body.</p>
+  <p>POST is the one to respect. Send “create an order” twice and you may get two orders, which is why checkout buttons disable themselves after a click and why payment APIs commonly let you attach a unique key so the server can spot a repeat.</p>
+
+  <h3>Status codes: the first digit tells you who to blame</h3>
+  <p>The response’s three-digit code is grouped by its first digit. Stop 1 met two of them: 200, and 304 Not Modified, the cache saying “your copy is still good.”</p>
+  <table class="compare">
+    <thead><tr><th>Class</th><th>Meaning</th><th>Ones you’ll see</th></tr></thead>
+    <tbody>
+      <tr><td>1xx</td><td>Informational</td><td>101 Switching Protocols (WebSockets)</td></tr>
+      <tr><td>2xx</td><td>It worked</td><td>200 OK, 201 Created, 204 No Content</td></tr>
+      <tr><td>3xx</td><td>Look elsewhere</td><td>301 Moved Permanently, 304 Not Modified</td></tr>
+      <tr><td>4xx</td><td>The client got it wrong</td><td>400, 401, 403, 404, 409 Conflict, 429 Too Many Requests</td></tr>
+      <tr><td>5xx</td><td>The server got it wrong</td><td>500, 502 Bad Gateway, 503 Unavailable</td></tr>
+    </tbody>
+  </table>
+  <p>The split between 4xx and 5xx is the useful part. A 4xx means retrying the same request won’t help; fix the request. A 5xx means the request may be fine and the server failed, so a retry, of an idempotent request, might work. One frontend trap: <code>fetch()</code> only rejects on a network failure. A 404 or a 500 still resolves normally, so always check <code>response.ok</code>, which is true only for 200 to 299.</p>
+
+  <h3>REST: an API made of nouns</h3>
+  <p>REST is an architectural style described by Roy Fielding in his 2000 dissertation. Fielding was one of the authors of the HTTP specification, and REST is essentially “design your API the way the web already works.” The Azure guide boils it down to a few rules:</p>
+  <ul>
+    <li><b>Resources, named by nouns.</b> URLs name things, not actions: <code>/orders</code>, not <code>/create-order</code>. The method already says what to do.</li>
+    <li><b>A uniform interface.</b> The same handful of methods and status codes work on every resource, so a client that knows one endpoint can guess the rest.</li>
+    <li><b>Stateless requests.</b> Each request carries everything needed to handle it, so any server in a pool can answer, which is what makes load balancing (a later stop) easy.</li>
+  </ul>
+  <table class="compare">
+    <thead><tr><th>Request</th><th>What it does</th><th>Good reply</th></tr></thead>
+    <tbody>
+      <tr><td>GET /customers/5/orders</td><td>List customer 5’s orders</td><td>200 with the list</td></tr>
+      <tr><td>POST /orders</td><td>Create an order; the server picks its ID</td><td>201, with a Location header naming the new URL</td></tr>
+      <tr><td>PUT /orders/7</td><td>Replace order 7 with the full new version</td><td>200, or 204 with no body</td></tr>
+      <tr><td>PATCH /orders/7</td><td>Change only the fields sent</td><td>200; 409 if it clashes with the current state</td></tr>
+      <tr><td>DELETE /orders/7</td><td>Remove order 7</td><td>204; 404 if it never existed</td></tr>
+    </tbody>
+  </table>
+  <p>Some advice from the guide that saves pain later: keep URLs no deeper than collection, item, collection; don’t mirror your database tables, expose the business objects instead; return 202 Accepted with a status URL for slow jobs rather than holding the connection open; and page large lists with query parameters such as <code>?limit=25&amp;offset=50</code>, with a server-side maximum so nobody can ask for a million rows at once.</p>
+
+  <h3>How RESTful is your API, really?</h3>
+  <p>Leonard Richardson’s 2008 maturity model is a handy yardstick. Level 0 sends everything as POSTs to one URL, as SOAP services did. Level 1 gives each resource its own URL. Level 2 uses the HTTP methods and status codes properly; the guide notes that many published APIs sit around here. Level 3 adds <em>hypermedia</em>: responses include links to what you can do next, so the client follows links instead of hard-coding URLs, the way a browser follows links in HTML. That last level is what Fielding meant by REST, and it is rare in practice. Day to day, “RESTful” usually means level 2.</p>
+  <p>REST isn’t the only option. GraphQL sends one query to one endpoint and lets the client pick fields; gRPC uses binary messages for fast service-to-service calls. Both still usually travel over HTTP, so everything above about headers and status codes keeps paying off.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>An HTTP request is a method, path, headers and optional body; a response is a status code, headers and body. Each request stands alone, and cookies layer sessions on top.</li>
+      <li>GET and HEAD are safe; PUT and DELETE are idempotent and can be retried; POST and PATCH are neither, so repeats need care. 4xx means fix the request, 5xx means the server failed.</li>
+      <li>REST models an API as resources named by nouns, such as /customers/5/orders, acted on with standard methods: POST returns 201 with a Location header, DELETE returns 204.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://developer.mozilla.org/docs/Web/HTTP/Guides/Overview">Overview of HTTP</a>
+    <span class="by">MDN Web Docs, Mozilla</span>
+    <p>A short read covering the client, server and proxies, why HTTP is simple, extensible and stateless, the request–response flow, and the anatomy of both messages.</p>
+    <p class="more">For the API half, read Microsoft’s <a href="https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design">RESTful web API design</a> guide, especially the sections on resource URIs, method semantics and status codes. MDN’s <a href="https://developer.mozilla.org/en/docs/Web/HTTP/Reference/Methods">HTTP request methods</a> page has the full safe and idempotent table.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> databases: SQL versus NoSQL, and how an index turns a full scan into a quick lookup.</span></p>
+</article>
+
+<!-- ============================ AI ============================ -->
+<article class="story" id="ai" data-track="ai">
+  <p class="kicker">AI, stop 5 of 13</p>
+  <h2>Prompting that works: brief the model like a brilliant new colleague</h2>
+  <p class="dek">A model only knows what is in its context window. Good prompts supply the context a smart newcomer would lack, show what good looks like, and put things where the model reads them best.</p>
+
+  <p>Day 7 explained how a text predictor becomes an assistant: thousands of written examples of instructions and good answers, then training on people’s preferences. The result is a model that does what the text in front of it asks. That sounds like prompting should be easy, and mostly it is. But the model still works the way day 1 described: it predicts what comes next given everything in its context window (day 2). Everything you put in, and leave out, shifts those predictions. Prompting is the craft of putting in the right things.</p>
+  <p>Today’s guide is Anthropic’s “Prompting best practices,” the reference page in the Claude documentation. It is written for Claude but nearly all of it carries over to other models, and unlike many prompt-trick lists it explains why each technique helps.</p>
+
+  <h3>The core idea: you are briefing a newcomer</h3>
+  <p>The guide’s central image is a “brilliant but new employee”: very capable, but with no idea of your norms, your project or your reasons. It even offers a test. Show your prompt to a colleague who knows nothing about the task. If they would be confused, the model will be too.</p>
+  <p>Two habits follow. First, be explicit about what you want, including the ambitious parts. Its example: “Create an analytics dashboard” gets you something basic, while adding “include as many relevant features and interactions as possible; go beyond the basics” gets you more, because the model doesn’t guess that you wanted more. Second, say <em>why</em>. A bare “NEVER use ellipses” works less well than explaining that the text will be read aloud by a speech engine that can’t pronounce them. With the reason, the model can generalise, and avoid other things the speech engine would stumble on.</p>
+
+  <table class="compare">
+    <thead><tr><th>Less effective</th><th>More effective</th></tr></thead>
+    <tbody>
+      <tr><td>Create an analytics dashboard</td><td>Same, plus: include many relevant features and interactions; go beyond the basics</td></tr>
+      <tr><td>NEVER use ellipses</td><td>The reply will be read aloud by text-to-speech, so never use ellipses; it can’t pronounce them</td></tr>
+      <tr><td>Do not use markdown</td><td>Write in smoothly flowing prose paragraphs</td></tr>
+      <tr><td>Question first, then 50 pages of documents</td><td>Documents first, question last, and ask for relevant quotes before the answer</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Paraphrased from the guide’s examples. The third row is its advice to say what to do rather than what not to do.</p>
+
+  <h3>Show, then structure</h3>
+  <p>The guide calls examples one of the most reliable ways to steer format, tone and structure. This is <em>few-shot</em> or <em>multishot</em> prompting, and it works for the reason day 7 gave for fine-tuning: models learn patterns from demonstrations, and a few in the prompt act like a tiny fine-tune for this one request. Its advice is 3 to 5 examples that are relevant to the real task and <em>diverse</em>, so the model doesn’t copy an accident, such as every example happening to be three sentences long.</p>
+  <p>Once a prompt mixes instructions, background, examples and user data, the model can blur them together. The fix is labelling. The guide suggests wrapping each kind of content in its own XML-style tag, such as <code>&lt;instructions&gt;</code>, <code>&lt;context&gt;</code>, <code>&lt;example&gt;</code> or <code>&lt;document&gt;</code>. The tag names aren’t magic keywords; they are just clear, consistent labels, the way well-named variables make code easier to read. They also help in the other direction: ask for the answer inside <code>&lt;summary&gt;</code> tags and your code can pull it out reliably. Finally, a one-sentence role in the system prompt, such as “You are a coding assistant specialising in Python,” focuses tone and expertise.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 300" role="img" aria-label="A recommended layout for a long prompt, top to bottom. System prompt: a one-line role. Documents, wrapped in document tags with their sources, placed first. Examples: three to five varied ones in example tags. Instructions: what to do and why. The question, placed last.">
+        <defs><marker id="pr-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-muted"/></marker></defs>
+        <rect x="8" y="8" width="324" height="44" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <text x="20" y="27" class="svg-ink" font-size="12.5" font-weight="700">System prompt: a role</text>
+        <text x="20" y="43" class="svg-muted" font-size="11">“You are a billing-support engineer for Acme.”</text>
+        <rect x="8" y="62" width="324" height="70" rx="8" class="svg-c" opacity=".16"/>
+        <text x="20" y="82" class="svg-ink" font-size="12.5" font-weight="700">&lt;documents&gt; first</text>
+        <text x="20" y="99" class="svg-ink" font-size="11">Long inputs go at the top, each in a</text>
+        <text x="20" y="114" class="svg-ink" font-size="11">&lt;document&gt; with its &lt;source&gt;</text>
+        <text x="324" y="82" text-anchor="end" class="svg-c" font-size="11" font-weight="600">biggest part</text>
+        <rect x="8" y="142" width="324" height="44" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="20" y="161" class="svg-ink" font-size="12.5" font-weight="700">&lt;examples&gt;</text>
+        <text x="20" y="177" class="svg-muted" font-size="11">3 to 5, relevant and varied</text>
+        <rect x="8" y="196" width="324" height="44" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="20" y="215" class="svg-ink" font-size="12.5" font-weight="700">&lt;instructions&gt;</text>
+        <text x="20" y="231" class="svg-muted" font-size="11">What to do, in steps, and why it matters</text>
+        <rect x="8" y="250" width="324" height="44" rx="8" class="svg-c" opacity=".32"/>
+        <text x="20" y="269" class="svg-ink" font-size="12.5" font-weight="700">The question, last</text>
+        <text x="20" y="285" class="svg-ink" font-size="11">“Quote the relevant parts, then answer.”</text>
+      </svg>
+    </div>
+    <figcaption>One sensible layout for a long, data-heavy prompt, following the guide’s advice. Short prompts need none of this scaffolding; a clear sentence or two is fine.</figcaption>
+  </figure>
+
+  <h3>Where things go in a long prompt</h3>
+  <p>Context windows now hold hundreds of thousands of tokens, but position still matters. For inputs above roughly 20,000 tokens, the guide says to put the long documents at the top and the question and instructions at the end. In Anthropic’s tests, a query at the end improved answers by up to 30%, especially with several documents. A second trick: ask the model to first pull out quotes relevant to the question, then answer from those quotes. That makes it focus on the parts that matter, and it lets you check where an answer came from.</p>
+
+  <h3>Format: say what you want, and write like it</h3>
+  <p>Negative instructions are weak. “Don’t use markdown” tells the model what to avoid but not what to aim for; “write in flowing prose paragraphs” gives it a target. The guide also notes that a prompt’s own style rubs off: a prompt full of bullet points and headings tends to get bullet points and headings back, so if you want prose, write the prompt in prose.</p>
+  <p>One older trick is going away. Developers used to <em>prefill</em> the start of the model’s answer, for example by writing an opening curly brace to force JSON. The guide says that from the Claude 4.6 generation onward, a prefilled final assistant turn returns an error. The replacement for formats is <em>structured outputs</em>, which constrain the reply to a schema you supply, and for preambles, a plain instruction to answer directly.</p>
+
+  <h3>Let it think, and chain the hard parts</h3>
+  <p>In 2022, Jason Wei and colleagues at Google showed that adding worked, step-by-step examples to a prompt sharply improved maths word problems: eight such examples took their 540-billion-parameter model to a state-of-the-art score on the GSM8K benchmark. That technique, <em>chain-of-thought prompting</em>, is now built in. Day 7’s RL with verifiable rewards trained reasoning models to think before answering, and current Claude models decide for themselves how much to think. You can still steer it: the guide suggests asking the model to reflect on tool results before choosing its next step, or telling it to commit to an approach rather than going back and forth.</p>
+  <p>For work you need to inspect, split it into separate calls. The guide’s most common pattern is self-correction: one call drafts, a second reviews the draft against your criteria, a third revises. Each step can be logged and tested on its own, which is how prompt changes stop being guesswork. That testing has a name, <em>evals</em>, and gets its own stop on this line.</p>
+
+  <h3>What prompting can’t do</h3>
+  <p>A prompt can only draw on what the model learned in training and what you put in the window. It can’t make the model know your company’s documents, and long prompts cost tokens on every call. When the knowledge you need is too big to paste in, the answer is to fetch just the relevant pieces automatically, which is tomorrow’s topic on this line.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Write for a brilliant new colleague with no context: be specific about the output you want, and say why a rule exists so the model can generalise it.</li>
+      <li>3 to 5 relevant, varied examples steer format and tone best; XML-style tags keep instructions, documents and inputs from blurring together.</li>
+      <li>For long inputs, put documents first and the question last (up to 30% better in Anthropic’s tests), say what to do rather than what not to do, and chain draft, review and revise for hard tasks.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Prompting best practices</a>
+    <span class="by">Anthropic, Claude Platform documentation</span>
+    <p>Read the “General principles” and “Long context prompting” sections first, then “Control the format of responses” and “Chain complex prompts.” Skip the model-specific notes and agentic sections for now; they will make more sense after the agents stop.</p>
+    <p class="more">The paper that made step-by-step prompting famous is Wei and colleagues’ <a href="https://arxiv.org/abs/2201.11903v5">Chain-of-Thought Prompting Elicits Reasoning in Large Language Models</a> (2022). Its first two pages and figure 1 are enough.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> embeddings and retrieval (RAG): turning text into vectors so a model can look up the right documents before it answers.</span></p>
+</article>
+
+<!-- ============================ WILDCARD ============================ -->
+<article class="story" id="wildcard" data-track="wildcard">
+  <p class="kicker">Wildcard</p>
+  <h2>Rocks 6 km down the Mariana Trench record the deepest explosive eruption yet found</h2>
+  <p class="dek">At that depth the water pressure should keep gas locked inside magma, so eruptions ought to ooze, not burst. A robot sub found the remains of a pyroclastic flow anyway.</p>
+
+  <p>A pyroclastic flow is the deadliest thing a volcano does: an avalanche of hot rock, ash and gas, like the one that buried Pompeii. Geologists did not expect to find one on the floor of the deepest ocean trench on Earth. Yet a team led by Robert Stern of the University of Texas at Dallas has described thin layers of heat-welded volcanic rock lying 6,148 metres below the surface on the wall of the Mariana Trench, near Challenger Deep. Stern calls them the deepest pyroclastic rocks documented anywhere in the ocean, and told National Geographic the find was “completely unexpected.”</p>
+
+  <h3>How they got there</h3>
+  <p>The rocks came from an expedition in late 2024, cruise TN438, funded by the U.S. National Science Foundation. The team used <em>Jason</em>, the remotely operated vehicle run by the Woods Hole Oceanographic Institution, which dives tethered to a second unit called <em>Medea</em>. Over seven dives the robot surveyed about 300 kilometres of the trench’s inner wall, along a 550-kilometre stretch of the forearc, the slab of crust on the overriding plate just above where the Pacific plate dives under. The results appear in <em>Frontiers in Earth Science</em>.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 262" role="img" aria-label="Depth chart from sea level to 11,000 metres. Earlier record for explosive volcanism, found in 2008: about 4,000 metres. New pyroclastic deposit: 6,148 metres. Limit of the Jason robot: about 6,500 metres. Floor of Challenger Deep: about 10,935 metres.">
+        <line x1="60" y1="20" x2="60" y2="240" class="svg-stroke-rule" stroke-width="1"/>
+        <g font-size="10.5" class="svg-muted" text-anchor="end">
+          <text x="54" y="24">0 m</text>
+          <text x="54" y="84">3,000</text>
+          <text x="54" y="144">6,000</text>
+          <text x="54" y="204">9,000</text>
+        </g>
+        <path d="M60 20 L120 22 C170 40 190 90 215 130 C235 165 255 200 280 239 L300 239 L332 236 L332 20 Z" class="svg-c" opacity=".10"/>
+        <path d="M60 20 L120 22 C170 40 190 90 215 130 C235 165 255 200 280 239 L300 239 L332 236" fill="none" class="svg-stroke-c" stroke-width="2"/>
+        <g class="svg-stroke-muted" stroke-width="1" stroke-dasharray="4 4">
+          <line x1="60" y1="99" x2="200" y2="99"/>
+          <line x1="60" y1="150" x2="226" y2="150"/>
+        </g>
+        <line x1="60" y1="143" x2="221" y2="143" class="svg-stroke-c" stroke-width="2"/>
+        <circle cx="221" cy="143" r="5" class="svg-c"/>
+        <g font-size="11">
+          <text x="66" y="94" class="svg-muted">2008 record: about 4,000 m</text>
+          <text x="66" y="138" class="svg-ink" font-weight="700">New deposit: 6,148 m</text>
+          <text x="66" y="164" class="svg-muted">Jason’s limit: about 6,500 m</text>
+          <text x="244" y="230" class="svg-muted" text-anchor="end">Challenger Deep</text>
+          <text x="244" y="244" class="svg-muted" text-anchor="end">about 10,935 m</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Depths to scale; the trench wall’s shape is a sketch, not a survey. The 2008 figure is National Geographic’s, given as about 13,000 feet.</figcaption>
+  </figure>
+
+  <h3>Why it shouldn’t happen</h3>
+  <p>Volcanoes explode for the same reason a shaken soda bottle does. Magma holds dissolved gas, mostly water vapour and carbon dioxide. As it rises and the pressure drops, the gas comes out of solution, the bubbles expand violently, and the magma shatters into fragments. Under 6 kilometres of seawater, the pressure is roughly 600 times that at the surface by a simple calculation, and more than 1,000 times at the bottom of Challenger Deep. Most of the gas should stay dissolved, so the expected eruption is lava that oozes into pillows, not one that tears itself apart. The previous record for explosive volcanism, found in 2008, was at about 4,000 metres.</p>
+  <p>There is a second puzzle. Forearcs are normally cold, because the sinking plate below chills the mantle above it. Fresh magma there is rare in the first place.</p>
+
+  <h3>What might explain it</h3>
+  <p>Nobody is sure yet, and the researchers say so. The vent hasn’t been found. The rocks’ welded texture, formed while they were still hot, suggests the flows travelled only short distances down the slope. Volcanologist David Pyle told National Geographic it may not have been an explosion in the usual sense, more a shattering of magma squeezed out of the seafloor, a little like toothpaste.</p>
+  <p>The team’s bigger idea is about why there is magma at all. Older rocks in the eastern part of the survey suggest the forearc is being pulled apart mechanically, while the young volcanic rocks in the west suggest magma rising from the mantle to fill the gap. Stern’s group thinks both are happening, and that a weakly attached, sharply bending Pacific plate may help explain why Challenger Deep is so deep. They expect the widening zone to affect plate motions in the western Pacific, an expectation, not a measurement. Confirming any of it needs more samples and radiometric dates.</p>
+
+  <h3>The last frontier</h3>
+  <p>Perhaps the most striking detail is how little of this place anyone has seen. <em>Jason</em> can’t go below about 6,500 metres, so the team could not survey the trench between there and the bottom near 11,000 metres. Robots that can reach full ocean depth exist but are scarce, so the deepest parts of trenches remain among the least-explored terrain on Earth.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>A robot sub found heat-welded rock from a pyroclastic flow 6,148 m down the Mariana Trench’s wall near Challenger Deep, the deepest such rocks documented in any ocean.</li>
+      <li>Water pressure there, roughly 600 times the surface’s, should keep gas dissolved in magma and prevent explosive eruptions; how this one fragmented is unresolved.</li>
+      <li>The vent hasn’t been found and the rocks aren’t dated; the team thinks the forearc is being stretched apart and fed by rising magma at the same time.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://nationalgeographic.com/science/article/challenger-deep-explosive-volcanic-eruption-discovery">World’s deepest explosive volcanic eruption just discovered in an oceanic trench</a>
+    <span class="by">National Geographic</span>
+    <p>The clearest account of why an explosive eruption at this depth is a surprise, with comments from Stern and from volcanologists outside the study.</p>
+    <p class="more">For the expedition details, the two-process explanation and the caveats, see <a href="https://scitechdaily.com/robot-submarine-uncovers-unprecedented-volcanic-activity-in-earths-deepest-ocean-trench/">SciTechDaily’s report</a> on the paper, “ROVing in the deep,” in <em>Frontiers in Earth Science</em>.</p>
+  </div>
+</article>
+
+<!--FOOT:START--><footer class="edfoot"><a href="../editions/2026-12-09.html">Previous: Day 8</a><a href="../archive.html">All editions</a></footer><!--FOOT:END-->
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var el = function (id) { return document.getElementById(id); };
+
+  /* ---------- Entanglement simulator ---------- */
+  if (el("ent")) {
+    var pair = "bell", ba = "z", bb = "z";
+    var SYM = { z: ["0", "1"], x: ["+", "−"] };
+
+    function coin() { return Math.random() < 0.5 ? 0 : 1; }
+    function onePair() {
+      var a, b;
+      if (pair === "bell") {
+        a = coin();
+        b = (ba === bb) ? a : coin();
+      } else {
+        var hidden = coin(); /* secretly 00 or 11 */
+        a = (ba === "z") ? hidden : coin();
+        b = (bb === "z") ? hidden : coin();
+      }
+      return [a, b];
+    }
+
+    function mark(groupId, v) {
+      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
+        var on = btn.getAttribute("data-v") === v;
+        btn.classList.toggle("solid", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+    function sync() { mark("ent-pair", pair); mark("ent-a", ba); mark("ent-b", bb); }
+
+    function explain(agreePct) {
+      var same = ba === bb;
+      if (pair === "bell" && same) return ["Perfect agreement", "Both sides asked the same question, so a Bell pair always agrees, in either basis. Yet Alice’s own results are still a coin toss."];
+      if (pair === "bell") return ["No correlation", "Different questions on the two sides: the Bell pair’s answers are unrelated, and agreement drops to about half."];
+      if (ba === "z" && bb === "z") return ["Perfect agreement, the boring way", "Glove pairs were secretly made as 00 or 11, so asking 0 or 1 on both sides always matches. So far they look just like Bell pairs."];
+      if (same) return ["Gloves can’t do this", "Asked + or − on both sides, pre-set 00 or 11 pairs give independent coin tosses, so agreement falls to about half. A Bell pair would agree every time."];
+      return ["No correlation", "One side asked a question the hidden 0 or 1 can’t answer, so the results are unrelated."];
+    }
+
+    function run() {
+      var n = 200, agree = 0, aFirst = 0, log = [];
+      for (var i = 0; i < n; i++) {
+        var r = onePair();
+        if (r[0] === r[1]) agree++;
+        if (r[0] === 0) aFirst++;
+        if (i < 10) log.push(SYM[ba][r[0]] + SYM[bb][r[1]]);
+      }
+      var ap = Math.round(agree / n * 100), af = Math.round(aFirst / n * 100);
+      el("ent-f0").style.width = ap + "%"; el("ent-v0").textContent = ap + "%";
+      el("ent-f1").style.width = af + "%"; el("ent-v1").textContent = af + "%";
+      el("ent-log").textContent = "First 10 pairs (Alice, Bob): " + log.join("  ");
+      var t = explain(ap);
+      el("ent-title").textContent = t[0];
+      el("ent-note").textContent = t[1];
+    }
+
+    function wire(groupId, setter) {
+      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
+        btn.addEventListener("click", function () { setter(btn.getAttribute("data-v")); sync(); run(); });
+      });
+    }
+    wire("ent-pair", function (v) { pair = v; });
+    wire("ent-a", function (v) { ba = v; });
+    wire("ent-b", function (v) { bb = v; });
+    el("ent-go").addEventListener("click", run);
+    sync();
+  }
+})();
+</script>
+</body>
+</html>
