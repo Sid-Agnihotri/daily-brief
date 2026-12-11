@@ -972,6 +972,96 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "day": 10,
+      "mode": "news",
+      "title": "Day 10: IBM prices the quantum future, AI starts speeding up AI, a planet slips out of sight",
+      "file": "editions/2026-12-11.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "IBM puts a $30 billion figure on quantum, and a gate count on its next chips",
+          "takeaways": [
+            "IBM projects a nearly $5 billion annual book of business by 2030 and $30 billion in annual revenue potential within a decade; both are company projections, not revenue.",
+            "Nighthawk r2 runs up to 7,500 operations on 120 qubits; r3, due in 2027, targets 10,000 operations on 520 qubits, with two linked for more than 1,000.",
+            "At 99.9% per gate, 7,500 gates almost never run clean, so deep circuits need error mitigation now and error correction, IBM’s 2029 Starling goal, later."
+          ],
+          "sources": [
+            {
+              "title": "IBM showcases scale of its quantum business; projects annual revenue potential of $30 billion within a decade",
+              "by": "IBM",
+              "url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade"
+            },
+            {
+              "title": "IBM, one of 86 stocks in Defiance's QTUM ETF, hosts its 2026 Quantum Day today",
+              "by": "Defiance ETFs",
+              "url": "https://www.globenewswire.com/news-release/2026/12/10/3419231/0/en/ibm-one-of-86-stocks-in-defiance-s-qtum-etf-hosts-its-2026-quantum-day-today.html"
+            },
+            {
+              "title": "Daily Quantum Update for Thursday, December 10, 2026",
+              "by": "Bob Sutor",
+              "url": "https://drbobsutor.substack.com/p/daily-quantum-update-for-thursday-0be"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "Anthropic says its newest model is measurably speeding up AI research",
+          "takeaways": [
+            "Anthropic raised the catastrophic risk from automated AI research from “low” to “uncertain,” saying its internal Model 7 meets its automated R&D threshold on evidence.",
+            "The reported speed-up is 2.17 times, with a 95% range of 1.74 to 2.67, straddling the 2× threshold; security against weight theft is the main stated reason for concern.",
+            "Responses include delaying the next pretraining run to January, restricted compute clusters, a trial 14-day wait, and fixing RL environments that reward cheating."
+          ],
+          "sources": [
+            {
+              "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+              "by": "Anthropic",
+              "url": "https://www.anthropic.com/news/risk-report-updates"
+            },
+            {
+              "title": "Anthropic says Model 7 crosses its AI research threshold on evidence",
+              "by": "Ana Maria Constantin, The Next Web",
+              "url": "https://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk"
+            },
+            {
+              "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+              "by": "Matthias Bastian, The Decoder",
+              "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A giant planet’s shadow slid off its star, and astronomers watched it go",
+          "takeaways": [
+            "TOI-2535 b, a hot Jupiter about 1,000 light-years away, is the first planet around a single star whose transits were watched fading out, between 2019 and early 2026.",
+            "Its path drifted toward the star’s edge, about 0.16 star-radii a year, making transits shorter and shallower until they stopped.",
+            "An unseen companion of at least roughly Saturn’s mass on a tilted orbit is the likely cause; transits may return in a few decades."
+          ],
+          "sources": [
+            {
+              "title": "A TESS disappearing act: the vanishing transits of TOI-2535 b",
+              "by": "Samuel Yee et al., The Astrophysical Journal Letters",
+              "url": "https://arxiv.org/pdf/2611.13343"
+            },
+            {
+              "title": "Astronomers discover the first known \"disappearing planet\"",
+              "by": "UCLA, via ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+            },
+            {
+              "title": "Astronomers watch exoplanet's transits vanish for first time",
+              "by": "Natali Anderson, Sci.News",
+              "url": "https://www.sci.news/astronomy/vanishing-transits-toi-2535b-15188.html"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
