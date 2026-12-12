@@ -1062,6 +1062,88 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "day": 11,
+      "mode": "learn",
+      "title": "Day 11: the wiring diagram of a quantum program, a model that looks things up, a cat’s eyes on every face",
+      "file": "editions/2026-12-12.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "circuits",
+          "anchor": "quantum",
+          "title": "Reading quantum circuits: wires are qubits, time runs left to right, and the maths runs backwards",
+          "takeaways": [
+            "In a circuit diagram each wire is a qubit, double lines are classical bits, time runs left to right, and there are no loops; a dot joined to ⊕ is CNOT, a meter is a measurement.",
+            "Gates drawn H, S, H, T in that order are written as the matrix product T H S H: read diagrams from the left, multiply from the right.",
+            "In Qiskit the top wire is q0 but the rightmost digit of a ket, so |01⟩ means q0 = 1; the H-then-CNOT circuit turns the four basis inputs into the four Bell states."
+          ],
+          "sources": [
+            {
+              "title": "Circuits",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/circuits"
+            },
+            {
+              "title": "Quantum circuits: introduction",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/introduction"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "embeddings-rag",
+          "anchor": "ai",
+          "title": "Embeddings and RAG: turn text into coordinates, find the nearest passages, paste them in",
+          "takeaways": [
+            "An embedding model turns any text into a fixed-length list of numbers, a location where similar meanings sit close; cosine similarity, a normalised dot product, measures how close.",
+            "RAG embeds document chunks ahead of time, embeds each question, retrieves the nearest chunks and pastes them into the prompt, so the model answers from text it was never trained on.",
+            "Retrieval quality is the whole game: adding context to chunks, keyword search (BM25) and reranking cut Anthropic’s failure rate from 5.7% to 1.9%; under about 200,000 tokens, skip RAG and include everything."
+          ],
+          "sources": [
+            {
+              "title": "Embeddings: What they are and why they matter",
+              "by": "Simon Willison",
+              "url": "https://simonwillison.net/2023/Oct/23/embeddings/"
+            },
+            {
+              "title": "Introducing Contextual Retrieval",
+              "by": "Anthropic",
+              "url": "https://anthropic.com/news/contextual-retrieval"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "After brain surgery, a man sometimes sees his cat’s eyes on people’s faces",
+          "takeaways": [
+            "After tissue was removed from his right temporal lobe in 2024, a man began seeing features from earlier faces, including his tabby cat’s eyes, on people, and people’s eyes on his cat.",
+            "It combines palinopsia, earlier images reappearing, with prosopometamorphopsia (PMO), distorted faces; unlike a famous 1986 poodle case, only single features transfer, and they can last weeks.",
+            "The case suggests the brain stores and reuses face parts, not just whole faces; it is one self-reported patient, and the AI-made images are approximations he helped refine."
+          ],
+          "sources": [
+            {
+              "title": "This man sometimes sees his cat’s eyes on people’s faces",
+              "by": "Laura Sanders, Science News",
+              "url": "https://sciencenews.org/article/man-cats-eyes-faces-brain"
+            },
+            {
+              "title": "After brain surgery, man sees cat's eyes in human faces",
+              "by": "Dartmouth College via EurekAlert!",
+              "url": "https://www.eurekalert.org/news-releases/1151171"
+            },
+            {
+              "title": "Forty years after poodle-face palinopsia: Human-to-cat and cat-to-human facial feature transfer",
+              "by": "Duchaine, Mello Guarini and Nosker, Cortex",
+              "url": "http://dx.doi.org/10.1016/j.cortex.2026.10.003"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
