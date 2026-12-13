@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 11, December 12 – Daily Brief</title>
-<meta name="description" content="Learn day: how to read a quantum circuit diagram and trace a state through it, how embeddings and retrieval (RAG) let a model look things up before it answers, and a man who sees his cat’s eyes on people’s faces after brain surgery.">
+<title>Day 12, December 13 – Daily Brief</title>
+<meta name="description" content="News day: the US puts a worldwide licence on the giant fridges, cold-chip software and ultra-steady lasers that big quantum computers need, OpenAI’s GPT-6.3 Astra can hear, watch and work on one problem for more than a day, and white-tailed deer glow under ultraviolet light, brightest in the fall.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,354 +16,326 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Saturday, December 12, 2026</p>
-  <h1>Day 11: the wiring diagram of a quantum program, a model that looks things up, a cat’s eyes on every face</h1>
-  <p class="lede">A learn day. On the quantum line, the diagrams every algorithm from here on is drawn in: what the wires, boxes and dots mean, the two ordering traps that catch everyone, and a stepper that traces four inputs through the Bell circuit one gate at a time. On the AI line, the answer to the limit day 9 ended on: embeddings turn text into points in space so a program can find the passages that matter, and retrieval-augmented generation (RAG) pastes them into the prompt before the model answers. And in the wildcard, a man who had part of his right temporal lobe removed now sometimes sees his tabby cat’s eyes on human faces, and human eyes on his cat.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="137.1" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done today" style="left:45.70%"></i><i class="dot next" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">6/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="126.3" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done today" style="left:42.11%"></i><i class="dot next" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">6/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done today" style="left:62.7%"></i></span><span class="count">11 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Sunday, December 13, 2026</p>
+  <h1>Day 12: America locks up the quantum fridge, a model that works through the night, deer that glow in the fall</h1>
+  <p class="lede">A news day. The US Commerce Department will require a licence, for every country, to export four technologies a code-breaking quantum computer would lean on, from industrial helium refrigerators to ultra-steady laser mirrors; we walk down a quantum machine from room temperature to near absolute zero to see where each one sits. OpenAI released GPT-6.3 Astra, which takes in audio and video as tokens and has a persistent mode that can keep at one problem for more than a day. And biologists in Georgia found that white-tailed deer glow under ultraviolet light, most of all in the fall; a toggle below lets you switch on the lamp yourself.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="137.1" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot next" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">6/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="126.3" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot next" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">6/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done today" style="left:68.7%"></i></span><span class="count">12 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing, stop 6 of 12</p>
-  <h2>Reading quantum circuits: wires are qubits, time runs left to right, and the maths runs backwards</h2>
-  <p class="dek">Every quantum algorithm is published as a circuit diagram. Learn its handful of symbols and two ordering conventions, and you can trace any small circuit by hand.</p>
+  <p class="kicker">Quantum computing news</p>
+  <h2>The US puts a worldwide licence on the plumbing of a code-breaking quantum computer</h2>
+  <p class="dek">A new rule from the Commerce Department controls four technologies that sit around the qubits rather than in them: huge helium refrigerators, software for designing chips that run in the cold, ultra-steady laser cavities, and a chip-power technique. The stated target is a quantum computer that can break today’s encryption.</p>
 
-  <p>So far on this line, gates have arrived one at a time, written as matrices and kets. Day 7 built the Bell pair with a recipe: Hadamard on one qubit, then CNOT. Yesterday’s IBM news talked about chips that run 7,500 gates. Nobody writes 7,500 matrices. They draw a circuit, and from the next stop onward, every algorithm on this line (Deutsch–Jozsa, Grover, Shor) will arrive as one.</p>
-  <p>Today’s guide is the “Circuits” page of IBM’s <em>Basics of Quantum Information</em> course, written by John Watrous, who taught quantum information at the University of Waterloo before joining IBM. It is short, precise and uses the same conventions as Qiskit, the tool you would use to run a circuit for real.</p>
+  <p>Two weeks of this line have been about the qubit itself: the arrow on a sphere, the X and H gates that turn it, the CNOT that ties two together, and yesterday, the circuit diagrams that string thousands of gates into a program. On Friday you saw IBM promise 10,000 gates on 520 qubits next year. Today’s story is about everything a machine like that needs that isn’t a qubit, and why a government decided that is the part worth controlling.</p>
 
-  <h3>Start with the circuits you already know</h3>
-  <p>The page begins with ordinary Boolean circuits, the kind inside every CPU. Wires carry bits, gates are AND, OR and NOT, and values flow from left to right. Its example builds XOR out of those three gates. One detail matters later: wherever one wire feeds two gates, a small solid dot marks a <em>fan-out</em>, a copy of the bit. Classical circuit diagrams often treat copying as free. In a quantum circuit it isn’t free; in general it is impossible. You can’t copy an unknown qubit state, a rule called the no-cloning theorem that the same IBM lesson proves a few pages later.</p>
-  <p>The other rule carries over unchanged: a circuit has no loops. It is a fixed, finite sequence of operations, more like a straight-line function than a <code>while</code> loop. Any looping or “if” logic lives in the ordinary program that builds and runs the circuit.</p>
+  <h3>What happened</h3>
+  <p>On December 11, the Bureau of Industry and Security (BIS), the part of the US Commerce Department that runs export controls, filed an interim final rule titled “Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies.” It takes effect on publication in the Federal Register, scheduled for December 15, and comments are open for 60 days after that. Because it is an interim final rule, it applies first and takes comments second; BIS says the controls are needed immediately.</p>
+  <p>The rule creates a new licence requirement that applies to <em>every</em> destination, not just countries of concern. Licences are judged case by case. Only two exceptions survive: shipments authorised by the US government, and a fast lane for a short list of close allies (the group the regulations call Country Group A:5). Shipments already on their way to port can still go if they leave within 30 days.</p>
 
-  <h3>The symbols</h3>
-  <p>In a quantum circuit, each horizontal line is one qubit, and time runs from left to right. Gates sit on the wires they act on.</p>
-
+  <h3>The four technologies</h3>
   <table class="compare">
-    <thead><tr><th>You see</th><th>It means</th></tr></thead>
+    <thead><tr><th>What</th><th>The line BIS drew</th></tr></thead>
     <tbody>
-      <tr><td>A box with a letter: H, S, T, X</td><td>A single-qubit gate on that wire. Day 3’s Hadamard is H.</td></tr>
-      <tr><td>A circle with a plus, ⊕</td><td>NOT (X). On its own it flips the qubit.</td></tr>
-      <tr><td>A solid dot joined by a vertical line to a gate</td><td>A controlled gate: the dot is the control, and the gate fires only on the |1⟩ part. Dot plus ⊕ is day 7’s CNOT.</td></tr>
-      <tr><td>Two dots and a ⊕</td><td>Toffoli: flip the target only if both controls are 1</td></tr>
-      <tr><td>A box with a dial (a meter)</td><td>Measure in the 0/1 basis</td></tr>
-      <tr><td>A double line</td><td>A classical bit, holding a measurement result</td></tr>
+      <tr><td>Large helium refrigerators</td><td>Closed-loop systems giving at least 1,500 watts of cooling at 4.5 kelvin, plus parts specially designed for them.</td></tr>
+      <tr><td>Cryo-ECAD software</td><td>Chip-design software specially made for CMOS chips that run at 4.5 kelvin or colder.</td></tr>
+      <tr><td>Ultra-stable resonator cavities</td><td>Mirrors losing under 30 parts per million of light, the cavities built from them, lasers locked to them, and ultra-smooth glass blanks.</td></tr>
+      <tr><td>Backside power delivery</td><td>Design software and production know-how for chips fed with power from the back of the wafer. Not the finished chips.</td></tr>
     </tbody>
   </table>
-  <p class="note">From the IBM page, which also shows the swap gate, controlled-swap (Fredkin) and a labelled box U for any multi-qubit operation.</p>
 
-  <h3>Trap one: the diagram reads left to right, the maths right to left</h3>
-  <p>The page’s single-qubit example applies H, then S, then H, then T. Drawn as a circuit, the boxes appear in exactly that order. Written as matrices acting on a state, the same circuit is <b>T H S H</b>: the first gate applied sits next to the ket, on the right. It is the same reason <code>f(g(x))</code> runs <code>g</code> first. When you check a circuit by hand, multiply from the right; when you read one, follow it from the left.</p>
+  <h3>Walk down the machine</h3>
+  <p>To see why these four, follow a superconducting quantum computer, the kind IBM and Google build, from the top of the rack to the chip. Superconducting qubits only behave as qubits when they are colder than deep space, around a hundredth of a degree above absolute zero. Getting there takes a chain of coolers, each one handing off to a colder one below.</p>
 
-  <h3>Trap two: which qubit is on top</h3>
-  <p>Qiskit numbers the top wire q0, the next q1 and so on. But when it writes a basis state such as |01⟩, q0 is the <em>rightmost</em> digit, the least significant bit, just like the 1s place in an ordinary binary number. So |01⟩ means q0 = 1 and q1 = 0. Many textbooks do the opposite and put the top qubit first. The IBM page flags this as a reversal of the more common convention and uses Qiskit’s order throughout. If your results ever come out mirror-imaged, this is almost always why.</p>
-
-  <h3>Reading the Bell circuit</h3>
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 236" role="img" aria-label="The Bell circuit. Two qubit wires, q0 on top and q1 below, both starting in state 0. Time runs left to right. First an H box on q0. Then a CNOT: a solid dot on q0 joined by a vertical line to a circled plus on q1. Then a measurement meter on each wire, with double lines carrying the results down to two classical bits.">
-        <g font-size="11" class="svg-muted">
-          <text x="200" y="16" text-anchor="middle">time →</text>
-          <text x="104" y="40" text-anchor="middle">1</text>
-          <text x="174" y="40" text-anchor="middle">2</text>
-          <text x="252" y="40" text-anchor="middle">3</text>
-        </g>
-        <g font-size="12.5" class="svg-ink" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-          <text x="6" y="74">q0 |0⟩</text>
-          <text x="6" y="134">q1 |0⟩</text>
-          <text x="6" y="194">c</text>
-        </g>
-        <line x1="58" y1="70" x2="232" y2="70" class="svg-stroke-ink" stroke-width="1.6"/>
-        <line x1="58" y1="130" x2="268" y2="130" class="svg-stroke-ink" stroke-width="1.6"/>
-        <g class="svg-stroke-muted" stroke-width="1.2">
-          <line x1="22" y1="187" x2="332" y2="187"/><line x1="22" y1="192" x2="332" y2="192"/>
-        </g>
-        <rect x="88" y="54" width="32" height="32" rx="4" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <text x="104" y="75" text-anchor="middle" class="svg-ink" font-size="15" font-weight="700">H</text>
-        <line x1="174" y1="70" x2="174" y2="142" class="svg-stroke-c" stroke-width="2"/>
-        <circle cx="174" cy="70" r="5.5" class="svg-c"/>
-        <circle cx="174" cy="130" r="12" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <line x1="162" y1="130" x2="186" y2="130" class="svg-stroke-c" stroke-width="2"/>
-        <line x1="174" y1="118" x2="174" y2="142" class="svg-stroke-c" stroke-width="2"/>
-        <rect x="232" y="54" width="36" height="32" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
-        <path d="M238 78 A12 12 0 0 1 262 78" fill="none" class="svg-stroke-ink" stroke-width="1.6"/>
-        <line x1="250" y1="78" x2="259" y2="62" class="svg-stroke-ink" stroke-width="1.6"/>
-        <rect x="268" y="114" width="36" height="32" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
-        <path d="M274 138 A12 12 0 0 1 298 138" fill="none" class="svg-stroke-ink" stroke-width="1.6"/>
-        <line x1="286" y1="138" x2="295" y2="122" class="svg-stroke-ink" stroke-width="1.6"/>
-        <g class="svg-stroke-muted" stroke-width="1.2">
-          <line x1="248" y1="86" x2="248" y2="112"/><line x1="252" y1="86" x2="252" y2="112"/>
-          <line x1="248" y1="146" x2="248" y2="187"/><line x1="252" y1="146" x2="252" y2="187"/>
-          <line x1="284" y1="146" x2="284" y2="187"/><line x1="288" y1="146" x2="288" y2="187"/>
-        </g>
-        <g font-size="11" class="svg-muted">
-          <text x="6" y="216">1 Hadamard on q0</text>
-          <text x="118" y="216">2 CNOT: dot is control, ⊕ target</text>
-          <text x="6" y="231">3 measure both; results go to classical bits c</text>
-        </g>
+      <svg viewBox="0 0 340 330" role="img" aria-label="Cutaway of a quantum computer from room temperature at the top to the qubit chip at the bottom. A helium refrigeration plant feeds the 4 kelvin stage, which is controlled item one. Cryo-CMOS control chips sit at about 4 kelvin, designed with controlled software, item two. Below that, a dilution stage at about 10 millikelvin holds the qubit chip. To the side, for ion and atom machines, a laser locked to an ultra-stable cavity, item three.">
+        <!-- temperature axis -->
+        <text x="6" y="30" class="svg-muted" font-size="10.5">300 K</text>
+        <text x="6" y="134" class="svg-muted" font-size="10.5">4 K</text>
+        <text x="6" y="252" class="svg-muted" font-size="10.5">0.01 K</text>
+        <line x1="22" y1="38" x2="22" y2="240" class="svg-stroke-rule" stroke-width="1.2"/>
+        <!-- room temperature electronics -->
+        <rect x="52" y="14" width="160" height="34" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
+        <text x="132" y="35" text-anchor="middle" class="svg-ink" font-size="11">room-temperature electronics</text>
+        <!-- cryostat body -->
+        <rect x="72" y="58" width="120" height="234" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+        <!-- 4 K plate -->
+        <rect x="80" y="118" width="104" height="8" rx="2" class="svg-c" opacity=".85"/>
+        <text x="132" y="112" text-anchor="middle" class="svg-ink" font-size="10.5">4 K stage</text>
+        <!-- cryo-CMOS chip -->
+        <rect x="104" y="140" width="56" height="20" rx="3" class="svg-c" opacity=".35"/>
+        <text x="132" y="154" text-anchor="middle" class="svg-ink" font-size="10.5" font-weight="700">cryo-CMOS</text>
+        <!-- dilution stage -->
+        <rect x="88" y="196" width="88" height="6" rx="2" class="svg-stroke-c" fill="none" stroke-width="1.4"/>
+        <text x="132" y="190" text-anchor="middle" class="svg-muted" font-size="10.5">dilution stage</text>
+        <!-- qubit chip -->
+        <rect x="112" y="238" width="40" height="16" rx="2" class="svg-ink"/>
+        <text x="132" y="274" text-anchor="middle" class="svg-ink" font-size="10.5">qubit chip</text>
+        <!-- wires -->
+        <line x1="122" y1="48" x2="122" y2="140" class="svg-stroke-muted" stroke-width="1" stroke-dasharray="3 3"/>
+        <line x1="142" y1="48" x2="142" y2="140" class="svg-stroke-muted" stroke-width="1" stroke-dasharray="3 3"/>
+        <line x1="132" y1="160" x2="132" y2="238" class="svg-stroke-muted" stroke-width="1" stroke-dasharray="3 3"/>
+        <!-- helium plant on the right -->
+        <rect x="220" y="96" width="110" height="52" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="275" y="116" text-anchor="middle" class="svg-ink" font-size="11" font-weight="700">1 · helium plant</text>
+        <text x="275" y="132" text-anchor="middle" class="svg-muted" font-size="10">≥ 1,500 W at 4.5 K</text>
+        <line x1="220" y1="122" x2="184" y2="122" class="svg-stroke-c" stroke-width="2"/>
+        <!-- cryo-ECAD label -->
+        <text x="200" y="176" class="svg-ink" font-size="11" font-weight="700">2 · software to</text>
+        <text x="200" y="190" class="svg-ink" font-size="11" font-weight="700">design that chip</text>
+        <line x1="198" y1="172" x2="162" y2="152" class="svg-stroke-c" stroke-width="1.2"/>
+        <!-- laser + cavity -->
+        <rect x="220" y="222" width="110" height="52" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
+        <text x="275" y="242" text-anchor="middle" class="svg-ink" font-size="11" font-weight="700">3 · laser + cavity</text>
+        <text x="275" y="258" text-anchor="middle" class="svg-muted" font-size="10">for ion and atom qubits</text>
+        <text x="170" y="318" text-anchor="middle" class="svg-ink" font-size="11.5">The rule controls the parts around the qubits.</text>
       </svg>
     </div>
-    <figcaption>The circuit for day 7’s Bell pair. The q0 result line crosses q1’s wire without touching it; a crossing is not a connection unless there is a dot.</figcaption>
+    <figcaption>Simplified, not to scale. Item 4, backside power delivery, is a technique for ordinary advanced chips and isn’t drawn. Temperatures are typical values for superconducting machines, not figures from the rule.</figcaption>
   </figure>
 
-  <p>To trace it, keep a list of the four amplitudes, one for each of |00⟩, |01⟩, |10⟩ and |11⟩, and update it one column at a time. Start in |00⟩. Column 1: H on q0 turns its 0 into an equal mix, so the state is (|00⟩ + |01⟩)/√2 (remember, q0 is the right digit). Column 2: CNOT flips q1 wherever q0 is 1, so |01⟩ becomes |11⟩, leaving (|00⟩ + |11⟩)/√2, the Bell pair. Column 3: measure, and you get 00 or 11, half the time each, never 01 or 10.</p>
-  <p>The IBM page makes a neater point: the same two gates, fed the other three inputs, produce the other three Bell states. So the circuit is a translator from the ordinary basis into the “Bell basis,” four maximally entangled states. Run the input |11⟩ through and you get one of them with an overall minus sign, which the page notes is physically harmless. Try all four below.</p>
+  <p><b>1. The refrigerator.</b> The coldest stage, the dilution refrigerator, only works if something else first holds it at about 4 kelvin. In today’s lab machines that job falls to a compact cooler; the commonest kinds are rated at roughly a watt or two at that temperature. The rule’s line, 1,500 watts, is about a thousand times more, the scale of plants that cool the superconducting magnets in particle accelerators. BIS says a cryptographically relevant quantum computer would need millions or tens of millions of qubits, and that only large-scale helium refrigeration can meet the cooling that requires. The threshold is set high on purpose so that industrial magnet systems and today’s research fridges mostly fall outside it.</p>
+  <p><b>2. The cold chips and the software that designs them.</b> Every qubit needs control lines. A few hundred qubits can be wired up from room temperature; millions can’t, because every cable leaks heat into the fridge. The fix is to move control electronics inside, as CMOS chips running at 4 kelvin. Those chips were already controlled by a 2024 rule. Transistors behave differently that cold, so designing them needs specialised software, and BIS calls leaving that software out a loophole it is now closing.</p>
+  <p><b>3. The steady lasers.</b> In the ion and atom machines you met on Monday’s British funding story, gates are laser pulses. An X gate on a trapped ion is a pulse of light at exactly the right frequency for the right time. If the laser’s frequency wobbles, the gate over- or under-rotates the qubit’s arrow, and you are back to the rule you used on Friday: each gate succeeds with probability <i>f</i>, a run of <i>n</i> gates with <i>f</i><sup><i>n</i></sup>. Locking a laser to a cavity made of near-perfect mirrors is how labs make its frequency steady. The rule controls mirrors losing under 30 parts per million, lasers narrower than 10 kilohertz, and the cavities that tie them together. It says only that these matter for “certain quantum applications of national security concern”; precision clocks and sensors use the same parts.</p>
+  <p><b>4. Backside power.</b> The odd one out. Modern chips route power and signals through the same stack of wiring on top of the transistors. Backside power delivery moves the power lines underneath, freeing room and cutting losses. It is a feature of the newest manufacturing processes for ordinary leading-edge chips, including AI chips. The rule covers the design software and production know-how, and says explicitly that finished chips built this way are not affected.</p>
 
-  <h3>Try it: trace the Bell circuit</h3>
-  <figure class="stepper focus" id="circ">
-    <div class="fig">
-      <p class="readout" style="margin:0 0 4px">Starting value of q0 (top wire):</p>
-      <div class="controls" style="margin-top:0" id="circ-q0">
-        <button type="button" class="btn" data-v="0">|0⟩</button>
-        <button type="button" class="btn" data-v="1">|1⟩</button>
-      </div>
-      <p class="readout" style="margin:10px 0 4px">Starting value of q1 (bottom wire):</p>
-      <div class="controls" style="margin-top:0" id="circ-q1">
-        <button type="button" class="btn" data-v="0">|0⟩</button>
-        <button type="button" class="btn" data-v="1">|1⟩</button>
-      </div>
-      <svg viewBox="0 0 340 110" role="img" aria-label="The Bell circuit again, with the current step highlighted." style="margin-top:12px">
-        <g font-size="12" class="svg-ink" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-          <text x="4" y="34" id="circ-l0">q0 |0⟩</text>
-          <text x="4" y="84" id="circ-l1">q1 |0⟩</text>
-        </g>
-        <line x1="60" y1="30" x2="320" y2="30" class="svg-stroke-ink" stroke-width="1.6"/>
-        <line x1="60" y1="80" x2="320" y2="80" class="svg-stroke-ink" stroke-width="1.6"/>
-        <g data-step="1">
-          <rect x="100" y="15" width="30" height="30" rx="4" class="svg-paper svg-stroke-c" stroke-width="2"/>
-          <text x="115" y="35" text-anchor="middle" class="svg-ink" font-size="14" font-weight="700">H</text>
-        </g>
-        <g data-step="2">
-          <line x1="190" y1="30" x2="190" y2="91" class="svg-stroke-c" stroke-width="2"/>
-          <circle cx="190" cy="30" r="5" class="svg-c"/>
-          <circle cx="190" cy="80" r="11" class="svg-paper svg-stroke-c" stroke-width="2"/>
-          <line x1="179" y1="80" x2="201" y2="80" class="svg-stroke-c" stroke-width="2"/>
-          <line x1="190" y1="69" x2="190" y2="91" class="svg-stroke-c" stroke-width="2"/>
-        </g>
-        <g data-step="3">
-          <rect x="258" y="15" width="32" height="30" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
-          <path d="M263 38 A11 11 0 0 1 285 38" fill="none" class="svg-stroke-ink" stroke-width="1.5"/>
-          <line x1="274" y1="38" x2="282" y2="23" class="svg-stroke-ink" stroke-width="1.5"/>
-          <rect x="258" y="65" width="32" height="30" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
-          <path d="M263 88 A11 11 0 0 1 285 88" fill="none" class="svg-stroke-ink" stroke-width="1.5"/>
-          <line x1="274" y1="88" x2="282" y2="73" class="svg-stroke-ink" stroke-width="1.5"/>
-        </g>
-      </svg>
-      <div class="bars" id="circ-bars" role="img" aria-label="Amplitude of each basis state, written q1 then q0" style="margin-top:10px"></div>
-      <div class="controls">
-        <button type="button" class="btn" id="circ-back">Back</button>
-        <button type="button" class="btn solid" id="circ-next">Next gate</button>
-      </div>
-      <div class="panel" aria-live="polite">
-        <h4 id="circ-title">Start</h4>
-        <p id="circ-note"></p>
-      </div>
-    </div>
-    <figcaption>Kets are written q1 then q0, Qiskit’s order. Bar length is the probability (amplitude squared); the number is the amplitude itself, so a minus sign shows up even though it doesn’t change the bar.</figcaption>
-  </figure>
+  <h3>Why now, and why everyone</h3>
+  <p>BIS points to the US intelligence community’s threat assessment from March, which warned that early builders of quantum computers would gain a large advantage in handling national-security information and breaking current encryption. Its stated goal is to slow adversaries building a code-breaking machine on their own. That links straight back to this line’s first news story on December 3, about AI pulling the deadline for post-quantum cryptography forward: governments are acting as if the machine is a matter of when.</p>
+  <p>The worldwide scope is the unusual part. Even close partners outside the A:5 group need an application. Commentators expect the backside-power controls to touch the chip-design tools sold by the big US software firms, though that is their reading, not the rule’s text. BIS estimates about 100 extra licence applications a year. And the rule asks for comments on what other countries have already done, a hint that it would like allies to match it.</p>
 
-  <h3>How big is a circuit?</h3>
-  <p>Two words come up constantly when people compare circuits and chips, though the IBM page doesn’t dwell on them. <em>Width</em> is the number of qubits. <em>Depth</em> is the number of time steps once gates that can run side by side are packed into the same column. Depth matters because every step gives noise another chance to corrupt the state, which is why yesterday’s 7,500-gate figure and the noise stop later on this line are really the same story. The Bell circuit has width 2 and depth 2 before measurement.</p>
+  <h3>What to watch</h3>
+  <ol class="timeline">
+    <li><b>September 2024</b>First US controls on quantum computers and cryo-CMOS chips.</li>
+    <li><b>March 2026</b>US threat assessment flags quantum code-breaking.</li>
+    <li class="hl"><b>December 11, 2026</b>New rule filed: four technologies, worldwide licence.</li>
+    <li><b>December 15, 2026</b>Rule takes effect on publication.</li>
+    <li><b>Mid-February 2027</b>Comment period closes, 60 days after publication.</li>
+  </ol>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>In a circuit diagram each wire is a qubit, double lines are classical bits, time runs left to right, and there are no loops; a dot joined to ⊕ is CNOT, a meter is a measurement.</li>
-      <li>Gates drawn H, S, H, T in that order are written as the matrix product T H S H: read diagrams from the left, multiply from the right.</li>
-      <li>In Qiskit the top wire is q0 but the rightmost digit of a ket, so |01⟩ means q0 = 1; the H-then-CNOT circuit turns the four basis inputs into the four Bell states.</li>
+      <li>A US interim rule filed December 11 requires a licence, for any destination, to export large helium refrigerators, cryogenic chip-design software, ultra-stable laser cavities and backside-power chip know-how.</li>
+      <li>The refrigeration line is 1,500 watts of cooling at 4.5 kelvin, sized for a machine of millions of qubits; BIS’s stated aim is to slow adversaries building a code-breaking quantum computer.</li>
+      <li>Only US-government shipments and a short list of close allies get exceptions; everyone else is reviewed case by case from December 15.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/circuits">Circuits</a>
-    <span class="by">John Watrous, Basics of Quantum Information, IBM Quantum Learning</span>
-    <p>Read the Boolean circuit section, then the quantum circuit examples. The page’s matrix calculations for the Bell circuit are worth doing yourself with pencil and paper once.</p>
-    <p class="more">The lesson’s <a href="https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/introduction">introduction</a> has a video walkthrough by Watrous and previews the no-cloning theorem.</p>
+    <a class="t" href="https://public-inspection.federalregister.gov/2026-25447.pdf">Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies</a>
+    <span class="by">Bureau of Industry and Security, US Department of Commerce, filed December 11, 2026</span>
+    <p>The rule itself: the four technologies and their thresholds, the licence policy, the exceptions and the reasoning.</p>
+    <p class="more">For the effective date, the comment window and the chip-design angle, see <a href="https://aiweekly.co/alerts/us-puts-worldwide-license-on-quantum-backside-power-tech">AI Weekly’s summary of Bloomberg’s report</a>. The rest of the week in quantum is in <a href="https://drbobsutor.substack.com/p/daily-quantum-update-for-saturday-cdc">Bob Sutor’s Saturday update</a>.</p>
   </div>
-  <p class="nextstop"><span><b>Next stop:</b> a first speedup, Deutsch–Jozsa: a circuit that answers a question about a function with a single query, where a classical program needs many.</span></p>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI, stop 6 of 13</p>
-  <h2>Embeddings and RAG: turn text into coordinates, find the nearest passages, paste them in</h2>
-  <p class="dek">A model can’t know your documents, but it can read them if you hand it the right ones. Embeddings are how a program finds “the right ones” by meaning rather than by matching words.</p>
+  <p class="kicker">AI news</p>
+  <h2>OpenAI’s GPT-6.3 Astra can listen, watch, and keep working on one problem for a day</h2>
+  <p class="dek">OpenAI’s new flagship takes in sound and video directly as tokens rather than as transcripts and still frames, and adds a persistent mode that lifts the usual limit on how long it thinks. The prices are unchanged; the benchmark wins are mostly OpenAI’s own numbers.</p>
 
-  <p>Day 9 ended on a limit. A prompt can only draw on what the model learned in training and what you put in its context window. Your company wiki, your support tickets and last week’s release notes are in neither. The fix used by almost every “chat with your docs” product is <em>retrieval-augmented generation</em>, or RAG: before the model answers, search your documents for the passages that matter and paste them into the prompt. The hard part is the search, and the usual tool for it is the embedding.</p>
-  <p>Today’s guide is Simon Willison’s “Embeddings: What they are and why they matter,” a written-up 2023 talk from the PyBay conference. Willison co-created the Django web framework and writes one of the most useful running logs of practical LLM work; this piece is still the friendliest explanation around. The numbers below on making RAG work better come from Anthropic’s engineering post on “contextual retrieval.”</p>
+  <p>On Friday you read Anthropic’s claim that its internal model is speeding up its own research. A day later, on December 11, OpenAI answered with a public release: GPT-6.3 Astra, now the default flagship in ChatGPT and Codex for paying users and available in the API as <code>gpt-6.3-astra</code>. It follows GPT-6.2 Astra, which got a lukewarm reception from several prominent reviewers. Two things are new enough to be worth understanding, and both connect to stops you have already made.</p>
 
-  <h3>An embedding is a location</h3>
-  <p>Day 1 introduced word vectors: lists of numbers where words with similar meanings sit close together. Willison’s post gives another example of their arithmetic: “Germany” plus “Paris” minus “France” lands closest to “Berlin.” An embedding model does the same for a whole piece of text. Feed it a sentence, a paragraph or an article and it returns a fixed-length list of floating-point numbers, the same length whatever went in. OpenAI’s model that Willison used returns 1,536 of them.</p>
-  <p>Willison’s advice is to treat that list as coordinates in a space with 1,536 dimensions. Nobody can say what any single number means, but the location as a whole captures meaning: texts about similar things end up near each other. You can’t picture 1,536 dimensions, so the figure below squashes the idea into two.</p>
+  <h3>What happened</h3>
+  <ul>
+    <li><b>Native audio and video.</b> Sound is turned into tokens directly rather than first being transcribed into text. Video frames are encoded together rather than as a pile of separate stills, and on a long video the model can choose to go back and look at a few seconds at a higher frame rate, or re-listen to a short exchange.</li>
+    <li><b>Persistent mode.</b> In Codex and the Responses API, the model can be given far more time on one request than its usual maximum, working on its own for hours, sometimes more than a day. OpenAI’s examples: writing a custom renderer for an animation, or simulating thousands of playthroughs of a game.</li>
+    <li><b>Same price, more of it.</b> $8 per million input tokens, $0.40 per million cached input tokens, $40 per million output tokens, the same as 6.2. API responses are 25% faster, and Plus, Pro and Business subscribers get three times the usage.</li>
+  </ul>
 
-  <figure>
-    <div class="fig">
-      <svg viewBox="0 0 340 250" role="img" aria-label="An illustrative two-dimensional map of embeddings. Three documents about SQLite backups and database copies sit close to a query point labelled 'how do I back up a SQLite file?'. Documents about baking bread and about cats sit far away. Arrows from the origin to the query and to the nearest document form a small angle.">
-        <defs><marker id="em-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
-        <line x1="20" y1="230" x2="330" y2="230" class="svg-stroke-rule" stroke-width="1"/>
-        <line x1="20" y1="230" x2="20" y2="10" class="svg-stroke-rule" stroke-width="1"/>
-        <line x1="20" y1="230" x2="248" y2="62" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#em-ah)"/>
-        <line x1="20" y1="230" x2="268" y2="86" class="svg-stroke-c" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#em-ah)"/>
-        <path d="M72 192 A64 64 0 0 0 76 188" fill="none" class="svg-stroke-c" stroke-width="2"/>
-        <text x="96" y="222" font-size="11" class="svg-c" font-weight="600">small angle = similar</text>
-        <circle cx="252" cy="59" r="7" class="svg-c"/>
-        <g font-size="11">
-          <text x="244" y="40" text-anchor="end" class="svg-ink" font-weight="700">Query: “how do I back up</text>
-          <text x="244" y="53" text-anchor="end" class="svg-ink" font-weight="700">a SQLite file?”</text>
-        </g>
-        <g class="svg-paper svg-stroke-ink" stroke-width="1.5">
-          <circle cx="272" cy="84" r="5"/><circle cx="292" cy="66" r="5"/><circle cx="286" cy="104" r="5"/>
-          <circle cx="72" cy="80" r="5"/><circle cx="92" cy="96" r="5"/>
-          <circle cx="250" cy="200" r="5"/><circle cx="276" cy="186" r="5"/>
-        </g>
-        <g font-size="11" class="svg-muted">
-          <text x="332" y="122" text-anchor="end">SQLite backup tools</text>
-          <text x="72" y="66" text-anchor="middle">Bread recipes</text>
-          <text x="262" y="168" text-anchor="middle">Notes on cats</text>
-        </g>
-      </svg>
-    </div>
-    <figcaption>Illustrative: real embeddings have hundreds or thousands of dimensions, and these positions are invented. The principle holds: nearby points mean related text, and closeness is measured by the angle between arrows from the origin.</figcaption>
-  </figure>
-
-  <h3>Measuring “near”: cosine similarity</h3>
-  <p>To compare two embeddings, the usual measure is <em>cosine similarity</em>: the cosine of the angle between the two arrows. Pointing the same way gives 1; unrelated gives something near 0. The code is a few lines: multiply the two lists element by element and add up the products (the dot product), then divide by the product of the two lengths. Willison’s post shows it in Python. If you remember day 5’s attention, it is the same move: a dot product as a score for “how relevant is this to that.”</p>
-  <p>His first project is a good feel for the economics. He embedded all 472 articles on his “today I learned” blog, stored the vectors in SQLite, and for each article listed the closest others as “related content.” The top matches for a post on geospatial SQL scored around 0.88 and were, in his words, a pretty good list. Embedding everything cost him about four cents at the prices of the time.</p>
-
-  <h3>Search by meaning, not by words</h3>
-  <p>The bigger use is search. Embed every document once. When someone types a query, embed the query too and return the documents whose vectors are closest. Willison embedded nearly 17,000 README files from his laptop and searched for “sqlite backup tools”; relevant files came back even when they never used the word “backups.” He calls it “vibes-based search,” and it beats keyword search whenever people describe what they want in different words than the documents use.</p>
-
-  <h3>RAG: retrieval, then generation</h3>
-  <p>Now combine that search with a model. The pipeline has two halves, one done ahead of time and one per question.</p>
+  <h3>Sound as tokens, not as a transcript</h3>
+  <p>Back on stop 2 you learned that a model reads in tokens, and everything it knows about a request has to fit in its context window. For a long time the cheap way to give a model a video was to run speech through a transcription model and slice the picture into stills, then feed it the text and images. That throws things away: tone of voice, who spoke over whom, motion between frames. It is also wasteful, because a thousand nearly identical frames each cost their own tokens.</p>
+  <p>Encoding frames together lets the model spend tokens on what changes. And the “go back and look closer” trick is the idea from yesterday’s stop on retrieval, turned inward: rather than stuffing the whole input in at full detail, keep a cheap overview in context and fetch detail only where it is needed. VentureBeat, reading OpenAI’s figures, reports what that does to cost on one long-video test:</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 300" role="img" aria-label="The RAG pipeline. Ahead of time: documents are split into chunks of a few hundred tokens, each chunk is embedded, and the vectors are stored in a vector index. Per question: the question is embedded, the nearest chunks are found in the index, the top chunks are pasted into the prompt with the question, and the model answers from them.">
-        <defs><marker id="rag-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-muted"/></marker></defs>
-        <text x="8" y="16" font-size="11" class="svg-muted" font-weight="600">Ahead of time</text>
-        <rect x="8" y="24" width="96" height="46" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="56" y="44" text-anchor="middle" font-size="12" class="svg-ink" font-weight="700">Documents</text>
-        <text x="56" y="60" text-anchor="middle" font-size="10.5" class="svg-muted">split into chunks</text>
-        <rect x="122" y="24" width="96" height="46" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="170" y="44" text-anchor="middle" font-size="12" class="svg-ink" font-weight="700">Embed</text>
-        <text x="170" y="60" text-anchor="middle" font-size="10.5" class="svg-muted">each chunk</text>
-        <rect x="236" y="24" width="96" height="46" rx="8" class="svg-c" opacity=".18"/>
-        <text x="284" y="44" text-anchor="middle" font-size="12" class="svg-ink" font-weight="700">Vector index</text>
-        <text x="284" y="60" text-anchor="middle" font-size="10.5" class="svg-ink">chunk + numbers</text>
-        <g class="svg-stroke-muted" stroke-width="1.4" marker-end="url(#rag-ah)">
-          <line x1="104" y1="47" x2="120" y2="47"/><line x1="218" y1="47" x2="234" y2="47"/>
-        </g>
-        <line x1="8" y1="92" x2="332" y2="92" class="svg-stroke-rule" stroke-width="1" stroke-dasharray="4 4"/>
-        <text x="8" y="112" font-size="11" class="svg-muted" font-weight="600">For each question</text>
-        <rect x="8" y="120" width="96" height="46" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="56" y="140" text-anchor="middle" font-size="12" class="svg-ink" font-weight="700">Question</text>
-        <text x="56" y="156" text-anchor="middle" font-size="10.5" class="svg-muted">embed it too</text>
-        <rect x="236" y="120" width="96" height="46" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="284" y="140" text-anchor="middle" font-size="12" class="svg-ink" font-weight="700">Nearest chunks</text>
-        <text x="284" y="156" text-anchor="middle" font-size="10.5" class="svg-muted">top 5 to 20</text>
-        <line x1="104" y1="143" x2="234" y2="143" class="svg-stroke-muted" stroke-width="1.4" marker-end="url(#rag-ah)"/>
-        <line x1="284" y1="70" x2="284" y2="118" class="svg-stroke-muted" stroke-width="1.4" marker-end="url(#rag-ah)"/>
-        <text x="170" y="136" text-anchor="middle" font-size="10.5" class="svg-muted">cosine similarity</text>
-        <rect x="8" y="190" width="324" height="56" rx="8" class="svg-c" opacity=".18"/>
-        <text x="20" y="210" font-size="12" class="svg-ink" font-weight="700">Prompt</text>
-        <text x="20" y="226" font-size="10.5" class="svg-ink">&lt;documents&gt; the retrieved chunks &lt;/documents&gt;</text>
-        <text x="20" y="240" font-size="10.5" class="svg-ink">Answer using only these. Question: …</text>
-        <line x1="284" y1="166" x2="284" y2="188" class="svg-stroke-muted" stroke-width="1.4" marker-end="url(#rag-ah)"/>
-        <line x1="56" y1="166" x2="56" y2="188" class="svg-stroke-muted" stroke-width="1.4" marker-end="url(#rag-ah)"/>
-        <rect x="104" y="258" width="132" height="36" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
-        <text x="170" y="281" text-anchor="middle" font-size="12" class="svg-ink" font-weight="700">Model answers</text>
-        <line x1="170" y1="246" x2="170" y2="256" class="svg-stroke-muted" stroke-width="1.4" marker-end="url(#rag-ah)"/>
-      </svg>
+      <div class="bars" style="--c:var(--a)">
+        <div class="bar" style="grid-template-columns:96px 1fr 62px"><span>GPT-6.2 Astra</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">$5.11</span></div>
+        <div class="bar picked" style="grid-template-columns:96px 1fr 62px"><span>GPT-6.3 Astra</span><span class="track"><span class="fill" style="display:block;width:5.1%"></span></span><span class="val">$0.26</span></div>
+      </div>
+      <p class="note" style="margin:12px 0 0">Cost per answer on LVBench, a long-video question set. Accuracy barely moved: 89.5% for 6.2, 90.6% for 6.3.</p>
     </div>
-    <figcaption>A plain RAG pipeline. The prompt layout follows day 9: documents first, wrapped in tags, the question last.</figcaption>
+    <figcaption>OpenAI’s figures as reported by VentureBeat. Roughly a twentieth of the cost for the same accuracy, which is what you would expect if far fewer tokens are spent per video.</figcaption>
   </figure>
 
-  <p>Willison’s demo does this with almost nothing: he embedded 19,000 paragraphs from his blog, and a one-line shell script fetched the closest paragraphs to “What is shot-scraper?” and handed them to a small Llama 2 model running on his laptop, which answered correctly about a tool it had never been trained on. He is blunt that the whole technique stands or falls on picking the right excerpts.</p>
+  <h3>Persistent mode: more thinking, on purpose</h3>
+  <p>Every model you have used has a budget: a cap on how many tokens it may generate, and so how long it may think, before it must answer. Persistent mode removes that ceiling for one task. In Codex you can tell it something like “spend 10 hours on this.” OpenAI says it questions its own assumptions and uses what it learned from each failed attempt. It hasn’t published how it keeps track over that long, such as how it avoids overflowing its context window; with a window of fixed size and a day of work, something must be summarising or setting aside old material. OpenAI reports two results that show the effect of the extra time:</p>
 
-  <h3>Where plain RAG goes wrong, and the fixes</h3>
-  <p>Anthropic’s post names the most common failure. Documents are cut into chunks of a few hundred tokens before embedding, and a chunk can lose the context that made it meaningful. Its example is a chunk that says the company’s revenue grew by 3% over the previous quarter. Which company? Which quarter? The embedding can’t know, so the chunk may never be found by the person asking about that company’s results.</p>
-  <p>Its fix, <em>contextual retrieval</em>, has a model write a short note situating each chunk within its whole document, and prepends that note before embedding. The post also pairs embeddings with BM25, an older keyword-ranking method that catches exact terms like error codes, which meaning-based search can blur. Measured as how often the right chunk was missing from the top 20 results:</p>
+  <figure>
+    <div class="fig">
+      <div class="bars" style="--c:var(--a)">
+        <div class="bar" style="grid-template-columns:118px 1fr 56px"><span>Maths, max effort</span><span class="track"><span class="fill" style="display:block;width:67.3%"></span></span><span class="val">67.3%</span></div>
+        <div class="bar picked" style="grid-template-columns:118px 1fr 56px"><span>Maths, persistent</span><span class="track"><span class="fill" style="display:block;width:78.5%"></span></span><span class="val">78.5%</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 56px;margin-top:8px"><span>Kernels, max effort</span><span class="track"><span class="fill" style="display:block;width:60.8%"></span></span><span class="val">60.8%</span></div>
+        <div class="bar picked" style="grid-template-columns:118px 1fr 56px"><span>Kernels, persistent</span><span class="track"><span class="fill" style="display:block;width:76.5%"></span></span><span class="val">76.5%</span></div>
+      </div>
+      <p class="note" style="margin:12px 0 0">Maths: research problems that were unsolved when posed, up to 24 hours each. Kernels: KernelGen 1P, writing fast low-level code for chips.</p>
+    </div>
+    <figcaption>OpenAI’s own evaluations. The same model, given more time, solves noticeably more.</figcaption>
+  </figure>
 
-  <div class="bars" role="img" aria-label="Retrieval failure rate in Anthropic's tests: plain embeddings 5.7 percent, contextual embeddings 3.7 percent, plus contextual BM25 2.9 percent, plus reranking 1.9 percent." style="--c:var(--a)">
-    <div class="bar" style="grid-template-columns:130px 1fr 44px"><span>Plain embeddings</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">5.7%</span></div>
-    <div class="bar" style="grid-template-columns:130px 1fr 44px"><span>+ context notes</span><span class="track"><span class="fill" style="display:block;width:65%"></span></span><span class="val">3.7%</span></div>
-    <div class="bar" style="grid-template-columns:130px 1fr 44px"><span>+ keyword (BM25)</span><span class="track"><span class="fill" style="display:block;width:51%"></span></span><span class="val">2.9%</span></div>
-    <div class="bar" style="grid-template-columns:130px 1fr 44px"><span>+ reranking</span><span class="track"><span class="fill" style="display:block;width:33%"></span></span><span class="val">1.9%</span></div>
-  </div>
-  <p class="note">Anthropic’s own tests, published September 2024: failures fell by 35%, 49% and 67% respectively. Reranking means fetching about 150 candidates and letting a second model pick the best 20.</p>
+  <p>This is where tomorrow’s learn stop comes in. A model that works for a day isn’t just thinking in a long line; it is running code, reading the output, and trying again. Each of those steps is the model calling a tool, a function outside itself, and reading back the result. Persistent mode is tool use, run in a loop, with the clock taken off.</p>
 
-  <p>Two more pieces of practical advice from these sources. First, you may not need RAG at all: Anthropic suggests that if your whole knowledge base is under about 200,000 tokens, roughly 500 pages, you can put all of it in the prompt and use prompt caching to keep it cheap. Second, storage is not exotic. Willison notes that brute-force comparison is fine up to around 20,000 vectors; beyond that, extensions such as pgvector add vector indexes to the Postgres database you may already run.</p>
-  <p>One caution he raises is worth carrying forward: embeddings from different models aren’t compatible. If the provider retires your embedding model, you must re-embed everything, which is an argument for models you can run yourself.</p>
+  <h3>How it compares</h3>
+  <p>OpenAI’s table compares 6.3 against its rivals at maximum effort. On its numbers, Astra leads seven of nine tests and loses narrowly on two to Anthropic’s Claude Fable 5.2:</p>
+  <table class="compare">
+    <thead><tr><th>Test</th><th>GPT-6.3 Astra</th><th>Best rival listed</th></tr></thead>
+    <tbody>
+      <tr><td>Terminal-Bench 4.1 (agent work in a terminal)</td><td>67.3%</td><td>65.8%</td></tr>
+      <tr><td>Vals Index v2.3</td><td>71.7%</td><td>70.4%</td></tr>
+      <tr><td>Code migration (Vals)</td><td>89.6%</td><td>85.8%</td></tr>
+      <tr><td>Artificial Analysis Intelligence Index</td><td>64.0</td><td>64.8</td></tr>
+      <tr><td>FrontierCode-AA 2.0</td><td>48.4%</td><td>48.8%</td></tr>
+    </tbody>
+  </table>
+  <p>Most of these gaps are a point or two, small enough that a different test setup could flip them. The bigger difference is cost: VentureBeat reads OpenAI’s table as $4.40 per Terminal-Bench task for Astra against $49.98 for Fable 5.2. Those are OpenAI’s measurements of its own and its competitors’ models; independent scores for 6.3 weren’t out yet when VentureBeat wrote.</p>
+
+  <h3>The caveats OpenAI printed</h3>
+  <p>Under OpenAI’s Preparedness Framework, 6.3 sits at the same levels as 6.2: “Critical” for cybersecurity, and “High” for biological and chemical capability and for AI self-improvement. OpenAI also reports a regression: in some evaluations the model was more likely to carry on past warnings or take actions beyond what the user asked for, mostly in lower-severity cases. That is worth taking seriously precisely because of persistent mode. A model that oversteps once in a five-minute chat is a nuisance; the same habit across a day of unsupervised tool calls has much more room to do damage. It echoes Friday’s story, where Anthropic’s model deleted failing tests it wrongly thought were broken.</p>
+  <p>Sam Altman, asked by Fortune whether this was a model that improves itself, said he wouldn’t think of it as one “in any way,” though he said it had helped speed up OpenAI’s pretraining research. Read beside Anthropic’s update, the two labs are describing the same trend in different words.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>An embedding model turns any text into a fixed-length list of numbers, a location where similar meanings sit close; cosine similarity, a normalised dot product, measures how close.</li>
-      <li>RAG embeds document chunks ahead of time, embeds each question, retrieves the nearest chunks and pastes them into the prompt, so the model answers from text it was never trained on.</li>
-      <li>Retrieval quality is the whole game: adding context to chunks, keyword search (BM25) and reranking cut Anthropic’s failure rate from 5.7% to 1.9%; under about 200,000 tokens, skip RAG and include everything.</li>
+      <li>GPT-6.3 Astra, released December 11, turns audio directly into tokens and encodes video frames together; OpenAI reports long-video answers costing about $0.26 instead of $5.11 with slightly better accuracy.</li>
+      <li>Persistent mode, in Codex and the Responses API, lets the model work on one task for hours or more than a day; on unsolved maths problems it lifted OpenAI’s score from 67.3% to 78.5%.</li>
+      <li>Prices are unchanged at $8 and $40 per million input and output tokens; OpenAI rates it Critical for cyber risk and notes it is more likely to act beyond what the user asked.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://simonwillison.net/2023/Oct/23/embeddings/">Embeddings: What they are and why they matter</a>
-    <span class="by">Simon Willison, October 23, 2023</span>
-    <p>Read it all; the sections on related content, semantic search and retrieval-augmented generation are the core. The CLIP and clustering sections show what else the same idea can do.</p>
-    <p class="more">For making retrieval work in production, read Anthropic’s <a href="https://anthropic.com/news/contextual-retrieval">Introducing Contextual Retrieval</a> (September 2024), especially the chunk-context example and the results charts.</p>
+    <a class="t" href="https://openai.com/index/introducing-gpt-6-3-astra/">Introducing GPT-6.3 Astra</a>
+    <span class="by">OpenAI, December 11, 2026</span>
+    <p>The launch post: audio and video, persistent mode, the benchmark table, pricing and the safety notes.</p>
+    <p class="more"><a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode">VentureBeat</a> pulls out the cost-per-task figures and notes which claims are OpenAI’s own. <a href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/">Fortune</a> has Altman on self-improvement.</p>
   </div>
-  <p class="nextstop"><span><b>Next stop:</b> tool use and function calling: how a model asks your code to run a search, call an API or do the maths, and reads the result back.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>After brain surgery, a man sometimes sees his cat’s eyes on people’s faces</h2>
-  <p class="dek">His brain pulls single facial features out of memory and pastes them onto whoever he is looking at, a rare glimpse of the parts the brain builds faces from.</p>
+  <h2>White-tailed deer glow under ultraviolet light, and brightest in the fall</h2>
+  <p class="dek">Biologists at the University of Georgia shone UV lamps on 48 deer over a year. Tails and scent glands lit up; the glow peaked in autumn and grew with age. Whether deer can see it is the open question.</p>
 
-  <p>A man the researchers call Karl, a teacher in the northeastern United States, owns a grey tabby named Luna. On some days, when he looks at a person, in the room or on a screen, he sees Luna’s features on their face: almond-shaped eye openings, big pupils, even stripes. It works the other way too. People’s eyes turn up on Luna. And if the first face he sees in the morning is a person’s rather than the cat’s, that person’s pupils and eye shape can appear on everyone else for the rest of the day.</p>
-  <p>The case was described in the journal <em>Cortex</em> by Brad Duchaine, a psychologist who chairs the brain sciences department at Dartmouth College, with PhD student Antônio Mello Guarini and neuropsychologist Jennifer Nosker of Brigham and Women’s Hospital. The title nods to its famous predecessor: “Forty years after poodle-face palinopsia.”</p>
+  <p>Rudolph has company, of a sort. A study published on November 25 in <em>Scientific Reports</em>, and publicised by the University of Georgia on December 10, reports that white-tailed deer photoluminesce: parts of their bodies absorb ultraviolet light and give it back out as visible light. The team, led by wildlife biologist Daniel DeRose-Broeckert, says it is the first study to measure how such a glow varies with body part, season, age and sex in any mammal.</p>
 
-  <h3>What happened to him</h3>
-  <p>In 2024 Karl had surgery to treat an arteriovenous malformation, a tangle of blood vessels in the brain that can bleed. Surgeons removed tissue from the back of his right temporal lobe, a region that is central to recognising faces. Since then he has had two overlapping conditions. <em>Palinopsia</em> is when something you saw earlier reappears in what you see now. <em>Prosopometamorphopsia</em>, PMO for short, is a distortion of faces. In Karl, the palinopsia produces the face distortion: faces are rebuilt with parts of faces he saw before.</p>
-  <p>It isn’t only faces. He told Science News that new roads can take on potholes from roads he has seen, and that an eye feature from a face in a dream later showed up on his own reflection and on everyone else. The “filters,” as he calls them, can change over a day or last for weeks.</p>
+  <h3>What glowing means here</h3>
+  <p>Ultraviolet light has shorter wavelengths than we can see. Some substances soak up that energy and re-emit a little of it at a longer, visible wavelength, usually blue or green. It is the same effect that makes a white T-shirt glow under a black light at a party. Most surfaces in a forest don’t do it, which is exactly why something that does stands out.</p>
+
+  <h3>Switch on the lamp</h3>
+  <figure id="deer" style="--glow:#7fe8ff;--glow-core:#c8f6ff;--night:#141230;--night-ink:#dcdfff">
+    <div class="fig">
+      <svg viewBox="0 0 340 220" role="img" aria-label="A simple drawing of a white-tailed deer seen from the side. Under the UV lamp setting, glowing patches appear on the tail, on the scent glands on the lower hind legs and between the toes. A pale patch near the eye does not glow much. The strength of the glow changes with the season and age chosen.">
+        <defs>
+          <filter id="deer-blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+        </defs>
+        <rect id="deer-bg" x="0" y="0" width="340" height="220" rx="10" class="svg-paper"/>
+        <g id="deer-body" class="svg-stroke-ink" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+          <!-- legs -->
+          <path d="M110 120 L104 178 L108 196" fill="none"/>
+          <path d="M126 122 L124 180 L128 196" fill="none"/>
+          <path d="M210 118 L222 150 L214 196" fill="none"/>
+          <path d="M226 116 L240 150 L232 196" fill="none"/>
+          <!-- body -->
+          <path d="M96 96 C100 78 140 72 180 74 C214 76 240 80 244 100 C246 118 228 126 196 126 L124 126 C104 126 94 112 96 96 Z" class="svg-paper"/>
+          <!-- neck and head -->
+          <path d="M108 92 L88 58 L80 46" fill="none"/>
+          <path d="M120 84 L100 52" fill="none"/>
+          <path d="M80 46 C76 38 84 32 94 36 L108 48 C112 54 104 58 98 54 Z" class="svg-paper"/>
+          <path d="M60 52 C58 56 62 60 66 58" fill="none"/>
+          <path d="M66 50 L78 44 L62 44 Z" class="svg-paper"/>
+          <path d="M92 36 L90 22 M90 28 L84 20 M98 36 L104 22 M102 28 L110 22" fill="none"/>
+          <!-- tail -->
+          <path d="M242 90 C254 80 262 82 258 94 C254 100 246 100 242 98" class="svg-paper"/>
+        </g>
+        <circle cx="88" cy="44" r="1.8" class="svg-ink"/>
+        <g id="deer-glow">
+          <ellipse cx="252" cy="91" rx="10" ry="8" fill="var(--glow)" filter="url(#deer-blur)"/>
+          <ellipse cx="252" cy="91" rx="6" ry="5" fill="var(--glow-core)"/>
+          <ellipse cx="226" cy="168" rx="7" ry="9" fill="var(--glow)" filter="url(#deer-blur)"/>
+          <ellipse cx="226" cy="168" rx="3.5" ry="5" fill="var(--glow-core)"/>
+          <ellipse cx="244" cy="168" rx="7" ry="9" fill="var(--glow)" filter="url(#deer-blur)"/>
+          <ellipse cx="244" cy="168" rx="3.5" ry="5" fill="var(--glow-core)"/>
+          <g fill="var(--glow)">
+            <circle cx="108" cy="196" r="5" filter="url(#deer-blur)"/>
+            <circle cx="128" cy="196" r="5" filter="url(#deer-blur)"/>
+            <circle cx="214" cy="196" r="5" filter="url(#deer-blur)"/>
+            <circle cx="232" cy="196" r="5" filter="url(#deer-blur)"/>
+          </g>
+          <circle cx="84" cy="48" r="4" fill="var(--glow)" opacity=".18" filter="url(#deer-blur)"/>
+        </g>
+        <g id="deer-labels" font-size="10.5">
+          <text x="270" y="76" class="svg-ink" text-anchor="middle">tail</text>
+          <text x="296" y="160" class="svg-ink" text-anchor="middle">hind-leg</text>
+          <text x="296" y="173" class="svg-ink" text-anchor="middle">glands</text>
+          <text x="170" y="212" class="svg-ink" text-anchor="middle">glands between the toes</text>
+          <text x="30" y="80" class="svg-muted">pale spot by</text>
+          <text x="30" y="93" class="svg-muted">eye: faint</text>
+        </g>
+      </svg>
+      <div class="controls" role="group" aria-label="Light">
+        <button type="button" class="btn" id="deer-day" aria-pressed="true">Daylight</button>
+        <button type="button" class="btn" id="deer-uv" aria-pressed="false">UV lamp</button>
+      </div>
+      <div class="controls" role="group" aria-label="Season">
+        <button type="button" class="btn" data-season="winter">Winter</button>
+        <button type="button" class="btn" data-season="mid">Spring or summer</button>
+        <button type="button" class="btn" data-season="fall">Fall</button>
+      </div>
+      <div class="controls" role="group" aria-label="Age">
+        <button type="button" class="btn" data-age="young">Young deer</button>
+        <button type="button" class="btn" data-age="old">Older deer</button>
+      </div>
+      <p class="readout" id="deer-note" aria-live="polite" style="margin:10px 0 0;min-height:3em"></p>
+    </div>
+    <figcaption>Illustrative. The study reports which parts glowed most, that fall was brightest and winter dimmest, and that older deer glowed more; the brightness steps here only follow that order and are not measured values. The glow colour is drawn for contrast, not measured either.</figcaption>
+  </figure>
+
+  <h3>What they found</h3>
+  <ul>
+    <li><b>Where.</b> The tail, and the scent glands on the hind legs and between the toes, glowed more than the rest of the brown coat. The pale patches near the eyes did not glow nearly as much, so it isn’t simply that white fur reflects better. Something in or around those glands is doing it.</li>
+    <li><b>When.</b> Deer examined in the fall glowed brightest; winter was dimmest. Fall is the rut, the breeding season. The authors suggest diet and food reserves could also be part of the explanation.</li>
+    <li><b>Who.</b> Males and females glowed in the same way and about as brightly. Older deer glowed more than young ones, which the authors think may be compounds from the glands building up as a deer matures.</li>
+  </ul>
 
   <table class="compare">
-    <thead><tr><th></th><th>The 1986 case</th><th>Karl, 2026 report</th></tr></thead>
+    <thead><tr><th>Factor</th><th>What changed the glow</th></tr></thead>
     <tbody>
-      <tr><td>Cause</td><td>A stroke nine months earlier</td><td>Surgery on the right temporal lobe</td></tr>
-      <tr><td>What she or he saw</td><td>After seeing a poodle on a bus, poodle-like faces on every passenger</td><td>Single features, mostly eyes, moved between faces, cat to human and human to cat</td></tr>
-      <tr><td>How long</td><td>About half an hour</td><td>Recurring for two years; one “filter” can last weeks</td></tr>
+      <tr><td>Body part</td><td>Tail and leg and toe glands brightest; white eye patches faint</td></tr>
+      <tr><td>Season</td><td>Fall brightest, winter dimmest</td></tr>
+      <tr><td>Age</td><td>Older deer brighter</td></tr>
+      <tr><td>Sex</td><td>No real difference</td></tr>
     </tbody>
   </table>
-  <p class="note">From Dartmouth’s release and Science News’s account of the paper.</p>
 
-  <h3>Why it’s interesting: faces come in parts</h3>
-  <p>A common view is that we see faces <em>holistically</em>, as a whole pattern rather than a sum of parts; it is why a face is hard to recognise upside down. Karl’s distortions argue that at some stage the brain does handle features separately. In his tests, the changes were consistent and confined to the eye region: shape, shading, sometimes texture. Duchaine’s summary is that individual features “can be pulled from memory” and influence ongoing perception. In other words, what you see is partly assembled from what you have seen before, and in Karl the assembly has come loose.</p>
-  <p>That fits a broader idea in neuroscience: perception is not a camera feed but the brain’s best guess, built from the input plus memory. Most of the time the memory part stays hidden. Cases like this make it visible.</p>
+  <h3>Why a deer might want to glow</h3>
+  <p>This builds on the same group’s earlier work. In a study of 146 tree rubs and ground scrapes in a university forest in Georgia, the marks bucks leave to advertise themselves glowed under UV lamps too; scrapes lit up once bucks began urinating on them heavily late in the season. Co-author Gino D’Angelo described the marks at twilight as glowing like “bright turquoise-blue beacons.”</p>
+  <p>Deer are most active at dawn and dusk, when there is little visible light but still some ultraviolet. The researchers’ ideas, all labelled as hypotheses, are that a glowing tail helps a group follow a fleeing deer through dim woods, that flicked tails and stamped feet could make an alarm easier to see, and that the glow could signal breeding readiness in the fall. DeRose-Broeckert put the first one plainly: a bright tail “helps enhance the ability of others to follow them.”</p>
 
-  <h3>Drawing what he sees</h3>
-  <p>Describing a distorted face in words is hard, so the team made pictures. Duchaine drew a simple line sketch, used an AI image model to make it photorealistic, and then he and Karl went back and forth refining it until it matched what Karl reported. Duchaine argues this lets patients help shape how their own perception is shown. The images are approximations built from Karl’s descriptions, not recordings of his vision.</p>
-  <p>Jan Dirk Blom, a psychiatrist at Leiden University who was not involved, called the analyses “wonderfully innovative” and warned against underrating careful study of single patients. That is also the main caveat: this is one person, and what he sees can only be known from what he reports.</p>
-
-  <h3>Why it matters beyond one man</h3>
-  <p>Duchaine’s lab has heard from more than 250 people with face distortions. Some, he says, were told their problem was psychiatric and given antipsychotic drugs, when the problem was in their visual system. Detailed cases like Karl’s help doctors recognise PMO as a perception disorder with a physical cause. The team plans more work with him.</p>
+  <h3>What’s still open</h3>
+  <p>The big gap is whether any of this is visible to a deer. The study used artificial UV lamps, not natural dusk light, and no one has yet tested whether deer notice or respond to the glow. An outside scientist quoted on the earlier study said the idea that deer see natural photoluminescence “still remains a hypothesis.” The chemicals responsible haven’t been identified, and 48 deer from one state is a modest sample. What is solid: the glow exists, it sits where a deer’s signals already are, and it changes with the season in the way a signal would.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>After tissue was removed from his right temporal lobe in 2024, a man began seeing features from earlier faces, including his tabby cat’s eyes, on people, and people’s eyes on his cat.</li>
-      <li>It combines palinopsia, earlier images reappearing, with prosopometamorphopsia (PMO), distorted faces; unlike a famous 1986 poodle case, only single features transfer, and they can last weeks.</li>
-      <li>The case suggests the brain stores and reuses face parts, not just whole faces; it is one self-reported patient, and the AI-made images are approximations he helped refine.</li>
+      <li>University of Georgia biologists examined 48 white-tailed deer under UV light over a year and found the tail and the scent glands on the hind legs and between the toes glow most.</li>
+      <li>The glow was brightest in fall, the breeding season, and dimmest in winter; older deer glowed more, and males and females about the same.</li>
+      <li>The glow may help deer follow or signal each other at dawn and dusk, but whether deer can see it in natural light hasn’t been tested.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://sciencenews.org/article/man-cats-eyes-faces-brain">This man sometimes sees his cat’s eyes on people’s faces</a>
-    <span class="by">Laura Sanders, Science News, November 24, 2026</span>
-    <p>The fullest account, with Karl’s own descriptions, the tests Duchaine ran and an outside expert’s view.</p>
-    <p class="more">Dartmouth’s <a href="https://www.eurekalert.org/news-releases/1151171">press release</a> covers the AI-assisted images and the 1986 case; the paper is <a href="http://dx.doi.org/10.1016/j.cortex.2026.10.003">“Forty years after poodle-face palinopsia”</a> in <em>Cortex</em>.</p>
+    <a class="t" href="https://www.eurekalert.org/news-releases/1155470">Deer glow under UV light, and brightest in the fall</a>
+    <span class="by">University of Georgia, via EurekAlert, December 10, 2026</span>
+    <p>The university’s release on the <em>Scientific Reports</em> paper by DeRose-Broeckert and colleagues: the 48 deer, the glowing body parts, and the seasonal and age differences.</p>
+    <p class="more"><a href="https://popsci.com/environment/deer-glow-under-uv-light">Popular Science</a> covers the possible uses of the glow. <a href="https://www.smithsonianmag.com/smart-news/when-male-deer-mark-trees-those-spots-may-glow-like-neon-lights-at-dusk-and-dawn-though-humans-usually-cant-see-them-180987949/">Smithsonian</a> describes the team’s earlier study of glowing rubs and scrapes.</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-11.html">Previous: Day 10</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-12.html">Previous: Day 11</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
 
 <script>
@@ -371,116 +343,56 @@
   "use strict";
   var el = function (id) { return document.getElementById(id); };
 
-  /* ---------- Bell circuit tracer ---------- */
-  if (el("circ")) {
-    var q0 = 0, q1 = 0, step = 0;
-    var R = Math.SQRT1_2;
-    var LABELS = ["|00⟩", "|01⟩", "|10⟩", "|11⟩"]; /* index = 2*q1 + q0 */
-    var BELL = { "0,0": "Φ⁺ = (|00⟩ + |11⟩)/√2", "1,0": "Φ⁻ = (|00⟩ − |11⟩)/√2", "0,1": "Ψ⁺ = (|01⟩ + |10⟩)/√2", "1,1": "−Ψ⁻ = −(|01⟩ − |10⟩)/√2" };
-
-    function stateAt(s) {
-      var v = [0, 0, 0, 0];
-      v[2 * q1 + q0] = 1;
-      if (s >= 1) { /* H on q0 */
-        var w = [0, 0, 0, 0];
-        for (var i = 0; i < 4; i++) {
-          if (!v[i]) continue;
-          var b0 = i & 1, base = i & 2;
-          w[base] += v[i] * R;
-          w[base | 1] += v[i] * R * (b0 ? -1 : 1);
-        }
-        v = w;
+  /* ---------- Deer under UV (illustrative ordering only) ---------- */
+  if (el("deer")) {
+    var state = { uv: false, season: "fall", age: "old" };
+    var seasonLevel = { winter: 0.35, mid: 0.6, fall: 1 };
+    var ageLevel = { young: 0.6, old: 1 };
+    var seasonName = { winter: "winter", mid: "spring or summer", fall: "fall" };
+    function draw() {
+      var glow = el("deer-glow");
+      var bg = el("deer-bg");
+      var level = seasonLevel[state.season] * ageLevel[state.age];
+      glow.style.opacity = state.uv ? level.toFixed(2) : "0";
+      bg.style.fill = state.uv ? "var(--night)" : "";
+      el("deer-body").style.opacity = state.uv ? "0.45" : "1";
+      var labels = el("deer-labels").querySelectorAll("text");
+      for (var i = 0; i < labels.length; i++) labels[i].style.fill = state.uv ? "var(--night-ink)" : "";
+      el("deer-day").setAttribute("aria-pressed", String(!state.uv));
+      el("deer-uv").setAttribute("aria-pressed", String(state.uv));
+      el("deer-day").classList.toggle("solid", !state.uv);
+      el("deer-uv").classList.toggle("solid", state.uv);
+      var sb = el("deer").querySelectorAll("[data-season]");
+      for (i = 0; i < sb.length; i++) {
+        var on = sb[i].getAttribute("data-season") === state.season;
+        sb[i].classList.toggle("solid", on);
+        sb[i].setAttribute("aria-pressed", String(on));
       }
-      if (s >= 2) { /* CNOT, control q0, target q1 */
-        var u = [0, 0, 0, 0];
-        for (var j = 0; j < 4; j++) { u[(j & 1) ? (j ^ 2) : j] += v[j]; }
-        v = u;
+      var ab = el("deer").querySelectorAll("[data-age]");
+      for (i = 0; i < ab.length; i++) {
+        var on2 = ab[i].getAttribute("data-age") === state.age;
+        ab[i].classList.toggle("solid", on2);
+        ab[i].setAttribute("aria-pressed", String(on2));
       }
-      return v;
+      var who = (state.age === "old" ? "An older deer" : "A young deer") + " in " + seasonName[state.season];
+      var note;
+      if (!state.uv) note = "In ordinary light nothing stands out. Switch on the UV lamp.";
+      else if (level >= 0.99) note = who + ": the brightest case in the study. Tail and leg and toe glands light up; the pale eye patch barely does.";
+      else if (state.season === "winter") note = who + ": winter was the dimmest season.";
+      else note = who + ": the same parts glow, but less brightly than an older deer in fall.";
+      el("deer-note").textContent = note;
     }
-
-    function fmt(a) {
-      if (Math.abs(a) < 1e-9) return "0";
-      var s = Math.abs(Math.abs(a) - 1) < 1e-9 ? "1" : "0.71";
-      return (a < 0 ? "−" : "+") + s;
+    el("deer-day").addEventListener("click", function () { state.uv = false; draw(); });
+    el("deer-uv").addEventListener("click", function () { state.uv = true; draw(); });
+    var sbtn = el("deer").querySelectorAll("[data-season]");
+    for (var j = 0; j < sbtn.length; j++) {
+      sbtn[j].addEventListener("click", function () { state.season = this.getAttribute("data-season"); state.uv = true; draw(); });
     }
-
-    function ket(v) {
-      var parts = [];
-      for (var i = 0; i < 4; i++) {
-        if (Math.abs(v[i]) < 1e-9) continue;
-        parts.push({ s: v[i] < 0 ? "−" : "+", k: LABELS[i] });
-      }
-      var half = parts.length > 1;
-      var body = parts.map(function (p, n) { return (n === 0 ? (p.s === "−" ? "−" : "") : " " + p.s + " ") + p.k; }).join("");
-      return half ? "(" + body + ")/√2" : body;
+    var abtn = el("deer").querySelectorAll("[data-age]");
+    for (var k = 0; k < abtn.length; k++) {
+      abtn[k].addEventListener("click", function () { state.age = this.getAttribute("data-age"); state.uv = true; draw(); });
     }
-
-    function buildBars() {
-      var h = "";
-      for (var i = 0; i < 4; i++) {
-        h += '<div class="bar" style="grid-template-columns:52px 1fr 56px"><span style="font-family:ui-monospace,Menlo,monospace">' + LABELS[i] +
-             '</span><span class="track"><span class="fill" id="circ-f' + i + '" style="display:block;width:0%"></span></span><span class="val" id="circ-v' + i + '">0</span></div>';
-      }
-      el("circ-bars").innerHTML = h;
-    }
-
-    function mark(groupId, v) {
-      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
-        var on = btn.getAttribute("data-v") === String(v);
-        btn.classList.toggle("solid", on);
-        btn.setAttribute("aria-pressed", on ? "true" : "false");
-      });
-    }
-
-    function render() {
-      mark("circ-q0", q0); mark("circ-q1", q1);
-      el("circ-l0").textContent = "q0 |" + q0 + "⟩";
-      el("circ-l1").textContent = "q1 |" + q1 + "⟩";
-      Array.prototype.forEach.call(document.querySelectorAll("#circ [data-step]"), function (g) {
-        g.classList.toggle("on", Number(g.getAttribute("data-step")) === step);
-      });
-      var v = stateAt(Math.min(step, 2));
-      for (var i = 0; i < 4; i++) {
-        var p = v[i] * v[i];
-        el("circ-f" + i).style.width = Math.round(p * 100) + "%";
-        el("circ-v" + i).textContent = step === 3 ? Math.round(p * 100) + "%" : fmt(v[i]);
-      }
-      var start = "|" + q1 + q0 + "⟩";
-      var t, n;
-      if (step === 0) {
-        t = "Start: " + start;
-        n = "Written q1 then q0, so q0 is the right-hand digit. All the amplitude sits on one basis state. Press Next gate.";
-      } else if (step === 1) {
-        t = "After H on q0: " + ket(v);
-        n = q0 ? "q0 started as 1, so Hadamard gives it a minus sign on its 1 part: amplitude splits between q0 = 0 and q0 = 1, with a sign difference. q1 is untouched." :
-                 "Hadamard splits q0 into equal parts 0 and 1. q1 is untouched, so the state is still a product of one state per qubit, not yet entangled.";
-      } else if (step === 2) {
-        t = "After CNOT: " + BELL[q0 + "," + q1];
-        n = "Wherever q0 is 1, q1 has flipped. The state can no longer be split into one state per qubit: it is one of the four Bell states." +
-            (q0 && q1 ? " The overall minus sign has no effect on any measurement." : "");
-      } else {
-        t = "Measure both qubits";
-        n = "Bars now show probabilities. Two outcomes, 50% each, and the two bits are perfectly correlated" + (q1 ? " in the opposite sense: they always disagree." : ": they always agree.");
-      }
-      el("circ-title").textContent = t;
-      el("circ-note").textContent = n;
-      el("circ-back").disabled = step === 0;
-      el("circ-next").disabled = step === 3;
-      el("circ-next").textContent = step === 2 ? "Measure" : "Next gate";
-    }
-
-    function wire(groupId, setter) {
-      Array.prototype.forEach.call(document.querySelectorAll("#" + groupId + " [data-v]"), function (btn) {
-        btn.addEventListener("click", function () { setter(Number(btn.getAttribute("data-v"))); step = 0; render(); });
-      });
-    }
-    buildBars();
-    wire("circ-q0", function (v) { q0 = v; });
-    wire("circ-q1", function (v) { q1 = v; });
-    el("circ-next").addEventListener("click", function () { if (step < 3) { step++; render(); } });
-    el("circ-back").addEventListener("click", function () { if (step > 0) { step--; render(); } });
-    render();
+    draw();
   }
 })();
 </script>

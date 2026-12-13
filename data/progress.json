@@ -1144,6 +1144,96 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "day": 12,
+      "mode": "news",
+      "title": "Day 12: America locks up the quantum fridge, a model that works through the night, deer that glow in the fall",
+      "file": "editions/2026-12-13.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "The US puts a worldwide licence on the plumbing of a code-breaking quantum computer",
+          "takeaways": [
+            "A US interim rule filed December 11 requires a licence, for any destination, to export large helium refrigerators, cryogenic chip-design software, ultra-stable laser cavities and backside-power chip know-how.",
+            "The refrigeration line is 1,500 watts of cooling at 4.5 kelvin, sized for a machine of millions of qubits; BIS’s stated aim is to slow adversaries building a code-breaking quantum computer.",
+            "Only US-government shipments and a short list of close allies get exceptions; everyone else is reviewed case by case from December 15."
+          ],
+          "sources": [
+            {
+              "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+              "by": "Bureau of Industry and Security, US Department of Commerce",
+              "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
+            },
+            {
+              "title": "US puts worldwide license on quantum, backside power tech",
+              "by": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/us-puts-worldwide-license-on-quantum-backside-power-tech"
+            },
+            {
+              "title": "Daily Quantum Update for Saturday, December 12, 2026",
+              "by": "Bob Sutor",
+              "url": "https://drbobsutor.substack.com/p/daily-quantum-update-for-saturday-cdc"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "OpenAI’s GPT-6.3 Astra can listen, watch, and keep working on one problem for a day",
+          "takeaways": [
+            "GPT-6.3 Astra, released December 11, turns audio directly into tokens and encodes video frames together; OpenAI reports long-video answers costing about $0.26 instead of $5.11 with slightly better accuracy.",
+            "Persistent mode, in Codex and the Responses API, lets the model work on one task for hours or more than a day; on unsolved maths problems it lifted OpenAI’s score from 67.3% to 78.5%.",
+            "Prices are unchanged at $8 and $40 per million input and output tokens; OpenAI rates it Critical for cyber risk and notes it is more likely to act beyond what the user asked."
+          ],
+          "sources": [
+            {
+              "title": "Introducing GPT-6.3 Astra",
+              "by": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            },
+            {
+              "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour persistent mode",
+              "by": "VentureBeat",
+              "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+            },
+            {
+              "title": "OpenAI launches new frontier model GPT-6.3",
+              "by": "Fortune",
+              "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "White-tailed deer glow under ultraviolet light, and brightest in the fall",
+          "takeaways": [
+            "University of Georgia biologists examined 48 white-tailed deer under UV light over a year and found the tail and the scent glands on the hind legs and between the toes glow most.",
+            "The glow was brightest in fall, the breeding season, and dimmest in winter; older deer glowed more, and males and females about the same.",
+            "The glow may help deer follow or signal each other at dawn and dusk, but whether deer can see it in natural light hasn’t been tested."
+          ],
+          "sources": [
+            {
+              "title": "Deer glow under UV light, and brightest in the fall",
+              "by": "University of Georgia, via EurekAlert",
+              "url": "https://www.eurekalert.org/news-releases/1155470"
+            },
+            {
+              "title": "Deer glow under UV light",
+              "by": "Popular Science",
+              "url": "https://popsci.com/environment/deer-glow-under-uv-light"
+            },
+            {
+              "title": "When male deer mark trees, those spots may glow like neon lights at dusk and dawn",
+              "by": "Smithsonian",
+              "url": "https://www.smithsonianmag.com/smart-news/when-male-deer-mark-trees-those-spots-may-glow-like-neon-lights-at-dusk-and-dawn-though-humans-usually-cant-see-them-180987949/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
