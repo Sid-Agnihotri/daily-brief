@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 13, December 14 – Daily Brief</title>
+<meta name="description" content="Learn day: Deutsch–Jozsa, the first algorithm where one quantum query beats every classical program that must be certain, how tool use lets a language model ask your code to do things, and pigeons that spot a hawk by watching where their flockmates look.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="../"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="../archive.html">Archive</a><a href="../learned.html">Learned</a></nav><!--NAV:END-->
+<main>
+<header class="masthead">
+  <p class="dateline">Monday, December 14, 2026</p>
+  <h1>Day 13: one question to a black box, a model that calls your code, pigeons that follow a glance</h1>
+  <p class="lede">A learn day. On the quantum line, the first real algorithm: Deutsch–Jozsa decides whether a hidden function is constant or balanced with a single query, by turning answers into signs and letting interference add them up; a simulator lets you feed it functions and watch. On the AI line, tool use, the step after day 11’s retrieval: instead of your code deciding what the model sees, the model asks your code to run a search, call an API or do the maths, and reads the result back. And in the wildcard, a motion-capture study finds that pigeons spot a diving hawk faster by noticing, out of the corner of an eye, where a flockmate is looking.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="162.9" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done today" style="left:54.30%"></i><i class="dot next" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">7/12</span></a><a class="row" href="../learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="150.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done today" style="left:50.00%"></i><i class="dot next" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">7/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done today" style="left:74.7%"></i></span><span class="count">13 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+</header>
+
+<!-- ============================ QUANTUM ============================ -->
+<article class="story" id="quantum" data-track="quantum">
+  <p class="kicker">Quantum computing, stop 7 of 12</p>
+  <h2>Deutsch–Jozsa: one query settles what a careful classical program needs half the table to know</h2>
+  <p class="dek">The first algorithm on this line. It solves an artificial puzzle, but it shows the exact move behind every quantum speedup that follows: put answers into signs, then let interference add them up.</p>
+
+  <p>Six stops have built the parts: superposition, the Hadamard gate, interference, CNOT, entanglement and, last time, the circuit diagram that ties them together. Day 11 ended with a promise: a circuit that answers a question about a function with a single query, where a classical program needs many. Today is that circuit. It is the Deutsch–Jozsa algorithm, from David Deutsch and Richard Jozsa in 1992, which generalised a one-bit version Deutsch published in 1985.</p>
+  <p>Today’s guide is the “Deutsch–Jozsa algorithm” page of IBM’s <em>Fundamentals of Quantum Algorithms</em> course, again by John Watrous, so the notation matches day 11’s circuits lesson.</p>
+
+  <h3>The setting: a black box you can only ask</h3>
+  <p>Quantum algorithms are often first studied in the <em>query model</em>. You are handed a function <i>f</i> as a sealed box. You can’t read its code; you can only feed it inputs and look at outputs, and the cost of an algorithm is the number of times you ask. Think of an API endpoint that charges per call and returns one bit.</p>
+  <p>To ask a quantum box, the question has to be reversible (gates can always be undone), so the query is a gate with two registers: the input <i>x</i>, and one extra answer qubit <i>y</i>. The gate leaves <i>x</i> alone and flips <i>y</i> if <i>f</i>(<i>x</i>) = 1. On ordinary inputs it is just a lookup. On a superposition of inputs, it answers all of them inside one call, but, as day 1 warned, a measurement would hand you only one answer at random. The trick is to read out something about all the answers together.</p>
+
+  <h3>The trick: turn an answer into a sign</h3>
+  <p>Set the answer qubit to |−⟩, the state Hadamard makes from |1⟩: (|0⟩ − |1⟩)/√2. Flipping it swaps the two terms, giving (|1⟩ − |0⟩)/√2, which is the same state with a minus sign in front. So querying input <i>x</i> leaves the answer qubit unchanged and multiplies that branch of the input by +1 if <i>f</i>(<i>x</i>) = 0, or by −1 if <i>f</i>(<i>x</i>) = 1. The answer doesn’t appear as a bit at all; it appears as a sign on the input. This is called <em>phase kickback</em>, and the IBM page leans on it throughout.</p>
+  <p>A single overall sign is invisible (day 11’s −Ψ⁻ was physically the same as Ψ⁻). But when different branches of a superposition get different signs, the next Hadamard makes them interfere, just like day 5’s demonstration where two paths cancelled.</p>
+
+  <h3>The puzzle</h3>
+  <p>Deutsch–Jozsa takes a function from <i>n</i> bits to one bit with a <em>promise</em>: it is either <b>constant</b> (the same output for every input) or <b>balanced</b> (exactly half the inputs give 0 and half give 1). Your job is to say which. Functions that are neither are outside the deal; the algorithm may say anything for them.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 236" role="img" aria-label="The Deutsch–Jozsa circuit with three input qubits and one answer qubit. Input wires start in 0, the answer wire in 1. Column 1: Hadamard on every wire. Column 2: one tall box labelled U f spanning all four wires, the single query. Column 3: Hadamard on the three input wires. Column 4: measure the three input wires.">
+        <g font-size="11" class="svg-muted">
+          <text x="92" y="16" text-anchor="middle">1</text>
+          <text x="166" y="16" text-anchor="middle">2</text>
+          <text x="240" y="16" text-anchor="middle">3</text>
+          <text x="300" y="16" text-anchor="middle">4</text>
+        </g>
+        <g font-size="12" class="svg-ink" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+          <text x="4" y="44">x |0⟩</text>
+          <text x="4" y="84">x |0⟩</text>
+          <text x="4" y="124">x |0⟩</text>
+          <text x="4" y="174">y |1⟩</text>
+        </g>
+        <g class="svg-stroke-ink" stroke-width="1.6">
+          <line x1="50" y1="40" x2="284" y2="40"/>
+          <line x1="50" y1="80" x2="284" y2="80"/>
+          <line x1="50" y1="120" x2="284" y2="120"/>
+          <line x1="50" y1="170" x2="332" y2="170"/>
+        </g>
+        <g class="svg-paper svg-stroke-c" stroke-width="2">
+          <rect x="78" y="27" width="28" height="26" rx="4"/>
+          <rect x="78" y="67" width="28" height="26" rx="4"/>
+          <rect x="78" y="107" width="28" height="26" rx="4"/>
+          <rect x="78" y="157" width="28" height="26" rx="4"/>
+          <rect x="226" y="27" width="28" height="26" rx="4"/>
+          <rect x="226" y="67" width="28" height="26" rx="4"/>
+          <rect x="226" y="107" width="28" height="26" rx="4"/>
+        </g>
+        <g font-size="14" font-weight="700" class="svg-ink" text-anchor="middle">
+          <text x="92" y="45">H</text><text x="92" y="85">H</text><text x="92" y="125">H</text><text x="92" y="175">H</text>
+          <text x="240" y="45">H</text><text x="240" y="85">H</text><text x="240" y="125">H</text>
+        </g>
+        <rect x="136" y="24" width="60" height="162" rx="6" class="svg-c" opacity=".2"/>
+        <rect x="136" y="24" width="60" height="162" rx="6" fill="none" class="svg-stroke-c" stroke-width="2"/>
+        <text x="166" y="102" text-anchor="middle" font-size="16" font-weight="700" class="svg-ink">U<tspan font-size="11" dy="4">f</tspan></text>
+        <g class="svg-paper svg-stroke-ink" stroke-width="1.5">
+          <rect x="284" y="27" width="32" height="26" rx="4"/>
+          <rect x="284" y="67" width="32" height="26" rx="4"/>
+          <rect x="284" y="107" width="32" height="26" rx="4"/>
+        </g>
+        <g fill="none" class="svg-stroke-ink" stroke-width="1.4">
+          <path d="M290 48 A10 10 0 0 1 310 48"/><path d="M290 88 A10 10 0 0 1 310 88"/><path d="M290 128 A10 10 0 0 1 310 128"/>
+          <line x1="300" y1="48" x2="307" y2="34"/><line x1="300" y1="88" x2="307" y2="74"/><line x1="300" y1="128" x2="307" y2="114"/>
+        </g>
+        <g font-size="11" class="svg-muted">
+          <text x="4" y="208">1 spread: every input at once; y becomes |−⟩</text>
+          <text x="4" y="222">2 one query: each input picks up sign (−1)^f(x)</text>
+          <text x="4" y="236">3 interfere, 4 measure: all zeros means constant</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Three input qubits shown; the same pattern works for any <i>n</i>. The answer qubit is never measured. Its only job is to turn each answer into a sign.</figcaption>
+  </figure>
+
+  <h3>Why it works: the all-zeros outcome is an average</h3>
+  <p>Walk through the columns. After the first Hadamards, the inputs hold all 2<sup><i>n</i></sup> bit strings with equal amplitude. The one query stamps each string with +1 or −1 according to <i>f</i>. Then the second layer of Hadamards does something specific to the all-zeros string: its new amplitude is the <b>average</b> of all those signs. The IBM page writes the probability of measuring all zeros as the square of that average.</p>
+  <ul>
+    <li><b>Constant</b>: every sign is the same, so the average is +1 or −1, and you see all zeros every time.</li>
+    <li><b>Balanced</b>: half plus, half minus, so the average is exactly 0. All zeros never appears; the amplitude has gone entirely to other outcomes.</li>
+  </ul>
+  <p>So the rule is: measure, and if every bit is 0, say constant; otherwise, balanced. With the promise, it is right every time after one query. Try it below with three input bits. The last button breaks the promise to show why the promise matters.</p>
+
+  <h3>Try it: feed the box a function</h3>
+  <figure class="stepper" id="dj">
+    <div class="fig">
+      <p class="readout" style="margin:0 0 4px">Choose the hidden function <i>f</i> on 3 bits:</p>
+      <div class="controls" style="margin-top:0" id="dj-pick">
+        <button type="button" class="btn" data-f="c0">Constant 0</button>
+        <button type="button" class="btn" data-f="c1">Constant 1</button>
+        <button type="button" class="btn" data-f="last">Balanced: last bit</button>
+        <button type="button" class="btn" data-f="parity">Balanced: parity</button>
+        <button type="button" class="btn" data-f="rand">Balanced: shuffle</button>
+        <button type="button" class="btn" data-f="odd">Not promised</button>
+      </div>
+      <svg viewBox="0 0 340 172" role="img" aria-label="For each of the eight inputs, the function's output and the sign the query stamps on that input, drawn as a bar up for plus and down for minus." style="margin-top:12px" id="dj-svg"></svg>
+      <div class="bars" id="dj-bars" aria-label="Measurement probabilities" style="margin-top:8px">
+        <div class="bar" style="grid-template-columns:96px 1fr 48px"><span>all zeros</span><span class="track"><span class="fill" id="dj-f0" style="display:block;width:0%"></span></span><span class="val" id="dj-v0">0%</span></div>
+        <div class="bar" style="grid-template-columns:96px 1fr 48px"><span>anything else</span><span class="track"><span class="fill" id="dj-f1" style="display:block;width:0%"></span></span><span class="val" id="dj-v1">0%</span></div>
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="dj-title"></h4>
+        <p id="dj-note"></p>
+      </div>
+    </div>
+    <figcaption>The bars in the diagram are the signs after the single query (amplitudes not drawn to scale). The probability of all zeros is the average of the signs, squared, which is what the IBM page derives.</figcaption>
+  </figure>
+
+  <h3>How many questions would a classical program need?</h3>
+  <p>Without quantum tricks, you learn one output per query. If the first two outputs differ, you know it’s balanced. But if they keep coming back the same, you can’t be sure: a balanced function might just be showing you its same-valued half. To be certain in the worst case, you must see one more than half the table, <b>2<sup><i>n</i>−1</sup> + 1</b> queries. With 3 bits that is 5; with 50 bits it is more than 500 trillion.</p>
+  <p>The honest comparison, which the IBM page makes, is with a program that guesses. Pick inputs at random; if any two outputs differ, say balanced, otherwise constant. It can only be wrong on a balanced function that happened to show one value every time, and with <i>k</i> queries that chance is at most 2<sup>−<i>k</i>+1</sup>. Eleven queries give better than 99.9% accuracy, whatever <i>n</i> is.</p>
+
+  <table class="compare">
+    <thead><tr><th>Approach</th><th>Queries</th><th>Right?</th></tr></thead>
+    <tbody>
+      <tr><td>Classical, certain</td><td>2<sup><i>n</i>−1</sup> + 1 in the worst case</td><td>Always</td></tr>
+      <tr><td>Classical, random sampling</td><td>11, for any <i>n</i></td><td>More than 99.9% of the time</td></tr>
+      <tr><td>Deutsch–Jozsa</td><td>1</td><td>Always, given the promise</td></tr>
+    </tbody>
+  </table>
+  <p class="note">From the IBM page. Against a certain classical program the gap is exponential; against random sampling, Watrous calls the advantage “rather modest.”</p>
+
+  <h3>So why does every course start here?</h3>
+  <p>Not because anyone needs to know whether a function is balanced. The problem is made up and the promise is unrealistic. It is taught first because it is the cleanest view of the pattern that the serious algorithms reuse: Hadamards to spread over every input, one query to write the answers into signs, Hadamards again so the signs interfere and the answer you want piles up in one outcome. Nothing is “trying all inputs in parallel” and reading them all; you read one global property and pay with the rest of the information.</p>
+  <p>The page also shows the same circuit doing something less trivial. If <i>f</i> is promised to be the bitwise dot product with a hidden string <i>s</i>, the Bernstein–Vazirani problem, the measured bits <em>are</em> <i>s</i>: one query, against <i>n</i> for any classical method, since each classical query reveals one bit. Watrous points out that no new algorithm is needed, just a new reading of the output. The next lesson on the IBM course, Simon’s algorithm, turns this pattern into an exponential gap even against guessing programs, and Shor’s factoring algorithm, two stops from now, grows from Simon’s.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Phase kickback: with the answer qubit set to |−⟩, a query multiplies each input’s branch by (−1)^f(x), so the function’s answers become signs that can interfere.</li>
+      <li>Deutsch–Jozsa runs Hadamards, one query, Hadamards, and measures; the all-zeros amplitude is the average sign, so a constant function always gives all zeros and a balanced one never does.</li>
+      <li>Being certain classically takes 2^(n−1) + 1 queries, but random sampling gets 99.9% with 11, so the speedup is dramatic only against certainty; the lesson is the pattern, reused by Bernstein–Vazirani, Simon and Shor.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/deutsch-jozsa-algorithm">Deutsch–Jozsa algorithm</a>
+    <span class="by">John Watrous, Fundamentals of Quantum Algorithms, IBM Quantum Learning</span>
+    <p>Read the circuit analysis, where the all-zeros probability falls out in a few lines, then the classical comparison and the Bernstein–Vazirani section. The Qiskit cells build a random constant-or-balanced oracle you can run yourself.</p>
+    <p class="more">The lesson’s <a href="https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/introduction">introduction</a> has Watrous’s video on the query model and Deutsch’s one-bit version.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> Grover’s search algorithm: the same sign-flipping query, used over and over to find one marked item among <i>N</i> in about √<i>N</i> tries.</span></p>
+</article>
+
+<!-- ============================ AI ============================ -->
+<article class="story" id="ai" data-track="ai">
+  <p class="kicker">AI, stop 7 of 13</p>
+  <h2>Tool use: the model writes a request, your code runs it, and the result goes back into the conversation</h2>
+  <p class="dek">A language model can only produce text. Tool use is the agreement that lets some of that text be a structured function call your program carries out, which is how chatbots search, book, calculate and edit files.</p>
+
+  <p>Day 11’s RAG pipeline had a fixed shape: your code searched the documents first, then handed the model what it found. The model never got a say in whether to search or for what. Tool use flips that. You tell the model which operations exist, and it decides, mid-answer, to call one: look up the weather, query a database, run some code, then continue with the result in hand. Every assistant that can “do things” and every agent (two stops from now) is built on this loop.</p>
+  <p>Today’s guide is Anthropic’s “How tool use works” page in the Claude developer docs, with examples from its tool-use overview and its page on defining tools. OpenAI calls the same feature function calling; the shape is nearly identical across providers.</p>
+
+  <h3>A contract, not a superpower</h3>
+  <p>The docs describe tool use as a contract between your application and the model. You describe each operation: a <b>name</b>, a plain-language <b>description</b>, and an <b>input schema</b> written in JSON Schema, the same format front-end developers meet in form validation and OpenAPI specs. The model sees those descriptions as part of its prompt. The key line is the simplest: “The model never runs anything on its own.” It emits a structured request, and something else does the work.</p>
+  <p>If you write front-end code, the closest analogy is an event your component emits. The model is a child component that can only raise events with a payload; your app is the parent with the handler. The model doesn’t get your implementation, only the name, description and schema, and it trusts you to send back what happened.</p>
+
+  <h3>The loop</h3>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 330" role="img" aria-label="Sequence diagram of one tool call. Two lanes: your app on the left, the model API on the right. 1: your app sends the messages plus a tools list containing get_weather. 2: the model replies with stop_reason tool_use and a tool_use block with an id, the name get_weather and input location San Francisco. 3: your app runs its own get_weather function. 4: your app sends a tool_result block with the matching tool_use_id and the weather text. 5: the model replies with end_turn and a normal text answer.">
+        <defs><marker id="tu-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <rect x="8" y="6" width="96" height="30" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+        <text x="56" y="26" text-anchor="middle" font-size="12" font-weight="700" class="svg-ink">Your app</text>
+        <rect x="236" y="6" width="96" height="30" rx="8" class="svg-c" opacity=".18"/>
+        <text x="284" y="26" text-anchor="middle" font-size="12" font-weight="700" class="svg-ink">Model API</text>
+        <line x1="56" y1="36" x2="56" y2="324" class="svg-stroke-rule" stroke-width="2" stroke-dasharray="4 4"/>
+        <line x1="284" y1="36" x2="284" y2="324" class="svg-stroke-rule" stroke-width="2" stroke-dasharray="4 4"/>
+        <g class="svg-stroke-c" stroke-width="1.8" marker-end="url(#tu-ah)">
+          <line x1="58" y1="74" x2="280" y2="74"/>
+          <line x1="282" y1="128" x2="60" y2="128"/>
+          <line x1="58" y1="244" x2="280" y2="244"/>
+          <line x1="282" y1="298" x2="60" y2="298"/>
+        </g>
+        <g font-size="11" class="svg-ink">
+          <text x="70" y="56" font-weight="700">1 messages + tools</text>
+          <text x="70" y="68" class="svg-muted">tools: get_weather(location)</text>
+          <text x="270" y="110" text-anchor="end" font-weight="700">2 stop_reason: “tool_use”</text>
+          <text x="270" y="122" text-anchor="end" class="svg-muted">tool_use: id, name, input</text>
+          <text x="70" y="226" font-weight="700">4 tool_result</text>
+          <text x="70" y="238" class="svg-muted">tool_use_id + “15°C, partly cloudy”</text>
+          <text x="270" y="280" text-anchor="end" font-weight="700">5 stop_reason: “end_turn”</text>
+          <text x="270" y="292" text-anchor="end" class="svg-muted">“It’s 15°C and partly cloudy…”</text>
+        </g>
+        <rect x="20" y="148" width="188" height="56" rx="8" class="svg-c" opacity=".14"/>
+        <rect x="20" y="148" width="188" height="56" rx="8" fill="none" class="svg-stroke-c" stroke-width="1.6"/>
+        <text x="32" y="168" font-size="11" font-weight="700" class="svg-ink">3 your code runs it</text>
+        <text x="32" y="183" font-size="10.5" class="svg-ink" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">get_weather(</text>
+        <text x="32" y="196" font-size="10.5" class="svg-ink" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">  "San Francisco, CA")</text>
+        <text x="284" y="190" text-anchor="middle" font-size="10.5" class="svg-muted">waits; holds</text>
+        <text x="284" y="203" text-anchor="middle" font-size="10.5" class="svg-muted">nothing between calls</text>
+      </svg>
+    </div>
+    <figcaption>One tool call, following the weather example in Anthropic’s docs. The API is stateless, so step 4 resends the whole conversation, including the model’s own step-2 reply, plus the result.</figcaption>
+  </figure>
+
+  <p>Step by step, as the docs lay it out. You send the user’s message along with a <code>tools</code> array. If the model decides a tool would help, its reply ends with <code>stop_reason: "tool_use"</code> and contains one or more <code>tool_use</code> blocks, each with an <code>id</code>, the tool <code>name</code> and an <code>input</code> object that fits your schema. Your code runs the function and sends a new request: the earlier messages, the model’s reply, and a user message holding a <code>tool_result</code> block whose <code>tool_use_id</code> matches. You repeat while the stop reason is still <code>tool_use</code>; when it becomes <code>end_turn</code>, the model has written its final answer.</p>
+  <p>Two details matter in practice. First, the model can ask for several tools in one reply (parallel tool use), so your handler should loop over every <code>tool_use</code> block and return a result for each. Second, the matching <code>id</code> is how the model connects a result to its request, much like matching a response to a request ID in your own logs.</p>
+
+  <h3>Who runs the tool</h3>
+  <table class="compare">
+    <thead><tr><th>Kind</th><th>Examples</th><th>Who executes</th></tr></thead>
+    <tbody>
+      <tr><td>Your own tools</td><td>get_weather, search_orders, create_ticket</td><td>Your code; you send the <code>tool_result</code></td></tr>
+      <tr><td>Anthropic-defined schemas</td><td>bash, text_editor, memory, computer, browser</td><td>Your code, but the model was trained on these exact schemas, so it calls them more reliably</td></tr>
+      <tr><td>Server tools</td><td>web_search, web_fetch, code_execution, tool_search</td><td>Anthropic’s servers; you never build a <code>tool_result</code></td></tr>
+    </tbody>
+  </table>
+  <p class="note">From the “How tool use works” page. Long server-side runs can pause with <code>stop_reason: "pause_turn"</code>; you resend the conversation to let them continue.</p>
+
+  <h3>The description is the prompt</h3>
+  <p>Day 9 said a prompt is a briefing for a capable newcomer. A tool definition is the same thing for one function. Anthropic’s “Define tools” page calls detailed descriptions “by far the most important factor in tool performance,” and asks for at least three or four sentences per tool: what it does, when to use it and when not to, what each parameter means, and its limits. Its example contrasts two definitions of the same stock-price tool:</p>
+  <table class="compare">
+    <thead><tr><th></th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>Poor</td><td>“Gets the stock price for a ticker.”</td></tr>
+      <tr><td>Good</td><td>Retrieves the latest trade price in US dollars for a ticker on a major US exchange such as NYSE or NASDAQ; use it when the user asks for a stock’s current price; it returns nothing else about the company. The ticker parameter gets its own description with an example, AAPL.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">The good version is paraphrased and shortened from the docs’ example.</p>
+  <p>The same page suggests namespaced names when you have many tools (<code>github_list_prs</code>, <code>slack_send_message</code>), combining related operations into one tool with an <code>action</code> parameter, and returning only high-signal output with stable IDs, since every result is more tokens in the context window from day 3.</p>
+
+  <h3>The controls</h3>
+  <p><b><code>tool_choice</code></b> sets how free the model is. <code>auto</code>, the default when tools are present, lets it decide; <code>any</code> forces some tool call; <code>tool</code> forces one named tool; <code>none</code> forbids tools. The docs note that forced choices aren’t available on some newer models and settings, where you steer with the system prompt instead.</p>
+  <p><b><code>strict: true</code></b> on a tool definition makes the model’s inputs match your schema exactly, so you don’t have to defend against a missing required field.</p>
+  <p><b>Cost</b> is ordinary tokens. Tool definitions count as input, and turning tools on adds a hidden system prompt of a few hundred tokens: 286 for Anthropic’s current models with <code>auto</code>, according to the overview’s table.</p>
+
+  <h3>When a tool is the right answer</h3>
+  <p>The docs list four good reasons: actions with side effects (send, book, write), fresh or private data the model can’t know, output that must have a guaranteed shape, and calls into systems you already have. Their sharpest test: if you are parsing the model’s prose with a regular expression to pull out a decision, that decision should have been a tool call. And when not to: questions the model can answer from training, or where an extra round trip makes the reply too slow.</p>
+  <p>Tool use also reframes RAG. Instead of always retrieving, you can offer a <code>search_docs</code> tool and let the model decide when, and with what query, to look something up. That is the doorway to agents, which are mostly this loop run many times with the model choosing each step.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Tool use is a contract: you give each tool a name, description and JSON Schema; the model only emits a <code>tool_use</code> request, and your code runs it and returns a matching <code>tool_result</code>.</li>
+      <li>The loop repeats while <code>stop_reason</code> is <code>"tool_use"</code>, handling every call in the reply, and ends at <code>"end_turn"</code>; server tools like web search run on Anthropic’s side with no result block from you.</li>
+      <li>Detailed descriptions, three or four sentences each, matter most; <code>tool_choice</code> sets auto, any, a named tool or none, <code>strict: true</code> enforces the schema, and every definition and result costs tokens.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works">How tool use works</a>
+    <span class="by">Anthropic, Claude Platform documentation</span>
+    <p>Read the sections on where tools run and the client-side loop, then the guidance on when to use tools. It is short and conceptual by design.</p>
+    <p class="more">For the code, the <a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview">tool use overview</a> has the full weather example and the token table, and <a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools">Define tools</a> has the description advice and <code>tool_choice</code> details.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> MCP, the Model Context Protocol: a standard plug so one set of tools works across many AI apps, instead of every app wiring its own.</span></p>
+</article>
+
+<!-- ============================ WILDCARD ============================ -->
+<article class="story" id="wildcard" data-track="wildcard">
+  <p class="kicker">Wildcard</p>
+  <h2>Pigeons spot a hawk faster by watching where their flockmates look</h2>
+  <p class="dek">No alarm call needed: a motion-capture study finds that about a quarter of the time, a pigeon notices danger because a neighbour turned its head toward it.</p>
+
+  <p>Picture a flock of pigeons pecking at grain, heads down. A hawk appears. One bird lifts its head and stares. Within moments, others are looking the same way, though nobody made a sound. Biologists have long suspected that animals in groups pass along warnings this way, by following each other’s gaze, but proving it is hard: you need to know exactly what every animal was looking at, moment by moment.</p>
+  <p>A team led by Mathilde Delacoux at the University of Konstanz, with Michael Chimento (University of Zurich and the Max Planck Institute of Animal Behavior) and senior author Fumihiro Kano (now at Kyushu University), did exactly that. Their paper, “Pigeons rapidly transmit information about predator location through gaze-following,” was published in <em>PLOS Biology</em> on December 8.</p>
+
+  <h3>How they did it</h3>
+  <p>Twenty domestic pigeons, in flocks of ten, foraged for scattered grain in a large indoor facility filled with motion-capture cameras. Each bird wore small reflective markers on its head and back, tracked precisely enough to reconstruct its visual field and where its sharpest vision, the fovea, was pointed at every moment.</p>
+  <p>Then the researchers staged 24 attacks. Each began with the looming shadow of a bird of prey on a screen on one wall, while a screen on the opposite wall stayed blank grey. Then a plastic raptor glided across the room on a wire. For every bird they could ask: when did it first look at the threat, and was a flockmate that had already seen it within view?</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 230" role="img" aria-label="Illustrative top-down view. A raptor shape at upper right. Pigeon A has its head turned toward the raptor, with a narrow line of sight drawn to it. Pigeon B is feeding with its head down, facing away, but its wide field of view, drawn as a large shaded area, includes pigeon A. An arrow shows B then turning to look where A is looking.">
+        <defs><marker id="pg-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <path d="M100 128 L 167 108 A 70 70 0 1 0 167 148 Z" class="svg-c" opacity=".16"/>
+        <path d="M100 128 L 167 108 A 70 70 0 1 0 167 148 Z" fill="none" class="svg-stroke-c" stroke-width="1.2" stroke-dasharray="4 3"/>
+        <text x="176" y="132" font-size="10.5" class="svg-muted">blind spot</text>
+        <path d="M292 30 l-22 10 l14 2 l-10 12 l18 -10 l18 10 l-10 -12 l14 -2 z" class="svg-ink"/>
+        <text x="292" y="74" text-anchor="middle" font-size="11" class="svg-muted">model raptor</text>
+        <line x1="179" y1="84" x2="270" y2="46" class="svg-stroke-c" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <ellipse cx="158" cy="96" rx="18" ry="11" transform="rotate(-30 158 96)" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+        <circle cx="173" cy="86" r="6" class="svg-ink"/>
+        <text x="150" y="72" text-anchor="end" font-size="11" font-weight="700" class="svg-ink">A has seen it</text>
+        <ellipse cx="100" cy="128" rx="18" ry="11" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+        <circle cx="80" cy="132" r="6" class="svg-ink"/>
+        <text x="100" y="158" text-anchor="middle" font-size="11" font-weight="700" class="svg-ink">B, head down</text>
+        <path d="M114 118 Q 128 104 138 102" fill="none" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#pg-ah)"/>
+        <g font-size="10.5" class="svg-muted">
+          <text x="8" y="216">Shaded: B’s wide field of view (sketch). A’s head turn</text>
+          <text x="8" y="229">falls in B’s periphery, and B turns to look the same way.</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Illustrative, not data. Pigeons’ eyes sit on the sides of the head, giving them a very wide view; the study found that what counted was whether an informed bird fell anywhere in that broad field, not whether it was stared at.</figcaption>
+  </figure>
+
+  <h3>What they found</h3>
+  <p>Most detections were independent: birds that had a clear view of the screen, or simply had their heads up, noticed on their own. But a sizeable share were social. The team borrowed a statistical method used to study how behaviours spread through animal groups, and it attributed about 28% of detections to a bird following a flockmate’s gaze. A simpler version of the model put it nearer a third.</p>
+
+  <div class="bars" role="img" aria-label="Share of predator detections: about 72 percent independent, about 28 percent by following a flockmate's gaze." style="--c:var(--w)">
+    <div class="bar" style="grid-template-columns:120px 1fr 44px"><span>On its own</span><span class="track"><span class="fill" style="display:block;width:72%"></span></span><span class="val">~72%</span></div>
+    <div class="bar" style="grid-template-columns:120px 1fr 44px"><span>Following a gaze</span><span class="track"><span class="fill" style="display:block;width:28%"></span></span><span class="val">~28%</span></div>
+  </div>
+  <p class="note">Model estimates from the paper, as reported in the PLOS press release and Sci.News. “On its own” is simply the remainder.</p>
+
+  <p>Having an informed bird anywhere in an uninformed bird’s field of view sped up its detection by as much as five times. And the cue came mostly from the corner of the eye: the best-fitting model counted whether the informed bird fell within the watcher’s broad visual field, not whether the watcher was looking straight at it. That matters, because it means a pigeon can keep eating and still pick up the warning. Gaze-following here is cheap.</p>
+  <p>Chimento’s summary is that pigeons may not even need an alarm call to warn each other. The authors suggest this kind of low-effort signal could also cut down false alarms (a glance is less dramatic than everyone fleeing) and may be common in group-living animals. Kano frames it as a concrete answer to an old question: what gaze-following, an ability studied in many species, is actually good for.</p>
+
+  <h3>The caveats</h3>
+  <p>This was 20 domestic pigeons in a barn, facing a screen and a plastic hawk on a wire, not wild flocks facing real falcons. Heather Watts of Washington State University, who was not involved, told ThePrint that researchers would need to look for the behaviour in the wild to know whether it is a reliable anti-predator tactic. The 28% figure is a model estimate, and a simpler model gave a somewhat different number. What is new is the method: tracking where every bird’s eyes point, all at once, turns “they seem to look where others look” into something you can measure.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>In 24 staged attacks on flocks of 10 motion-tracked pigeons, about 28% of predator detections came from following a flockmate’s gaze; most birds still spotted the threat themselves.</li>
+      <li>An already-alerted neighbour in view sped detection up to fivefold, and the cue worked through peripheral vision, so a bird can catch it while still feeding.</li>
+      <li>The authors suggest silent gaze-following may be widespread in groups; it was shown indoors with a model hawk, and outside researchers want field evidence.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.eurekalert.org/news-releases/1153728">Pigeons follow each other’s gaze to locate predators faster</a>
+    <span class="by">PLOS Biology press release via EurekAlert!, December 8, 2026</span>
+    <p>The short official summary of Delacoux, Chimento and Kano’s paper, with the key numbers and the researchers’ own framing.</p>
+    <p class="more"><a href="https://www.sci.news/biology/gaze-following-pigeons-15258.html">Sci.News</a> has more on the attack setup and the two models; <a href="https://theprint.in/feature/pigeons-use-each-others-gaze-detect-predators-study/3123153/">ThePrint</a> has an outside expert’s view.</p>
+  </div>
+</article>
+
+<!--FOOT:START--><footer class="edfoot"><a href="../editions/2026-12-13.html">Previous: Day 12</a><a href="../archive.html">All editions</a></footer><!--FOOT:END-->
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var el = function (id) { return document.getElementById(id); };
+
+  /* ---------- Deutsch–Jozsa simulator (3 input bits) ---------- */
+  if (el("dj")) {
+    var NS = "http://www.w3.org/2000/svg";
+    var current = "c0";
+    var shuffled = null;
+
+    function bits(x) { return ((x >> 2) & 1) + "" + ((x >> 1) & 1) + (x & 1); }
+    function shuffleBalanced() {
+      var idx = [0, 1, 2, 3, 4, 5, 6, 7];
+      for (var i = idx.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
+      var f = [0, 0, 0, 0, 0, 0, 0, 0];
+      for (var k = 0; k < 4; k++) f[idx[k]] = 1;
+      return f;
+    }
+    function table(name) {
+      var f = [], x;
+      for (x = 0; x < 8; x++) {
+        if (name === "c0") f.push(0);
+        else if (name === "c1") f.push(1);
+        else if (name === "last") f.push(x & 1);
+        else if (name === "parity") f.push(((x >> 2) ^ (x >> 1) ^ x) & 1);
+        else if (name === "odd") f.push(x === 0 ? 1 : 0);
+      }
+      if (name === "rand") { if (!shuffled) shuffled = shuffleBalanced(); f = shuffled; }
+      return f;
+    }
+    function node(tag, attrs, text) {
+      var n = document.createElementNS(NS, tag);
+      for (var a in attrs) n.setAttribute(a, attrs[a]);
+      if (text != null) n.textContent = text;
+      return n;
+    }
+    function drawSigns(f) {
+      var svg = el("dj-svg");
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      svg.appendChild(node("text", { x: 4, y: 14, "font-size": 11, "class": "svg-muted" }, "input x"));
+      svg.appendChild(node("text", { x: 4, y: 30, "font-size": 11, "class": "svg-muted" }, "f(x)"));
+      svg.appendChild(node("text", { x: 4, y: 100, "font-size": 11, "class": "svg-muted" }, "sign"));
+      svg.appendChild(node("line", { x1: 52, y1: 96, x2: 336, y2: 96, "class": "svg-stroke-rule", "stroke-width": 1.5 }));
+      for (var x = 0; x < 8; x++) {
+        var cx = 70 + x * 37;
+        svg.appendChild(node("text", { x: cx, y: 14, "font-size": 10.5, "text-anchor": "middle", "class": "svg-ink", "font-family": "ui-monospace, Menlo, monospace" }, bits(x)));
+        svg.appendChild(node("text", { x: cx, y: 30, "font-size": 12, "text-anchor": "middle", "font-weight": 700, "class": "svg-ink" }, String(f[x])));
+        var up = f[x] === 0;
+        svg.appendChild(node("rect", { x: cx - 10, y: up ? 58 : 96, width: 20, height: 38, rx: 3, "class": "svg-c", opacity: up ? 0.85 : 0.4 }));
+        svg.appendChild(node("text", { x: cx, y: up ? 52 : 150, "font-size": 13, "text-anchor": "middle", "font-weight": 700, "class": "svg-ink" }, up ? "+" : "−"));
+      }
+      svg.appendChild(node("text", { x: 4, y: 168, "font-size": 10.5, "class": "svg-muted" }, "Each input’s branch after the query: + if f(x) = 0, − if f(x) = 1"));
+    }
+    function render() {
+      var f = table(current);
+      drawSigns(f);
+      var sum = 0, ones = 0;
+      for (var x = 0; x < 8; x++) { sum += f[x] ? -1 : 1; ones += f[x]; }
+      var avg = sum / 8, p0 = avg * avg;
+      var pct0 = Math.round(p0 * 1000) / 10;
+      el("dj-f0").style.width = (p0 * 100) + "%";
+      el("dj-f1").style.width = ((1 - p0) * 100) + "%";
+      el("dj-v0").textContent = (pct0 % 1 ? pct0.toFixed(1) : pct0) + "%";
+      el("dj-v1").textContent = (Math.round((100 - pct0) * 10) / 10) + "%";
+      var avgTxt = (avg > 0 ? "+" : avg < 0 ? "−" : "") + (Math.abs(avg) === 1 ? "1" : Math.abs(avg) === 0 ? "0" : Math.abs(avg).toFixed(2));
+      var t, n;
+      if (ones === 0 || ones === 8) {
+        t = "Constant: average sign " + avgTxt + ", so all zeros every time";
+        n = "Every branch got the same sign, so after the second Hadamards all the amplitude lands on 000. The algorithm answers “constant” after one query. A certain classical program would have needed 5 lookups to rule out a balanced function.";
+      } else if (ones === 4) {
+        t = "Balanced: average sign 0, so never all zeros";
+        n = "Four pluses and four minuses cancel exactly on the 000 outcome; day 5’s destructive interference. Whatever you measure, it isn’t 000, so the answer is “balanced.”" + (current === "rand" ? " Press shuffle again for another balanced function: same result every time." : "");
+      } else {
+        t = "Outside the promise: average sign " + avgTxt;
+        n = "Only one input gives 1, so the function is neither constant nor balanced. The 000 outcome now shows up with probability " + pct0 + "%, so the measurement no longer settles anything. The guarantee depends entirely on the promise.";
+      }
+      el("dj-title").textContent = t;
+      el("dj-note").textContent = n;
+      Array.prototype.forEach.call(document.querySelectorAll("#dj-pick [data-f]"), function (b) {
+        var on = b.getAttribute("data-f") === current;
+        b.classList.toggle("solid", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+    Array.prototype.forEach.call(document.querySelectorAll("#dj-pick [data-f]"), function (b) {
+      b.addEventListener("click", function () {
+        var name = b.getAttribute("data-f");
+        if (name === "rand") shuffled = shuffleBalanced();
+        current = name;
+        render();
+      });
+    });
+    render();
+  }
+})();
+</script>
+</body>
+</html>

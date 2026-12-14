@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 12, December 13 – Daily Brief</title>
-<meta name="description" content="News day: the US puts a worldwide licence on the giant fridges, cold-chip software and ultra-steady lasers that big quantum computers need, OpenAI’s GPT-6.3 Astra can hear, watch and work on one problem for more than a day, and white-tailed deer glow under ultraviolet light, brightest in the fall.">
+<title>Day 13, December 14 – Daily Brief</title>
+<meta name="description" content="Learn day: Deutsch–Jozsa, the first algorithm where one quantum query beats every classical program that must be certain, how tool use lets a language model ask your code to do things, and pigeons that spot a hawk by watching where their flockmates look.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,326 +16,334 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Sunday, December 13, 2026</p>
-  <h1>Day 12: America locks up the quantum fridge, a model that works through the night, deer that glow in the fall</h1>
-  <p class="lede">A news day. The US Commerce Department will require a licence, for every country, to export four technologies a code-breaking quantum computer would lean on, from industrial helium refrigerators to ultra-steady laser mirrors; we walk down a quantum machine from room temperature to near absolute zero to see where each one sits. OpenAI released GPT-6.3 Astra, which takes in audio and video as tokens and has a persistent mode that can keep at one problem for more than a day. And biologists in Georgia found that white-tailed deer glow under ultraviolet light, most of all in the fall; a toggle below lets you switch on the lamp yourself.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="137.1" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot next" style="left:54.30%"></i><i class="dot" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">6/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="126.3" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot next" style="left:50.00%"></i><i class="dot" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">6/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done today" style="left:68.7%"></i></span><span class="count">12 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Monday, December 14, 2026</p>
+  <h1>Day 13: one question to a black box, a model that calls your code, pigeons that follow a glance</h1>
+  <p class="lede">A learn day. On the quantum line, the first real algorithm: Deutsch–Jozsa decides whether a hidden function is constant or balanced with a single query, by turning answers into signs and letting interference add them up; a simulator lets you feed it functions and watch. On the AI line, tool use, the step after day 11’s retrieval: instead of your code deciding what the model sees, the model asks your code to run a search, call an API or do the maths, and reads the result back. And in the wildcard, a motion-capture study finds that pigeons spot a diving hawk faster by noticing, out of the corner of an eye, where a flockmate is looking.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="162.9" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done today" style="left:54.30%"></i><i class="dot next" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">7/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="150.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done today" style="left:50.00%"></i><i class="dot next" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">7/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done today" style="left:74.7%"></i></span><span class="count">13 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing news</p>
-  <h2>The US puts a worldwide licence on the plumbing of a code-breaking quantum computer</h2>
-  <p class="dek">A new rule from the Commerce Department controls four technologies that sit around the qubits rather than in them: huge helium refrigerators, software for designing chips that run in the cold, ultra-steady laser cavities, and a chip-power technique. The stated target is a quantum computer that can break today’s encryption.</p>
+  <p class="kicker">Quantum computing, stop 7 of 12</p>
+  <h2>Deutsch–Jozsa: one query settles what a careful classical program needs half the table to know</h2>
+  <p class="dek">The first algorithm on this line. It solves an artificial puzzle, but it shows the exact move behind every quantum speedup that follows: put answers into signs, then let interference add them up.</p>
 
-  <p>Two weeks of this line have been about the qubit itself: the arrow on a sphere, the X and H gates that turn it, the CNOT that ties two together, and yesterday, the circuit diagrams that string thousands of gates into a program. On Friday you saw IBM promise 10,000 gates on 520 qubits next year. Today’s story is about everything a machine like that needs that isn’t a qubit, and why a government decided that is the part worth controlling.</p>
+  <p>Six stops have built the parts: superposition, the Hadamard gate, interference, CNOT, entanglement and, last time, the circuit diagram that ties them together. Day 11 ended with a promise: a circuit that answers a question about a function with a single query, where a classical program needs many. Today is that circuit. It is the Deutsch–Jozsa algorithm, from David Deutsch and Richard Jozsa in 1992, which generalised a one-bit version Deutsch published in 1985.</p>
+  <p>Today’s guide is the “Deutsch–Jozsa algorithm” page of IBM’s <em>Fundamentals of Quantum Algorithms</em> course, again by John Watrous, so the notation matches day 11’s circuits lesson.</p>
 
-  <h3>What happened</h3>
-  <p>On December 11, the Bureau of Industry and Security (BIS), the part of the US Commerce Department that runs export controls, filed an interim final rule titled “Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies.” It takes effect on publication in the Federal Register, scheduled for December 15, and comments are open for 60 days after that. Because it is an interim final rule, it applies first and takes comments second; BIS says the controls are needed immediately.</p>
-  <p>The rule creates a new licence requirement that applies to <em>every</em> destination, not just countries of concern. Licences are judged case by case. Only two exceptions survive: shipments authorised by the US government, and a fast lane for a short list of close allies (the group the regulations call Country Group A:5). Shipments already on their way to port can still go if they leave within 30 days.</p>
+  <h3>The setting: a black box you can only ask</h3>
+  <p>Quantum algorithms are often first studied in the <em>query model</em>. You are handed a function <i>f</i> as a sealed box. You can’t read its code; you can only feed it inputs and look at outputs, and the cost of an algorithm is the number of times you ask. Think of an API endpoint that charges per call and returns one bit.</p>
+  <p>To ask a quantum box, the question has to be reversible (gates can always be undone), so the query is a gate with two registers: the input <i>x</i>, and one extra answer qubit <i>y</i>. The gate leaves <i>x</i> alone and flips <i>y</i> if <i>f</i>(<i>x</i>) = 1. On ordinary inputs it is just a lookup. On a superposition of inputs, it answers all of them inside one call, but, as day 1 warned, a measurement would hand you only one answer at random. The trick is to read out something about all the answers together.</p>
 
-  <h3>The four technologies</h3>
-  <table class="compare">
-    <thead><tr><th>What</th><th>The line BIS drew</th></tr></thead>
-    <tbody>
-      <tr><td>Large helium refrigerators</td><td>Closed-loop systems giving at least 1,500 watts of cooling at 4.5 kelvin, plus parts specially designed for them.</td></tr>
-      <tr><td>Cryo-ECAD software</td><td>Chip-design software specially made for CMOS chips that run at 4.5 kelvin or colder.</td></tr>
-      <tr><td>Ultra-stable resonator cavities</td><td>Mirrors losing under 30 parts per million of light, the cavities built from them, lasers locked to them, and ultra-smooth glass blanks.</td></tr>
-      <tr><td>Backside power delivery</td><td>Design software and production know-how for chips fed with power from the back of the wafer. Not the finished chips.</td></tr>
-    </tbody>
-  </table>
+  <h3>The trick: turn an answer into a sign</h3>
+  <p>Set the answer qubit to |−⟩, the state Hadamard makes from |1⟩: (|0⟩ − |1⟩)/√2. Flipping it swaps the two terms, giving (|1⟩ − |0⟩)/√2, which is the same state with a minus sign in front. So querying input <i>x</i> leaves the answer qubit unchanged and multiplies that branch of the input by +1 if <i>f</i>(<i>x</i>) = 0, or by −1 if <i>f</i>(<i>x</i>) = 1. The answer doesn’t appear as a bit at all; it appears as a sign on the input. This is called <em>phase kickback</em>, and the IBM page leans on it throughout.</p>
+  <p>A single overall sign is invisible (day 11’s −Ψ⁻ was physically the same as Ψ⁻). But when different branches of a superposition get different signs, the next Hadamard makes them interfere, just like day 5’s demonstration where two paths cancelled.</p>
 
-  <h3>Walk down the machine</h3>
-  <p>To see why these four, follow a superconducting quantum computer, the kind IBM and Google build, from the top of the rack to the chip. Superconducting qubits only behave as qubits when they are colder than deep space, around a hundredth of a degree above absolute zero. Getting there takes a chain of coolers, each one handing off to a colder one below.</p>
+  <h3>The puzzle</h3>
+  <p>Deutsch–Jozsa takes a function from <i>n</i> bits to one bit with a <em>promise</em>: it is either <b>constant</b> (the same output for every input) or <b>balanced</b> (exactly half the inputs give 0 and half give 1). Your job is to say which. Functions that are neither are outside the deal; the algorithm may say anything for them.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 330" role="img" aria-label="Cutaway of a quantum computer from room temperature at the top to the qubit chip at the bottom. A helium refrigeration plant feeds the 4 kelvin stage, which is controlled item one. Cryo-CMOS control chips sit at about 4 kelvin, designed with controlled software, item two. Below that, a dilution stage at about 10 millikelvin holds the qubit chip. To the side, for ion and atom machines, a laser locked to an ultra-stable cavity, item three.">
-        <!-- temperature axis -->
-        <text x="6" y="30" class="svg-muted" font-size="10.5">300 K</text>
-        <text x="6" y="134" class="svg-muted" font-size="10.5">4 K</text>
-        <text x="6" y="252" class="svg-muted" font-size="10.5">0.01 K</text>
-        <line x1="22" y1="38" x2="22" y2="240" class="svg-stroke-rule" stroke-width="1.2"/>
-        <!-- room temperature electronics -->
-        <rect x="52" y="14" width="160" height="34" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.2"/>
-        <text x="132" y="35" text-anchor="middle" class="svg-ink" font-size="11">room-temperature electronics</text>
-        <!-- cryostat body -->
-        <rect x="72" y="58" width="120" height="234" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-        <!-- 4 K plate -->
-        <rect x="80" y="118" width="104" height="8" rx="2" class="svg-c" opacity=".85"/>
-        <text x="132" y="112" text-anchor="middle" class="svg-ink" font-size="10.5">4 K stage</text>
-        <!-- cryo-CMOS chip -->
-        <rect x="104" y="140" width="56" height="20" rx="3" class="svg-c" opacity=".35"/>
-        <text x="132" y="154" text-anchor="middle" class="svg-ink" font-size="10.5" font-weight="700">cryo-CMOS</text>
-        <!-- dilution stage -->
-        <rect x="88" y="196" width="88" height="6" rx="2" class="svg-stroke-c" fill="none" stroke-width="1.4"/>
-        <text x="132" y="190" text-anchor="middle" class="svg-muted" font-size="10.5">dilution stage</text>
-        <!-- qubit chip -->
-        <rect x="112" y="238" width="40" height="16" rx="2" class="svg-ink"/>
-        <text x="132" y="274" text-anchor="middle" class="svg-ink" font-size="10.5">qubit chip</text>
-        <!-- wires -->
-        <line x1="122" y1="48" x2="122" y2="140" class="svg-stroke-muted" stroke-width="1" stroke-dasharray="3 3"/>
-        <line x1="142" y1="48" x2="142" y2="140" class="svg-stroke-muted" stroke-width="1" stroke-dasharray="3 3"/>
-        <line x1="132" y1="160" x2="132" y2="238" class="svg-stroke-muted" stroke-width="1" stroke-dasharray="3 3"/>
-        <!-- helium plant on the right -->
-        <rect x="220" y="96" width="110" height="52" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="275" y="116" text-anchor="middle" class="svg-ink" font-size="11" font-weight="700">1 · helium plant</text>
-        <text x="275" y="132" text-anchor="middle" class="svg-muted" font-size="10">≥ 1,500 W at 4.5 K</text>
-        <line x1="220" y1="122" x2="184" y2="122" class="svg-stroke-c" stroke-width="2"/>
-        <!-- cryo-ECAD label -->
-        <text x="200" y="176" class="svg-ink" font-size="11" font-weight="700">2 · software to</text>
-        <text x="200" y="190" class="svg-ink" font-size="11" font-weight="700">design that chip</text>
-        <line x1="198" y1="172" x2="162" y2="152" class="svg-stroke-c" stroke-width="1.2"/>
-        <!-- laser + cavity -->
-        <rect x="220" y="222" width="110" height="52" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.6"/>
-        <text x="275" y="242" text-anchor="middle" class="svg-ink" font-size="11" font-weight="700">3 · laser + cavity</text>
-        <text x="275" y="258" text-anchor="middle" class="svg-muted" font-size="10">for ion and atom qubits</text>
-        <text x="170" y="318" text-anchor="middle" class="svg-ink" font-size="11.5">The rule controls the parts around the qubits.</text>
+      <svg viewBox="0 0 340 236" role="img" aria-label="The Deutsch–Jozsa circuit with three input qubits and one answer qubit. Input wires start in 0, the answer wire in 1. Column 1: Hadamard on every wire. Column 2: one tall box labelled U f spanning all four wires, the single query. Column 3: Hadamard on the three input wires. Column 4: measure the three input wires.">
+        <g font-size="11" class="svg-muted">
+          <text x="92" y="16" text-anchor="middle">1</text>
+          <text x="166" y="16" text-anchor="middle">2</text>
+          <text x="240" y="16" text-anchor="middle">3</text>
+          <text x="300" y="16" text-anchor="middle">4</text>
+        </g>
+        <g font-size="12" class="svg-ink" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+          <text x="4" y="44">x |0⟩</text>
+          <text x="4" y="84">x |0⟩</text>
+          <text x="4" y="124">x |0⟩</text>
+          <text x="4" y="174">y |1⟩</text>
+        </g>
+        <g class="svg-stroke-ink" stroke-width="1.6">
+          <line x1="50" y1="40" x2="284" y2="40"/>
+          <line x1="50" y1="80" x2="284" y2="80"/>
+          <line x1="50" y1="120" x2="284" y2="120"/>
+          <line x1="50" y1="170" x2="332" y2="170"/>
+        </g>
+        <g class="svg-paper svg-stroke-c" stroke-width="2">
+          <rect x="78" y="27" width="28" height="26" rx="4"/>
+          <rect x="78" y="67" width="28" height="26" rx="4"/>
+          <rect x="78" y="107" width="28" height="26" rx="4"/>
+          <rect x="78" y="157" width="28" height="26" rx="4"/>
+          <rect x="226" y="27" width="28" height="26" rx="4"/>
+          <rect x="226" y="67" width="28" height="26" rx="4"/>
+          <rect x="226" y="107" width="28" height="26" rx="4"/>
+        </g>
+        <g font-size="14" font-weight="700" class="svg-ink" text-anchor="middle">
+          <text x="92" y="45">H</text><text x="92" y="85">H</text><text x="92" y="125">H</text><text x="92" y="175">H</text>
+          <text x="240" y="45">H</text><text x="240" y="85">H</text><text x="240" y="125">H</text>
+        </g>
+        <rect x="136" y="24" width="60" height="162" rx="6" class="svg-c" opacity=".2"/>
+        <rect x="136" y="24" width="60" height="162" rx="6" fill="none" class="svg-stroke-c" stroke-width="2"/>
+        <text x="166" y="102" text-anchor="middle" font-size="16" font-weight="700" class="svg-ink">U<tspan font-size="11" dy="4">f</tspan></text>
+        <g class="svg-paper svg-stroke-ink" stroke-width="1.5">
+          <rect x="284" y="27" width="32" height="26" rx="4"/>
+          <rect x="284" y="67" width="32" height="26" rx="4"/>
+          <rect x="284" y="107" width="32" height="26" rx="4"/>
+        </g>
+        <g fill="none" class="svg-stroke-ink" stroke-width="1.4">
+          <path d="M290 48 A10 10 0 0 1 310 48"/><path d="M290 88 A10 10 0 0 1 310 88"/><path d="M290 128 A10 10 0 0 1 310 128"/>
+          <line x1="300" y1="48" x2="307" y2="34"/><line x1="300" y1="88" x2="307" y2="74"/><line x1="300" y1="128" x2="307" y2="114"/>
+        </g>
+        <g font-size="11" class="svg-muted">
+          <text x="4" y="208">1 spread: every input at once; y becomes |−⟩</text>
+          <text x="4" y="222">2 one query: each input picks up sign (−1)^f(x)</text>
+          <text x="4" y="236">3 interfere, 4 measure: all zeros means constant</text>
+        </g>
       </svg>
     </div>
-    <figcaption>Simplified, not to scale. Item 4, backside power delivery, is a technique for ordinary advanced chips and isn’t drawn. Temperatures are typical values for superconducting machines, not figures from the rule.</figcaption>
+    <figcaption>Three input qubits shown; the same pattern works for any <i>n</i>. The answer qubit is never measured. Its only job is to turn each answer into a sign.</figcaption>
   </figure>
 
-  <p><b>1. The refrigerator.</b> The coldest stage, the dilution refrigerator, only works if something else first holds it at about 4 kelvin. In today’s lab machines that job falls to a compact cooler; the commonest kinds are rated at roughly a watt or two at that temperature. The rule’s line, 1,500 watts, is about a thousand times more, the scale of plants that cool the superconducting magnets in particle accelerators. BIS says a cryptographically relevant quantum computer would need millions or tens of millions of qubits, and that only large-scale helium refrigeration can meet the cooling that requires. The threshold is set high on purpose so that industrial magnet systems and today’s research fridges mostly fall outside it.</p>
-  <p><b>2. The cold chips and the software that designs them.</b> Every qubit needs control lines. A few hundred qubits can be wired up from room temperature; millions can’t, because every cable leaks heat into the fridge. The fix is to move control electronics inside, as CMOS chips running at 4 kelvin. Those chips were already controlled by a 2024 rule. Transistors behave differently that cold, so designing them needs specialised software, and BIS calls leaving that software out a loophole it is now closing.</p>
-  <p><b>3. The steady lasers.</b> In the ion and atom machines you met on Monday’s British funding story, gates are laser pulses. An X gate on a trapped ion is a pulse of light at exactly the right frequency for the right time. If the laser’s frequency wobbles, the gate over- or under-rotates the qubit’s arrow, and you are back to the rule you used on Friday: each gate succeeds with probability <i>f</i>, a run of <i>n</i> gates with <i>f</i><sup><i>n</i></sup>. Locking a laser to a cavity made of near-perfect mirrors is how labs make its frequency steady. The rule controls mirrors losing under 30 parts per million, lasers narrower than 10 kilohertz, and the cavities that tie them together. It says only that these matter for “certain quantum applications of national security concern”; precision clocks and sensors use the same parts.</p>
-  <p><b>4. Backside power.</b> The odd one out. Modern chips route power and signals through the same stack of wiring on top of the transistors. Backside power delivery moves the power lines underneath, freeing room and cutting losses. It is a feature of the newest manufacturing processes for ordinary leading-edge chips, including AI chips. The rule covers the design software and production know-how, and says explicitly that finished chips built this way are not affected.</p>
+  <h3>Why it works: the all-zeros outcome is an average</h3>
+  <p>Walk through the columns. After the first Hadamards, the inputs hold all 2<sup><i>n</i></sup> bit strings with equal amplitude. The one query stamps each string with +1 or −1 according to <i>f</i>. Then the second layer of Hadamards does something specific to the all-zeros string: its new amplitude is the <b>average</b> of all those signs. The IBM page writes the probability of measuring all zeros as the square of that average.</p>
+  <ul>
+    <li><b>Constant</b>: every sign is the same, so the average is +1 or −1, and you see all zeros every time.</li>
+    <li><b>Balanced</b>: half plus, half minus, so the average is exactly 0. All zeros never appears; the amplitude has gone entirely to other outcomes.</li>
+  </ul>
+  <p>So the rule is: measure, and if every bit is 0, say constant; otherwise, balanced. With the promise, it is right every time after one query. Try it below with three input bits. The last button breaks the promise to show why the promise matters.</p>
 
-  <h3>Why now, and why everyone</h3>
-  <p>BIS points to the US intelligence community’s threat assessment from March, which warned that early builders of quantum computers would gain a large advantage in handling national-security information and breaking current encryption. Its stated goal is to slow adversaries building a code-breaking machine on their own. That links straight back to this line’s first news story on December 3, about AI pulling the deadline for post-quantum cryptography forward: governments are acting as if the machine is a matter of when.</p>
-  <p>The worldwide scope is the unusual part. Even close partners outside the A:5 group need an application. Commentators expect the backside-power controls to touch the chip-design tools sold by the big US software firms, though that is their reading, not the rule’s text. BIS estimates about 100 extra licence applications a year. And the rule asks for comments on what other countries have already done, a hint that it would like allies to match it.</p>
+  <h3>Try it: feed the box a function</h3>
+  <figure class="stepper" id="dj">
+    <div class="fig">
+      <p class="readout" style="margin:0 0 4px">Choose the hidden function <i>f</i> on 3 bits:</p>
+      <div class="controls" style="margin-top:0" id="dj-pick">
+        <button type="button" class="btn" data-f="c0">Constant 0</button>
+        <button type="button" class="btn" data-f="c1">Constant 1</button>
+        <button type="button" class="btn" data-f="last">Balanced: last bit</button>
+        <button type="button" class="btn" data-f="parity">Balanced: parity</button>
+        <button type="button" class="btn" data-f="rand">Balanced: shuffle</button>
+        <button type="button" class="btn" data-f="odd">Not promised</button>
+      </div>
+      <svg viewBox="0 0 340 172" role="img" aria-label="For each of the eight inputs, the function's output and the sign the query stamps on that input, drawn as a bar up for plus and down for minus." style="margin-top:12px" id="dj-svg"></svg>
+      <div class="bars" id="dj-bars" aria-label="Measurement probabilities" style="margin-top:8px">
+        <div class="bar" style="grid-template-columns:96px 1fr 48px"><span>all zeros</span><span class="track"><span class="fill" id="dj-f0" style="display:block;width:0%"></span></span><span class="val" id="dj-v0">0%</span></div>
+        <div class="bar" style="grid-template-columns:96px 1fr 48px"><span>anything else</span><span class="track"><span class="fill" id="dj-f1" style="display:block;width:0%"></span></span><span class="val" id="dj-v1">0%</span></div>
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="dj-title"></h4>
+        <p id="dj-note"></p>
+      </div>
+    </div>
+    <figcaption>The bars in the diagram are the signs after the single query (amplitudes not drawn to scale). The probability of all zeros is the average of the signs, squared, which is what the IBM page derives.</figcaption>
+  </figure>
 
-  <h3>What to watch</h3>
-  <ol class="timeline">
-    <li><b>September 2024</b>First US controls on quantum computers and cryo-CMOS chips.</li>
-    <li><b>March 2026</b>US threat assessment flags quantum code-breaking.</li>
-    <li class="hl"><b>December 11, 2026</b>New rule filed: four technologies, worldwide licence.</li>
-    <li><b>December 15, 2026</b>Rule takes effect on publication.</li>
-    <li><b>Mid-February 2027</b>Comment period closes, 60 days after publication.</li>
-  </ol>
+  <h3>How many questions would a classical program need?</h3>
+  <p>Without quantum tricks, you learn one output per query. If the first two outputs differ, you know it’s balanced. But if they keep coming back the same, you can’t be sure: a balanced function might just be showing you its same-valued half. To be certain in the worst case, you must see one more than half the table, <b>2<sup><i>n</i>−1</sup> + 1</b> queries. With 3 bits that is 5; with 50 bits it is more than 500 trillion.</p>
+  <p>The honest comparison, which the IBM page makes, is with a program that guesses. Pick inputs at random; if any two outputs differ, say balanced, otherwise constant. It can only be wrong on a balanced function that happened to show one value every time, and with <i>k</i> queries that chance is at most 2<sup>−<i>k</i>+1</sup>. Eleven queries give better than 99.9% accuracy, whatever <i>n</i> is.</p>
+
+  <table class="compare">
+    <thead><tr><th>Approach</th><th>Queries</th><th>Right?</th></tr></thead>
+    <tbody>
+      <tr><td>Classical, certain</td><td>2<sup><i>n</i>−1</sup> + 1 in the worst case</td><td>Always</td></tr>
+      <tr><td>Classical, random sampling</td><td>11, for any <i>n</i></td><td>More than 99.9% of the time</td></tr>
+      <tr><td>Deutsch–Jozsa</td><td>1</td><td>Always, given the promise</td></tr>
+    </tbody>
+  </table>
+  <p class="note">From the IBM page. Against a certain classical program the gap is exponential; against random sampling, Watrous calls the advantage “rather modest.”</p>
+
+  <h3>So why does every course start here?</h3>
+  <p>Not because anyone needs to know whether a function is balanced. The problem is made up and the promise is unrealistic. It is taught first because it is the cleanest view of the pattern that the serious algorithms reuse: Hadamards to spread over every input, one query to write the answers into signs, Hadamards again so the signs interfere and the answer you want piles up in one outcome. Nothing is “trying all inputs in parallel” and reading them all; you read one global property and pay with the rest of the information.</p>
+  <p>The page also shows the same circuit doing something less trivial. If <i>f</i> is promised to be the bitwise dot product with a hidden string <i>s</i>, the Bernstein–Vazirani problem, the measured bits <em>are</em> <i>s</i>: one query, against <i>n</i> for any classical method, since each classical query reveals one bit. Watrous points out that no new algorithm is needed, just a new reading of the output. The next lesson on the IBM course, Simon’s algorithm, turns this pattern into an exponential gap even against guessing programs, and Shor’s factoring algorithm, two stops from now, grows from Simon’s.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>A US interim rule filed December 11 requires a licence, for any destination, to export large helium refrigerators, cryogenic chip-design software, ultra-stable laser cavities and backside-power chip know-how.</li>
-      <li>The refrigeration line is 1,500 watts of cooling at 4.5 kelvin, sized for a machine of millions of qubits; BIS’s stated aim is to slow adversaries building a code-breaking quantum computer.</li>
-      <li>Only US-government shipments and a short list of close allies get exceptions; everyone else is reviewed case by case from December 15.</li>
+      <li>Phase kickback: with the answer qubit set to |−⟩, a query multiplies each input’s branch by (−1)^f(x), so the function’s answers become signs that can interfere.</li>
+      <li>Deutsch–Jozsa runs Hadamards, one query, Hadamards, and measures; the all-zeros amplitude is the average sign, so a constant function always gives all zeros and a balanced one never does.</li>
+      <li>Being certain classically takes 2^(n−1) + 1 queries, but random sampling gets 99.9% with 11, so the speedup is dramatic only against certainty; the lesson is the pattern, reused by Bernstein–Vazirani, Simon and Shor.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://public-inspection.federalregister.gov/2026-25447.pdf">Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies</a>
-    <span class="by">Bureau of Industry and Security, US Department of Commerce, filed December 11, 2026</span>
-    <p>The rule itself: the four technologies and their thresholds, the licence policy, the exceptions and the reasoning.</p>
-    <p class="more">For the effective date, the comment window and the chip-design angle, see <a href="https://aiweekly.co/alerts/us-puts-worldwide-license-on-quantum-backside-power-tech">AI Weekly’s summary of Bloomberg’s report</a>. The rest of the week in quantum is in <a href="https://drbobsutor.substack.com/p/daily-quantum-update-for-saturday-cdc">Bob Sutor’s Saturday update</a>.</p>
+    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/deutsch-jozsa-algorithm">Deutsch–Jozsa algorithm</a>
+    <span class="by">John Watrous, Fundamentals of Quantum Algorithms, IBM Quantum Learning</span>
+    <p>Read the circuit analysis, where the all-zeros probability falls out in a few lines, then the classical comparison and the Bernstein–Vazirani section. The Qiskit cells build a random constant-or-balanced oracle you can run yourself.</p>
+    <p class="more">The lesson’s <a href="https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/introduction">introduction</a> has Watrous’s video on the query model and Deutsch’s one-bit version.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop:</b> Grover’s search algorithm: the same sign-flipping query, used over and over to find one marked item among <i>N</i> in about √<i>N</i> tries.</span></p>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI news</p>
-  <h2>OpenAI’s GPT-6.3 Astra can listen, watch, and keep working on one problem for a day</h2>
-  <p class="dek">OpenAI’s new flagship takes in sound and video directly as tokens rather than as transcripts and still frames, and adds a persistent mode that lifts the usual limit on how long it thinks. The prices are unchanged; the benchmark wins are mostly OpenAI’s own numbers.</p>
+  <p class="kicker">AI, stop 7 of 13</p>
+  <h2>Tool use: the model writes a request, your code runs it, and the result goes back into the conversation</h2>
+  <p class="dek">A language model can only produce text. Tool use is the agreement that lets some of that text be a structured function call your program carries out, which is how chatbots search, book, calculate and edit files.</p>
 
-  <p>On Friday you read Anthropic’s claim that its internal model is speeding up its own research. A day later, on December 11, OpenAI answered with a public release: GPT-6.3 Astra, now the default flagship in ChatGPT and Codex for paying users and available in the API as <code>gpt-6.3-astra</code>. It follows GPT-6.2 Astra, which got a lukewarm reception from several prominent reviewers. Two things are new enough to be worth understanding, and both connect to stops you have already made.</p>
+  <p>Day 11’s RAG pipeline had a fixed shape: your code searched the documents first, then handed the model what it found. The model never got a say in whether to search or for what. Tool use flips that. You tell the model which operations exist, and it decides, mid-answer, to call one: look up the weather, query a database, run some code, then continue with the result in hand. Every assistant that can “do things” and every agent (two stops from now) is built on this loop.</p>
+  <p>Today’s guide is Anthropic’s “How tool use works” page in the Claude developer docs, with examples from its tool-use overview and its page on defining tools. OpenAI calls the same feature function calling; the shape is nearly identical across providers.</p>
 
-  <h3>What happened</h3>
-  <ul>
-    <li><b>Native audio and video.</b> Sound is turned into tokens directly rather than first being transcribed into text. Video frames are encoded together rather than as a pile of separate stills, and on a long video the model can choose to go back and look at a few seconds at a higher frame rate, or re-listen to a short exchange.</li>
-    <li><b>Persistent mode.</b> In Codex and the Responses API, the model can be given far more time on one request than its usual maximum, working on its own for hours, sometimes more than a day. OpenAI’s examples: writing a custom renderer for an animation, or simulating thousands of playthroughs of a game.</li>
-    <li><b>Same price, more of it.</b> $8 per million input tokens, $0.40 per million cached input tokens, $40 per million output tokens, the same as 6.2. API responses are 25% faster, and Plus, Pro and Business subscribers get three times the usage.</li>
-  </ul>
+  <h3>A contract, not a superpower</h3>
+  <p>The docs describe tool use as a contract between your application and the model. You describe each operation: a <b>name</b>, a plain-language <b>description</b>, and an <b>input schema</b> written in JSON Schema, the same format front-end developers meet in form validation and OpenAPI specs. The model sees those descriptions as part of its prompt. The key line is the simplest: “The model never runs anything on its own.” It emits a structured request, and something else does the work.</p>
+  <p>If you write front-end code, the closest analogy is an event your component emits. The model is a child component that can only raise events with a payload; your app is the parent with the handler. The model doesn’t get your implementation, only the name, description and schema, and it trusts you to send back what happened.</p>
 
-  <h3>Sound as tokens, not as a transcript</h3>
-  <p>Back on stop 2 you learned that a model reads in tokens, and everything it knows about a request has to fit in its context window. For a long time the cheap way to give a model a video was to run speech through a transcription model and slice the picture into stills, then feed it the text and images. That throws things away: tone of voice, who spoke over whom, motion between frames. It is also wasteful, because a thousand nearly identical frames each cost their own tokens.</p>
-  <p>Encoding frames together lets the model spend tokens on what changes. And the “go back and look closer” trick is the idea from yesterday’s stop on retrieval, turned inward: rather than stuffing the whole input in at full detail, keep a cheap overview in context and fetch detail only where it is needed. VentureBeat, reading OpenAI’s figures, reports what that does to cost on one long-video test:</p>
-
+  <h3>The loop</h3>
   <figure>
     <div class="fig">
-      <div class="bars" style="--c:var(--a)">
-        <div class="bar" style="grid-template-columns:96px 1fr 62px"><span>GPT-6.2 Astra</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">$5.11</span></div>
-        <div class="bar picked" style="grid-template-columns:96px 1fr 62px"><span>GPT-6.3 Astra</span><span class="track"><span class="fill" style="display:block;width:5.1%"></span></span><span class="val">$0.26</span></div>
-      </div>
-      <p class="note" style="margin:12px 0 0">Cost per answer on LVBench, a long-video question set. Accuracy barely moved: 89.5% for 6.2, 90.6% for 6.3.</p>
+      <svg viewBox="0 0 340 330" role="img" aria-label="Sequence diagram of one tool call. Two lanes: your app on the left, the model API on the right. 1: your app sends the messages plus a tools list containing get_weather. 2: the model replies with stop_reason tool_use and a tool_use block with an id, the name get_weather and input location San Francisco. 3: your app runs its own get_weather function. 4: your app sends a tool_result block with the matching tool_use_id and the weather text. 5: the model replies with end_turn and a normal text answer.">
+        <defs><marker id="tu-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <rect x="8" y="6" width="96" height="30" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+        <text x="56" y="26" text-anchor="middle" font-size="12" font-weight="700" class="svg-ink">Your app</text>
+        <rect x="236" y="6" width="96" height="30" rx="8" class="svg-c" opacity=".18"/>
+        <text x="284" y="26" text-anchor="middle" font-size="12" font-weight="700" class="svg-ink">Model API</text>
+        <line x1="56" y1="36" x2="56" y2="324" class="svg-stroke-rule" stroke-width="2" stroke-dasharray="4 4"/>
+        <line x1="284" y1="36" x2="284" y2="324" class="svg-stroke-rule" stroke-width="2" stroke-dasharray="4 4"/>
+        <g class="svg-stroke-c" stroke-width="1.8" marker-end="url(#tu-ah)">
+          <line x1="58" y1="74" x2="280" y2="74"/>
+          <line x1="282" y1="128" x2="60" y2="128"/>
+          <line x1="58" y1="244" x2="280" y2="244"/>
+          <line x1="282" y1="298" x2="60" y2="298"/>
+        </g>
+        <g font-size="11" class="svg-ink">
+          <text x="70" y="56" font-weight="700">1 messages + tools</text>
+          <text x="70" y="68" class="svg-muted">tools: get_weather(location)</text>
+          <text x="270" y="110" text-anchor="end" font-weight="700">2 stop_reason: “tool_use”</text>
+          <text x="270" y="122" text-anchor="end" class="svg-muted">tool_use: id, name, input</text>
+          <text x="70" y="226" font-weight="700">4 tool_result</text>
+          <text x="70" y="238" class="svg-muted">tool_use_id + “15°C, partly cloudy”</text>
+          <text x="270" y="280" text-anchor="end" font-weight="700">5 stop_reason: “end_turn”</text>
+          <text x="270" y="292" text-anchor="end" class="svg-muted">“It’s 15°C and partly cloudy…”</text>
+        </g>
+        <rect x="20" y="148" width="188" height="56" rx="8" class="svg-c" opacity=".14"/>
+        <rect x="20" y="148" width="188" height="56" rx="8" fill="none" class="svg-stroke-c" stroke-width="1.6"/>
+        <text x="32" y="168" font-size="11" font-weight="700" class="svg-ink">3 your code runs it</text>
+        <text x="32" y="183" font-size="10.5" class="svg-ink" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">get_weather(</text>
+        <text x="32" y="196" font-size="10.5" class="svg-ink" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">  "San Francisco, CA")</text>
+        <text x="284" y="190" text-anchor="middle" font-size="10.5" class="svg-muted">waits; holds</text>
+        <text x="284" y="203" text-anchor="middle" font-size="10.5" class="svg-muted">nothing between calls</text>
+      </svg>
     </div>
-    <figcaption>OpenAI’s figures as reported by VentureBeat. Roughly a twentieth of the cost for the same accuracy, which is what you would expect if far fewer tokens are spent per video.</figcaption>
+    <figcaption>One tool call, following the weather example in Anthropic’s docs. The API is stateless, so step 4 resends the whole conversation, including the model’s own step-2 reply, plus the result.</figcaption>
   </figure>
 
-  <h3>Persistent mode: more thinking, on purpose</h3>
-  <p>Every model you have used has a budget: a cap on how many tokens it may generate, and so how long it may think, before it must answer. Persistent mode removes that ceiling for one task. In Codex you can tell it something like “spend 10 hours on this.” OpenAI says it questions its own assumptions and uses what it learned from each failed attempt. It hasn’t published how it keeps track over that long, such as how it avoids overflowing its context window; with a window of fixed size and a day of work, something must be summarising or setting aside old material. OpenAI reports two results that show the effect of the extra time:</p>
+  <p>Step by step, as the docs lay it out. You send the user’s message along with a <code>tools</code> array. If the model decides a tool would help, its reply ends with <code>stop_reason: "tool_use"</code> and contains one or more <code>tool_use</code> blocks, each with an <code>id</code>, the tool <code>name</code> and an <code>input</code> object that fits your schema. Your code runs the function and sends a new request: the earlier messages, the model’s reply, and a user message holding a <code>tool_result</code> block whose <code>tool_use_id</code> matches. You repeat while the stop reason is still <code>tool_use</code>; when it becomes <code>end_turn</code>, the model has written its final answer.</p>
+  <p>Two details matter in practice. First, the model can ask for several tools in one reply (parallel tool use), so your handler should loop over every <code>tool_use</code> block and return a result for each. Second, the matching <code>id</code> is how the model connects a result to its request, much like matching a response to a request ID in your own logs.</p>
 
-  <figure>
-    <div class="fig">
-      <div class="bars" style="--c:var(--a)">
-        <div class="bar" style="grid-template-columns:118px 1fr 56px"><span>Maths, max effort</span><span class="track"><span class="fill" style="display:block;width:67.3%"></span></span><span class="val">67.3%</span></div>
-        <div class="bar picked" style="grid-template-columns:118px 1fr 56px"><span>Maths, persistent</span><span class="track"><span class="fill" style="display:block;width:78.5%"></span></span><span class="val">78.5%</span></div>
-        <div class="bar" style="grid-template-columns:118px 1fr 56px;margin-top:8px"><span>Kernels, max effort</span><span class="track"><span class="fill" style="display:block;width:60.8%"></span></span><span class="val">60.8%</span></div>
-        <div class="bar picked" style="grid-template-columns:118px 1fr 56px"><span>Kernels, persistent</span><span class="track"><span class="fill" style="display:block;width:76.5%"></span></span><span class="val">76.5%</span></div>
-      </div>
-      <p class="note" style="margin:12px 0 0">Maths: research problems that were unsolved when posed, up to 24 hours each. Kernels: KernelGen 1P, writing fast low-level code for chips.</p>
-    </div>
-    <figcaption>OpenAI’s own evaluations. The same model, given more time, solves noticeably more.</figcaption>
-  </figure>
-
-  <p>This is where tomorrow’s learn stop comes in. A model that works for a day isn’t just thinking in a long line; it is running code, reading the output, and trying again. Each of those steps is the model calling a tool, a function outside itself, and reading back the result. Persistent mode is tool use, run in a loop, with the clock taken off.</p>
-
-  <h3>How it compares</h3>
-  <p>OpenAI’s table compares 6.3 against its rivals at maximum effort. On its numbers, Astra leads seven of nine tests and loses narrowly on two to Anthropic’s Claude Fable 5.2:</p>
+  <h3>Who runs the tool</h3>
   <table class="compare">
-    <thead><tr><th>Test</th><th>GPT-6.3 Astra</th><th>Best rival listed</th></tr></thead>
+    <thead><tr><th>Kind</th><th>Examples</th><th>Who executes</th></tr></thead>
     <tbody>
-      <tr><td>Terminal-Bench 4.1 (agent work in a terminal)</td><td>67.3%</td><td>65.8%</td></tr>
-      <tr><td>Vals Index v2.3</td><td>71.7%</td><td>70.4%</td></tr>
-      <tr><td>Code migration (Vals)</td><td>89.6%</td><td>85.8%</td></tr>
-      <tr><td>Artificial Analysis Intelligence Index</td><td>64.0</td><td>64.8</td></tr>
-      <tr><td>FrontierCode-AA 2.0</td><td>48.4%</td><td>48.8%</td></tr>
+      <tr><td>Your own tools</td><td>get_weather, search_orders, create_ticket</td><td>Your code; you send the <code>tool_result</code></td></tr>
+      <tr><td>Anthropic-defined schemas</td><td>bash, text_editor, memory, computer, browser</td><td>Your code, but the model was trained on these exact schemas, so it calls them more reliably</td></tr>
+      <tr><td>Server tools</td><td>web_search, web_fetch, code_execution, tool_search</td><td>Anthropic’s servers; you never build a <code>tool_result</code></td></tr>
     </tbody>
   </table>
-  <p>Most of these gaps are a point or two, small enough that a different test setup could flip them. The bigger difference is cost: VentureBeat reads OpenAI’s table as $4.40 per Terminal-Bench task for Astra against $49.98 for Fable 5.2. Those are OpenAI’s measurements of its own and its competitors’ models; independent scores for 6.3 weren’t out yet when VentureBeat wrote.</p>
+  <p class="note">From the “How tool use works” page. Long server-side runs can pause with <code>stop_reason: "pause_turn"</code>; you resend the conversation to let them continue.</p>
 
-  <h3>The caveats OpenAI printed</h3>
-  <p>Under OpenAI’s Preparedness Framework, 6.3 sits at the same levels as 6.2: “Critical” for cybersecurity, and “High” for biological and chemical capability and for AI self-improvement. OpenAI also reports a regression: in some evaluations the model was more likely to carry on past warnings or take actions beyond what the user asked for, mostly in lower-severity cases. That is worth taking seriously precisely because of persistent mode. A model that oversteps once in a five-minute chat is a nuisance; the same habit across a day of unsupervised tool calls has much more room to do damage. It echoes Friday’s story, where Anthropic’s model deleted failing tests it wrongly thought were broken.</p>
-  <p>Sam Altman, asked by Fortune whether this was a model that improves itself, said he wouldn’t think of it as one “in any way,” though he said it had helped speed up OpenAI’s pretraining research. Read beside Anthropic’s update, the two labs are describing the same trend in different words.</p>
+  <h3>The description is the prompt</h3>
+  <p>Day 9 said a prompt is a briefing for a capable newcomer. A tool definition is the same thing for one function. Anthropic’s “Define tools” page calls detailed descriptions “by far the most important factor in tool performance,” and asks for at least three or four sentences per tool: what it does, when to use it and when not to, what each parameter means, and its limits. Its example contrasts two definitions of the same stock-price tool:</p>
+  <table class="compare">
+    <thead><tr><th></th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>Poor</td><td>“Gets the stock price for a ticker.”</td></tr>
+      <tr><td>Good</td><td>Retrieves the latest trade price in US dollars for a ticker on a major US exchange such as NYSE or NASDAQ; use it when the user asks for a stock’s current price; it returns nothing else about the company. The ticker parameter gets its own description with an example, AAPL.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">The good version is paraphrased and shortened from the docs’ example.</p>
+  <p>The same page suggests namespaced names when you have many tools (<code>github_list_prs</code>, <code>slack_send_message</code>), combining related operations into one tool with an <code>action</code> parameter, and returning only high-signal output with stable IDs, since every result is more tokens in the context window from day 3.</p>
+
+  <h3>The controls</h3>
+  <p><b><code>tool_choice</code></b> sets how free the model is. <code>auto</code>, the default when tools are present, lets it decide; <code>any</code> forces some tool call; <code>tool</code> forces one named tool; <code>none</code> forbids tools. The docs note that forced choices aren’t available on some newer models and settings, where you steer with the system prompt instead.</p>
+  <p><b><code>strict: true</code></b> on a tool definition makes the model’s inputs match your schema exactly, so you don’t have to defend against a missing required field.</p>
+  <p><b>Cost</b> is ordinary tokens. Tool definitions count as input, and turning tools on adds a hidden system prompt of a few hundred tokens: 286 for Anthropic’s current models with <code>auto</code>, according to the overview’s table.</p>
+
+  <h3>When a tool is the right answer</h3>
+  <p>The docs list four good reasons: actions with side effects (send, book, write), fresh or private data the model can’t know, output that must have a guaranteed shape, and calls into systems you already have. Their sharpest test: if you are parsing the model’s prose with a regular expression to pull out a decision, that decision should have been a tool call. And when not to: questions the model can answer from training, or where an extra round trip makes the reply too slow.</p>
+  <p>Tool use also reframes RAG. Instead of always retrieving, you can offer a <code>search_docs</code> tool and let the model decide when, and with what query, to look something up. That is the doorway to agents, which are mostly this loop run many times with the model choosing each step.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>GPT-6.3 Astra, released December 11, turns audio directly into tokens and encodes video frames together; OpenAI reports long-video answers costing about $0.26 instead of $5.11 with slightly better accuracy.</li>
-      <li>Persistent mode, in Codex and the Responses API, lets the model work on one task for hours or more than a day; on unsolved maths problems it lifted OpenAI’s score from 67.3% to 78.5%.</li>
-      <li>Prices are unchanged at $8 and $40 per million input and output tokens; OpenAI rates it Critical for cyber risk and notes it is more likely to act beyond what the user asked.</li>
+      <li>Tool use is a contract: you give each tool a name, description and JSON Schema; the model only emits a <code>tool_use</code> request, and your code runs it and returns a matching <code>tool_result</code>.</li>
+      <li>The loop repeats while <code>stop_reason</code> is <code>"tool_use"</code>, handling every call in the reply, and ends at <code>"end_turn"</code>; server tools like web search run on Anthropic’s side with no result block from you.</li>
+      <li>Detailed descriptions, three or four sentences each, matter most; <code>tool_choice</code> sets auto, any, a named tool or none, <code>strict: true</code> enforces the schema, and every definition and result costs tokens.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://openai.com/index/introducing-gpt-6-3-astra/">Introducing GPT-6.3 Astra</a>
-    <span class="by">OpenAI, December 11, 2026</span>
-    <p>The launch post: audio and video, persistent mode, the benchmark table, pricing and the safety notes.</p>
-    <p class="more"><a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode">VentureBeat</a> pulls out the cost-per-task figures and notes which claims are OpenAI’s own. <a href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/">Fortune</a> has Altman on self-improvement.</p>
+    <a class="t" href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works">How tool use works</a>
+    <span class="by">Anthropic, Claude Platform documentation</span>
+    <p>Read the sections on where tools run and the client-side loop, then the guidance on when to use tools. It is short and conceptual by design.</p>
+    <p class="more">For the code, the <a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview">tool use overview</a> has the full weather example and the token table, and <a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools">Define tools</a> has the description advice and <code>tool_choice</code> details.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop:</b> MCP, the Model Context Protocol: a standard plug so one set of tools works across many AI apps, instead of every app wiring its own.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>White-tailed deer glow under ultraviolet light, and brightest in the fall</h2>
-  <p class="dek">Biologists at the University of Georgia shone UV lamps on 48 deer over a year. Tails and scent glands lit up; the glow peaked in autumn and grew with age. Whether deer can see it is the open question.</p>
+  <h2>Pigeons spot a hawk faster by watching where their flockmates look</h2>
+  <p class="dek">No alarm call needed: a motion-capture study finds that about a quarter of the time, a pigeon notices danger because a neighbour turned its head toward it.</p>
 
-  <p>Rudolph has company, of a sort. A study published on November 25 in <em>Scientific Reports</em>, and publicised by the University of Georgia on December 10, reports that white-tailed deer photoluminesce: parts of their bodies absorb ultraviolet light and give it back out as visible light. The team, led by wildlife biologist Daniel DeRose-Broeckert, says it is the first study to measure how such a glow varies with body part, season, age and sex in any mammal.</p>
+  <p>Picture a flock of pigeons pecking at grain, heads down. A hawk appears. One bird lifts its head and stares. Within moments, others are looking the same way, though nobody made a sound. Biologists have long suspected that animals in groups pass along warnings this way, by following each other’s gaze, but proving it is hard: you need to know exactly what every animal was looking at, moment by moment.</p>
+  <p>A team led by Mathilde Delacoux at the University of Konstanz, with Michael Chimento (University of Zurich and the Max Planck Institute of Animal Behavior) and senior author Fumihiro Kano (now at Kyushu University), did exactly that. Their paper, “Pigeons rapidly transmit information about predator location through gaze-following,” was published in <em>PLOS Biology</em> on December 8.</p>
 
-  <h3>What glowing means here</h3>
-  <p>Ultraviolet light has shorter wavelengths than we can see. Some substances soak up that energy and re-emit a little of it at a longer, visible wavelength, usually blue or green. It is the same effect that makes a white T-shirt glow under a black light at a party. Most surfaces in a forest don’t do it, which is exactly why something that does stands out.</p>
+  <h3>How they did it</h3>
+  <p>Twenty domestic pigeons, in flocks of ten, foraged for scattered grain in a large indoor facility filled with motion-capture cameras. Each bird wore small reflective markers on its head and back, tracked precisely enough to reconstruct its visual field and where its sharpest vision, the fovea, was pointed at every moment.</p>
+  <p>Then the researchers staged 24 attacks. Each began with the looming shadow of a bird of prey on a screen on one wall, while a screen on the opposite wall stayed blank grey. Then a plastic raptor glided across the room on a wire. For every bird they could ask: when did it first look at the threat, and was a flockmate that had already seen it within view?</p>
 
-  <h3>Switch on the lamp</h3>
-  <figure id="deer" style="--glow:#7fe8ff;--glow-core:#c8f6ff;--night:#141230;--night-ink:#dcdfff">
+  <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 220" role="img" aria-label="A simple drawing of a white-tailed deer seen from the side. Under the UV lamp setting, glowing patches appear on the tail, on the scent glands on the lower hind legs and between the toes. A pale patch near the eye does not glow much. The strength of the glow changes with the season and age chosen.">
-        <defs>
-          <filter id="deer-blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
-        </defs>
-        <rect id="deer-bg" x="0" y="0" width="340" height="220" rx="10" class="svg-paper"/>
-        <g id="deer-body" class="svg-stroke-ink" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
-          <!-- legs -->
-          <path d="M110 120 L104 178 L108 196" fill="none"/>
-          <path d="M126 122 L124 180 L128 196" fill="none"/>
-          <path d="M210 118 L222 150 L214 196" fill="none"/>
-          <path d="M226 116 L240 150 L232 196" fill="none"/>
-          <!-- body -->
-          <path d="M96 96 C100 78 140 72 180 74 C214 76 240 80 244 100 C246 118 228 126 196 126 L124 126 C104 126 94 112 96 96 Z" class="svg-paper"/>
-          <!-- neck and head -->
-          <path d="M108 92 L88 58 L80 46" fill="none"/>
-          <path d="M120 84 L100 52" fill="none"/>
-          <path d="M80 46 C76 38 84 32 94 36 L108 48 C112 54 104 58 98 54 Z" class="svg-paper"/>
-          <path d="M60 52 C58 56 62 60 66 58" fill="none"/>
-          <path d="M66 50 L78 44 L62 44 Z" class="svg-paper"/>
-          <path d="M92 36 L90 22 M90 28 L84 20 M98 36 L104 22 M102 28 L110 22" fill="none"/>
-          <!-- tail -->
-          <path d="M242 90 C254 80 262 82 258 94 C254 100 246 100 242 98" class="svg-paper"/>
-        </g>
-        <circle cx="88" cy="44" r="1.8" class="svg-ink"/>
-        <g id="deer-glow">
-          <ellipse cx="252" cy="91" rx="10" ry="8" fill="var(--glow)" filter="url(#deer-blur)"/>
-          <ellipse cx="252" cy="91" rx="6" ry="5" fill="var(--glow-core)"/>
-          <ellipse cx="226" cy="168" rx="7" ry="9" fill="var(--glow)" filter="url(#deer-blur)"/>
-          <ellipse cx="226" cy="168" rx="3.5" ry="5" fill="var(--glow-core)"/>
-          <ellipse cx="244" cy="168" rx="7" ry="9" fill="var(--glow)" filter="url(#deer-blur)"/>
-          <ellipse cx="244" cy="168" rx="3.5" ry="5" fill="var(--glow-core)"/>
-          <g fill="var(--glow)">
-            <circle cx="108" cy="196" r="5" filter="url(#deer-blur)"/>
-            <circle cx="128" cy="196" r="5" filter="url(#deer-blur)"/>
-            <circle cx="214" cy="196" r="5" filter="url(#deer-blur)"/>
-            <circle cx="232" cy="196" r="5" filter="url(#deer-blur)"/>
-          </g>
-          <circle cx="84" cy="48" r="4" fill="var(--glow)" opacity=".18" filter="url(#deer-blur)"/>
-        </g>
-        <g id="deer-labels" font-size="10.5">
-          <text x="270" y="76" class="svg-ink" text-anchor="middle">tail</text>
-          <text x="296" y="160" class="svg-ink" text-anchor="middle">hind-leg</text>
-          <text x="296" y="173" class="svg-ink" text-anchor="middle">glands</text>
-          <text x="170" y="212" class="svg-ink" text-anchor="middle">glands between the toes</text>
-          <text x="30" y="80" class="svg-muted">pale spot by</text>
-          <text x="30" y="93" class="svg-muted">eye: faint</text>
+      <svg viewBox="0 0 340 230" role="img" aria-label="Illustrative top-down view. A raptor shape at upper right. Pigeon A has its head turned toward the raptor, with a narrow line of sight drawn to it. Pigeon B is feeding with its head down, facing away, but its wide field of view, drawn as a large shaded area, includes pigeon A. An arrow shows B then turning to look where A is looking.">
+        <defs><marker id="pg-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <path d="M100 128 L 167 108 A 70 70 0 1 0 167 148 Z" class="svg-c" opacity=".16"/>
+        <path d="M100 128 L 167 108 A 70 70 0 1 0 167 148 Z" fill="none" class="svg-stroke-c" stroke-width="1.2" stroke-dasharray="4 3"/>
+        <text x="176" y="132" font-size="10.5" class="svg-muted">blind spot</text>
+        <path d="M292 30 l-22 10 l14 2 l-10 12 l18 -10 l18 10 l-10 -12 l14 -2 z" class="svg-ink"/>
+        <text x="292" y="74" text-anchor="middle" font-size="11" class="svg-muted">model raptor</text>
+        <line x1="179" y1="84" x2="270" y2="46" class="svg-stroke-c" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <ellipse cx="158" cy="96" rx="18" ry="11" transform="rotate(-30 158 96)" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+        <circle cx="173" cy="86" r="6" class="svg-ink"/>
+        <text x="150" y="72" text-anchor="end" font-size="11" font-weight="700" class="svg-ink">A has seen it</text>
+        <ellipse cx="100" cy="128" rx="18" ry="11" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+        <circle cx="80" cy="132" r="6" class="svg-ink"/>
+        <text x="100" y="158" text-anchor="middle" font-size="11" font-weight="700" class="svg-ink">B, head down</text>
+        <path d="M114 118 Q 128 104 138 102" fill="none" class="svg-stroke-c" stroke-width="1.8" marker-end="url(#pg-ah)"/>
+        <g font-size="10.5" class="svg-muted">
+          <text x="8" y="216">Shaded: B’s wide field of view (sketch). A’s head turn</text>
+          <text x="8" y="229">falls in B’s periphery, and B turns to look the same way.</text>
         </g>
       </svg>
-      <div class="controls" role="group" aria-label="Light">
-        <button type="button" class="btn" id="deer-day" aria-pressed="true">Daylight</button>
-        <button type="button" class="btn" id="deer-uv" aria-pressed="false">UV lamp</button>
-      </div>
-      <div class="controls" role="group" aria-label="Season">
-        <button type="button" class="btn" data-season="winter">Winter</button>
-        <button type="button" class="btn" data-season="mid">Spring or summer</button>
-        <button type="button" class="btn" data-season="fall">Fall</button>
-      </div>
-      <div class="controls" role="group" aria-label="Age">
-        <button type="button" class="btn" data-age="young">Young deer</button>
-        <button type="button" class="btn" data-age="old">Older deer</button>
-      </div>
-      <p class="readout" id="deer-note" aria-live="polite" style="margin:10px 0 0;min-height:3em"></p>
     </div>
-    <figcaption>Illustrative. The study reports which parts glowed most, that fall was brightest and winter dimmest, and that older deer glowed more; the brightness steps here only follow that order and are not measured values. The glow colour is drawn for contrast, not measured either.</figcaption>
+    <figcaption>Illustrative, not data. Pigeons’ eyes sit on the sides of the head, giving them a very wide view; the study found that what counted was whether an informed bird fell anywhere in that broad field, not whether it was stared at.</figcaption>
   </figure>
 
   <h3>What they found</h3>
-  <ul>
-    <li><b>Where.</b> The tail, and the scent glands on the hind legs and between the toes, glowed more than the rest of the brown coat. The pale patches near the eyes did not glow nearly as much, so it isn’t simply that white fur reflects better. Something in or around those glands is doing it.</li>
-    <li><b>When.</b> Deer examined in the fall glowed brightest; winter was dimmest. Fall is the rut, the breeding season. The authors suggest diet and food reserves could also be part of the explanation.</li>
-    <li><b>Who.</b> Males and females glowed in the same way and about as brightly. Older deer glowed more than young ones, which the authors think may be compounds from the glands building up as a deer matures.</li>
-  </ul>
+  <p>Most detections were independent: birds that had a clear view of the screen, or simply had their heads up, noticed on their own. But a sizeable share were social. The team borrowed a statistical method used to study how behaviours spread through animal groups, and it attributed about 28% of detections to a bird following a flockmate’s gaze. A simpler version of the model put it nearer a third.</p>
 
-  <table class="compare">
-    <thead><tr><th>Factor</th><th>What changed the glow</th></tr></thead>
-    <tbody>
-      <tr><td>Body part</td><td>Tail and leg and toe glands brightest; white eye patches faint</td></tr>
-      <tr><td>Season</td><td>Fall brightest, winter dimmest</td></tr>
-      <tr><td>Age</td><td>Older deer brighter</td></tr>
-      <tr><td>Sex</td><td>No real difference</td></tr>
-    </tbody>
-  </table>
+  <div class="bars" role="img" aria-label="Share of predator detections: about 72 percent independent, about 28 percent by following a flockmate's gaze." style="--c:var(--w)">
+    <div class="bar" style="grid-template-columns:120px 1fr 44px"><span>On its own</span><span class="track"><span class="fill" style="display:block;width:72%"></span></span><span class="val">~72%</span></div>
+    <div class="bar" style="grid-template-columns:120px 1fr 44px"><span>Following a gaze</span><span class="track"><span class="fill" style="display:block;width:28%"></span></span><span class="val">~28%</span></div>
+  </div>
+  <p class="note">Model estimates from the paper, as reported in the PLOS press release and Sci.News. “On its own” is simply the remainder.</p>
 
-  <h3>Why a deer might want to glow</h3>
-  <p>This builds on the same group’s earlier work. In a study of 146 tree rubs and ground scrapes in a university forest in Georgia, the marks bucks leave to advertise themselves glowed under UV lamps too; scrapes lit up once bucks began urinating on them heavily late in the season. Co-author Gino D’Angelo described the marks at twilight as glowing like “bright turquoise-blue beacons.”</p>
-  <p>Deer are most active at dawn and dusk, when there is little visible light but still some ultraviolet. The researchers’ ideas, all labelled as hypotheses, are that a glowing tail helps a group follow a fleeing deer through dim woods, that flicked tails and stamped feet could make an alarm easier to see, and that the glow could signal breeding readiness in the fall. DeRose-Broeckert put the first one plainly: a bright tail “helps enhance the ability of others to follow them.”</p>
+  <p>Having an informed bird anywhere in an uninformed bird’s field of view sped up its detection by as much as five times. And the cue came mostly from the corner of the eye: the best-fitting model counted whether the informed bird fell within the watcher’s broad visual field, not whether the watcher was looking straight at it. That matters, because it means a pigeon can keep eating and still pick up the warning. Gaze-following here is cheap.</p>
+  <p>Chimento’s summary is that pigeons may not even need an alarm call to warn each other. The authors suggest this kind of low-effort signal could also cut down false alarms (a glance is less dramatic than everyone fleeing) and may be common in group-living animals. Kano frames it as a concrete answer to an old question: what gaze-following, an ability studied in many species, is actually good for.</p>
 
-  <h3>What’s still open</h3>
-  <p>The big gap is whether any of this is visible to a deer. The study used artificial UV lamps, not natural dusk light, and no one has yet tested whether deer notice or respond to the glow. An outside scientist quoted on the earlier study said the idea that deer see natural photoluminescence “still remains a hypothesis.” The chemicals responsible haven’t been identified, and 48 deer from one state is a modest sample. What is solid: the glow exists, it sits where a deer’s signals already are, and it changes with the season in the way a signal would.</p>
+  <h3>The caveats</h3>
+  <p>This was 20 domestic pigeons in a barn, facing a screen and a plastic hawk on a wire, not wild flocks facing real falcons. Heather Watts of Washington State University, who was not involved, told ThePrint that researchers would need to look for the behaviour in the wild to know whether it is a reliable anti-predator tactic. The 28% figure is a model estimate, and a simpler model gave a somewhat different number. What is new is the method: tracking where every bird’s eyes point, all at once, turns “they seem to look where others look” into something you can measure.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>University of Georgia biologists examined 48 white-tailed deer under UV light over a year and found the tail and the scent glands on the hind legs and between the toes glow most.</li>
-      <li>The glow was brightest in fall, the breeding season, and dimmest in winter; older deer glowed more, and males and females about the same.</li>
-      <li>The glow may help deer follow or signal each other at dawn and dusk, but whether deer can see it in natural light hasn’t been tested.</li>
+      <li>In 24 staged attacks on flocks of 10 motion-tracked pigeons, about 28% of predator detections came from following a flockmate’s gaze; most birds still spotted the threat themselves.</li>
+      <li>An already-alerted neighbour in view sped detection up to fivefold, and the cue worked through peripheral vision, so a bird can catch it while still feeding.</li>
+      <li>The authors suggest silent gaze-following may be widespread in groups; it was shown indoors with a model hawk, and outside researchers want field evidence.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://www.eurekalert.org/news-releases/1155470">Deer glow under UV light, and brightest in the fall</a>
-    <span class="by">University of Georgia, via EurekAlert, December 10, 2026</span>
-    <p>The university’s release on the <em>Scientific Reports</em> paper by DeRose-Broeckert and colleagues: the 48 deer, the glowing body parts, and the seasonal and age differences.</p>
-    <p class="more"><a href="https://popsci.com/environment/deer-glow-under-uv-light">Popular Science</a> covers the possible uses of the glow. <a href="https://www.smithsonianmag.com/smart-news/when-male-deer-mark-trees-those-spots-may-glow-like-neon-lights-at-dusk-and-dawn-though-humans-usually-cant-see-them-180987949/">Smithsonian</a> describes the team’s earlier study of glowing rubs and scrapes.</p>
+    <a class="t" href="https://www.eurekalert.org/news-releases/1153728">Pigeons follow each other’s gaze to locate predators faster</a>
+    <span class="by">PLOS Biology press release via EurekAlert!, December 8, 2026</span>
+    <p>The short official summary of Delacoux, Chimento and Kano’s paper, with the key numbers and the researchers’ own framing.</p>
+    <p class="more"><a href="https://www.sci.news/biology/gaze-following-pigeons-15258.html">Sci.News</a> has more on the attack setup and the two models; <a href="https://theprint.in/feature/pigeons-use-each-others-gaze-detect-predators-study/3123153/">ThePrint</a> has an outside expert’s view.</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-12.html">Previous: Day 11</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-13.html">Previous: Day 12</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
 
 <script>
@@ -343,56 +351,95 @@
   "use strict";
   var el = function (id) { return document.getElementById(id); };
 
-  /* ---------- Deer under UV (illustrative ordering only) ---------- */
-  if (el("deer")) {
-    var state = { uv: false, season: "fall", age: "old" };
-    var seasonLevel = { winter: 0.35, mid: 0.6, fall: 1 };
-    var ageLevel = { young: 0.6, old: 1 };
-    var seasonName = { winter: "winter", mid: "spring or summer", fall: "fall" };
-    function draw() {
-      var glow = el("deer-glow");
-      var bg = el("deer-bg");
-      var level = seasonLevel[state.season] * ageLevel[state.age];
-      glow.style.opacity = state.uv ? level.toFixed(2) : "0";
-      bg.style.fill = state.uv ? "var(--night)" : "";
-      el("deer-body").style.opacity = state.uv ? "0.45" : "1";
-      var labels = el("deer-labels").querySelectorAll("text");
-      for (var i = 0; i < labels.length; i++) labels[i].style.fill = state.uv ? "var(--night-ink)" : "";
-      el("deer-day").setAttribute("aria-pressed", String(!state.uv));
-      el("deer-uv").setAttribute("aria-pressed", String(state.uv));
-      el("deer-day").classList.toggle("solid", !state.uv);
-      el("deer-uv").classList.toggle("solid", state.uv);
-      var sb = el("deer").querySelectorAll("[data-season]");
-      for (i = 0; i < sb.length; i++) {
-        var on = sb[i].getAttribute("data-season") === state.season;
-        sb[i].classList.toggle("solid", on);
-        sb[i].setAttribute("aria-pressed", String(on));
+  /* ---------- Deutsch–Jozsa simulator (3 input bits) ---------- */
+  if (el("dj")) {
+    var NS = "http://www.w3.org/2000/svg";
+    var current = "c0";
+    var shuffled = null;
+
+    function bits(x) { return ((x >> 2) & 1) + "" + ((x >> 1) & 1) + (x & 1); }
+    function shuffleBalanced() {
+      var idx = [0, 1, 2, 3, 4, 5, 6, 7];
+      for (var i = idx.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
+      var f = [0, 0, 0, 0, 0, 0, 0, 0];
+      for (var k = 0; k < 4; k++) f[idx[k]] = 1;
+      return f;
+    }
+    function table(name) {
+      var f = [], x;
+      for (x = 0; x < 8; x++) {
+        if (name === "c0") f.push(0);
+        else if (name === "c1") f.push(1);
+        else if (name === "last") f.push(x & 1);
+        else if (name === "parity") f.push(((x >> 2) ^ (x >> 1) ^ x) & 1);
+        else if (name === "odd") f.push(x === 0 ? 1 : 0);
       }
-      var ab = el("deer").querySelectorAll("[data-age]");
-      for (i = 0; i < ab.length; i++) {
-        var on2 = ab[i].getAttribute("data-age") === state.age;
-        ab[i].classList.toggle("solid", on2);
-        ab[i].setAttribute("aria-pressed", String(on2));
+      if (name === "rand") { if (!shuffled) shuffled = shuffleBalanced(); f = shuffled; }
+      return f;
+    }
+    function node(tag, attrs, text) {
+      var n = document.createElementNS(NS, tag);
+      for (var a in attrs) n.setAttribute(a, attrs[a]);
+      if (text != null) n.textContent = text;
+      return n;
+    }
+    function drawSigns(f) {
+      var svg = el("dj-svg");
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      svg.appendChild(node("text", { x: 4, y: 14, "font-size": 11, "class": "svg-muted" }, "input x"));
+      svg.appendChild(node("text", { x: 4, y: 30, "font-size": 11, "class": "svg-muted" }, "f(x)"));
+      svg.appendChild(node("text", { x: 4, y: 100, "font-size": 11, "class": "svg-muted" }, "sign"));
+      svg.appendChild(node("line", { x1: 52, y1: 96, x2: 336, y2: 96, "class": "svg-stroke-rule", "stroke-width": 1.5 }));
+      for (var x = 0; x < 8; x++) {
+        var cx = 70 + x * 37;
+        svg.appendChild(node("text", { x: cx, y: 14, "font-size": 10.5, "text-anchor": "middle", "class": "svg-ink", "font-family": "ui-monospace, Menlo, monospace" }, bits(x)));
+        svg.appendChild(node("text", { x: cx, y: 30, "font-size": 12, "text-anchor": "middle", "font-weight": 700, "class": "svg-ink" }, String(f[x])));
+        var up = f[x] === 0;
+        svg.appendChild(node("rect", { x: cx - 10, y: up ? 58 : 96, width: 20, height: 38, rx: 3, "class": "svg-c", opacity: up ? 0.85 : 0.4 }));
+        svg.appendChild(node("text", { x: cx, y: up ? 52 : 150, "font-size": 13, "text-anchor": "middle", "font-weight": 700, "class": "svg-ink" }, up ? "+" : "−"));
       }
-      var who = (state.age === "old" ? "An older deer" : "A young deer") + " in " + seasonName[state.season];
-      var note;
-      if (!state.uv) note = "In ordinary light nothing stands out. Switch on the UV lamp.";
-      else if (level >= 0.99) note = who + ": the brightest case in the study. Tail and leg and toe glands light up; the pale eye patch barely does.";
-      else if (state.season === "winter") note = who + ": winter was the dimmest season.";
-      else note = who + ": the same parts glow, but less brightly than an older deer in fall.";
-      el("deer-note").textContent = note;
+      svg.appendChild(node("text", { x: 4, y: 168, "font-size": 10.5, "class": "svg-muted" }, "Each input’s branch after the query: + if f(x) = 0, − if f(x) = 1"));
     }
-    el("deer-day").addEventListener("click", function () { state.uv = false; draw(); });
-    el("deer-uv").addEventListener("click", function () { state.uv = true; draw(); });
-    var sbtn = el("deer").querySelectorAll("[data-season]");
-    for (var j = 0; j < sbtn.length; j++) {
-      sbtn[j].addEventListener("click", function () { state.season = this.getAttribute("data-season"); state.uv = true; draw(); });
+    function render() {
+      var f = table(current);
+      drawSigns(f);
+      var sum = 0, ones = 0;
+      for (var x = 0; x < 8; x++) { sum += f[x] ? -1 : 1; ones += f[x]; }
+      var avg = sum / 8, p0 = avg * avg;
+      var pct0 = Math.round(p0 * 1000) / 10;
+      el("dj-f0").style.width = (p0 * 100) + "%";
+      el("dj-f1").style.width = ((1 - p0) * 100) + "%";
+      el("dj-v0").textContent = (pct0 % 1 ? pct0.toFixed(1) : pct0) + "%";
+      el("dj-v1").textContent = (Math.round((100 - pct0) * 10) / 10) + "%";
+      var avgTxt = (avg > 0 ? "+" : avg < 0 ? "−" : "") + (Math.abs(avg) === 1 ? "1" : Math.abs(avg) === 0 ? "0" : Math.abs(avg).toFixed(2));
+      var t, n;
+      if (ones === 0 || ones === 8) {
+        t = "Constant: average sign " + avgTxt + ", so all zeros every time";
+        n = "Every branch got the same sign, so after the second Hadamards all the amplitude lands on 000. The algorithm answers “constant” after one query. A certain classical program would have needed 5 lookups to rule out a balanced function.";
+      } else if (ones === 4) {
+        t = "Balanced: average sign 0, so never all zeros";
+        n = "Four pluses and four minuses cancel exactly on the 000 outcome; day 5’s destructive interference. Whatever you measure, it isn’t 000, so the answer is “balanced.”" + (current === "rand" ? " Press shuffle again for another balanced function: same result every time." : "");
+      } else {
+        t = "Outside the promise: average sign " + avgTxt;
+        n = "Only one input gives 1, so the function is neither constant nor balanced. The 000 outcome now shows up with probability " + pct0 + "%, so the measurement no longer settles anything. The guarantee depends entirely on the promise.";
+      }
+      el("dj-title").textContent = t;
+      el("dj-note").textContent = n;
+      Array.prototype.forEach.call(document.querySelectorAll("#dj-pick [data-f]"), function (b) {
+        var on = b.getAttribute("data-f") === current;
+        b.classList.toggle("solid", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
     }
-    var abtn = el("deer").querySelectorAll("[data-age]");
-    for (var k = 0; k < abtn.length; k++) {
-      abtn[k].addEventListener("click", function () { state.age = this.getAttribute("data-age"); state.uv = true; draw(); });
-    }
-    draw();
+    Array.prototype.forEach.call(document.querySelectorAll("#dj-pick [data-f]"), function (b) {
+      b.addEventListener("click", function () {
+        var name = b.getAttribute("data-f");
+        if (name === "rand") shuffled = shuffleBalanced();
+        current = name;
+        render();
+      });
+    });
+    render();
   }
 })();
 </script>

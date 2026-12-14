@@ -1234,6 +1234,93 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "day": 13,
+      "mode": "learn",
+      "title": "Day 13: one question to a black box, a model that calls your code, pigeons that follow a glance",
+      "file": "editions/2026-12-14.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "deutsch-jozsa",
+          "anchor": "quantum",
+          "title": "Deutsch–Jozsa: one query settles what a careful classical program needs half the table to know",
+          "takeaways": [
+            "Phase kickback: with the answer qubit set to |−⟩, a query multiplies each input’s branch by (−1)^f(x), so the function’s answers become signs that can interfere.",
+            "Deutsch–Jozsa runs Hadamards, one query, Hadamards, and measures; the all-zeros amplitude is the average sign, so a constant function always gives all zeros and a balanced one never does.",
+            "Being certain classically takes 2^(n−1) + 1 queries, but random sampling gets 99.9% with 11, so the speedup is dramatic only against certainty; the lesson is the pattern, reused by Bernstein–Vazirani, Simon and Shor."
+          ],
+          "sources": [
+            {
+              "title": "Deutsch–Jozsa algorithm",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/deutsch-jozsa-algorithm"
+            },
+            {
+              "title": "Quantum query algorithms: introduction",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/introduction"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "tool-use",
+          "anchor": "ai",
+          "title": "Tool use: the model writes a request, your code runs it, and the result goes back into the conversation",
+          "takeaways": [
+            "Tool use is a contract: you give each tool a name, description and JSON Schema; the model only emits a tool_use request, and your code runs it and returns a matching tool_result.",
+            "The loop repeats while stop_reason is \"tool_use\", handling every call in the reply, and ends at \"end_turn\"; server tools like web search run on Anthropic’s side with no result block from you.",
+            "Detailed descriptions, three or four sentences each, matter most; tool_choice sets auto, any, a named tool or none, strict: true enforces the schema, and every definition and result costs tokens."
+          ],
+          "sources": [
+            {
+              "title": "How tool use works",
+              "by": "Anthropic",
+              "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works"
+            },
+            {
+              "title": "Tool use with Claude",
+              "by": "Anthropic",
+              "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview"
+            },
+            {
+              "title": "Define tools",
+              "by": "Anthropic",
+              "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Pigeons spot a hawk faster by watching where their flockmates look",
+          "takeaways": [
+            "In 24 staged attacks on flocks of 10 motion-tracked pigeons, about 28% of predator detections came from following a flockmate’s gaze; most birds still spotted the threat themselves.",
+            "An already-alerted neighbour in view sped detection up to fivefold, and the cue worked through peripheral vision, so a bird can catch it while still feeding.",
+            "The authors suggest silent gaze-following may be widespread in groups; it was shown indoors with a model hawk, and outside researchers want field evidence."
+          ],
+          "sources": [
+            {
+              "title": "Pigeons follow each other’s gaze to locate predators faster",
+              "by": "PLOS via EurekAlert!",
+              "url": "https://www.eurekalert.org/news-releases/1153728"
+            },
+            {
+              "title": "Pigeons Follow One Another’s Gaze to Locate Danger, New Study Shows",
+              "by": "Sci.News",
+              "url": "https://www.sci.news/biology/gaze-following-pigeons-15258.html"
+            },
+            {
+              "title": "No alarm calls needed — Pigeons use each other’s gaze to detect predators, study finds",
+              "by": "Romal Renny, ThePrint",
+              "url": "https://theprint.in/feature/pigeons-use-each-others-gaze-detect-predators-study/3123153/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
