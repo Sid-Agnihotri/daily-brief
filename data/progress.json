@@ -1321,6 +1321,96 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "day": 14,
+      "mode": "news",
+      "title": "Day 14: Google’s quantum computer goes to MIT, a giant proof passes its machine checks, an ear turns up in a drawer",
+      "file": "editions/2026-12-15.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "MIT will be the first customer with a Google quantum computer on its own site",
+          "takeaways": [
+            "MIT is the first customer for an on-site Google quantum computer: installation is due to start in 2027 and research use in 2028, with the price and qubit count undisclosed.",
+            "Google builds, operates and maintains the machine while MIT supplies the lab and the research, so it is dedicated access rather than a box MIT runs itself.",
+            "Below the error-correction threshold, bigger patches of qubits make fewer errors; Google’s 2024 Willow chip cut errors by a factor of 2.14 with each step up in size."
+          ],
+          "sources": [
+            {
+              "title": "Bringing a Google quantum computer to MIT’s campus",
+              "by": "Hartmut Neven, Google Quantum AI",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+            },
+            {
+              "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+              "by": "MIT News",
+              "url": "https://physics.mit.edu/news/mit-to-site-a-google-quantum-computer-at-its-new-quantum-systems-laboratory/"
+            },
+            {
+              "title": "Quantum error correction below the surface code threshold",
+              "by": "Google Quantum AI and collaborators",
+              "url": "https://arxiv.org/abs/2408.13687"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "OpenAI’s Riemann proof passes outside machine checks. People still have to read it",
+          "takeaways": [
+            "OpenAI’s claimed proof of the extended Riemann hypothesis, posted December 12, passed independent Lean checks by mathematicians at MIT and Waterloo; expert review of the paper is still open.",
+            "A proof checker works like a type checker: it guarantees the proof matches the formal statement, not that the statement says what people meant.",
+            "A careful check looks for placeholders and extra axioms, compares the statement with a separate copy, and runs several independent checkers."
+          ],
+          "sources": [
+            {
+              "title": "OpenAI ERH Lean check",
+              "by": "Michael Rubinstein, University of Waterloo",
+              "url": "https://mrubinst.github.io/openai-erh-lean-check/"
+            },
+            {
+              "title": "Math professor calls OpenAI’s new extended Riemann hypothesis proof “a psychedelic dream”",
+              "by": "Matthias Bastian, The Decoder",
+              "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+            },
+            {
+              "title": "OpenAI’s Riemann proof passes an outside machine check",
+              "by": "Marcus Schuler, Implicator",
+              "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A skull left in a museum drawer may hold the oldest ear built for airborne sound",
+          "takeaways": [
+            "A skull of Araeoscelis, more than 270 million years old, has an ear bone that is no longer fully fused to the skull, possibly the earliest fossil sign of hearing airborne sound on land.",
+            "An eardrum works by gathering faint sound over a wide area and pressing it onto a small spot, which is how it gets past the barrier between air and the fluid of the inner ear.",
+            "The claim is contested: no eardrum is preserved, and one outside expert doubts a small drum could have driven such a bulky bone."
+          ],
+          "sources": [
+            {
+              "title": "Smithsonian scientists discover earliest fossil evidence of airborne hearing among land animals",
+              "by": "Smithsonian Institution",
+              "url": "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among"
+            },
+            {
+              "title": "A small, smushed reptile skull could hold the earliest evidence of an eardrum among land animals",
+              "by": "Smithsonian magazine",
+              "url": "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/"
+            },
+            {
+              "title": "New aspects of the araeoscelidian skull reveal early phases of tympanic hearing",
+              "by": "Kelsey Jenkins and Hans-Dieter Sues, Palaeontology",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/pala.70100"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
