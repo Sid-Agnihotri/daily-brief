@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 14, December 15 – Daily Brief</title>
-<meta name="description" content="News day: MIT will host the first Google quantum computer installed at a customer’s site, OpenAI’s claimed proof of the extended Riemann hypothesis passes outside machine checks but not yet human ones, and a skull from a museum drawer may hold the earliest ear built for sound in the air.">
+<title>Day 15, December 16 – Daily Brief</title>
+<meta name="description" content="Learn day: Grover’s algorithm and why it needs about √N steps, how the Model Context Protocol lets one tool server work with any AI app, and the 42,000-year-old evidence that people carried wallabies across the sea.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,344 +16,356 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Tuesday, December 15, 2026</p>
-  <h1>Day 14: Google’s quantum computer goes to MIT, a giant proof passes its machine checks, an ear turns up in a drawer</h1>
-  <p class="lede">A news day. MIT will be the first customer to have a Google quantum computer installed on its own site, and we look at what it is actually buying. OpenAI posted an AI-written proof of a broader version of the Riemann hypothesis; two outside mathematicians ran it through proof checkers and it passed, which settles less than it sounds like, and a slider below lets you hunt for the zeros yourself. And a strawberry-sized skull that sat in a Smithsonian drawer may hold the oldest evidence of an ear built to catch sound from the air.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="162.9" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot next" style="left:62.91%"></i><i class="dot" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">7/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="150.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot next" style="left:57.89%"></i><i class="dot" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">7/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done today" style="left:80.7%"></i></span><span class="count">14 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Wednesday, December 16, 2026</p>
+  <h1>Day 15: a search that knows when to stop, one plug for every AI tool, wallabies that went to sea</h1>
+  <p class="lede">A learn day. On the quantum line, Grover’s algorithm: it finds one marked item among N in about √N tries, by flipping a sign and reflecting about the average, over and over, and it goes wrong if you don’t stop in time; a simulator lets you overshoot. On the AI line, MCP, the open standard that lets one tool server plug into any AI app, including this summer’s rewrite that made it stateless. And in the wildcard, bones from an Indonesian rock shelter suggest people were carrying live wallabies across more than 100 km of open sea 42,000 years ago.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="188.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot done today" style="left:62.91%"></i><i class="dot next" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">8/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="173.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done today" style="left:57.89%"></i><i class="dot next" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">8/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done today" style="left:86.7%"></i></span><span class="count">15 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing news</p>
-  <h2>MIT will be the first customer with a Google quantum computer on its own site</h2>
-  <p class="dek">Google will build and run one of its superconducting machines inside a new MIT laboratory, with installation from 2027 and research use expected in 2028. It is Google’s first commercial deal of this kind, and the interesting question is what a university gets from having the machine down the hall.</p>
+  <p class="kicker">Quantum computing, stop 8 of 12</p>
+  <h2>Grover’s algorithm finds a needle in N straws with about √N looks, if you stop on time</h2>
+  <p class="dek">Flip one sign, reflect everything about the average, repeat. It is a real speedup on a problem people care about, and a smaller one than its reputation suggests.</p>
 
-  <p>Until now this line has treated a quantum computer as something you send a circuit to. You write the gates, you run them many times, you read the counts. That is also how most researchers meet one in practice: over the internet, on a machine somebody else owns. On December 9, Google and MIT announced a different arrangement.</p>
+  <p>Day 13’s Deutsch–Jozsa answered a made-up question with one query. Today’s question is one every programmer has met: somewhere among <i>N</i> possibilities is one that works, and all you can do is test them. Which password hashes to this value? Which setting satisfies every constraint? Lov Grover, then at Bell Labs, published the quantum answer in 1996. His example was a phone book in random order: to find the name behind a number with a 50% chance, a classical search must check about half the book. His algorithm takes on the order of √<i>N</i> steps.</p>
+  <p>Today’s guide is the Grover lesson in John Watrous’s <em>Fundamentals of Quantum Algorithms</em> course, the same one we used for Deutsch–Jozsa.</p>
 
-  <h3>What happened</h3>
-  <p>MIT signed a multi-year agreement for dedicated, on-site access to a Google quantum computer. It will live in the Quantum Systems Laboratory, a shared facility MIT announced in May and is now building in Building 39, in the middle of campus. Google calls it its first commercial on-premises agreement. Neither side disclosed the price.</p>
-  <p>They also left out the number a reader of this line would ask for first: how many qubits. Google says only that the system will use its newest available superconducting processor, with a path to later upgrades. Hartmut Neven, who founded Google Quantum AI, told MIT News that this year’s processors perform far better than the one Google announced in 2024. That is the company’s own claim, without figures attached.</p>
+  <h3>The setting: you can check, but not look up</h3>
+  <p>As before, there is a sealed function <i>f</i>. It takes an <i>n</i>-bit string and returns 1 for a solution and 0 for everything else, so there are <i>N</i> = 2<sup><i>n</i></sup> candidates. “Unstructured” means nothing about a wrong answer hints at the right one. If your data is sorted or indexed, forget Grover; an ordinary lookup wins. The “database search” label misleads for that reason. Think of it as brute-force guessing with a fast checker.</p>
 
-  <h3>Who looks after what</h3>
-  <p>“MIT gets a quantum computer” is a loose way of putting it. Google builds the machine, installs it, operates it and keeps it supported. MIT supplies the building, the researchers and the questions.</p>
+  <h3>The trick: two reflections</h3>
+  <p>Start with Hadamards on every qubit, so all <i>N</i> candidates have the same small amplitude, 1/√<i>N</i>. Measuring now would be a blind guess. Then repeat one round made of two moves:</p>
+  <ul>
+    <li><b>Flip the target’s sign.</b> This is day 13’s phase kickback: one query multiplies the solution’s amplitude by −1 and leaves the rest alone. The probabilities haven’t changed yet, since squaring hides a sign.</li>
+    <li><b>Reflect about the average.</b> Hadamards, a sign flip on everything except all zeros, Hadamards again. The effect is that every amplitude <i>a</i> becomes 2 × average − <i>a</i>. This step needs no query and doesn’t know the target.</li>
+  </ul>
+  <p>Work it through for <i>N</i> = 16. Every amplitude starts at 0.25. Flip the target to −0.25 and the average of all sixteen drops to about 0.219. Reflect: the fifteen wrong answers go to 2 × 0.219 − 0.25 ≈ 0.19, and the target goes to 2 × 0.219 + 0.25 ≈ 0.69. Squared, that is a 47% chance of measuring the target, up from 6%, after one query. Being on the wrong side of the average is what makes it grow.</p>
 
-  <figure>
+  <h3>Try it: one target among 16</h3>
+  <figure class="stepper" id="gv">
     <div class="fig">
-      <svg viewBox="0 0 340 262" role="img" aria-label="Five layers of the MIT installation, top to bottom. MIT: experiments and circuits. Shared: open-source tools such as Cirq and Stim. Google: calibration and daily operation. Google: processor, control electronics and refrigeration. MIT: the laboratory in Building 39.">
-        <rect x="6" y="8" width="246" height="42" rx="7" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-        <text x="18" y="34" class="svg-ink" font-size="12.5">Experiments and circuits</text>
-        <text x="264" y="34" class="svg-ink" font-size="13" font-weight="700">MIT</text>
-        <rect x="6" y="58" width="246" height="42" rx="7" class="svg-paper svg-stroke-muted" stroke-width="1.4" stroke-dasharray="5 4"/>
-        <text x="18" y="84" class="svg-ink" font-size="12.5">Open-source tools (Cirq, Stim)</text>
-        <text x="264" y="84" class="svg-muted" font-size="13" font-weight="700">anyone</text>
-        <rect x="6" y="108" width="246" height="42" rx="7" class="svg-c" opacity=".16"/>
-        <rect x="6" y="108" width="246" height="42" rx="7" fill="none" class="svg-stroke-c" stroke-width="1.4"/>
-        <text x="18" y="134" class="svg-ink" font-size="12.5">Calibration and daily operation</text>
-        <text x="264" y="134" class="svg-c" font-size="13" font-weight="700">Google</text>
-        <rect x="6" y="158" width="246" height="42" rx="7" class="svg-c" opacity=".16"/>
-        <rect x="6" y="158" width="246" height="42" rx="7" fill="none" class="svg-stroke-c" stroke-width="1.4"/>
-        <text x="18" y="184" class="svg-ink" font-size="12.5">Processor, electronics, fridge</text>
-        <text x="264" y="184" class="svg-c" font-size="13" font-weight="700">Google</text>
-        <rect x="6" y="208" width="246" height="42" rx="7" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-        <text x="18" y="234" class="svg-ink" font-size="12.5">Quantum Systems Laboratory</text>
-        <text x="264" y="234" class="svg-ink" font-size="13" font-weight="700">MIT</text>
-      </svg>
+      <svg viewBox="0 0 340 216" role="img" aria-label="Bar chart of the sixteen amplitudes, with the target bar highlighted and a dashed line at the average." id="gv-svg"></svg>
+      <div class="bars" style="margin-top:8px" aria-label="Chance of measuring the target">
+        <div class="bar" style="grid-template-columns:104px 1fr 50px"><span>P(target)</span><span class="track"><span class="fill" id="gv-f" style="display:block;width:6.3%"></span></span><span class="val" id="gv-v">6.3%</span></div>
+      </div>
+      <div class="controls">
+        <button type="button" class="btn solid" id="gv-step">Flip the target’s sign</button>
+        <button type="button" class="btn" id="gv-move">Move target</button>
+        <button type="button" class="btn" id="gv-reset">Start over</button>
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="gv-title"></h4>
+        <p id="gv-note"></p>
+      </div>
     </div>
-    <figcaption>The split as the announcements describe it. In web terms it is closer to managed hosting in your own building than to buying a server.</figcaption>
+    <figcaption>An exact simulation of the 16 amplitudes on an ideal, noise-free machine. Keep going past round 3 to see the odds collapse.</figcaption>
   </figure>
 
-  <p>The calibration layer deserves its place. A superconducting qubit’s properties drift, so the pulses that make up an X or H gate have to be retuned again and again. You saw that on December 9, when an AI agent took over the tuning. A lab that wants to do physics rather than maintenance has good reason to leave that job with the people who made the chip.</p>
-
-  <h3>Why not just use the cloud?</h3>
-  <p>Remote access works well if your question is “what does this circuit output?” It is less good if your question is about the machine itself. Google lists three priorities for MIT: simulating quantum systems, improving error correction (including studying how noise behaves on real hardware), and training students. For the last two, dedicated time and people in the same building plausibly matter more than raw qubit count. That is my reading; the announcements talk about access, not measured benefits.</p>
-  <p>MIT points to its own precedent. Building 39 is where researchers worked on early time-sharing in the 1960s, the idea that many people could share one expensive computer. The new lab repeats the idea for quantum hardware: MIT teams, startups and outside collaborators will share it.</p>
-
-  <h3>What error correction has to do with it</h3>
-  <p>Every gate and every measurement on a real chip sometimes goes wrong. Error correction spreads one reliable “logical” qubit over many physical ones, and repeatedly checks them for signs of trouble. It only helps if the physical qubits are good enough to begin with. Below a certain error rate, called the threshold, adding qubits makes the logical qubit better; above it, adding qubits makes things worse.</p>
-  <p>Google’s 2024 experiment on its Willow chip was a landmark because it landed on the right side. A 101-qubit patch, at a size the field calls distance 7, had an error of 0.143% per round of checking, and each step up in size cut the error by a factor of 2.14. Here is what that factor would buy if it simply held:</p>
+  <h3>Why you must stop</h3>
+  <p>If you pressed on, you saw the strange part: more work makes the answer worse. Watrous’s lesson explains it with a picture. However many candidates there are, the state only ever moves in a flat plane with two directions: “the target” and “all the wrong answers, equally.” Two reflections in a plane make a rotation, so each round turns the state by the same fixed angle. Turn too little and you are short of the target; turn too much and you sail past it.</p>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 262" role="img" aria-label="Grover’s algorithm as a rotation, for one target among 16. An arrow starts 14.5 degrees above the horizontal axis, which stands for everything that is not the target. Each round turns it 29 degrees toward the vertical axis, the target: to 43, 72, then 101 degrees, just past vertical.">
+        <defs><marker id="gr-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <line x1="70" y1="222" x2="300" y2="222" class="svg-stroke-muted" stroke-width="1.5"/>
+        <line x1="70" y1="222" x2="70" y2="62" class="svg-stroke-muted" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <line x1="70" y1="222" x2="234.6" y2="179.5" class="svg-stroke-c" stroke-width="2" opacity="0.4" marker-end="url(#gr-ah)"/><line x1="70" y1="222" x2="193.5" y2="105.1" class="svg-stroke-c" stroke-width="2" opacity="0.6" marker-end="url(#gr-ah)"/><line x1="70" y1="222" x2="121.4" y2="60.0" class="svg-stroke-c" stroke-width="2" opacity="0.8" marker-end="url(#gr-ah)"/><line x1="70" y1="222" x2="36.6" y2="55.3" class="svg-stroke-c" stroke-width="3" opacity="1" marker-end="url(#gr-ah)"/>
+        <text x="244.5" y="183.0" text-anchor="start" font-size="11" font-weight="400" class="svg-ink">start, 6%</text><text x="202.9" y="105.8" text-anchor="start" font-size="11" font-weight="400" class="svg-ink">1 round, 47%</text><text x="130.0" y="58.1" text-anchor="start" font-size="11" font-weight="400" class="svg-ink">2 rounds, 91%</text><text x="50.0" y="43.4" text-anchor="middle" font-size="11" font-weight="700" class="svg-ink">3 rounds, 96%</text>
+        <text x="300" y="238" text-anchor="end" font-size="11" class="svg-muted">all the wrong answers</text>
+        <text x="76" y="18" font-size="11" class="svg-muted">straight up = the target, 100%</text>
+        <text x="4" y="258" font-size="11" class="svg-muted">Every round turns the arrow by the same 29°.</text>
+      </svg>
+    </div>
+    <figcaption>For <i>N</i> = 16, drawn to scale. The percentage is the chance of measuring the target: the arrow’s height, squared. A fourth round would swing it well past vertical, down to 58%.</figcaption>
+  </figure>
+  <p>The arrow starts at an angle θ, where sin θ = 1/√<i>N</i>, and each round adds 2θ. Getting to vertical takes about (π/4)√<i>N</i> rounds. That is the whole origin of the square root: amplitudes start at 1/√<i>N</i>, not 1/<i>N</i>, and grow by roughly a constant step.</p>
 
   <table class="compare">
-    <thead><tr><th>Size (distance)</th><th>Qubits for one logical qubit</th><th>Error per round</th></tr></thead>
+    <thead><tr><th>Candidates</th><th>Classical, on average</th><th>Grover queries</th><th>Success</th></tr></thead>
     <tbody>
-      <tr><td>7, measured</td><td>101</td><td>about 1 in 700</td></tr>
-      <tr><td>15, projected</td><td>about 450</td><td>about 1 in 15,000</td></tr>
-      <tr><td>27, projected</td><td>about 1,460</td><td>about 1 in 1.4 million</td></tr>
+      <tr><td>16</td><td>about 8</td><td>3</td><td>96.1%</td></tr>
+      <tr><td>1,024</td><td>about 512</td><td>25</td><td>99.9%</td></tr>
+      <tr><td>1,048,576</td><td>about 524,000</td><td>804</td><td>over 99.99%</td></tr>
     </tbody>
   </table>
-  <p class="note">The projected rows are my arithmetic: divide by 2.14 for each step of two in distance, with 2d² − 1 qubits for distance d. Real chips may not follow it.</p>
-
-  <p>The paper itself gives a reason for caution. In a related test, rare bursts that hit many qubits at once showed up about once an hour and set a floor under the error rate. Finding and removing effects like that is slow, hands-on work, and it is the sort of noise study the MIT machine is meant for.</p>
+  <p class="note">Computed from the lesson’s formulas, with one solution. A wrong result costs little: check the answer with one more query and rerun if it fails.</p>
+  <p>If there are <i>s</i> solutions, the count falls to around √(<i>N</i>/<i>s</i>), and using the single-solution count can badly overshoot. If you don’t know <i>s</i>, you run with randomly chosen round counts from a slowly growing range, which still keeps the square-root scaling.</p>
 
   <h3>How big a deal is it?</h3>
-  <p>It is a first for Google, not for the industry: IBM installed a dedicated machine at the Cleveland Clinic in 2023. On Friday you saw IBM lay out revenue projections for its quantum business. Google has been the lab that publishes; this is its first sign of a hardware customer. But a university buying a research instrument isn’t evidence that quantum computers are doing commercially useful work, and nobody here claims it is.</p>
-
-  <ol class="timeline">
-    <li><b>2023</b>IBM installs a dedicated quantum computer at the Cleveland Clinic.</li>
-    <li><b>2024</b>Google’s Willow chip gets below the error-correction threshold.</li>
-    <li><b>May 2026</b>MIT announces the Quantum Systems Laboratory.</li>
-    <li class="hl"><b>December 9, 2026</b>MIT and Google announce the on-site machine.</li>
-    <li><b>2027</b>Installation is due to begin.</li>
-    <li><b>2028</b>The lab opens and researchers are expected to start using it.</li>
-  </ol>
+  <p>The speedup is quadratic, not exponential, and it can’t be improved: it was already proved, before Grover found his algorithm, that no quantum method in this black-box setting can do fundamentally better than √<i>N</i>. So quantum computers do not “try everything at once” and solve hard search problems for free. Watrous’s own closing remarks say that Grover may not give a practical advantage for searching any time soon, since a square-root saving has to pay for much slower, error-corrected hardware. He still calls it fundamentally important, because its core, <em>amplitude amplification</em>, can boost the success rate of many other quantum algorithms.</p>
+  <p>The best-known worry is encryption. A 128-bit AES key has 2<sup>128</sup> possibilities, and the square root is 2<sup>64</sup>, which is often summarised as “Grover halves your key length.” Cryptography engineer Filippo Valsorda argued in April that this is misleading. Grover’s rounds must run one after another, and splitting the job across machines loses much of the gain: 100 times the machines makes it only 10 times faster. Under his assumptions, breaking one AES-128 key in ten years would take around 140 trillion quantum circuits of 724 logical qubits each. That is one engineer’s estimate, but NIST’s own guidance also says AES-128 can stay in use. It is why day 2’s post-quantum change to TLS replaced the key exchange and left the symmetric cipher alone. The key exchange falls to a different algorithm.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>MIT is the first customer for an on-site Google quantum computer: installation is due to start in 2027 and research use in 2028, with the price and qubit count undisclosed.</li>
-      <li>Google builds, operates and maintains the machine while MIT supplies the lab and the research, so it is dedicated access rather than a box MIT runs itself.</li>
-      <li>Below the error-correction threshold, bigger patches of qubits make fewer errors; Google’s 2024 Willow chip cut errors by a factor of 2.14 with each step up in size.</li>
+      <li>One Grover round is a query that flips the target’s sign, then a reflection of every amplitude about the average; the target, stuck below the average, grows while the rest shrink.</li>
+      <li>Each round rotates the state by a fixed angle, so the best stopping point is about (π/4)√N rounds; with 16 candidates that is 3 rounds and 96%, and a fourth drops it to 58%.</li>
+      <li>The speedup is quadratic and provably the best possible for black-box search; because the rounds run in sequence, it is not considered a practical threat to AES-128.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/">Bringing a Google quantum computer to MIT’s campus</a>
-    <span class="by">Hartmut Neven, Google Quantum AI, December 9, 2026</span>
-    <p>Google’s own announcement: the terms it is willing to share, and the three research priorities.</p>
-    <p class="more">For MIT’s side, including Building 39 and the 2028 date, read <a href="https://physics.mit.edu/news/mit-to-site-a-google-quantum-computer-at-its-new-quantum-systems-laboratory/">the MIT News story</a>. The Willow figures come from <a href="https://arxiv.org/abs/2408.13687">Quantum error correction below the surface code threshold</a>.</p>
+    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/grover-algorithm/analysis">Grover’s algorithm: analysis</a>
+    <span class="by">John Watrous, Fundamentals of Quantum Algorithms, IBM Quantum Learning</span>
+    <p>The two-reflections argument in full, with diagrams. The next page, <a href="https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/grover-algorithm/number-of-iterations">choosing the number of iterations</a>, covers several or unknown numbers of solutions.</p>
+    <p class="more">Grover’s 1996 paper, <a href="https://arxiv.org/abs/quant-ph/9605043">A fast quantum mechanical algorithm for database search</a>, is short. For the encryption argument, read Filippo Valsorda’s <a href="https://words.filippo.io/128-bits/">Quantum computers are not a threat to 128-bit symmetric keys</a>.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop:</b> Shor’s algorithm, the one that does break today’s public-key cryptography, by finding a hidden period instead of a hidden item.</span></p>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI news</p>
-  <h2>OpenAI’s Riemann proof passes outside machine checks. People still have to read it</h2>
-  <p class="dek">On December 12 OpenAI posted 12 AI-written manuscripts claiming some of the biggest open problems in number theory. Two mathematicians independently ran the headline proof through proof-checking software and it passed. That is strong evidence about one thing, and silent about another.</p>
+  <p class="kicker">AI, stop 8 of 13</p>
+  <h2>MCP: write a tool once, and any AI app can use it</h2>
+  <p class="dek">The Model Context Protocol is a shared language between AI apps and the systems they reach into. This summer it was rebuilt to look a lot more like ordinary HTTP.</p>
 
-  <p>Yesterday’s stop was tool use: a model proposes an action, your code runs it, and the result comes back. Mathematics now has an unusually strict version of that tool. A proof checker reads an argument written as code and accepts it only if every step follows. Today’s story is about what such a “yes” is worth.</p>
-
-  <h3>What happened</h3>
-  <p>The new batch in OpenAI’s public maths repository includes claimed proofs of the extended Riemann hypothesis, the abc conjecture and Schanuel’s conjecture. They were produced by an unreleased internal model. The Riemann paper runs to about 150 pages and comes with a version written in Lean, a programming language for proofs.</p>
-  <p>Within a day, Andrew Sutherland at MIT and Michael Rubinstein at Waterloo had each rebuilt and checked the Lean version. Sutherland used Claude Code to drive the work. The extended Riemann proof passed everything that ran properly. Sutherland also checked several forms of the abc conjecture; the classical form passed, and one variant failed a strict comparison because a supporting lemma had been written out differently.</p>
-
-  <h3>The problem, in one picture</h3>
-  <p>The Riemann hypothesis is about a function called zeta, which adds up the terms 1, 1/2<sup><i>s</i></sup>, 1/3<sup><i>s</i></sup> and so on. Feed it a complex number <i>s</i> and each term becomes an arrow with a length and a direction. Like the amplitudes on the quantum line, the arrows can reinforce or cancel. Where they cancel completely, zeta has a zero, and the positions of those zeros control how evenly the prime numbers are spread out.</p>
-  <p>The hypothesis, from 1859, says every interesting zero sits exactly where the real part of <i>s</i> is one half. Slide the real part below. The curve shows the size of zeta as you climb up that line. Only at one half does it touch the floor.</p>
-
-  <figure>
-    <div class="fig" id="zeta">
-      <svg viewBox="0 0 340 196" role="img" aria-label="Size of the zeta function along a vertical line, for heights 0 to 40. At real part one half the curve touches zero six times.">
-        <line x1="26" y1="160" x2="332" y2="160" class="svg-stroke-ink" stroke-width="1.2"/>
-        <text x="20" y="164" text-anchor="end" class="svg-muted" font-size="11">0</text>
-        <text x="20" y="115" text-anchor="end" class="svg-muted" font-size="11">1</text>
-        <text x="20" y="66" text-anchor="end" class="svg-muted" font-size="11">2</text>
-        <line x1="26" y1="111" x2="332" y2="111" class="svg-stroke-rule" stroke-width="1"/>
-        <line x1="26" y1="62" x2="332" y2="62" class="svg-stroke-rule" stroke-width="1"/>
-        <text x="26" y="14" class="svg-muted" font-size="11">size of zeta</text>
-        <g class="svg-muted" font-size="11" text-anchor="middle">
-          <text x="26" y="176">0</text><text x="102.5" y="176">10</text><text x="179" y="176">20</text><text x="255.5" y="176">30</text><text x="328" y="176">40</text>
-        </g>
-        <text x="179" y="192" text-anchor="middle" class="svg-muted" font-size="11">height up the line</text>
-        <path id="zeta-path" d="" fill="none" class="svg-stroke-c" stroke-width="2" stroke-linejoin="round"/>
-        <g id="zeta-dots"></g>
-      </svg>
-      <div style="margin-top:10px">
-        <label class="readout" for="zeta-s">Real part of <i>s</i>: <b id="zeta-val">0.70</b></label>
-        <input type="range" id="zeta-s" min="0.2" max="0.8" step="0.05" value="0.7">
-      </div>
-      <p class="readout" id="zeta-note" style="margin:6px 0 0;min-height:3em" aria-live="polite"></p>
-    </div>
-    <figcaption>Computed live in your browser for the ordinary zeta function. Parts of the curve above 3 are cut off. Looking at a few dozen heights, or a few trillion, is not a proof; that is why the problem is hard.</figcaption>
-  </figure>
-
-  <p>The <em>extended</em> version makes the same claim for a whole family of zeta functions, one for each “number field”, a number system you get by adding something like the square root of 2 to the fractions. The ordinary hypothesis is the simplest case.</p>
-
-  <h3>What a checker actually checks</h3>
-  <p>If you write TypeScript you already have the right instinct. The compiler can guarantee that a function matches its type. It can’t tell you the type was the one you meant. Lean takes that idea to the limit: a theorem’s statement is a type, a proof is a program of that type, and checking the proof is type checking. The part that does the checking, the kernel, is kept small so that it can be trusted.</p>
-  <p>There are familiar escape hatches, too. <code>sorry</code> is Lean’s placeholder for “proof goes here”, a little like <code>any</code> with a TODO beside it. An extra axiom is an assumption you grant yourself for free. So Rubinstein’s checks went past “does it compile”:</p>
-  <ul>
-    <li><b>Compile.</b> All 1,083 files the theorem depends on, about 200,000 lines, built without errors in seven and a half minutes.</li>
-    <li><b>Hunt for cheats.</b> No <code>sorry</code> in the proof, and only Lean’s three standard axioms.</li>
-    <li><b>Compare.</b> The theorem proved is the same one stated in a separate challenge file.</li>
-    <li><b>Ask other judges.</b> Several independently written checkers accepted an exported copy. One build couldn’t read the file because of a version mismatch; the matching build passed it.</li>
-  </ul>
+  <p>Day 13’s tool loop had a hidden cost. You wrote the tool’s name, description and schema inside your app, along with the code that ran it. If a second app wants the same tool, someone writes it again, and every new app multiplies the work. The Model Context Protocol, MCP, fixes that by moving tools out of the app and into separate programs that any compatible app can connect to. Its documentation compares it to a USB-C port for AI applications.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 338" role="img" aria-label="A chain of four boxes. The conjecture as mathematicians mean it links to the statement in Lean; that link is judged by people and not settled. The statement in Lean links to the proof in Lean; that link is checked by machine and passes. The proof in Lean links to the 150-page paper; that link is still open.">
-        <rect x="30" y="8" width="280" height="40" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-        <text x="170" y="33" text-anchor="middle" class="svg-ink" font-size="13">The conjecture people care about</text>
-        <line x1="60" y1="48" x2="60" y2="104" class="svg-stroke-muted" stroke-width="2" stroke-dasharray="4 4"/>
-        <text x="76" y="72" class="svg-ink" font-size="12" font-weight="700">Same meaning?</text>
-        <text x="76" y="88" class="svg-muted" font-size="12">A human judgement</text>
-        <rect x="30" y="104" width="280" height="40" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-        <text x="170" y="129" text-anchor="middle" class="svg-ink" font-size="13">The statement in Lean</text>
-        <line x1="60" y1="144" x2="60" y2="200" class="svg-stroke-c" stroke-width="4"/>
-        <text x="76" y="168" class="svg-c" font-size="12" font-weight="700">Checked by machine: passes</text>
-        <text x="76" y="184" class="svg-muted" font-size="12">By two mathematicians, separately</text>
-        <rect x="30" y="200" width="280" height="40" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-        <text x="170" y="225" text-anchor="middle" class="svg-ink" font-size="13">The proof in Lean, 200,000 lines</text>
-        <line x1="60" y1="240" x2="60" y2="296" class="svg-stroke-muted" stroke-width="2" stroke-dasharray="4 4"/>
-        <text x="76" y="264" class="svg-ink" font-size="12" font-weight="700">Same argument? Does it teach us?</text>
-        <text x="76" y="280" class="svg-muted" font-size="12">Open</text>
-        <rect x="30" y="296" width="280" height="36" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-        <text x="170" y="319" text-anchor="middle" class="svg-ink" font-size="13">The paper, about 150 pages</text>
+      <svg viewBox="0 0 340 208" role="img" aria-label="Left: three apps wired directly to four systems need 12 custom connectors. Right: the same apps and systems meeting at MCP need 7 implementations, one each.">
+        <text x="84" y="18" text-anchor="middle" font-size="12" font-weight="700" class="svg-ink">Custom wiring</text>
+        <text x="256" y="18" text-anchor="middle" font-size="12" font-weight="700" class="svg-ink">A shared protocol</text>
+        <line x1="30" y1="60" x2="140" y2="45" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="60" x2="140" y2="80" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="60" x2="140" y2="115" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="60" x2="140" y2="150" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="100" x2="140" y2="45" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="100" x2="140" y2="80" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="100" x2="140" y2="115" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="100" x2="140" y2="150" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="140" x2="140" y2="45" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="140" x2="140" y2="80" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="140" x2="140" y2="115" class="svg-stroke-muted" stroke-width="1.2"/><line x1="30" y1="140" x2="140" y2="150" class="svg-stroke-muted" stroke-width="1.2"/><circle cx="30" cy="60" r="9" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><circle cx="30" cy="100" r="9" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><circle cx="30" cy="140" r="9" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><rect x="131" y="36" width="18" height="18" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><rect x="131" y="71" width="18" height="18" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><rect x="131" y="106" width="18" height="18" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><rect x="131" y="141" width="18" height="18" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><text x="30" y="178" text-anchor="middle" font-size="11" class="svg-muted">3 apps</text><text x="136" y="178" text-anchor="middle" font-size="11" class="svg-muted">4 systems</text><line x1="202" y1="60" x2="257" y2="97.5" class="svg-stroke-c" stroke-width="2"/><line x1="202" y1="100" x2="257" y2="97.5" class="svg-stroke-c" stroke-width="2"/><line x1="202" y1="140" x2="257" y2="97.5" class="svg-stroke-c" stroke-width="2"/><line x1="257" y1="97.5" x2="312" y2="45" class="svg-stroke-c" stroke-width="2"/><line x1="257" y1="97.5" x2="312" y2="80" class="svg-stroke-c" stroke-width="2"/><line x1="257" y1="97.5" x2="312" y2="115" class="svg-stroke-c" stroke-width="2"/><line x1="257" y1="97.5" x2="312" y2="150" class="svg-stroke-c" stroke-width="2"/><rect x="234" y="83" width="46" height="29" rx="7" class="svg-c"/><text x="257" y="102" text-anchor="middle" font-size="13" font-weight="700" class="svg-paper">MCP</text><circle cx="202" cy="60" r="9" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><circle cx="202" cy="100" r="9" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><circle cx="202" cy="140" r="9" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><rect x="303" y="36" width="18" height="18" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><rect x="303" y="71" width="18" height="18" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><rect x="303" y="106" width="18" height="18" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><rect x="303" y="141" width="18" height="18" rx="4" class="svg-paper svg-stroke-ink" stroke-width="1.8"/><text x="202" y="178" text-anchor="middle" font-size="11" class="svg-muted">3 apps</text><text x="308" y="178" text-anchor="middle" font-size="11" class="svg-muted">4 systems</text>
+        <text x="84" y="202" text-anchor="middle" font-size="12" class="svg-ink">3 × 4 = 12 connectors</text>
+        <text x="256" y="202" text-anchor="middle" font-size="12" class="svg-ink">3 + 4 = 7</text>
       </svg>
     </div>
-    <figcaption>The machine settles the thick link. The dashed ones need people.</figcaption>
+    <figcaption>Illustrative counts. With a shared protocol each side implements it once, so the work adds up instead of multiplying.</figcaption>
   </figure>
 
-  <p>The top link isn’t a formality. Lean’s maths library defines these general zeta functions only by their infinite sum, and the zeros lie where that sum doesn’t work on its own. So the theorem has to be phrased about any smooth extension of the sum into that region. That is a sensible way to say it, and Rubinstein, who read the statements by hand, says they match the intent. But it is a choice someone has to read and agree with. Sutherland’s page says plainly that whether the Lean statements match the papers isn’t settled by his checks.</p>
+  <p>Anthropic released MCP in late 2024. In December 2025 it handed the project to the new Agentic AI Foundation, part of the Linux Foundation, co-founded with Block and OpenAI. Claude, ChatGPT, VS Code and Cursor all support it, and at that point Anthropic counted more than 10,000 active public servers. Today’s guide is the official architecture overview, in the version dated July 28, 2026.</p>
 
-  <h3>Why nobody is celebrating yet</h3>
-  <p>Passing is not the same as being understood. Abhishek Saha, a mathematics professor, described the Riemann paper as “a psychedelic dream conjured up by a superhuman AI”. He notes that it leans on two more AI-written papers, each over 100 pages. The rest of OpenAI’s repository also counsels patience. By its own October count, 300 of 719 main results had been formalised, and it has withdrawn three manuscripts over a sign error. The Lean check speaks for the results it covered, not for the whole batch.</p>
-  <p>The history is tangled as well. On November 20 Levent Alpöge, a mathematician at Anthropic, released a Lean proof of the original Riemann hypothesis made with Claude, and Lean experts confirmed it two days later. On December 7 he said he had the extended version too, but so far has posted only statements with the proofs left as <code>sorry</code>. OpenAI’s paper says it worked independently and doesn’t claim to be first.</p>
-  <p>The Clay Mathematics Institute, which offers $1 million for the original problem, <a href="https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/">called</a> the November announcement a moment of “enormous historic significance” and still won’t pay out on a formal check alone. It wants mathematicians to understand the proof first. That is a useful rule well beyond maths. As models write more code than anyone can read, automated checks tell you the work meets the spec. Someone still has to own the spec, and know why the answer is true.</p>
+  <h3>Three roles</h3>
+  <ul>
+    <li><b>Host</b>: the AI app you use, such as VS Code or Claude. It holds the conversation and talks to the model.</li>
+    <li><b>Client</b>: a connector inside the host. The host creates one for each server.</li>
+    <li><b>Server</b>: a program that offers capabilities. It can run on your laptop or in someone’s cloud; “server” describes the role, not the location.</li>
+  </ul>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 262" role="img" aria-label="An MCP host app contains a language model and three clients. Each client has its own connection to one server: a local filesystem server and a local database server over stdio, and a remote Sentry server over HTTP.">
+        <defs><marker id="mc-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <rect x="4" y="30" width="156" height="206" rx="12" class="svg-c" opacity=".12"/>
+        <text x="14" y="22" font-size="12" font-weight="700" class="svg-ink">Host: the AI app</text>
+        <text x="206" y="22" font-size="12" font-weight="700" class="svg-ink">Servers</text>
+        <circle cx="40" cy="133" r="27" class="svg-paper svg-stroke-ink" stroke-width="1.6"/><text x="40" y="137" text-anchor="middle" font-size="11" font-weight="700" class="svg-ink">model</text>
+        <line x1="62" y1="116" x2="83" y2="78" class="svg-stroke-muted" stroke-width="1.4"/><line x1="67" y1="131" x2="83" y2="128" class="svg-stroke-muted" stroke-width="1.4"/><line x1="58" y1="154" x2="83" y2="194" class="svg-stroke-muted" stroke-width="1.4"/>
+        <line x1="184" y1="166" x2="336" y2="166" class="svg-stroke-rule" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <rect x="84" y="51" width="66" height="30" rx="7" class="svg-paper svg-stroke-c" stroke-width="1.8"/><text x="117" y="70" text-anchor="middle" font-size="11" font-weight="700" class="svg-ink">client 1</text><line x1="152" y1="66" x2="204" y2="66" class="svg-stroke-c" stroke-width="2" marker-end="url(#mc-ah)" marker-start="url(#mc-ah)"/><rect x="206" y="45" width="130" height="42" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.6"/><text x="271" y="63" text-anchor="middle" font-size="11.5" font-weight="700" class="svg-ink">Filesystem server</text><text x="271" y="78" text-anchor="middle" font-size="10.5" class="svg-muted">your laptop, stdio</text><rect x="84" y="111" width="66" height="30" rx="7" class="svg-paper svg-stroke-c" stroke-width="1.8"/><text x="117" y="130" text-anchor="middle" font-size="11" font-weight="700" class="svg-ink">client 2</text><line x1="152" y1="126" x2="204" y2="126" class="svg-stroke-c" stroke-width="2" marker-end="url(#mc-ah)" marker-start="url(#mc-ah)"/><rect x="206" y="105" width="130" height="42" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.6"/><text x="271" y="123" text-anchor="middle" font-size="11.5" font-weight="700" class="svg-ink">Database server</text><text x="271" y="138" text-anchor="middle" font-size="10.5" class="svg-muted">your laptop, stdio</text><rect x="84" y="191" width="66" height="30" rx="7" class="svg-paper svg-stroke-c" stroke-width="1.8"/><text x="117" y="210" text-anchor="middle" font-size="11" font-weight="700" class="svg-ink">client 3</text><line x1="152" y1="206" x2="204" y2="206" class="svg-stroke-c" stroke-width="2" marker-end="url(#mc-ah)" marker-start="url(#mc-ah)"/><rect x="206" y="185" width="130" height="42" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.6"/><text x="271" y="203" text-anchor="middle" font-size="11.5" font-weight="700" class="svg-ink">Sentry server</text><text x="271" y="218" text-anchor="middle" font-size="10.5" class="svg-muted">Sentry’s cloud, HTTP</text>
+        <text x="4" y="256" font-size="11" class="svg-muted">One client per server. The model never talks to a server itself.</text>
+      </svg>
+    </div>
+    <figcaption>Based on the examples in the MCP docs. Local servers usually talk over standard input and output (stdio), like a command-line program; remote ones use HTTP.</figcaption>
+  </figure>
+  <p>Whichever transport is used, the messages are the same: JSON-RPC 2.0, a small standard where each request names a <code>method</code> and carries <code>params</code> and an <code>id</code>.</p>
+
+  <h3>Three things a server can offer</h3>
+  <table class="compare">
+    <thead><tr><th>Primitive</th><th>What it is</th><th>Who decides to use it</th></tr></thead>
+    <tbody>
+      <tr><td>Tools</td><td>Functions that do something: search flights, send a message</td><td>The model</td></tr>
+      <tr><td>Resources</td><td>Read-only data with a URI: a file, a database schema, a calendar</td><td>The app</td></tr>
+      <tr><td>Prompts</td><td>Ready-made templates, often shown as slash commands</td><td>The user</td></tr>
+    </tbody>
+  </table>
+  <p>The last column is the useful part. A database server might offer a query tool for the model to call, its schema as a resource the app can load up front, and a prompt with worked examples for the user to pick. Most of the attention goes to tools, but a resource is often the better fit when the app already knows what context is needed.</p>
+
+  <h3>How a tool call travels</h3>
+  <p>MCP doesn’t replace the loop from day 13. It sits underneath it:</p>
+  <ol class="timeline">
+    <li><b>List</b>The client sends <code>tools/list</code>. The server returns names, descriptions and JSON Schemas.</li>
+    <li><b>Offer</b>The host merges the lists from all its servers and passes them to the model as ordinary tool definitions.</li>
+    <li><b>Ask</b>The model replies with a tool request, exactly as on day 13.</li>
+    <li class="hl"><b>Route</b>The host works out which server owns that tool, checks with you if needed, and its client sends <code>tools/call</code>.</li>
+    <li><b>Return</b>The server runs the code and sends back content; the host adds it to the conversation as the tool result.</li>
+  </ol>
+  <p>Here is the docs’ weather example on the wire, trimmed:</p>
+  <div class="fig" style="margin:14px 0"><pre style="margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;line-height:1.5"><code>{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "tools/call",
+  "params": {
+    "name": "weather_current",
+    "arguments": {
+      "location": "San Francisco",
+      "units": "imperial"
+    },
+    "_meta": { … }
+  }
+}</code></pre></div>
+  <p>The model never sees this. It only sees tool definitions and results, so a model needs no special knowledge of MCP to use an MCP tool.</p>
+
+  <h3>What changed in July</h3>
+  <p>Many tutorials describe an older MCP, where a client opened with an <code>initialize</code> handshake and the server could keep a session going, tracked by an <code>Mcp-Session-Id</code> header. The 2026-07-28 release removed both. Every request now carries its protocol version and the client’s capabilities in that <code>_meta</code> field, so it makes sense on its own.</p>
+  <p>You met this idea on day 9: HTTP is stateless, each request stands alone. The payoff is the same. Any copy of a server can answer any request, so a remote server can sit behind a plain load balancer. Two more changes will look familiar to a web developer: list responses now carry a <code>ttlMs</code> so clients can cache them, and HTTP requests carry <code>Mcp-Method</code> and <code>Mcp-Name</code> headers so a gateway can route them without opening the body. If a server needs something from you mid-call, such as a confirmation, it returns <code>input_required</code> and the client retries with the answer, so no connection has to be held open.</p>
+  <p>It is a breaking release. If you follow a guide that starts with <code>initialize</code>, check its date.</p>
+
+  <h3>The part to be careful with</h3>
+  <p>Connecting a server means putting someone else’s tool descriptions into your model’s prompt, and often giving someone else’s code access to your accounts. Servers can label tools with hints such as <code>readOnlyHint</code>, but the maintainers say clients must treat those as untrusted unless they trust the server; a dishonest one can call a deleting tool read-only.</p>
+  <p>The subtler risk is the combination. Simon Willison’s “lethal trifecta” is one session that has private data, exposure to untrusted content, and a way to send information out. A web page or an email can then contain instructions that the model follows, reading one tool and leaking through another, with every server behaving honestly. MCP makes that mix easy to assemble, and nothing in the protocol prevents it. Approval prompts help; so does not connecting everything at once. Each connected tool also costs context, since its definition is more tokens for the model to read.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>OpenAI’s claimed proof of the extended Riemann hypothesis, posted December 12, passed independent Lean checks by mathematicians at MIT and Waterloo; expert review of the paper is still open.</li>
-      <li>A proof checker works like a type checker: it guarantees the proof matches the formal statement, not that the statement says what people meant.</li>
-      <li>A careful check looks for placeholders and extra axioms, compares the statement with a separate copy, and runs several independent checkers.</li>
+      <li>MCP is a standard between AI apps and tools: the host app creates one client per server, and they exchange JSON-RPC messages over stdio locally or HTTP remotely.</li>
+      <li>Servers offer tools (the model decides), resources (the app decides) and prompts (the user decides); the host turns the model’s tool request into a <code>tools/call</code> to the right server.</li>
+      <li>Since the July 2026 version MCP is stateless, with no <code>initialize</code> handshake or session ID; safety is still on you, because private data, untrusted content and an outbound channel in one session can leak.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://mrubinst.github.io/openai-erh-lean-check/">OpenAI ERH Lean check</a>
-    <span class="by">Michael Rubinstein, University of Waterloo, December 12, 2026</span>
-    <p>The full log of one check: versions, timings, every tool that ran, the one that didn’t, and an honest list of limits.</p>
-    <p class="more">For the reactions and Alpöge’s part in the story, read <a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/">The Decoder’s report</a>. For the other manuscripts and the repository’s record, see <a href="https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/">Implicator’s account</a>.</p>
+    <a class="t" href="https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture">Architecture overview</a>
+    <span class="by">Model Context Protocol documentation, version 2026-07-28</span>
+    <p>Roles, layers and a full message-by-message example. The companion page on <a href="https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts">server concepts</a> works through a travel planner that uses all three primitives.</p>
+    <p class="more">The maintainers’ <a href="https://blog.modelcontextprotocol.io/posts/2026-07-28/">release post</a> explains the stateless redesign, and their post on <a href="https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/">tool annotations</a> is the clearest short read on the security limits.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop:</b> agents and agent loops: what happens when the model runs this loop many times, choosing each step itself.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>A skull left in a museum drawer may hold the oldest ear built for airborne sound</h2>
-  <p class="dek">The fossil is the size of a strawberry, more than 270 million years old, and spent decades in the Smithsonian’s collection. One small bone inside it had come loose from the skull, and that looseness may be the start of hearing as reptiles know it.</p>
+  <h2>People were ferrying live wallabies across the open sea 42,000 years ago</h2>
+  <p class="dek">Bones in an Indonesian rock shelter push the oldest known case of moving animals by sea back by about 20,000 years.</p>
 
-  <p>In 1989 a Smithsonian curator named Nicholas Hotton III collected a small crushed skull from the red beds of north-central Texas. He died in 1999, and the skull stayed in the collection. In 2024 Kelsey Jenkins arrived at the museum as a postdoctoral fellow and, in her first week, came across it in a drawer. It belonged to <i>Araeoscelis</i>, a lizard-like relative of reptiles about the size of a large gecko.</p>
-  <p>She put it through a micro-CT scanner, took nearly 2,300 X-ray images, and separated the bones on a screen without touching the real ones. The results, written with her late adviser Hans Sues, came out in the journal <i>Palaeontology</i> this month.</p>
+  <p>The Tanimbar Islands lie in eastern Indonesia, about 550 km north of Darwin. No wallabies live there, and there is no historical record that any ever did. So Hendri Kaharudin of the Australian National University didn’t expect to find them when his team dug at Elivavan, a limestone rock shelter on Fordata Island first excavated in 2022. Nearly half of the animal bones they could identify turned out to be wallaby.</p>
+  <p>The study, published in <em>Science</em> on December 3, reports more than 900 wallaby bone and tooth fragments, out of 1,973 identified specimens of animals with a backbone. They belong to two kinds: the agile wallaby, which today lives in northern Australia and southern New Guinea, and a smaller pademelon. Most came from the oldest layer of human occupation, mixed in with stone tools, charcoal and shells.</p>
 
-  <h3>The bone that came loose</h3>
-  <p>The key piece is the stapes. You have one in each ear, the stirrup, and it is tiny. It carries vibrations to the fluid-filled inner ear. In the earliest relatives of reptiles it was a chunky strut fused to the skull. A strut can pass on a deep rumble, but it can’t move quickly enough for higher sounds.</p>
-  <p>The stapes in this skull is still big and irregular. But it is no longer fully fused, so it could shift a little. The scans also show a small hollow at the back of the skull where a membrane, an early eardrum, might have been stretched.</p>
-
+  <h3>Why not swimming?</h3>
+  <p>In the last ice age, sea levels were lower, and Australia, New Guinea and the Aru Islands formed one landmass, Sahul. Tanimbar was never joined to it. The team puts the gap at about 133 km 42,000 years ago, and it stayed above 100 km even when the sea was at its lowest. Wallabies are poor swimmers. For comparison, Kaharudin told ScienceAlert that elephants, which are good at it, rarely manage more than about 50 km.</p>
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 300" role="img" aria-label="Three simplified ears. Early reptile relative: a thick ear bone fused to the skull, low sounds only. Araeoscelis: a thick ear bone with a small gap around it and a possible small eardrum, somewhat higher sounds. Modern gecko: a slim rod attached to a large eardrum, high sounds.">
-        <g font-size="12">
-          <text x="8" y="18" class="svg-ink" font-weight="700" font-size="13">Earlier relatives</text>
-          <rect x="8" y="30" width="26" height="52" rx="4" class="svg-muted" opacity=".45"/>
-          <rect x="34" y="42" width="84" height="28" class="svg-c"/>
-          <rect x="118" y="30" width="26" height="52" rx="4" class="svg-muted" opacity=".45"/>
-          <text x="160" y="52" class="svg-ink">thick bone, fused in place</text>
-          <text x="160" y="70" class="svg-muted">only the lowest sounds</text>
+      <div class="bars" role="img" aria-label="Distances: an elephant’s long swim, about 50 kilometres; the gap at lowest sea level, more than 100; the gap 42,000 years ago, about 133.">
+        <div class="bar" style="grid-template-columns:128px 1fr 62px"><span>An elephant’s long swim</span><span class="track"><span class="fill" style="display:block;width:37.6%"></span></span><span class="val">~50 km</span></div>
+        <div class="bar" style="grid-template-columns:128px 1fr 62px"><span>The gap at lowest sea level</span><span class="track"><span class="fill" style="display:block;width:75.2%"></span></span><span class="val">100+ km</span></div>
+        <div class="bar" style="grid-template-columns:128px 1fr 62px"><span>The gap 42,000 years ago</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">~133 km</span></div>
+      </div>
+    </div>
+    <figcaption>Open water between Sahul and Tanimbar, against a strong swimmer’s limit. Figures from the study as reported by ABC News and ScienceAlert.</figcaption>
+  </figure>
+  <p>A single castaway on a raft of vegetation wouldn’t explain it either. The bones appear in quantity, from two species, and wallabies show up again in much younger layers, so the animals seem to have bred and lasted. That takes several live animals of each kind, probably over more than one trip. “You don’t carry live animals across 100 kilometres of open sea by accident,” said co-author Ceri Shipton.</p>
 
-          <text x="8" y="116" class="svg-ink" font-weight="700" font-size="13">Araeoscelis</text>
-          <path d="M18 138 Q10 154 18 170" fill="none" class="svg-stroke-ink" stroke-width="2.4" stroke-dasharray="4 3"/>
-          <path d="M26 142 L110 145 L110 165 L26 168 Z" class="svg-c"/>
-          <rect x="118" y="128" width="26" height="52" rx="4" class="svg-muted" opacity=".45"/>
-          <text x="160" y="150" class="svg-ink">still thick, but loose</text>
-          <text x="160" y="168" class="svg-muted">somewhat higher sounds</text>
-          <text x="8" y="196" class="svg-muted" font-size="11">dashed: possible small eardrum</text>
-
-          <text x="8" y="226" class="svg-ink" font-weight="700" font-size="13">A modern gecko</text>
-          <path d="M18 234 Q4 264 18 294" fill="none" class="svg-stroke-ink" stroke-width="2.4"/>
-          <rect x="12" y="261" width="102" height="6" rx="3" class="svg-c"/>
-          <rect x="118" y="238" width="26" height="52" rx="4" class="svg-muted" opacity=".45"/>
-          <text x="160" y="260" class="svg-ink">slim rod, large eardrum</text>
-          <text x="160" y="278" class="svg-muted">high sounds too</text>
-        </g>
+  <h3>Why bring one?</h3>
+  <p>Nobody knows, but the obvious guess is food. Small tropical islands have few large animals to hunt, and a live wallaby is meat that doesn’t spoil. Co-author Shimona Kealy told ABC News it may have been about hunting, company, or both, and pointed to the cuscus, a possum relative: in parts of eastern Indonesia adult females are hunted while their young are kept as pets. If the plan was to stock an island with game, it is people reshaping an ecosystem to suit themselves some 30,000 years before farming.</p>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 176" role="img" aria-label="Timeline to scale from 42,000 years ago to today. Wallabies to Tanimbar 42,000 years ago; cuscus to New Ireland and wild boar to Okinawa about 24,000 to 20,000 years ago; wallabies to Raja Ampat about 12,800 years ago; wallabies to northern Maluku about 8,000 years ago.">
+        <line x1="20" y1="96" x2="320" y2="96" class="svg-stroke-rule" stroke-width="3" stroke-linecap="round"/>
+        <line x1="148.6" y1="96" x2="177.1" y2="96" class="svg-stroke-c" stroke-width="9" stroke-linecap="round"/>
+        <g class="svg-stroke-muted" stroke-width="1.2"><line x1="20" y1="52" x2="20" y2="88"/><line x1="162.9" y1="104" x2="162.9" y2="120"/><line x1="228.6" y1="52" x2="228.6" y2="88"/><line x1="262.9" y1="104" x2="262.9" y2="120"/></g>
+        <circle cx="20" cy="96" r="8" class="svg-c"/><circle cx="228.6" cy="96" r="5.5" class="svg-c"/><circle cx="262.9" cy="96" r="5.5" class="svg-c"/>
+        <g font-size="11"><text x="12" y="30" font-weight="700" class="svg-ink">42,000 years ago</text><text x="12" y="45" class="svg-ink">wallabies to Tanimbar</text>
+        <text x="228.6" y="30" text-anchor="middle" font-weight="700" class="svg-ink">12,800</text><text x="228.6" y="45" text-anchor="middle" class="svg-ink">wallabies to Raja Ampat</text>
+        <text x="154.9" y="134" text-anchor="middle" font-weight="700" class="svg-ink">24,000–20,000</text><text x="154.9" y="149" text-anchor="middle" class="svg-ink">cuscus to New Ireland,</text><text x="154.9" y="163" text-anchor="middle" class="svg-ink">boar to Okinawa</text>
+        <text x="270.9" y="134" text-anchor="middle" font-weight="700" class="svg-ink">8,000</text><text x="270.9" y="149" text-anchor="middle" class="svg-ink">wallabies to</text><text x="270.9" y="163" text-anchor="middle" class="svg-ink">north Maluku</text>
+        <text x="336" y="84" text-anchor="end" class="svg-muted">today</text></g>
       </svg>
     </div>
-    <figcaption>Schematic, not anatomical. The solid bar is the ear bone; the grey blocks are skull, with the inner ear on the right.</figcaption>
+    <figcaption>Early known cases of people taking animals to islands by sea, drawn to scale. All dates are approximate.</figcaption>
   </figure>
+  <p>It also says something about the boats. These voyagers could cross well over 100 km with live cargo and presumably do it again. And they were heading from the Australian side toward Asia, the reverse of the usual story of people moving east. Sue O’Connor, another of the authors, says the finds show movement in both directions.</p>
 
-  <p>Jenkins compares it to a piano. Most early reptiles could hear only the lowest few keys, while this one reached perhaps an octave or two higher. She is also clear that it was no great listener: high notes were still out of reach.</p>
-
-  <h3>Why hearing in air is hard</h3>
-  <p>Sound travelling through air carries very little force. The inner ear is full of fluid, and when sound in air meets fluid, nearly all of it bounces off. An eardrum solves this by collecting sound over a wide area and funnelling it, through a light bone, onto a much smaller spot. Large drum, light bone, small target: that ratio is the trick.</p>
-  <p>It is also the best argument against the new claim. Susan Evans of University College London, who wasn’t involved, told Smithsonian magazine that the proposed drum is small and the bone is large, so the system might not have passed on enough energy to be useful. She would like to see the same features in a better-preserved skull; this one, she said, looks like “roadkill”. No eardrum survives, because eardrums don’t fossilise. A hollow and a loose bone are clues to one, not proof.</p>
-
-  <h3>What it would change</h3>
-  <p>If the reading is right, it moves the origin of the modern reptile ear back by about 25 million years. Scientists think reptiles, mammals and amphibians each evolved eardrums separately, so this would be the beginning of one of several independent inventions of the same device.</p>
-
-  <ol class="timeline">
-    <li><b>About 320 million years ago</b>The group that will include reptiles, birds and mammals first appears.</li>
-    <li><b>About 315 million years ago</b>The <i>Araeoscelis</i> line splits from the one leading to modern reptiles.</li>
-    <li class="hl"><b>272 to 282 million years ago</b>The Texas animal lives, with its partly freed ear bone.</li>
-    <li><b>About 250 million years ago</b>The earliest known evidence of eardrums on the mammal side.</li>
-  </ol>
-
-  <p>Next, Jenkins plans to build a mechanical model of the ear bones to test how they would have moved, and to scan more fossils from the same period. That could answer Evans’s objection directly. The skull itself has had a short turn in public: its display at the National Museum of Natural History in Washington ends today.</p>
+  <h3>The caveats</h3>
+  <p>The site’s age comes from radiocarbon dates on charcoal and shell, which put people there from about 42,000 to 34,000 years ago. From the coverage we could read, the bones take their age from the layer they were in; we couldn’t open the full paper to check whether any were dated directly. After that the record has a gap of some 32,000 years, so the wallabies’ long survival is inferred from bones on either side of it. The team thinks they finally died out between the 17th and 19th centuries.</p>
+  <p>Kealy says human transport is the most likely explanation, but that others couldn’t be ruled out. It is also unknown who made the voyages, or whether the wallabies came with the very first settlers. Adam Brumm of Griffith University, who wasn’t involved, told ABC News it is about as close to definitive evidence as this kind of question gets.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>A skull of <i>Araeoscelis</i>, more than 270 million years old, has an ear bone that is no longer fully fused to the skull, possibly the earliest fossil sign of hearing airborne sound on land.</li>
-      <li>An eardrum works by gathering faint sound over a wide area and pressing it onto a small spot, which is how it gets past the barrier between air and the fluid of the inner ear.</li>
-      <li>The claim is contested: no eardrum is preserved, and one outside expert doubts a small drum could have driven such a bulky bone.</li>
+      <li>More than 900 wallaby fragments from Elivavan rock shelter, in layers about 42,000 years old, suggest people carried two species to the Tanimbar Islands by boat.</li>
+      <li>The crossing from Sahul, the ice-age Australia–New Guinea landmass, was about 133 km, too far for wallabies to swim, and enough animals arrived to start lasting populations.</li>
+      <li>It beats the previous record, a cuscus taken to New Ireland, by about 20,000 years; the motive is unknown and other routes aren’t fully ruled out.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among">Smithsonian scientists discover earliest fossil evidence of airborne hearing among land animals</a>
-    <span class="by">Smithsonian Institution, December 10, 2026</span>
-    <p>The museum’s account of the find, the scan and what the ear bone shows.</p>
-    <p class="more">For the dates and the outside doubts, read <a href="https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/">Smithsonian magazine’s story</a>. The paper is <a href="https://onlinelibrary.wiley.com/doi/10.1111/pala.70100">Jenkins and Sues in <i>Palaeontology</i></a>.</p>
+    <a class="t" href="https://www.abc.net.au/news/science/2026-12-04/humans-move-wallabies-islands-hunting-42000-years-ago/107446552">Humans took wallabies to Indonesian islands by boat 42,000 years ago, study suggests</a>
+    <span class="by">ABC News (Australia), December 4, 2026</span>
+    <p>The fullest account we found that is free to read, with the dating, the caveats and an outside expert’s view.</p>
+    <p class="more"><a href="https://www.sciencealert.com/wallabies-simply-dont-belong-there-scientists-discover-42000-year-old-evidence-that-humans-ferried-live-animals-across-the-sea">ScienceAlert</a> has more on the layers and the swimming question, and <a href="https://www.scimex.org/newsfeed/wallabies-the-first-animals-humans-carried-across-the-sea-42-000-years-ago">Scimex</a> has the university’s release. The paper is <a href="https://www.science.org/doi/10.1126/science.aeh5214">in <em>Science</em></a>; <a href="https://www.anthropology.net/p/wallabies-carried-by-humans-across">Anthropology.net</a> lists the bone counts and earlier cases.</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-14.html">Previous: Day 13</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-15.html">Previous: Day 14</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
+
 <script>
 (function () {
   "use strict";
   var el = function (id) { return document.getElementById(id); };
-  if (!el("zeta")) return;
+  if (!el("gv")) return;
 
-  /* |zeta(sigma + it)| by Borwein's alternating-series method; N = 70 is ample for t up to 40 */
-  var N = 70, d = [], sum = 0, term = 1 / N, i;
-  for (i = 0; i <= N; i++) {
-    if (i > 0) term *= 4 * (N + i - 1) * (N - i + 1) / ((2 * i - 1) * (2 * i));
-    sum += term;
-    d.push(N * sum);
-  }
-  var w = [], ln = [];
-  for (i = 0; i < N; i++) {
-    w.push((i % 2 ? -1 : 1) * (1 - d[i] / d[N]));
-    ln.push(Math.log(i + 1));
-  }
-  function size(s, t) {
-    var re = 0, im = 0, k, a;
-    for (k = 0; k < N; k++) {
-      a = w[k] * Math.exp(-s * ln[k]);
-      re += a * Math.cos(t * ln[k]);
-      im -= a * Math.sin(t * ln[k]);
-    }
-    var m = Math.pow(2, 1 - s), L = Math.LN2;
-    return Math.hypot(re, im) / Math.hypot(1 - m * Math.cos(t * L), m * Math.sin(t * L));
-  }
+  /* ---------- Grover simulator: one target among 16 ---------- */
+  var NS = "http://www.w3.org/2000/svg", N = 16, BASE = 100, SCALE = 84;
+  var amp, target = 10, rounds, flipped;
 
-  var zeros = [14.1347, 21.0220, 25.0109, 30.4249, 32.9351, 37.5862];
-  var X = function (t) { return 26 + t * 7.65; };
-  var Y = function (v) { return 160 - Math.min(v, 2.9) * 49; };
-  var dots = el("zeta-dots"), NS = "http://www.w3.org/2000/svg";
-  zeros.forEach(function (z) {
-    var c = document.createElementNS(NS, "circle");
-    c.setAttribute("cx", X(z).toFixed(1)); c.setAttribute("cy", "160"); c.setAttribute("r", "4.5");
-    c.setAttribute("class", "svg-ink");
-    dots.appendChild(c);
-  });
-
+  function node(tag, attrs, text) {
+    var n = document.createElementNS(NS, tag);
+    for (var a in attrs) n.setAttribute(a, attrs[a]);
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function mean() { return amp.reduce(function (s, a) { return s + a; }, 0) / N; }
+  function reset() {
+    amp = [];
+    for (var i = 0; i < N; i++) amp.push(1 / Math.sqrt(N));
+    rounds = 0; flipped = false;
+    render();
+  }
   function draw() {
-    var s = parseFloat(el("zeta-s").value), half = Math.abs(s - 0.5) < 0.001;
-    var path = "", low = 9, at = 0, t, v;
-    for (t = 0; t <= 40.001; t += 0.1) {
-      v = size(s, t);
-      if (t > 5 && v < low) { low = v; at = t; }
-      path += (path ? "L" : "M") + X(t).toFixed(1) + " " + Y(v).toFixed(1);
+    var svg = el("gv-svg");
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    svg.appendChild(node("line", { x1: 6, y1: BASE, x2: 334, y2: BASE, "class": "svg-stroke-muted", "stroke-width": 1.2 }));
+    for (var i = 0; i < N; i++) {
+      var h = Math.abs(amp[i]) * SCALE, x = 8 + i * 20.4;
+      svg.appendChild(node("rect", { x: x, y: amp[i] >= 0 ? BASE - h : BASE, width: 15, height: Math.max(h, 0.5), rx: 2, "class": i === target ? "svg-c" : "svg-muted", opacity: i === target ? 1 : 0.55 }));
+      svg.appendChild(node("text", { x: x + 7.5, y: 198, "font-size": 10, "text-anchor": "middle", "font-weight": i === target ? 700 : 400, "class": i === target ? "svg-c" : "svg-muted" }, String(i)));
     }
-    el("zeta-path").setAttribute("d", path);
-    dots.style.display = half ? "" : "none";
-    el("zeta-val").textContent = s.toFixed(2);
-    el("zeta-note").textContent = half
-      ? "Exactly one half: the curve touches zero six times, first at a height of about 14.13."
-      : "No zeros here. Past height 5, the lowest the curve gets is about " + low.toFixed(2) + ", near height " + at.toFixed(0) + ".";
+    var y = BASE - mean() * SCALE;
+    svg.appendChild(node("line", { x1: 6, y1: y, x2: 334, y2: y, "class": "svg-stroke-ink", "stroke-width": 1.5, "stroke-dasharray": "5 4" }));
+    svg.appendChild(node("text", { x: 6, y: 213, "font-size": 11, "class": "svg-muted" }, "Bars: amplitudes. Dashed line: their average. Target: " + target + "."));
   }
-  el("zeta-s").addEventListener("input", draw);
-  draw();
+  function fmt(x) { return (x < 0 ? "\u2212" : "") + Math.abs(x).toFixed(2); }
+  function render() {
+    draw();
+    var p = amp[target] * amp[target], pct = (p * 100).toFixed(1) + "%", other = amp[(target + 1) % N], t, n;
+    el("gv-f").style.width = (p * 100) + "%";
+    el("gv-v").textContent = pct;
+    el("gv-step").textContent = flipped ? "Reflect about the average" : "Flip the target\u2019s sign";
+    if (flipped) {
+      t = "Round " + (rounds + 1) + ", first half: the sign is flipped";
+      n = "That cost one query. The chance of measuring the target hasn\u2019t moved, because squaring ignores the sign, but the average is now " + fmt(mean()) + ".";
+    } else if (rounds === 0) {
+      t = "Start: every candidate is equal";
+      n = "Sixteen amplitudes of 0.25. Measuring now is a blind guess, right one time in 16.";
+    } else {
+      t = "After round " + rounds + ": target at " + fmt(amp[target]) + ", the others at " + fmt(other);
+      if (rounds < 3) n = "The chance of success is now " + pct + ". Keep going.";
+      else if (rounds === 3) n = "Stop here. This is the best moment, with " + pct + " after three queries. Try one more round to see why.";
+      else if (rounds === 4) n = "Overshot. An extra query made things worse: down to " + pct + ".";
+      else if (rounds === 5 || rounds === 6) n = "Still turning away from the target: " + pct + ". " + (rounds === 6 ? "That is worse than a blind guess." : "");
+      else n = "The chance is " + pct + ". The state keeps rotating, so the odds rise and fall in a cycle; more rounds is not the same as more certainty.";
+    }
+    el("gv-title").textContent = t;
+    el("gv-note").textContent = n;
+  }
+  el("gv-step").addEventListener("click", function () {
+    if (!flipped) { amp[target] = -amp[target]; flipped = true; }
+    else {
+      var m = mean();
+      amp = amp.map(function (a) { return 2 * m - a; });
+      flipped = false; rounds++;
+    }
+    render();
+  });
+  el("gv-reset").addEventListener("click", reset);
+  el("gv-move").addEventListener("click", function () {
+    target = (target + 1 + Math.floor(Math.random() * (N - 1))) % N;
+    reset();
+  });
+  reset();
 })();
 </script>
 </body>

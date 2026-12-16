@@ -1411,6 +1411,118 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "day": 15,
+      "mode": "learn",
+      "title": "Day 15: a search that knows when to stop, one plug for every AI tool, wallabies that went to sea",
+      "file": "editions/2026-12-16.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "grover",
+          "anchor": "quantum",
+          "title": "Grover’s algorithm finds a needle in N straws with about √N looks, if you stop on time",
+          "takeaways": [
+            "One Grover round is a query that flips the target’s sign, then a reflection of every amplitude about the average; the target, stuck below the average, grows while the rest shrink.",
+            "Each round rotates the state by a fixed angle, so the best stopping point is about (π/4)√N rounds; with 16 candidates that is 3 rounds and 96%, and a fourth drops it to 58%.",
+            "The speedup is quadratic and provably the best possible for black-box search; because the rounds run in sequence, it is not considered a practical threat to AES-128."
+          ],
+          "sources": [
+            {
+              "title": "Grover’s algorithm: analysis",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/grover-algorithm/analysis"
+            },
+            {
+              "title": "Choosing the number of iterations",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/grover-algorithm/number-of-iterations"
+            },
+            {
+              "title": "A fast quantum mechanical algorithm for database search",
+              "by": "Lov K. Grover, 1996",
+              "url": "https://arxiv.org/abs/quant-ph/9605043"
+            },
+            {
+              "title": "Quantum computers are not a threat to 128-bit symmetric keys",
+              "by": "Filippo Valsorda",
+              "url": "https://words.filippo.io/128-bits/"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "mcp",
+          "anchor": "ai",
+          "title": "MCP: write a tool once, and any AI app can use it",
+          "takeaways": [
+            "MCP is a standard between AI apps and tools: the host app creates one client per server, and they exchange JSON-RPC messages over stdio locally or HTTP remotely.",
+            "Servers offer tools (the model decides), resources (the app decides) and prompts (the user decides); the host turns the model’s tool request into a tools/call to the right server.",
+            "Since the July 2026 version MCP is stateless, with no initialize handshake or session ID; safety is still on you, because private data, untrusted content and an outbound channel in one session can leak."
+          ],
+          "sources": [
+            {
+              "title": "Architecture overview",
+              "by": "Model Context Protocol documentation",
+              "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture"
+            },
+            {
+              "title": "Understanding MCP servers",
+              "by": "Model Context Protocol documentation",
+              "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts"
+            },
+            {
+              "title": "The 2026-07-28 MCP specification",
+              "by": "Model Context Protocol blog",
+              "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+            },
+            {
+              "title": "Tool annotations",
+              "by": "Model Context Protocol blog",
+              "url": "https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "People were ferrying live wallabies across the open sea 42,000 years ago",
+          "takeaways": [
+            "More than 900 wallaby fragments from Elivavan rock shelter, in layers about 42,000 years old, suggest people carried two species to the Tanimbar Islands by boat.",
+            "The crossing from Sahul, the ice-age Australia–New Guinea landmass, was about 133 km, too far for wallabies to swim, and enough animals arrived to start lasting populations.",
+            "It beats the previous record, a cuscus taken to New Ireland, by about 20,000 years; the motive is unknown and other routes aren’t fully ruled out."
+          ],
+          "sources": [
+            {
+              "title": "Humans took wallabies to Indonesian islands by boat 42,000 years ago, study suggests",
+              "by": "ABC News (Australia)",
+              "url": "https://www.abc.net.au/news/science/2026-12-04/humans-move-wallabies-islands-hunting-42000-years-ago/107446552"
+            },
+            {
+              "title": "‘Wallabies simply don’t belong there’",
+              "by": "ScienceAlert",
+              "url": "https://www.sciencealert.com/wallabies-simply-dont-belong-there-scientists-discover-42000-year-old-evidence-that-humans-ferried-live-animals-across-the-sea"
+            },
+            {
+              "title": "Wallabies the first animals humans carried across the sea 42,000 years ago",
+              "by": "Scimex",
+              "url": "https://www.scimex.org/newsfeed/wallabies-the-first-animals-humans-carried-across-the-sea-42-000-years-ago"
+            },
+            {
+              "title": "Deliberate translocation of two wallaby species to Wallacea 42,000 years ago",
+              "by": "Kaharudin et al., Science",
+              "url": "https://www.science.org/doi/10.1126/science.aeh5214"
+            },
+            {
+              "title": "Wallabies carried by humans across the sea 42,000 years ago",
+              "by": "Anthropology.net",
+              "url": "https://www.anthropology.net/p/wallabies-carried-by-humans-across"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
