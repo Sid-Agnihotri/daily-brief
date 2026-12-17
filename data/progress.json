@@ -1523,6 +1523,123 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "day": 16,
+      "mode": "news",
+      "title": "Day 16: a qubit that admits its mistakes, hijacked build bots, a driver between AI and robots, worms that barely reshuffled",
+      "file": "editions/2026-12-17.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "D-Wave sells a 17-qubit machine whose qubits tell you when they fail",
+          "takeaways": [
+            "D-Wave, known for annealers, sold its first gate-model computer: a 17-qubit dual-rail machine for QuantumCT in New Haven, at $15 million, with no delivery date or error rates published.",
+            "A dual-rail qubit is one photon shared between two cavities, so losing the photon leaves an illegal empty state: the error is flagged, which is called an erasure.",
+            "A distance-d code is sure to fix d − 1 flagged errors but only (d − 1)/2 silent ones, so qubits that announce failures need less redundancy."
+          ],
+          "sources": [
+            {
+              "title": "QuantumCT purchases a D-Wave gate-model quantum computer for $15M",
+              "by": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/"
+            },
+            {
+              "title": "An entangling gate for dual-rail erasure qubits",
+              "by": "D-Wave, Nature, August 2026",
+              "url": "https://www.dwavequantum.com/media/visbzntb/dwave_nature_paper_2qb_gate.pdf"
+            },
+            {
+              "title": "D-Wave dual-rail erasure qubit gate in Nature",
+              "by": "Marin Ivezic, PostQuantum",
+              "url": "https://postquantum.com/quantum-research/d-wave-dual-rail-erasure-qubit-nature/"
+            }
+          ]
+        },
+        {
+          "track": "systems",
+          "anchor": "systems",
+          "title": "Two build bots were hijacked, and days later hosted Terraform went dark",
+          "takeaways": [
+            "HashiCorp suspended HCP Terraform from December 9 to 15 after unauthorized access; a small subset of customers was affected, and no root cause has been published.",
+            "CI runs the workflow file on the pushed branch, so anyone with write access can reach repository secrets without a merge; protecting main doesn’t help.",
+            "Keep deploy secrets in a GitHub environment restricted to main, delete the repository-level copies, and make cloud logins check the branch as well as the repository."
+          ],
+          "sources": [
+            {
+              "title": "Seven payloads in 80 minutes: how the HashiCorp CI attacker adapted",
+              "by": "StepSecurity",
+              "url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline"
+            },
+            {
+              "title": "HCSEC-2026-64: security update regarding HashiCorp CI systems",
+              "by": "HashiCorp",
+              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844"
+            },
+            {
+              "title": "Two HashiCorp bots pushed secret-stealing code to 12 repositories",
+              "by": "SafeDep",
+              "url": "https://safedep.io/blog/hashicorp-ci-bot-secret-theft"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "Anthropic and Arm want AI agents to run robots, with the safety limits out of the model’s hands",
+          "takeaways": [
+            "The Model Hardware Standard is a common driver that lets AI agents read, write and discover physical devices; it sits beneath MCP, which is one of three ways to reach it.",
+            "Safety limits belong in the driver, not the prompt, for the same reason input checks belong on the server: they hold no matter which model asks or what it was told.",
+            "It is still a gated preview with an unpublished spec and self-reported results, and per-device limits don’t stop two machines that are each within bounds from colliding."
+          ],
+          "sources": [
+            {
+              "title": "Anthropic wants AI agents to control physical hardware",
+              "by": "Amanda Caswell, The New Stack",
+              "url": "https://thenewstack.io/anthropic-arm-hardware-standard/"
+            },
+            {
+              "title": "Model Hardware Standard: what it is, how it works and why it matters",
+              "by": "DataNorth",
+              "url": "https://datanorth.ai/blog/model-hardware-standard-mhs-what-it-is-how-it-works-and-why-it-matters"
+            },
+            {
+              "title": "Anthropic, Arm extend AI agent control of physical devices to sensor chips and robot fleets",
+              "by": "Tech Times",
+              "url": "https://www.techtimes.com/articles/332687/20261217/anthropic-arm-extend-ai-agent-control-physical-devices-sensor-chips-robot-fleets.htm"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Two worms split 450 million years ago, and their chromosomes still match",
+          "takeaways": [
+            "Two priapulid worms separated for about 450 million years still have eight chromosomes that match one to one, in the first chromosome-scale genomes for the group.",
+            "Because their gene groups match those in jellyfish and molluscs, they show that the scrambled genomes of insects and roundworms arose separately, not from a shared ancestor.",
+            "An early priapulid duplicated its whole genome, yet only 22 living species are known, so spare genes alone don’t guarantee a burst of new forms."
+          ],
+          "sources": [
+            {
+              "title": "Dune sandworms’ real-life counterparts are amazing “genetic vaults”",
+              "by": "Queen Mary University of London",
+              "url": "https://www.eurekalert.org/news-releases/1156268"
+            },
+            {
+              "title": "Evolutionary time machines: genomes of priapulids",
+              "by": "University of St Andrews",
+              "url": "https://www.eurekalert.org/news-releases/1156106"
+            },
+            {
+              "title": "Priapulids polarize the recurring genomic evolution of Ecdysozoa",
+              "by": "Marlétaz et al., Nature",
+              "url": "https://www.nature.com/articles/s41586-026-11425-3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 16, December 17 – Daily Brief</title>
+<meta name="description" content="News day: D-Wave sells a 17-qubit computer whose qubits flag their own errors, HashiCorp restores hosted Terraform after a break-in that followed hijacked build bots, Anthropic and Arm extend a hardware standard for AI agents, and two seabed worms keep matching chromosomes for 450 million years.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="../"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="../archive.html">Archive</a><a href="../learned.html">Learned</a></nav><!--NAV:END-->
+<main>
+<header class="masthead">
+  <p class="dateline">Thursday, December 17, 2026</p>
+  <h1>Day 16: a qubit that admits its mistakes, hijacked build bots, a driver between AI and robots, worms that barely reshuffled</h1>
+  <p class="lede">A news day, with the weekly software story. D-Wave sold its first gate-model quantum computer, a 17-qubit machine whose qubits are built to announce when they fail; tap through a small demo to see why that matters. HashiCorp brought its hosted Terraform service back after more than five days offline, following an attack that began with two bot accounts pushing branches to GitHub. Anthropic and Arm want one standard way for AI agents to operate robots and sensors, with the safety limits kept away from the model. And two species of seabed worm that parted ways 450 million years ago turn out to have chromosomes that still match.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="188.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot done" style="left:62.91%"></i><i class="dot next" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">8/12</span></a><a class="row" href="#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="173.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot next" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">8/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done today" style="left:92.7%"></i></span><span class="count">16 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+</header>
+
+<!-- ============================ QUANTUM ============================ -->
+<article class="story" id="quantum" data-track="quantum">
+  <p class="kicker">Quantum computing news</p>
+  <h2>D-Wave sells a 17-qubit machine whose qubits tell you when they fail</h2>
+  <p class="dek">A Connecticut partnership will pay $15 million for D-Wave’s first gate-model computer. Seventeen qubits is tiny. The interesting part is the kind of qubit, which turns its most common error from a silent one into a flagged one.</p>
+
+  <p>On Tuesday this line looked at error correction: spread one logical qubit over many physical ones, and, if the physical ones are good enough, errors shrink as the patch grows. “Good enough” sounds like a single number. It isn’t. An error you are told about is far cheaper to fix than one you have to find, and D-Wave’s new machine is a bet on that difference.</p>
+
+  <h3>What happened</h3>
+  <p>On December 16, D-Wave said it had finished its first 17-qubit gate-model system and that QuantumCT, a public-private partnership in Connecticut, had agreed to buy one for $15 million. D-Wave will install and maintain it in New Haven. No delivery date was given.</p>
+  <p>If the name is familiar, it is probably for a different kind of machine. D-Wave built its business on <em>annealers</em>, which settle into good answers to optimisation problems and don’t run circuits of gates like the ones you have been reading. The gate-model design arrived in January, when it bought a company called Quantum Circuits. This is its first customer for that side.</p>
+
+  <h3>One photon, two boxes</h3>
+  <p>The design is called <em>dual-rail</em>. Each qubit is a pair of superconducting cavities, which are boxes that can hold a microwave photon, sharing exactly one photon between them. Photon in one box means 0, photon in the other means 1, and a superposition is a photon shared across both.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 214" role="img" aria-label="Three states of a dual-rail qubit. Photon in the left box: reads 0. Photon in the right box: reads 1. Both boxes empty: the photon was lost, neither 0 nor 1, so the error is flagged.">
+        <g font-size="13">
+          <rect x="8" y="10" width="54" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
+          <rect x="70" y="10" width="54" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
+          <circle cx="35" cy="34" r="10" class="svg-c"/>
+          <text x="142" y="31" class="svg-ink" font-weight="700">One photon, left</text>
+          <text x="142" y="49" class="svg-muted">a valid state: 0</text>
+          <rect x="8" y="80" width="54" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
+          <rect x="70" y="80" width="54" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
+          <circle cx="97" cy="104" r="10" class="svg-c"/>
+          <text x="142" y="101" class="svg-ink" font-weight="700">One photon, right</text>
+          <text x="142" y="119" class="svg-muted">a valid state: 1</text>
+          <rect x="8" y="150" width="54" height="48" rx="8" class="svg-paper svg-stroke-c" stroke-width="2" stroke-dasharray="5 4"/>
+          <rect x="70" y="150" width="54" height="48" rx="8" class="svg-paper svg-stroke-c" stroke-width="2" stroke-dasharray="5 4"/>
+          <text x="142" y="171" class="svg-c" font-weight="700">No photon at all</text>
+          <text x="142" y="189" class="svg-muted">neither 0 nor 1: flagged</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Which box counts as 0 is a convention. What matters is that an empty pair is not a legal value.</figcaption>
+  </figure>
+
+  <p>The most common thing to go wrong in these boxes is losing the photon. In an ordinary superconducting qubit, losing energy turns a 1 into a 0, which looks like a perfectly good answer. Here it leaves both boxes empty, which is no answer at all. The hardware can check whether a photon is present without asking which box it is in, so the check doesn’t destroy a superposition. An error with a known location is called an <em>erasure</em>.</p>
+  <p>It is the difference between a function that returns the wrong value and one that throws.</p>
+
+  <h3>Why knowing where is worth so much</h3>
+  <p>Here is the idea with ordinary bits. Five copies of a 1 vote on the answer. Pick a kind of damage, then tap copies to apply it.</p>
+
+  <figure id="era">
+    <div class="fig">
+      <div class="controls" style="margin-top:0" id="era-mode">
+        <button type="button" class="btn" data-v="flip">Silent flip</button>
+        <button type="button" class="btn" data-v="lost">Flagged loss</button>
+      </div>
+      <div id="era-bits" style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:14px"></div>
+      <p class="readout" id="era-votes" style="margin:12px 0 0"></p>
+      <p class="readout" id="era-note" style="margin:4px 0 0;min-height:4.6em" aria-live="polite"></p>
+      <div class="controls" style="margin-top:4px"><button type="button" class="btn" id="era-reset">Reset</button></div>
+    </div>
+    <figcaption>A toy with classical bits. Unknown qubits can’t be copied, so real codes spread one qubit over an entangled group instead, but the counting works the same way.</figcaption>
+  </figure>
+
+  <p>Three silent flips out of five defeat the vote, and you get a confident wrong answer. Flagged losses can take four of the five and the last one still tells you the truth. The general rule: a code of distance <i>d</i> is sure to fix (<i>d</i> − 1)/2 errors in unknown places, or <i>d</i> − 1 in known ones.</p>
+
+  <table class="compare">
+    <thead><tr><th>Distance</th><th>Qubits</th><th>Silent errors fixed</th><th>Flagged errors fixed</th></tr></thead>
+    <tbody>
+      <tr><td>3</td><td>17</td><td>1</td><td>2</td></tr>
+      <tr><td>5</td><td>49</td><td>2</td><td>4</td></tr>
+      <tr><td>7</td><td>97</td><td>3</td><td>6</td></tr>
+    </tbody>
+  </table>
+  <p class="note">My arithmetic, using Tuesday’s formula of 2d² − 1 qubits for a surface code. Seventeen is exactly the smallest useful patch, and 49, the next machine on D-Wave’s roadmap, is the one after it.</p>
+
+  <h3>Does the hardware behave that way?</h3>
+  <p>The best evidence is a paper D-Wave’s team published in <i>Nature</i> in August. It tested a two-qubit gate, the controlled-Z, which does the same job as the CNOT you know with a Hadamard either side. The worry was that making two qubits interact would scramble the neat error pattern. Mostly it didn’t. The gate takes about 500 nanoseconds, and most of what goes wrong is flagged:</p>
+
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="Errors per two-qubit gate: flagged loss 0.53 percent, unflagged 0.12 percent or less">
+        <div class="bar" style="grid-template-columns:86px 1fr 58px"><span>Flagged</span><span class="track"><span class="fill" style="display:block;width:88%"></span></span><span class="val">0.53%</span></div>
+        <div class="bar" style="grid-template-columns:86px 1fr 58px"><span>Unflagged</span><span class="track"><span class="fill" style="display:block;width:20%"></span></span><span class="val">≤ 0.12%</span></div>
+      </div>
+    </div>
+    <figcaption>Error per two-qubit gate in the August paper. The unflagged figure is the authors’ cautious upper estimate. Outright flips between 0 and 1 were far rarer, about 3 in a million.</figcaption>
+  </figure>
+
+  <h3>What to be careful about</h3>
+  <p>D-Wave published no error rates for the 17-qubit machine itself. It says the gates are calibrated and that tests of error-detected and error-corrected operations are under way, so the demonstration that matters hasn’t been reported yet. The paper’s forecast is bold: in simulation, each step up in size would cut errors about 27-fold. Google’s Willow measured 2.14. But the first number is a simplified model that counts only the two-qubit gate’s errors, and the second is a real chip with everything going wrong at once. They can’t be compared directly.</p>
+  <p>The paper also reports something unexplained: past about 15 gates in a row, quality falls faster than expected. D-Wave’s own target is a 10-fold cut per step, and 100 logical qubits by 2032. Seventeen qubits is easy to simulate on a laptop, so like MIT’s Google machine, this one is an instrument for learning, not for useful computing.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>D-Wave, known for annealers, sold its first gate-model computer: a 17-qubit dual-rail machine for QuantumCT in New Haven, at $15 million, with no delivery date or error rates published.</li>
+      <li>A dual-rail qubit is one photon shared between two cavities, so losing the photon leaves an illegal empty state: the error is flagged, which is called an erasure.</li>
+      <li>A distance-d code is sure to fix d − 1 flagged errors but only (d − 1)/2 silent ones, so qubits that announce failures need less redundancy.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/">QuantumCT purchases a D-Wave gate-model quantum computer for $15M</a>
+    <span class="by">The Quantum Insider, December 16, 2026</span>
+    <p>The announcement with D-Wave’s roadmap and the state of testing. It is based on the company’s press release.</p>
+    <p class="more">The error figures come from <a href="https://www.dwavequantum.com/media/visbzntb/dwave_nature_paper_2qb_gate.pdf">An entangling gate for dual-rail erasure qubits</a> (<i>Nature</i>, PDF). For a sceptical reading of it, see <a href="https://postquantum.com/quantum-research/d-wave-dual-rail-erasure-qubit-nature/">PostQuantum’s analysis</a>.</p>
+  </div>
+</article>
+
+<!-- ============================ SYSTEMS ============================ -->
+<article class="story" id="systems" data-track="systems">
+  <p class="kicker">Software engineering news</p>
+  <h2>Two build bots were hijacked, and days later hosted Terraform went dark</h2>
+  <p class="dek">HashiCorp restored its cloud Terraform service this week after more than five days offline. The trouble started with something any repository allows: pushing a new branch. If you use GitHub Actions, the lesson applies to you.</p>
+
+  <p>Terraform is how many teams set up their cloud. You describe servers, databases and DNS records in text files, and Terraform makes reality match. The hosted version, HCP Terraform, runs those changes for you. To do that it has to hold powerful things: the cloud credentials that let it create and delete infrastructure, and the <em>state</em>, a record of everything it manages, which can include passwords. A break-in there is worse than a break-in at an ordinary website.</p>
+
+  <h3>What happened</h3>
+  <ol class="timeline">
+    <li><b>December 5, 13:59 UTC</b>Two HashiCorp bot accounts on GitHub start pushing secret-stealing code to branches. Over six hours they reach 12 repositories, including Vault, Packer and the AWS, Azure and Google providers.</li>
+    <li><b>December 7</b>HashiCorp publishes a security bulletin, restricts new releases and begins replacing credentials.</li>
+    <li><b>December 9, 16:13 UTC</b>It reports unauthorized access inside HCP Terraform and suspends the service.</li>
+    <li><b>December 11</b>It says a small subset of customers was affected and has been told directly.</li>
+    <li class="hl"><b>December 15, 05:33 UTC</b>Service is fully restored, with automatic applying of changes switched off for everyone until they turn it back on.</li>
+  </ol>
+  <p>HashiCorp says it has found no evidence that any published release was tampered with or that its release-signing key was taken, and that software customers run themselves wasn’t part of the HCP Terraform access. It hasn’t given a root cause, said what the intruders read, or spelled out how the two events connect. How the first bot’s credentials were stolen is also unknown.</p>
+
+  <h3>The way in: any branch will do</h3>
+  <p>What the bots did is well documented, because it happened in public repositories. Continuous integration, or CI, means a server runs your tests and builds on every push. Those jobs often need secrets: a token to publish a package, a key to deploy. A workflow file in the repository says what to run, and here is the catch. The file that runs is the one <em>on the branch you pushed</em>.</p>
+  <p>So an account with write access doesn’t need anything merged. It can push a new branch whose workflow says “send me the secrets”, and CI obliges. Branch protection guards <code>main</code>; it does nothing about a branch created a minute ago. The bots deleted many of theirs within minutes, and no default branch ever changed.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 356" role="img" aria-label="Flow of the attack. A hijacked bot pushes a new branch. Branch protection on main is never involved. CI runs the workflow file from that branch. The job receives the repository's secrets. The secrets leave by network request, build artifact or log. An environment rule between the job and the secrets would have stopped it.">
+        <g font-size="13">
+          <rect x="8" y="8" width="206" height="44" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="20" y="35" class="svg-ink">Hijacked bot pushes a branch</text>
+          <line x1="60" y1="52" x2="60" y2="88" class="svg-stroke-c" stroke-width="3"/>
+          <path d="M54 82 L60 91 L66 82 Z" class="svg-c"/>
+          <text x="78" y="75" class="svg-muted" font-size="12">no review, no merge needed</text>
+          <rect x="8" y="92" width="206" height="44" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="20" y="119" class="svg-ink">CI runs that branch’s workflow</text>
+          <line x1="60" y1="136" x2="60" y2="212" class="svg-stroke-c" stroke-width="3"/>
+          <path d="M54 206 L60 215 L66 206 Z" class="svg-c"/>
+          <line x1="30" y1="172" x2="90" y2="172" class="svg-stroke-ink" stroke-width="3" stroke-dasharray="6 4"/>
+          <text x="100" y="168" class="svg-ink" font-size="12" font-weight="700">The missing gate</text>
+          <text x="100" y="184" class="svg-muted" font-size="12">“is this branch allowed secrets?”</text>
+          <rect x="8" y="216" width="206" height="44" rx="8" class="svg-c" opacity=".16"/>
+          <rect x="8" y="216" width="206" height="44" rx="8" fill="none" class="svg-stroke-c" stroke-width="1.4"/>
+          <text x="20" y="243" class="svg-ink">Job is handed the secrets</text>
+          <line x1="60" y1="260" x2="60" y2="296" class="svg-stroke-c" stroke-width="3"/>
+          <path d="M54 290 L60 299 L66 290 Z" class="svg-c"/>
+          <rect x="8" y="300" width="324" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="20" y="320" class="svg-ink">They leave by web request, saved build</text>
+          <text x="20" y="338" class="svg-ink">file, or the public job log</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>The path, simplified from the public analyses. All three exits at the bottom were used.</figcaption>
+  </figure>
+
+  <h3>An attacker who debugged</h3>
+  <p>StepSecurity reconstructed the first 80 minutes and found the attacker changing technique six times. Early payloads that dumped every secret at once were held for approval. So the attacker asked for secrets by name instead, and the names were sitting in HashiCorp’s public workflow files. Later payloads made no outbound requests at all. They saved the secrets as build artifacts, where they could be downloaded.</p>
+  <p>Some hiding places will look uncomfortably familiar. One was a Go function that runs whenever a package is loaded, so simply running the tests was enough. Another was <code>next.config.ts</code> in HashiCorp’s developer portal, a Next.js site. That file is code, and it runs at build time, including in a preview build. StepSecurity says the build ran; a second firm, SafeDep, doesn’t list it among the confirmed thefts.</p>
+
+  <h3>What would have stopped it</h3>
+  <table class="compare">
+    <thead><tr><th>Control</th><th>What it does here</th></tr></thead>
+    <tbody>
+      <tr><td>Secrets in an environment, limited to <code>main</code></td><td>A job on a stray branch can ask, but GitHub refuses. This is the missing gate above.</td></tr>
+      <tr><td>Cloud logins that check the branch</td><td>CI can swap a signed identity token (OIDC) for short-lived cloud access. The cloud side should check which branch asked, not just which repository.</td></tr>
+      <tr><td>Bots barred from workflow files</td><td>A bot that syncs docs has no reason to edit <code>.github/workflows</code> on any branch.</td></tr>
+      <tr><td>Outbound allow-list</td><td>Build jobs may reach the package registry, not an arbitrary address. Doesn’t stop the artifact trick.</td></tr>
+    </tbody>
+  </table>
+  <p>The first row is the one to do today. In GitHub, create an environment under the repository settings, restrict it to your main branch, move the deploy secrets into it, and name it in the job. (On private repositories this needs a paid GitHub plan.)</p>
+  <div class="fig" style="margin:16px 0"><pre style="margin:0;overflow-x:auto;font:13px/1.55 var(--mono)">jobs:
+  deploy:
+    environment: production
+    runs-on: ubuntu-latest</pre></div>
+  <p>Check whether those same secrets still exist at repository level, where every branch can see them. Moving a secret only helps if you delete the original. The same question is worth asking of preview deployments: do they get production keys?</p>
+
+  <h3>The bigger lesson</h3>
+  <p>The December 10 stop on this line showed an <code>Authorization</code> header carrying a token. A server that receives a valid token has no idea who is holding it. That is why HashiCorp’s clean-up was so broad: it replaced cloud, internal and source-control credentials, rebuilt its hosting and deployment infrastructure, and removed every bot from its GitHub organization. When you can’t tell which keys were copied, you have to change them all.</p>
+  <p>If you use HCP Terraform yourself, extended audit logs reach back to November 26, but only until December 28. After that the usual 14 days applies, so look soon.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>HashiCorp suspended HCP Terraform from December 9 to 15 after unauthorized access; a small subset of customers was affected, and no root cause has been published.</li>
+      <li>CI runs the workflow file on the pushed branch, so anyone with write access can reach repository secrets without a merge; protecting main doesn’t help.</li>
+      <li>Keep deploy secrets in a GitHub environment restricted to main, delete the repository-level copies, and make cloud logins check the branch as well as the repository.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline">Seven payloads in 80 minutes: how the HashiCorp CI attacker adapted</a>
+    <span class="by">StepSecurity, December 2026</span>
+    <p>The wave-by-wave reconstruction, with a clear list of what remains unknown. StepSecurity sells CI security tools, so weigh its product advice accordingly.</p>
+    <p class="more">The official record is <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844">HashiCorp’s bulletin HCSEC-2026-64</a>, last updated December 15. For what was taken from each repository, see <a href="https://safedep.io/blog/hashicorp-ci-bot-secret-theft">SafeDep’s evidence table</a>.</p>
+  </div>
+</article>
+
+<!-- ============================ AI ============================ -->
+<article class="story" id="ai" data-track="ai">
+  <p class="kicker">AI news</p>
+  <h2>Anthropic and Arm want AI agents to run robots, with the safety limits out of the model’s hands</h2>
+  <p class="dek">The Model Hardware Standard is a proposed common driver for physical devices. This week it grew from single lab instruments to fleets of machines and tiny sensor chips. Its best idea is one every web developer already knows.</p>
+
+  <p>Yesterday’s stop was MCP: write a tool once, and any AI app can use it. But an MCP server for, say, a lab centrifuge still has to speak the centrifuge’s own language, and every maker has invented a different one. The Model Hardware Standard, or MHS, is an attempt to fix the layer underneath.</p>
+
+  <h3>What happened</h3>
+  <p>Anthropic opened a limited research preview of MHS on August 27, aimed at science labs and advanced manufacturers. On December 16 it named Arm, whose chip designs are in most phones, as a leading co-developer. Two things are new. MHS can now cover whole networks of devices, so an agent can find and coordinate robots and cameras from different makers. And it can run on very small chips: in one example a temperature sensor’s own chip runs it and answers an agent directly, with no computer in between.</p>
+  <p>The list of partners needs reading with care. Universal Robots has already used MHS to let agents program its robot arms. Infineon is working on chip support and AWS on its open-source agent toolkit. NXP and Oracle are, in the announcement’s terms, exploring.</p>
+
+  <h3>How it fits together</h3>
+  <p>Every device gets a driver with a very small vocabulary: <em>read</em> a value, <em>write</em> a value, and <em>discover</em> what is on the network. Beside it sits a reference file describing what the device can measure, what can be adjusted, how far, and physical facts code wouldn’t know, such as how much an arm weighs. The owner can write those facts in plain language. An agent reads the file before acting, much as a model reads a tool’s description.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 334" role="img" aria-label="Four layers. The agent decides what to try. It reaches the driver by MCP, command line or a code file. The MHS driver offers read, write and discover and enforces the limits, so an out-of-range command stops there. Below it is the device: a robot, laser or sensor.">
+        <g font-size="13">
+          <rect x="8" y="8" width="324" height="46" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="20" y="28" class="svg-ink" font-weight="700">AI agent</text>
+          <text x="20" y="45" class="svg-muted" font-size="12">decides what to try; can be wrong</text>
+          <line x1="90" y1="54" x2="90" y2="88" class="svg-stroke-muted" stroke-width="2"/>
+          <line x1="230" y1="54" x2="230" y2="88" class="svg-stroke-muted" stroke-width="2"/>
+          <rect x="8" y="88" width="324" height="46" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.4" stroke-dasharray="5 4"/>
+          <text x="20" y="108" class="svg-ink" font-weight="700">MCP, command line or code file</text>
+          <text x="20" y="125" class="svg-muted" font-size="12">three ways to send the same request</text>
+          <line x1="90" y1="134" x2="90" y2="172" class="svg-stroke-muted" stroke-width="2"/>
+          <line x1="230" y1="134" x2="230" y2="172" class="svg-stroke-muted" stroke-width="2"/>
+          <text x="84" y="158" text-anchor="end" class="svg-muted" font-size="12">within limits</text>
+          <text x="238" y="158" class="svg-muted" font-size="12">too far</text>
+          <rect x="8" y="172" width="324" height="64" rx="8" class="svg-c" opacity=".16"/>
+          <rect x="8" y="172" width="324" height="64" rx="8" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
+          <text x="104" y="198" class="svg-ink" font-weight="700">MHS driver</text>
+          <text x="104" y="217" class="svg-ink" font-size="12">checks limits</text>
+          <line x1="90" y1="172" x2="90" y2="274" class="svg-stroke-muted" stroke-width="2"/>
+          <path d="M84 268 L90 278 L96 268 Z" class="svg-muted"/>
+          <line x1="230" y1="172" x2="230" y2="192" class="svg-stroke-muted" stroke-width="2"/>
+          <path d="M222 192 L238 208 M238 192 L222 208" class="svg-stroke-c" stroke-width="3.5" stroke-linecap="round"/>
+          <text x="248" y="205" class="svg-c" font-weight="700">refused</text>
+          <rect x="8" y="280" width="324" height="46" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="20" y="300" class="svg-ink" font-weight="700">Device</text>
+          <text x="20" y="317" class="svg-muted" font-size="12">robot arm, laser, thermometer</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Simplified from published descriptions. MCP is one door into the driver, not a rival to it.</figcaption>
+  </figure>
+
+  <h3>The good idea: validate on the server</h3>
+  <p>You could tell a model “never move the arm faster than this” in its prompt. It would usually comply. But day 9’s stop on prompting covered what a prompt is: text that shifts probabilities. A long conversation, a hostile document or a different app can make the rule vanish.</p>
+  <p>You have met this before. A form that checks input in the browser is being helpful, and a server that trusts the browser’s check is a bug. MHS puts the limit in the driver, so it holds for every caller, whatever model is asking and however it was persuaded.</p>
+
+  <table class="compare">
+    <thead><tr><th></th><th>Limit in the prompt</th><th>Limit in the driver</th></tr></thead>
+    <tbody>
+      <tr><td>Web equivalent</td><td>Form validation</td><td>Server validation</td></tr>
+      <tr><td>Applies to</td><td>One agent, one session</td><td>Every caller</td></tr>
+      <tr><td>If the model is tricked</td><td>May be ignored</td><td>Command still refused</td></tr>
+      <tr><td>Can’t help with</td><td>Most things</td><td>Bad plans made of allowed moves</td></tr>
+    </tbody>
+  </table>
+
+  <p>In a test at Carnegie Mellon, researchers set up six faults on purpose, such as a missing sample plate and an emergency stop left on. All six were blocked before anything moved.</p>
+
+  <h3>Where it runs out</h3>
+  <p>That last table row is the hard part. Two robot arms can each stay inside their own limits and still collide. The New Stack points to coordination in a shared workspace as a gap. In an AWS demonstration, two arms filling one container both moved at once unless the planning agent was told to take turns. That rule lived in the instructions, which is where we just said rules shouldn’t live.</p>
+  <p>Models also misread the physical world. At Genentech, Claude kept retrying a failed pipetting step, treating it as a software problem, until researchers explained that the liquid had bubbles in it. And if the limit written in the file is wrong, the driver will enforce the wrong limit faithfully.</p>
+
+  <h3>How much to believe</h3>
+  <p>The strongest results come from the partners and Anthropic, without published methods. QuEra, which builds quantum computers from neutral atoms, reported that automatic recovery of a laser went from working 58% of the time to 99.3% over 700 blind trials. It is an encouraging figure, and it ties neatly to the December 9 story about an agent tuning a quantum chip. It is still self-reported.</p>
+  <p>The specification isn’t public either, so outsiders can’t check how the limits are enforced. Anthropic says it will open-source MHS but gives no date. It also says 46 times more groups asked to join than it expected, without saying how many it expected. Factories already have standards of their own, such as OPC UA, and analysts at ABI Research argue that AI’s unpredictability sits badly with the repeatable results a factory needs. They expect MHS to start as a communications layer with people still in the loop.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>The Model Hardware Standard is a common driver that lets AI agents read, write and discover physical devices; it sits beneath MCP, which is one of three ways to reach it.</li>
+      <li>Safety limits belong in the driver, not the prompt, for the same reason input checks belong on the server: they hold no matter which model asks or what it was told.</li>
+      <li>It is still a gated preview with an unpublished spec and self-reported results, and per-device limits don’t stop two machines that are each within bounds from colliding.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://thenewstack.io/anthropic-arm-hardware-standard/">Anthropic wants AI agents to control physical hardware</a>
+    <span class="by">Amanda Caswell, The New Stack, December 16, 2026</span>
+    <p>The clearest account of the announcement, including the coordination gap. The site discloses that its owner, Insight Partners, has invested in Anthropic.</p>
+    <p class="more">For how the driver works and the lab results, read <a href="https://datanorth.ai/blog/model-hardware-standard-mhs-what-it-is-how-it-works-and-why-it-matters">DataNorth’s guide</a>. For partner status and the doubters, see <a href="https://www.techtimes.com/articles/332687/20261217/anthropic-arm-extend-ai-agent-control-physical-devices-sensor-chips-robot-fleets.htm">Tech Times</a>.</p>
+  </div>
+</article>
+
+<!-- ============================ WILDCARD ============================ -->
+<article class="story" id="wildcard" data-track="wildcard">
+  <p class="kicker">Wildcard</p>
+  <h2>Two worms split 450 million years ago, and their chromosomes still match</h2>
+  <p class="dek">Priapulids, better known as penis worms, burrow in the seabed and look much like their Cambrian ancestors. Their first full genomes show the inside has barely been rearranged either, which makes them a rare window on the ancestor of every insect, spider and crab.</p>
+
+  <p>The nickname is about the shape. Priapulids are marine worms, from 0.2 millimetres to 39 centimetres long, that push through the sediment hunting slow prey such as bristle worms. They first appear in the fossil record about 540 million years ago, and only 22 living species are known. Yesterday, in <i>Nature</i>, an international team published the first priapulid genomes assembled all the way to whole chromosomes.</p>
+
+  <h3>What they found</h3>
+  <p>The team sequenced two species from Swedish waters: <i>Halicryptus spinulosus</i> from the east coast, and <i>Priapulus caudatus</i>, trawled from a fjord on the west. Collecting them meant winter boat trips that might yield a handful of worms in two or three hours.</p>
+  <p>The two lineages have been separate for about 450 million years, roughly twice as long as there have been dinosaurs or birds. One has 13 chromosomes and the other 14. Eight of them still pair off one to one.</p>
+  <p>That is unusual. Over time chromosomes break, fuse and swap pieces, and genes that were neighbours drift apart. Arthropods (insects and their kin) and roundworms have done so much of this that their chromosomes look shuffled. The priapulids have kept large groups of genes together, and the same groups turn up in jellyfish, molluscs and sponges.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 300" role="img" aria-label="Schematic of gene groups A, B, C and D. In the ancient ancestor each group sits on its own chromosome. In both priapulids the groups are still intact. In many insects and roundworms pieces of all four groups are mixed across chromosomes.">
+        <defs>
+          <pattern id="wp1" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" class="svg-paper"/><rect width="2.4" height="6" class="svg-c"/></pattern>
+          <pattern id="wp2" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" class="svg-paper"/><circle cx="3.5" cy="3.5" r="1.7" class="svg-c"/></pattern>
+        </defs>
+        <g font-size="13">
+          <text x="8" y="18" class="svg-ink" font-weight="700">Ancient ancestor</text>
+          <g id="wset">
+            <rect x="8" y="28" width="74" height="22" rx="11" class="svg-c"/>
+            <rect x="91" y="28" width="74" height="22" rx="11" fill="url(#wp1)" class="svg-stroke-c" stroke-width="1.4"/>
+            <rect x="174" y="28" width="74" height="22" rx="11" fill="url(#wp2)" class="svg-stroke-c" stroke-width="1.4"/>
+            <rect x="257" y="28" width="74" height="22" rx="11" class="svg-paper svg-stroke-c" stroke-width="1.4"/>
+          </g>
+          <text x="8" y="84" class="svg-ink" font-weight="700">Priapulid one</text>
+          <use href="#wset" y="66"/>
+          <text x="8" y="150" class="svg-ink" font-weight="700">Priapulid two, 450 million years apart</text>
+          <use href="#wset" y="132"/>
+          <text x="8" y="216" class="svg-ink" font-weight="700">Many insects and roundworms</text>
+          <g class="svg-stroke-c" stroke-width="1.4">
+            <rect x="8" y="226" width="26" height="22" class="svg-c"/><rect x="34" y="226" width="30" height="22" fill="url(#wp2)"/><rect x="64" y="226" width="20" height="22" class="svg-paper"/><rect x="84" y="226" width="22" height="22" fill="url(#wp1)"/>
+            <rect x="120" y="226" width="24" height="22" fill="url(#wp1)"/><rect x="144" y="226" width="22" height="22" class="svg-c"/><rect x="166" y="226" width="30" height="22" class="svg-paper"/><rect x="196" y="226" width="22" height="22" fill="url(#wp2)"/>
+            <rect x="232" y="226" width="22" height="22" class="svg-paper"/><rect x="254" y="226" width="26" height="22" fill="url(#wp1)"/><rect x="280" y="226" width="24" height="22" class="svg-c"/><rect x="304" y="226" width="27" height="22" fill="url(#wp2)"/>
+          </g>
+          <text x="8" y="274" class="svg-muted" font-size="12">Each fill is one group of genes that began</text>
+          <text x="8" y="291" class="svg-muted" font-size="12">together on the same chromosome.</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Schematic only: four invented groups, not real chromosome maps. It leaves out the duplication described below.</figcaption>
+  </figure>
+
+  <h3>Why a tidy worm is useful</h3>
+  <p>Priapulids belong to the Ecdysozoa, the animals that grow by shedding their skin. The group holds insects, spiders, crabs and roundworms, and so includes most known animal species. Two of biology’s favourite lab animals, the fruit fly and the worm <i>C. elegans</i>, are in it too.</p>
+  <p>If you only compare flies with roundworms, you find two scrambled genomes and can’t tell who scrambled what, or when. It is like working out a codebase’s original design from two forks that were both heavily refactored. A third fork that hardly changed settles it. Where priapulids agree with jellyfish and molluscs, the arrangement must be the old one. By that test, the shuffling and gene loss in insects and roundworms mostly happened separately in each line, again and again, and wasn’t inherited from a shared messy ancestor.</p>
+
+  <h3>The twist: a big change that changed little</h3>
+  <p>The worms are not frozen in time, though. The genomes also show that an early priapulid duplicated its entire genome. The evidence is that some of those ancient gene groups now sit on more than one chromosome.</p>
+  <p>Copying a whole genome hands evolution a set of spare parts, and the same thing happened early in our own vertebrate line. It has long been a popular explanation for why vertebrates became so varied. Priapulids had the spare parts too, and half a billion years later there are 22 known species, all still recognisably the same sort of worm. Alexandre de Mendoza of Queen Mary University of London, one of the authors, says the extra material is probably useful but not enough by itself. Opportunity matters as well.</p>
+
+  <table class="compare">
+    <thead><tr><th></th><th>Vertebrates</th><th>Priapulids</th></tr></thead>
+    <tbody>
+      <tr><td>Copied whole genome</td><td>Yes, early on</td><td>Yes, early on</td></tr>
+      <tr><td>Known living species</td><td>Tens of thousands</td><td>22</td></tr>
+      <tr><td>Body plans</td><td>Fish to bats to whales</td><td>Burrowing worm</td></tr>
+    </tbody>
+  </table>
+
+  <p>Nobody knows why they changed so little. De Mendoza suggests a mix of lifestyle, generation time and the way they develop. One caution on the headlines: some say the genome has been “stable for 540 million years”. That figure is the age of the group’s fossils. What the genomes show directly is two species keeping matching chromosomes for about 450 million years, with a duplication somewhere further back.</p>
+  <p>Next the team wants to see how the worms’ genes switch on and off as they grow, and to study their nervous systems for hints about how complex brains began.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Two priapulid worms separated for about 450 million years still have eight chromosomes that match one to one, in the first chromosome-scale genomes for the group.</li>
+      <li>Because their gene groups match those in jellyfish and molluscs, they show that the scrambled genomes of insects and roundworms arose separately, not from a shared ancestor.</li>
+      <li>An early priapulid duplicated its whole genome, yet only 22 living species are known, so spare genes alone don’t guarantee a burst of new forms.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.eurekalert.org/news-releases/1156268">Dune sandworms’ real-life counterparts are amazing “genetic vaults”</a>
+    <span class="by">Queen Mary University of London, December 16, 2026</span>
+    <p>The university’s account of the fieldwork, the chromosomes and the duplication. I worked from this and the release below; the paper itself wasn’t open to me.</p>
+    <p class="more">A partner university’s version is <a href="https://www.eurekalert.org/news-releases/1156106">from the University of St Andrews</a>. The paper is <a href="https://www.nature.com/articles/s41586-026-11425-3">Priapulids polarize the recurring genomic evolution of Ecdysozoa</a>, <i>Nature</i>, 2026.</p>
+  </div>
+</article>
+
+<!--FOOT:START--><footer class="edfoot"><a href="../editions/2026-12-16.html">Previous: Day 15</a><a href="../archive.html">All editions</a></footer><!--FOOT:END-->
+</main>
+<script>
+(function () {
+  "use strict";
+  var el = function (id) { return document.getElementById(id); };
+  if (!el("era")) return;
+  var N = 5, mode = "flip", bits = [], cells = [], i;
+  var modeBtns = [].slice.call(el("era-mode").querySelectorAll("button"));
+  function words(n) { return ["none", "one", "two", "three", "four", "five"][n]; }
+
+  function render() {
+    var flips = 0, lost = 0;
+    modeBtns.forEach(function (b) {
+      var on = b.getAttribute("data-v") === mode;
+      b.classList.toggle("solid", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    cells.forEach(function (c, k) {
+      var s = bits[k];
+      if (s === "flip") flips++;
+      if (s === "lost") lost++;
+      c.textContent = s === "flip" ? "0" : s === "lost" ? "?" : "1";
+      c.style.borderStyle = s === "lost" ? "dashed" : "solid";
+      c.style.background = s === "flip" ? "var(--c)" : "transparent";
+      c.style.color = s === "flip" ? "var(--surface)" : "var(--ink)";
+      c.setAttribute("aria-label", "Copy " + (k + 1) + ": " + (s === "flip" ? "flipped to 0" : s === "lost" ? "lost, flagged" : "correct, 1"));
+    });
+    var right = N - flips - lost, note;
+    el("era-votes").innerHTML = "Votes for 1: <b>" + right + "</b> &nbsp; Votes for 0: <b>" + flips + "</b> &nbsp; Ignored: <b>" + lost + "</b>";
+    if (!flips && !lost) note = "All five agree. Tap a copy to damage it.";
+    else if (right > flips) note = "Decoded as 1, which is correct. " + (flips ? "The wrong votes are outnumbered." : "The decoder skips the flagged copies and trusts what is left.");
+    else if (right === flips) note = right ? "A tie. The decoder can only guess." : "Nothing left to vote. At least you know the value is gone.";
+    else note = "Decoded as 0, which is wrong, and nothing warned you: " + words(flips) + " silent flips outvote the truth.";
+    el("era-note").textContent = note;
+  }
+
+  for (i = 0; i < N; i++) (function (k) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.style.cssText = "font:700 22px/1 var(--sans);height:54px;border:2px solid var(--c);border-radius:10px;cursor:pointer;padding:0";
+    b.addEventListener("click", function () { bits[k] = bits[k] === mode ? "ok" : mode; render(); });
+    bits.push("ok"); cells.push(b); el("era-bits").appendChild(b);
+  })(i);
+  modeBtns.forEach(function (b) {
+    b.addEventListener("click", function () { mode = b.getAttribute("data-v"); render(); });
+  });
+  el("era-reset").addEventListener("click", function () { bits = bits.map(function () { return "ok"; }); render(); });
+  render();
+})();
+</script>
+</body>
+</html>
