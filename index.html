@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 16, December 17 – Daily Brief</title>
-<meta name="description" content="News day: D-Wave sells a 17-qubit computer whose qubits flag their own errors, HashiCorp restores hosted Terraform after a break-in that followed hijacked build bots, Anthropic and Arm extend a hardware standard for AI agents, and two seabed worms keep matching chromosomes for 450 million years.">
+<title>Day 17, December 18 – Daily Brief</title>
+<meta name="description" content="Learn day: how Shor’s algorithm turns factoring into finding a period and why that breaks RSA, how AI agents run tools in a loop until they decide they’re done, and a Colorado shrew that is the first new US land mammal since 1938.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,433 +16,385 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Thursday, December 17, 2026</p>
-  <h1>Day 16: a qubit that admits its mistakes, hijacked build bots, a driver between AI and robots, worms that barely reshuffled</h1>
-  <p class="lede">A news day, with the weekly software story. D-Wave sold its first gate-model quantum computer, a 17-qubit machine whose qubits are built to announce when they fail; tap through a small demo to see why that matters. HashiCorp brought its hosted Terraform service back after more than five days offline, following an attack that began with two bot accounts pushing branches to GitHub. Anthropic and Arm want one standard way for AI agents to operate robots and sensors, with the safety limits kept away from the model. And two species of seabed worm that parted ways 450 million years ago turn out to have chromosomes that still match.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="188.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot done" style="left:62.91%"></i><i class="dot next" style="left:71.52%"></i><i class="dot" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">8/12</span></a><a class="row" href="#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="173.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot next" style="left:65.78%"></i><i class="dot" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">8/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done today" style="left:92.7%"></i></span><span class="count">16 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Friday, December 18, 2026</p>
+  <h1>Day 17: a rhythm that breaks codes, a model that runs its own loop, a shrew lighter than a nickel</h1>
+  <p class="lede">A learn day. On the quantum line, Shor’s algorithm: factoring a number turns out to be the same as finding how often a sequence repeats, and a quantum computer can pick up that rhythm through interference. A small factoring machine lets you run the classical half yourself. On the AI line, agents: day 13’s tool call, repeated in a loop with the model choosing each step, plus the limits that keep it from running forever. And in the wildcard, a Colorado shrew about the length of your thumb is the first new land mammal found in the United States since 1938.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="214.5" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot done" style="left:62.91%"></i><i class="dot done today" style="left:71.52%"></i><i class="dot next" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">9/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="197.3" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot done today" style="left:65.78%"></i><i class="dot next" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">9/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">17 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing news</p>
-  <h2>D-Wave sells a 17-qubit machine whose qubits tell you when they fail</h2>
-  <p class="dek">A Connecticut partnership will pay $15 million for D-Wave’s first gate-model computer. Seventeen qubits is tiny. The interesting part is the kind of qubit, which turns its most common error from a silent one into a flagged one.</p>
+  <p class="kicker">Quantum computing, stop 9 of 12</p>
+  <h2>Shor’s algorithm factors numbers by finding a rhythm, and that is what breaks RSA</h2>
+  <p class="dek">Hidden inside every factoring problem is a sequence that repeats. A quantum computer can detect how often it repeats; everything else is arithmetic a laptop can do.</p>
 
-  <p>On Tuesday this line looked at error correction: spread one logical qubit over many physical ones, and, if the physical ones are good enough, errors shrink as the patch grows. “Good enough” sounds like a single number. It isn’t. An error you are told about is far cheaper to fix than one you have to find, and D-Wave’s new machine is a bet on that difference.</p>
+  <p>Two days ago, Grover’s algorithm searched a haystack with no structure and got a square-root speedup, which is provably the best possible there. Shor’s algorithm is the opposite case. It goes after a problem that has hidden structure and gets an exponential speedup. Peter Shor, then at Bell Labs, published it in 1994, together with a second algorithm for a related problem called the discrete logarithm.</p>
+  <p>Those two problems hold up most of today’s public-key cryptography. An RSA public key contains a large number <i>N</i> that is two primes multiplied together. Multiplying is easy; recovering the primes from <i>N</i> is what nobody can do in a reasonable time. Elliptic-curve keys and Diffie–Hellman rest on discrete logarithms. A large enough quantum computer running Shor breaks both, and with them the key exchange and signatures behind HTTPS.</p>
+  <p>Today’s guide is Scott Aaronson’s 2007 blog post “Shor, I’ll do it,” written to explain the algorithm to a magazine journalist without any of the usual notation. IBM Quantum Learning’s Shor module fills in the steps.</p>
 
-  <h3>What happened</h3>
-  <p>On December 16, D-Wave said it had finished its first 17-qubit gate-model system and that QuantumCT, a public-private partnership in Connecticut, had agreed to buy one for $15 million. D-Wave will install and maintain it in New Haven. No delivery date was given.</p>
-  <p>If the name is familiar, it is probably for a different kind of machine. D-Wave built its business on <em>annealers</em>, which settle into good answers to optimisation problems and don’t run circuits of gates like the ones you have been reading. The gate-model design arrived in January, when it bought a company called Quantum Circuits. This is its first customer for that side.</p>
+  <h3>Step one: factoring is secretly about a repeating sequence</h3>
+  <p>Take a number <i>a</i> and keep multiplying it by itself, keeping only the remainder after dividing by <i>N</i>. With <i>a</i> = 2 and <i>N</i> = 15 you get 2, 4, 8, 1, then 2, 4, 8, 1 again. The sequence repeats every 4 steps. With <i>N</i> = 21 it goes 2, 4, 8, 16, 11, 1 and repeats every 6. That repeat length is called the <em>period</em>, or the order of <i>a</i>, written <i>r</i>.</p>
+  <p>The period gives the factors away. Suppose <i>r</i> is even, and call <i>x</i> the value halfway through the cycle, <i>a</i><sup><i>r</i>/2</sup> with the remainder taken. Then <i>x</i>² leaves remainder 1, so <i>x</i>² − 1 = (<i>x</i> − 1)(<i>x</i> + 1) is a multiple of <i>N</i>. As long as <i>x</i> isn’t <i>N</i> − 1, neither bracket is a multiple of <i>N</i> on its own, so each one shares a factor with it. Euclid’s greatest-common-divisor method, which is fast even for huge numbers, pulls that factor out. For 15: <i>r</i> = 4, <i>x</i> = 2² = 4, and gcd(3, 15) = 3, gcd(5, 15) = 5.</p>
+  <p>If <i>r</i> comes out odd, or <i>x</i> lands on <i>N</i> − 1, you pick another <i>a</i>. For a number made of two different odd primes, like an RSA key, a random <i>a</i> works at least half the time. Try it.</p>
 
-  <h3>One photon, two boxes</h3>
-  <p>The design is called <em>dual-rail</em>. Each qubit is a pair of superconducting cavities, which are boxes that can hold a microwave photon, sharing exactly one photon between them. Photon in one box means 0, photon in the other means 1, and a superposition is a photon shared across both.</p>
+  <figure class="stepper" id="fm">
+    <div class="fig">
+      <div class="controls" style="margin-top:0" role="group" aria-label="Number to factor">
+        <span>Factor</span>
+        <button type="button" class="btn solid" data-n="15">15</button>
+        <button type="button" class="btn" data-n="21">21</button>
+        <button type="button" class="btn" data-n="33">33</button>
+        <button type="button" class="btn" data-n="35">35</button>
+      </div>
+      <svg viewBox="0 0 340 112" role="img" aria-label="The powers of a, with the remainder after dividing by N, shown as a row of numbers until the sequence returns to 1." id="fm-svg" style="margin-top:10px"></svg>
+      <div class="controls">
+        <button type="button" class="btn solid" id="fm-next">Try the next a</button>
+        <button type="button" class="btn" id="fm-rand">Random a</button>
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="fm-title"></h4>
+        <p id="fm-note"></p>
+      </div>
+    </div>
+    <figcaption>The classical half of Shor’s algorithm, computed exactly in your browser. Here the period is found by brute force, which is fine for two-digit numbers and hopeless for a 617-digit RSA key. That one step is the quantum computer’s job.</figcaption>
+  </figure>
+
+  <p>So why can’t an ordinary computer do it? Computing any single power is quick, by squaring repeatedly. The trouble is that the period can be almost as large as <i>N</i> itself, and an RSA-2048 key is a 617-digit number. Walking the sequence until it repeats is out of the question, and no known classical shortcut finds the period efficiently.</p>
+
+  <h3>Step two: the quantum part hears the period</h3>
+  <p>Aaronson’s analogy is a wall of clocks. Each clock’s hand goes around at a different speed. Under each clock is a board with a pin, and every morning when you wake up, you nudge each pin an inch in the direction its clock’s hand is pointing. If your wake-up times repeat every 26 hours, the pins under most clocks wander in circles and get nowhere. But the pin under the clock that turns once every 26 hours sees its hand in the same place each morning, so it keeps moving the same way and ends up far from the middle. The pin that travelled farthest tells you your period.</p>
+  <p>The quantum version runs all the clocks at once. A register of qubits goes into an equal superposition of every exponent <i>k</i>, using the Hadamards from day 3. A big arithmetic circuit computes <i>a</i><sup><i>k</i></sup> remainder <i>N</i> into a second register, for all <i>k</i> together. Then the quantum Fourier transform, the clock wall, acts on the first register. Each <i>k</i> contributes an amplitude to every possible frequency. For frequencies that don’t match the rhythm, those contributions point every which way and cancel, which is day 5’s interference. For the ones that match, they line up and add.</p>
+  <p>This is day 13’s lesson again. Deutsch–Jozsa learned a <em>global</em> property of a function, balanced or constant, without learning any single value. The period is also a property of the whole sequence. Asking for any one entry would teach you nothing; measuring after the Fourier transform tells you about all of them together. Aaronson stresses that this is not “trying everything in parallel,” since measuring a superposition of all the answers just hands you one at random.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 214" role="img" aria-label="Three states of a dual-rail qubit. Photon in the left box: reads 0. Photon in the right box: reads 1. Both boxes empty: the photon was lost, neither 0 nor 1, so the error is flagged.">
-        <g font-size="13">
-          <rect x="8" y="10" width="54" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
-          <rect x="70" y="10" width="54" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
-          <circle cx="35" cy="34" r="10" class="svg-c"/>
-          <text x="142" y="31" class="svg-ink" font-weight="700">One photon, left</text>
-          <text x="142" y="49" class="svg-muted">a valid state: 0</text>
-          <rect x="8" y="80" width="54" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
-          <rect x="70" y="80" width="54" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
-          <circle cx="97" cy="104" r="10" class="svg-c"/>
-          <text x="142" y="101" class="svg-ink" font-weight="700">One photon, right</text>
-          <text x="142" y="119" class="svg-muted">a valid state: 1</text>
-          <rect x="8" y="150" width="54" height="48" rx="8" class="svg-paper svg-stroke-c" stroke-width="2" stroke-dasharray="5 4"/>
-          <rect x="70" y="150" width="54" height="48" rx="8" class="svg-paper svg-stroke-c" stroke-width="2" stroke-dasharray="5 4"/>
-          <text x="142" y="171" class="svg-c" font-weight="700">No photon at all</text>
-          <text x="142" y="189" class="svg-muted">neither 0 nor 1: flagged</text>
+      <svg viewBox="0 0 340 236" role="img" aria-label="Bar chart of the 64 possible measurement results for N equals 21 and a equals 2. Six tall spikes stand at 0, 11, 21, 32, 43 and 53, about one sixth of the way apart. Everything else is near zero.">
+        <text x="4" y="16" font-size="12" font-weight="700" class="svg-ink">What you measure, N = 21, a = 2 (period 6)</text>
+        <text x="4" y="32" font-size="11" class="svg-muted">64 possible results from 6 counting qubits</text>
+        <line x1="8" y1="180" x2="332" y2="180" class="svg-stroke-muted" stroke-width="1"/>
+        <rect x="10.0" y="50.0" width="4" height="130.0" class="svg-muted" opacity=".6"/><rect x="15.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="20.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="25.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="30.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="35.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="40.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="45.0" y="179.1" width="4" height="0.9" class="svg-muted" opacity=".6"/><rect x="50.0" y="178.4" width="4" height="1.6" class="svg-muted" opacity=".6"/><rect x="55.0" y="176.3" width="4" height="3.7" class="svg-muted" opacity=".6"/><rect x="60.0" y="157.7" width="4" height="22.3" class="svg-muted" opacity=".6"/><rect x="65.0" y="91.1" width="4" height="88.9" class="svg-c"/><rect x="70.0" y="174.2" width="4" height="5.8" class="svg-muted" opacity=".6"/><rect x="75.0" y="178.0" width="4" height="2.0" class="svg-muted" opacity=".6"/><rect x="80.0" y="178.8" width="4" height="1.2" class="svg-muted" opacity=".6"/><rect x="85.0" y="179.1" width="4" height="0.9" class="svg-muted" opacity=".6"/><rect x="90.0" y="179.2" width="4" height="0.8" class="svg-muted" opacity=".6"/><rect x="95.0" y="179.1" width="4" height="0.9" class="svg-muted" opacity=".6"/><rect x="100.0" y="178.8" width="4" height="1.2" class="svg-muted" opacity=".6"/><rect x="105.0" y="178.0" width="4" height="2.0" class="svg-muted" opacity=".6"/><rect x="110.0" y="174.2" width="4" height="5.8" class="svg-muted" opacity=".6"/><rect x="115.0" y="91.1" width="4" height="88.9" class="svg-muted" opacity=".6"/><rect x="120.0" y="157.7" width="4" height="22.3" class="svg-muted" opacity=".6"/><rect x="125.0" y="176.3" width="4" height="3.7" class="svg-muted" opacity=".6"/><rect x="130.0" y="178.4" width="4" height="1.6" class="svg-muted" opacity=".6"/><rect x="135.0" y="179.1" width="4" height="0.9" class="svg-muted" opacity=".6"/><rect x="140.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="145.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="150.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="155.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="160.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="165.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="170.0" y="50.0" width="4" height="130.0" class="svg-muted" opacity=".6"/><rect x="175.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="180.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="185.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="190.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="195.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="200.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="205.0" y="179.1" width="4" height="0.9" class="svg-muted" opacity=".6"/><rect x="210.0" y="178.4" width="4" height="1.6" class="svg-muted" opacity=".6"/><rect x="215.0" y="176.3" width="4" height="3.7" class="svg-muted" opacity=".6"/><rect x="220.0" y="157.7" width="4" height="22.3" class="svg-muted" opacity=".6"/><rect x="225.0" y="91.1" width="4" height="88.9" class="svg-muted" opacity=".6"/><rect x="230.0" y="174.2" width="4" height="5.8" class="svg-muted" opacity=".6"/><rect x="235.0" y="178.0" width="4" height="2.0" class="svg-muted" opacity=".6"/><rect x="240.0" y="178.8" width="4" height="1.2" class="svg-muted" opacity=".6"/><rect x="245.0" y="179.1" width="4" height="0.9" class="svg-muted" opacity=".6"/><rect x="250.0" y="179.2" width="4" height="0.8" class="svg-muted" opacity=".6"/><rect x="255.0" y="179.1" width="4" height="0.9" class="svg-muted" opacity=".6"/><rect x="260.0" y="178.8" width="4" height="1.2" class="svg-muted" opacity=".6"/><rect x="265.0" y="178.0" width="4" height="2.0" class="svg-muted" opacity=".6"/><rect x="270.0" y="174.2" width="4" height="5.8" class="svg-muted" opacity=".6"/><rect x="275.0" y="91.1" width="4" height="88.9" class="svg-c"/><rect x="280.0" y="157.7" width="4" height="22.3" class="svg-muted" opacity=".6"/><rect x="285.0" y="176.3" width="4" height="3.7" class="svg-muted" opacity=".6"/><rect x="290.0" y="178.4" width="4" height="1.6" class="svg-muted" opacity=".6"/><rect x="295.0" y="179.1" width="4" height="0.9" class="svg-muted" opacity=".6"/><rect x="300.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="305.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="310.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="315.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="320.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/><rect x="325.0" y="179.4" width="4" height="0.6" class="svg-muted" opacity=".6"/>
+        <g font-size="10.5" text-anchor="middle">
+          <text x="12" y="45" class="svg-ink">0</text><text x="172" y="45" class="svg-ink">32</text>
+          <text x="67" y="86" font-weight="700" class="svg-c">11</text><text x="117" y="86" class="svg-ink">21</text><text x="227" y="86" class="svg-ink">43</text><text x="277" y="86" font-weight="700" class="svg-c">53</text>
         </g>
+        <g font-size="10.5" class="svg-muted"><text x="10" y="196">0</text><text x="325" y="196" text-anchor="middle">63</text><text x="172" y="196" text-anchor="middle">result</text></g>
+        <text x="4" y="216" font-size="11" class="svg-ink">Spikes sit near 64 × 0/6, 1/6, 2/6 … 5/6.</text>
+        <text x="4" y="231" font-size="11" class="svg-muted">Highlighted results lead straight to 6.</text>
       </svg>
     </div>
-    <figcaption>Which box counts as 0 is a convention. What matters is that an empty pair is not a legal value.</figcaption>
+    <figcaption>An exact simulation on an ideal, noise-free machine. The six spikes are spaced 64/6 apart, so the period shows up as the spacing. Bar heights are probabilities; the tallest is about 17%.</figcaption>
   </figure>
 
-  <p>The most common thing to go wrong in these boxes is losing the photon. In an ordinary superconducting qubit, losing energy turns a 1 into a 0, which looks like a perfectly good answer. Here it leaves both boxes empty, which is no answer at all. The hardware can check whether a photon is present without asking which box it is in, so the check doesn’t destroy a superposition. An error with a known location is called an <em>erasure</em>.</p>
-  <p>It is the difference between a function that returns the wrong value and one that throws.</p>
+  <h3>Step three: back to ordinary arithmetic</h3>
+  <p>One run gives one result, say 11. Divide by 64 and you get 0.172, and a standard method called continued fractions finds the simplest fraction close to it: 1/6. The denominator, 6, is the guess for <i>r</i>, and it is easy to check: 2⁶ = 64, which leaves 1 after dividing by 21. Then <i>x</i> = 2³ = 8, and gcd(7, 21) = 7, gcd(9, 21) = 3. That is 21 = 3 × 7.</p>
+  <p>Not every run is that helpful. A 21 gives 21/64 ≈ 1/3, so the guess is 3, which fails the check; a 32 gives 1/2; a 0 tells you nothing. In this simulation about 3 runs in 10 hand over 6 directly. The rest give divisors of 6 that you can combine, or you just run again. Rerunning is cheap next to everything else.</p>
 
-  <h3>Why knowing where is worth so much</h3>
-  <p>Here is the idea with ordinary bits. Five copies of a 1 vote on the answer. Pick a kind of damage, then tap copies to apply it.</p>
-
-  <figure id="era">
-    <div class="fig">
-      <div class="controls" style="margin-top:0" id="era-mode">
-        <button type="button" class="btn" data-v="flip">Silent flip</button>
-        <button type="button" class="btn" data-v="lost">Flagged loss</button>
-      </div>
-      <div id="era-bits" style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:14px"></div>
-      <p class="readout" id="era-votes" style="margin:12px 0 0"></p>
-      <p class="readout" id="era-note" style="margin:4px 0 0;min-height:4.6em" aria-live="polite"></p>
-      <div class="controls" style="margin-top:4px"><button type="button" class="btn" id="era-reset">Reset</button></div>
-    </div>
-    <figcaption>A toy with classical bits. Unknown qubits can’t be copied, so real codes spread one qubit over an entangled group instead, but the counting works the same way.</figcaption>
-  </figure>
-
-  <p>Three silent flips out of five defeat the vote, and you get a confident wrong answer. Flagged losses can take four of the five and the last one still tells you the truth. The general rule: a code of distance <i>d</i> is sure to fix (<i>d</i> − 1)/2 errors in unknown places, or <i>d</i> − 1 in known ones.</p>
-
+  <h3>How far away is it?</h3>
+  <p>The expensive part is the arithmetic circuit, which has to run deep and error-free. That means error-corrected logical qubits, each built from many physical ones (stops 10 and 12). Estimates of what RSA-2048 would take have fallen fast:</p>
   <table class="compare">
-    <thead><tr><th>Distance</th><th>Qubits</th><th>Silent errors fixed</th><th>Flagged errors fixed</th></tr></thead>
+    <thead><tr><th>Estimate</th><th>Physical qubits</th><th>Time per key</th></tr></thead>
     <tbody>
-      <tr><td>3</td><td>17</td><td>1</td><td>2</td></tr>
-      <tr><td>5</td><td>49</td><td>2</td><td>4</td></tr>
-      <tr><td>7</td><td>97</td><td>3</td><td>6</td></tr>
+      <tr><td>Gidney and Ekerå, 2019</td><td>about 20 million</td><td>about 8 hours</td></tr>
+      <tr><td>Gidney, May 2025</td><td>under 1 million</td><td>under a week</td></tr>
+      <tr><td>Sydney group preprint, Feb 2026</td><td>under 100,000</td><td>about a month, in one example</td></tr>
     </tbody>
   </table>
-  <p class="note">My arithmetic, using Tuesday’s formula of 2d² − 1 qubits for a surface code. Seventeen is exactly the smallest useful patch, and 49, the next machine on D-Wave’s roadmap, is the one after it.</p>
-
-  <h3>Does the hardware behave that way?</h3>
-  <p>The best evidence is a paper D-Wave’s team published in <i>Nature</i> in August. It tested a two-qubit gate, the controlled-Z, which does the same job as the CNOT you know with a Hadamard either side. The worry was that making two qubits interact would scramble the neat error pattern. Mostly it didn’t. The gate takes about 500 nanoseconds, and most of what goes wrong is flagged:</p>
-
-  <figure>
-    <div class="fig">
-      <div class="bars" role="img" aria-label="Errors per two-qubit gate: flagged loss 0.53 percent, unflagged 0.12 percent or less">
-        <div class="bar" style="grid-template-columns:86px 1fr 58px"><span>Flagged</span><span class="track"><span class="fill" style="display:block;width:88%"></span></span><span class="val">0.53%</span></div>
-        <div class="bar" style="grid-template-columns:86px 1fr 58px"><span>Unflagged</span><span class="track"><span class="fill" style="display:block;width:20%"></span></span><span class="val">≤ 0.12%</span></div>
-      </div>
-    </div>
-    <figcaption>Error per two-qubit gate in the August paper. The unflagged figure is the authors’ cautious upper estimate. Outright flips between 0 and 1 were far rarer, about 3 in a million.</figcaption>
-  </figure>
-
-  <h3>What to be careful about</h3>
-  <p>D-Wave published no error rates for the 17-qubit machine itself. It says the gates are calibrated and that tests of error-detected and error-corrected operations are under way, so the demonstration that matters hasn’t been reported yet. The paper’s forecast is bold: in simulation, each step up in size would cut errors about 27-fold. Google’s Willow measured 2.14. But the first number is a simplified model that counts only the two-qubit gate’s errors, and the second is a real chip with everything going wrong at once. They can’t be compared directly.</p>
-  <p>The paper also reports something unexplained: past about 15 gates in a row, quality falls faster than expected. D-Wave’s own target is a 10-fold cut per step, and 100 logical qubits by 2032. Seventeen qubits is easy to simulate on a laptop, so like MIT’s Google machine, this one is an instrument for learning, not for useful computing.</p>
+  <p class="note">Each estimate assumes about 0.1% error per gate. The 2026 preprint also assumes error-correcting codes that need long-range connections between qubits, which Aaronson expects to be hard to build, especially in superconducting chips. He called its claim plausible but said he hadn’t checked the details.</p>
+  <p>For scale, IBM’s Nighthawk r2 from day 10 has 120 qubits, and the export rule from day 12 is aimed at refrigerators sized for machines of millions. Nobody has a code-breaking machine yet. Aaronson expects elliptic-curve cryptography, with its shorter keys, to fall slightly before RSA.</p>
+  <p>The reason the world is moving now anyway is day 2’s “harvest now, decrypt later”: traffic recorded today can be read once the machine exists. That is why the post-quantum update to TLS replaced the key exchange, which is elliptic-curve and falls to Shor, and left the AES cipher alone, which only faces Grover’s much weaker square root.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>D-Wave, known for annealers, sold its first gate-model computer: a 17-qubit dual-rail machine for QuantumCT in New Haven, at $15 million, with no delivery date or error rates published.</li>
-      <li>A dual-rail qubit is one photon shared between two cavities, so losing the photon leaves an illegal empty state: the error is flagged, which is called an erasure.</li>
-      <li>A distance-d code is sure to fix d − 1 flagged errors but only (d − 1)/2 silent ones, so qubits that announce failures need less redundancy.</li>
+      <li>Factoring N reduces to finding the period r of a, a², a³ … with remainders mod N; if r is even, gcd(a^(r/2) ± 1, N) usually gives the factors, and a random a works at least half the time.</li>
+      <li>The quantum part puts every exponent in superposition, computes the powers, and applies a quantum Fourier transform so wrong frequencies cancel; results cluster near multiples of 1/r, and continued fractions recover r.</li>
+      <li>Shor breaks RSA, Diffie–Hellman and elliptic curves, but needs error-corrected qubits; estimates for RSA-2048 fell from 20 million physical qubits (2019) to under one million (2025), and a 2026 preprint claims under 100,000.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/">QuantumCT purchases a D-Wave gate-model quantum computer for $15M</a>
-    <span class="by">The Quantum Insider, December 16, 2026</span>
-    <p>The announcement with D-Wave’s roadmap and the state of testing. It is based on the company’s press release.</p>
-    <p class="more">The error figures come from <a href="https://www.dwavequantum.com/media/visbzntb/dwave_nature_paper_2qb_gate.pdf">An entangling gate for dual-rail erasure qubits</a> (<i>Nature</i>, PDF). For a sceptical reading of it, see <a href="https://postquantum.com/quantum-research/d-wave-dual-rail-erasure-qubit-nature/">PostQuantum’s analysis</a>.</p>
+    <a class="t" href="https://scottaaronson.blog/?p=208">Shor, I’ll do it</a>
+    <span class="by">Scott Aaronson, Shtetl-Optimized, February 2007</span>
+    <p>The clock-wall explanation in full, with no notation beyond arithmetic. The comments, including some from Peter Shor, are worth a skim.</p>
+    <p class="more">IBM Quantum Learning’s <a href="https://quantum.cloud.ibm.com/learning/modules/computer-science/shors-algorithm">Shor’s algorithm module</a> walks through the reduction and the circuit in Qiskit. For the cost estimates, see Craig Gidney’s <a href="https://arxiv.org/abs/2505.15917">How to factor 2048 bit RSA integers with less than a million noisy qubits</a> and Aaronson’s <a href="https://scottaaronson.blog/?p=9564">post on the 100,000-qubit preprint</a>.</p>
   </div>
-</article>
-
-<!-- ============================ SYSTEMS ============================ -->
-<article class="story" id="systems" data-track="systems">
-  <p class="kicker">Software engineering news</p>
-  <h2>Two build bots were hijacked, and days later hosted Terraform went dark</h2>
-  <p class="dek">HashiCorp restored its cloud Terraform service this week after more than five days offline. The trouble started with something any repository allows: pushing a new branch. If you use GitHub Actions, the lesson applies to you.</p>
-
-  <p>Terraform is how many teams set up their cloud. You describe servers, databases and DNS records in text files, and Terraform makes reality match. The hosted version, HCP Terraform, runs those changes for you. To do that it has to hold powerful things: the cloud credentials that let it create and delete infrastructure, and the <em>state</em>, a record of everything it manages, which can include passwords. A break-in there is worse than a break-in at an ordinary website.</p>
-
-  <h3>What happened</h3>
-  <ol class="timeline">
-    <li><b>December 5, 13:59 UTC</b>Two HashiCorp bot accounts on GitHub start pushing secret-stealing code to branches. Over six hours they reach 12 repositories, including Vault, Packer and the AWS, Azure and Google providers.</li>
-    <li><b>December 7</b>HashiCorp publishes a security bulletin, restricts new releases and begins replacing credentials.</li>
-    <li><b>December 9, 16:13 UTC</b>It reports unauthorized access inside HCP Terraform and suspends the service.</li>
-    <li><b>December 11</b>It says a small subset of customers was affected and has been told directly.</li>
-    <li class="hl"><b>December 15, 05:33 UTC</b>Service is fully restored, with automatic applying of changes switched off for everyone until they turn it back on.</li>
-  </ol>
-  <p>HashiCorp says it has found no evidence that any published release was tampered with or that its release-signing key was taken, and that software customers run themselves wasn’t part of the HCP Terraform access. It hasn’t given a root cause, said what the intruders read, or spelled out how the two events connect. How the first bot’s credentials were stolen is also unknown.</p>
-
-  <h3>The way in: any branch will do</h3>
-  <p>What the bots did is well documented, because it happened in public repositories. Continuous integration, or CI, means a server runs your tests and builds on every push. Those jobs often need secrets: a token to publish a package, a key to deploy. A workflow file in the repository says what to run, and here is the catch. The file that runs is the one <em>on the branch you pushed</em>.</p>
-  <p>So an account with write access doesn’t need anything merged. It can push a new branch whose workflow says “send me the secrets”, and CI obliges. Branch protection guards <code>main</code>; it does nothing about a branch created a minute ago. The bots deleted many of theirs within minutes, and no default branch ever changed.</p>
-
-  <figure>
-    <div class="fig">
-      <svg viewBox="0 0 340 356" role="img" aria-label="Flow of the attack. A hijacked bot pushes a new branch. Branch protection on main is never involved. CI runs the workflow file from that branch. The job receives the repository's secrets. The secrets leave by network request, build artifact or log. An environment rule between the job and the secrets would have stopped it.">
-        <g font-size="13">
-          <rect x="8" y="8" width="206" height="44" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-          <text x="20" y="35" class="svg-ink">Hijacked bot pushes a branch</text>
-          <line x1="60" y1="52" x2="60" y2="88" class="svg-stroke-c" stroke-width="3"/>
-          <path d="M54 82 L60 91 L66 82 Z" class="svg-c"/>
-          <text x="78" y="75" class="svg-muted" font-size="12">no review, no merge needed</text>
-          <rect x="8" y="92" width="206" height="44" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-          <text x="20" y="119" class="svg-ink">CI runs that branch’s workflow</text>
-          <line x1="60" y1="136" x2="60" y2="212" class="svg-stroke-c" stroke-width="3"/>
-          <path d="M54 206 L60 215 L66 206 Z" class="svg-c"/>
-          <line x1="30" y1="172" x2="90" y2="172" class="svg-stroke-ink" stroke-width="3" stroke-dasharray="6 4"/>
-          <text x="100" y="168" class="svg-ink" font-size="12" font-weight="700">The missing gate</text>
-          <text x="100" y="184" class="svg-muted" font-size="12">“is this branch allowed secrets?”</text>
-          <rect x="8" y="216" width="206" height="44" rx="8" class="svg-c" opacity=".16"/>
-          <rect x="8" y="216" width="206" height="44" rx="8" fill="none" class="svg-stroke-c" stroke-width="1.4"/>
-          <text x="20" y="243" class="svg-ink">Job is handed the secrets</text>
-          <line x1="60" y1="260" x2="60" y2="296" class="svg-stroke-c" stroke-width="3"/>
-          <path d="M54 290 L60 299 L66 290 Z" class="svg-c"/>
-          <rect x="8" y="300" width="324" height="48" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-          <text x="20" y="320" class="svg-ink">They leave by web request, saved build</text>
-          <text x="20" y="338" class="svg-ink">file, or the public job log</text>
-        </g>
-      </svg>
-    </div>
-    <figcaption>The path, simplified from the public analyses. All three exits at the bottom were used.</figcaption>
-  </figure>
-
-  <h3>An attacker who debugged</h3>
-  <p>StepSecurity reconstructed the first 80 minutes and found the attacker changing technique six times. Early payloads that dumped every secret at once were held for approval. So the attacker asked for secrets by name instead, and the names were sitting in HashiCorp’s public workflow files. Later payloads made no outbound requests at all. They saved the secrets as build artifacts, where they could be downloaded.</p>
-  <p>Some hiding places will look uncomfortably familiar. One was a Go function that runs whenever a package is loaded, so simply running the tests was enough. Another was <code>next.config.ts</code> in HashiCorp’s developer portal, a Next.js site. That file is code, and it runs at build time, including in a preview build. StepSecurity says the build ran; a second firm, SafeDep, doesn’t list it among the confirmed thefts.</p>
-
-  <h3>What would have stopped it</h3>
-  <table class="compare">
-    <thead><tr><th>Control</th><th>What it does here</th></tr></thead>
-    <tbody>
-      <tr><td>Secrets in an environment, limited to <code>main</code></td><td>A job on a stray branch can ask, but GitHub refuses. This is the missing gate above.</td></tr>
-      <tr><td>Cloud logins that check the branch</td><td>CI can swap a signed identity token (OIDC) for short-lived cloud access. The cloud side should check which branch asked, not just which repository.</td></tr>
-      <tr><td>Bots barred from workflow files</td><td>A bot that syncs docs has no reason to edit <code>.github/workflows</code> on any branch.</td></tr>
-      <tr><td>Outbound allow-list</td><td>Build jobs may reach the package registry, not an arbitrary address. Doesn’t stop the artifact trick.</td></tr>
-    </tbody>
-  </table>
-  <p>The first row is the one to do today. In GitHub, create an environment under the repository settings, restrict it to your main branch, move the deploy secrets into it, and name it in the job. (On private repositories this needs a paid GitHub plan.)</p>
-  <div class="fig" style="margin:16px 0"><pre style="margin:0;overflow-x:auto;font:13px/1.55 var(--mono)">jobs:
-  deploy:
-    environment: production
-    runs-on: ubuntu-latest</pre></div>
-  <p>Check whether those same secrets still exist at repository level, where every branch can see them. Moving a secret only helps if you delete the original. The same question is worth asking of preview deployments: do they get production keys?</p>
-
-  <h3>The bigger lesson</h3>
-  <p>The December 10 stop on this line showed an <code>Authorization</code> header carrying a token. A server that receives a valid token has no idea who is holding it. That is why HashiCorp’s clean-up was so broad: it replaced cloud, internal and source-control credentials, rebuilt its hosting and deployment infrastructure, and removed every bot from its GitHub organization. When you can’t tell which keys were copied, you have to change them all.</p>
-  <p>If you use HCP Terraform yourself, extended audit logs reach back to November 26, but only until December 28. After that the usual 14 days applies, so look soon.</p>
-
-  <div class="keep">
-    <h4>Worth keeping</h4>
-    <ul>
-      <li>HashiCorp suspended HCP Terraform from December 9 to 15 after unauthorized access; a small subset of customers was affected, and no root cause has been published.</li>
-      <li>CI runs the workflow file on the pushed branch, so anyone with write access can reach repository secrets without a merge; protecting main doesn’t help.</li>
-      <li>Keep deploy secrets in a GitHub environment restricted to main, delete the repository-level copies, and make cloud logins check the branch as well as the repository.</li>
-    </ul>
-  </div>
-
-  <div class="source">
-    <a class="t" href="https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline">Seven payloads in 80 minutes: how the HashiCorp CI attacker adapted</a>
-    <span class="by">StepSecurity, December 2026</span>
-    <p>The wave-by-wave reconstruction, with a clear list of what remains unknown. StepSecurity sells CI security tools, so weigh its product advice accordingly.</p>
-    <p class="more">The official record is <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844">HashiCorp’s bulletin HCSEC-2026-64</a>, last updated December 15. For what was taken from each repository, see <a href="https://safedep.io/blog/hashicorp-ci-bot-secret-theft">SafeDep’s evidence table</a>.</p>
-  </div>
+  <p class="nextstop"><span><b>Next stop:</b> noise, decoherence and error correction: why those hundreds of thousands of physical qubits are mostly there to catch mistakes.</span></p>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI news</p>
-  <h2>Anthropic and Arm want AI agents to run robots, with the safety limits out of the model’s hands</h2>
-  <p class="dek">The Model Hardware Standard is a proposed common driver for physical devices. This week it grew from single lab instruments to fleets of machines and tiny sensor chips. Its best idea is one every web developer already knows.</p>
+  <p class="kicker">AI, stop 9 of 13</p>
+  <h2>An agent is a model calling tools in a loop until it decides it’s done</h2>
+  <p class="dek">Day 13’s tool call, repeated, with the model choosing each next step. The loop itself is a few lines of code. The hard parts are the tools, the limits and knowing when you don’t need an agent at all.</p>
 
-  <p>Yesterday’s stop was MCP: write a tool once, and any AI app can use it. But an MCP server for, say, a lab centrifuge still has to speak the centrifuge’s own language, and every maker has invented a different one. The Model Hardware Standard, or MHS, is an attempt to fix the layer underneath.</p>
+  <p>On day 13 the model asked for one tool, your code ran it, and the model answered with the result. Day 15 added MCP so those tools can live anywhere. An agent is what you get when you stop after none of those steps: the model looks at the result, decides what to do next, asks for another tool, and keeps going until it judges the task finished. That is the difference between an assistant that can look up the weather and one that can fix a failing test suite on its own.</p>
+  <p>Today’s guide is “Building effective agents,” by Erik Schluntz and Barry Zhang at Anthropic. It was first published in December 2024, and the page now notes that much of the tooling it mentions has changed, but its main argument has held up well. The Claude Agent SDK’s page on the agent loop shows what the loop looks like in practice.</p>
 
-  <h3>What happened</h3>
-  <p>Anthropic opened a limited research preview of MHS on August 27, aimed at science labs and advanced manufacturers. On December 16 it named Arm, whose chip designs are in most phones, as a leading co-developer. Two things are new. MHS can now cover whole networks of devices, so an agent can find and coordinate robots and cameras from different makers. And it can run on very small chips: in one example a temperature sensor’s own chip runs it and answers an agent directly, with no computer in between.</p>
-  <p>The list of partners needs reading with care. Universal Robots has already used MHS to let agents program its robot arms. Infineon is working on chip support and AWS on its open-source agent toolkit. NXP and Oracle are, in the announcement’s terms, exploring.</p>
-
-  <h3>How it fits together</h3>
-  <p>Every device gets a driver with a very small vocabulary: <em>read</em> a value, <em>write</em> a value, and <em>discover</em> what is on the network. Beside it sits a reference file describing what the device can measure, what can be adjusted, how far, and physical facts code wouldn’t know, such as how much an arm weighs. The owner can write those facts in plain language. An agent reads the file before acting, much as a model reads a tool’s description.</p>
-
-  <figure>
-    <div class="fig">
-      <svg viewBox="0 0 340 334" role="img" aria-label="Four layers. The agent decides what to try. It reaches the driver by MCP, command line or a code file. The MHS driver offers read, write and discover and enforces the limits, so an out-of-range command stops there. Below it is the device: a robot, laser or sensor.">
-        <g font-size="13">
-          <rect x="8" y="8" width="324" height="46" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-          <text x="20" y="28" class="svg-ink" font-weight="700">AI agent</text>
-          <text x="20" y="45" class="svg-muted" font-size="12">decides what to try; can be wrong</text>
-          <line x1="90" y1="54" x2="90" y2="88" class="svg-stroke-muted" stroke-width="2"/>
-          <line x1="230" y1="54" x2="230" y2="88" class="svg-stroke-muted" stroke-width="2"/>
-          <rect x="8" y="88" width="324" height="46" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.4" stroke-dasharray="5 4"/>
-          <text x="20" y="108" class="svg-ink" font-weight="700">MCP, command line or code file</text>
-          <text x="20" y="125" class="svg-muted" font-size="12">three ways to send the same request</text>
-          <line x1="90" y1="134" x2="90" y2="172" class="svg-stroke-muted" stroke-width="2"/>
-          <line x1="230" y1="134" x2="230" y2="172" class="svg-stroke-muted" stroke-width="2"/>
-          <text x="84" y="158" text-anchor="end" class="svg-muted" font-size="12">within limits</text>
-          <text x="238" y="158" class="svg-muted" font-size="12">too far</text>
-          <rect x="8" y="172" width="324" height="64" rx="8" class="svg-c" opacity=".16"/>
-          <rect x="8" y="172" width="324" height="64" rx="8" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
-          <text x="104" y="198" class="svg-ink" font-weight="700">MHS driver</text>
-          <text x="104" y="217" class="svg-ink" font-size="12">checks limits</text>
-          <line x1="90" y1="172" x2="90" y2="274" class="svg-stroke-muted" stroke-width="2"/>
-          <path d="M84 268 L90 278 L96 268 Z" class="svg-muted"/>
-          <line x1="230" y1="172" x2="230" y2="192" class="svg-stroke-muted" stroke-width="2"/>
-          <path d="M222 192 L238 208 M238 192 L222 208" class="svg-stroke-c" stroke-width="3.5" stroke-linecap="round"/>
-          <text x="248" y="205" class="svg-c" font-weight="700">refused</text>
-          <rect x="8" y="280" width="324" height="46" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-          <text x="20" y="300" class="svg-ink" font-weight="700">Device</text>
-          <text x="20" y="317" class="svg-muted" font-size="12">robot arm, laser, thermometer</text>
-        </g>
-      </svg>
-    </div>
-    <figcaption>Simplified from published descriptions. MCP is one door into the driver, not a rival to it.</figcaption>
-  </figure>
-
-  <h3>The good idea: validate on the server</h3>
-  <p>You could tell a model “never move the arm faster than this” in its prompt. It would usually comply. But day 9’s stop on prompting covered what a prompt is: text that shifts probabilities. A long conversation, a hostile document or a different app can make the rule vanish.</p>
-  <p>You have met this before. A form that checks input in the browser is being helpful, and a server that trusts the browser’s check is a bug. MHS puts the limit in the driver, so it holds for every caller, whatever model is asking and however it was persuaded.</p>
-
+  <h3>Workflows and agents</h3>
+  <p>The article draws one line that clears up a lot of confusion. In a <em>workflow</em>, your code decides the path: the model is called at fixed points in a sequence you wrote. In an <em>agent</em>, the model decides the path: how many steps, which tools, in what order. Both count as “agentic systems,” and the article’s main advice is to use the simplest one that works. Often that is a single well-prompted call with retrieval, as on day 11.</p>
   <table class="compare">
-    <thead><tr><th></th><th>Limit in the prompt</th><th>Limit in the driver</th></tr></thead>
+    <thead><tr><th>Pattern</th><th>Who decides the steps</th><th>Example from the article</th></tr></thead>
     <tbody>
-      <tr><td>Web equivalent</td><td>Form validation</td><td>Server validation</td></tr>
-      <tr><td>Applies to</td><td>One agent, one session</td><td>Every caller</td></tr>
-      <tr><td>If the model is tricked</td><td>May be ignored</td><td>Command still refused</td></tr>
-      <tr><td>Can’t help with</td><td>Most things</td><td>Bad plans made of allowed moves</td></tr>
+      <tr><td>Prompt chaining</td><td>Your code, in a fixed order</td><td>Write an outline, check it, then draft</td></tr>
+      <tr><td>Routing</td><td>A classifier picks one branch</td><td>Send refunds and tech support to different prompts</td></tr>
+      <tr><td>Parallelization</td><td>Your code splits or repeats the task</td><td>Several prompts each review code for vulnerabilities</td></tr>
+      <tr><td>Orchestrator–workers</td><td>A model splits the task on the fly</td><td>A coding change that touches many files</td></tr>
+      <tr><td>Evaluator–optimizer</td><td>A second model grades and asks for another draft</td><td>Literary translation with a critic</td></tr>
+      <tr><td>Agent</td><td>The model, step by step</td><td>Solving a real GitHub issue from its description</td></tr>
     </tbody>
   </table>
+  <p>The further down the table, the more flexible the system and the less predictable its cost, time and mistakes. Agents are worth it for open-ended problems where you can’t know the number of steps in advance and can trust the model’s judgement enough to let it choose.</p>
 
-  <p>In a test at Carnegie Mellon, researchers set up six faults on purpose, such as a missing sample plate and an emergency stop left on. All six were blocked before anything moved.</p>
+  <h3>The loop</h3>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 250" role="img" aria-label="The agent loop. Your prompt goes to the model. If the model's response contains tool calls, your code runs the tools and sends results back to the model, and the loop repeats. If the response has no tool calls, it is the final answer. A turn limit or budget can also end the loop.">
+        <defs><marker id="ag-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="svg-c"/></marker></defs>
+        <rect x="10" y="14" width="96" height="36" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.6"/><text x="58" y="37" text-anchor="middle" font-size="12" font-weight="700" class="svg-ink">Your prompt</text>
+        <line x1="106" y1="32" x2="132" y2="32" class="svg-stroke-c" stroke-width="2" marker-end="url(#ag-ah)"/>
+        <rect x="134" y="14" width="96" height="36" rx="8" class="svg-c"/><text x="182" y="37" text-anchor="middle" font-size="12.5" font-weight="700" class="svg-paper">Model</text>
+        <line x1="182" y1="50" x2="182" y2="84" class="svg-stroke-c" stroke-width="2" marker-end="url(#ag-ah)"/>
+        <path d="M182 88 L222 110 L182 132 L142 110 Z" class="svg-paper svg-stroke-c" stroke-width="1.8"/><text x="182" y="107" text-anchor="middle" font-size="10.5" font-weight="700" class="svg-ink">tool</text><text x="182" y="120" text-anchor="middle" font-size="10.5" font-weight="700" class="svg-ink">calls?</text>
+        <line x1="142" y1="110" x2="96" y2="110" class="svg-stroke-c" stroke-width="2" marker-end="url(#ag-ah)"/><text x="120" y="103" text-anchor="middle" font-size="10.5" class="svg-muted">yes</text>
+        <rect x="8" y="92" width="86" height="36" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.6"/><text x="51" y="115" text-anchor="middle" font-size="11.5" font-weight="700" class="svg-ink">Run tools</text>
+        <path d="M51 92 L51 70 Q51 62 59 62 L144 62 Q152 62 152 56" fill="none" class="svg-stroke-c" stroke-width="2" marker-end="url(#ag-ah)"/><text x="56" y="80" font-size="10.5" class="svg-muted">results go back</text>
+        <line x1="222" y1="110" x2="262" y2="110" class="svg-stroke-c" stroke-width="2" marker-end="url(#ag-ah)"/><text x="242" y="103" text-anchor="middle" font-size="10.5" class="svg-muted">no</text>
+        <rect x="264" y="92" width="70" height="36" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.6"/><text x="299" y="115" text-anchor="middle" font-size="11.5" font-weight="700" class="svg-ink">Answer</text>
+        <line x1="10" y1="160" x2="330" y2="160" class="svg-stroke-rule" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <text x="10" y="182" font-size="11.5" font-weight="700" class="svg-ink">One turn = one trip around the loop.</text>
+        <text x="10" y="200" font-size="11" class="svg-muted">The loop also ends if it hits a turn limit or a</text>
+        <text x="10" y="215" font-size="11" class="svg-muted">spending limit, with an error instead of an answer.</text>
+        <text x="10" y="238" font-size="11" class="svg-muted">Every turn adds the tool results to the context.</text>
+      </svg>
+    </div>
+    <figcaption>Based on the Claude Agent SDK documentation. The model ends the loop by replying without asking for a tool.</figcaption>
+  </figure>
+  <p>That really is the core. The SDK calls one trip around it a <em>turn</em>: the model replies, and if the reply asks for tools, they run and their results go straight back to the model without your code stepping in. The loop ends when the model replies with no tool calls. The docs walk through a prompt to fix failing tests in <code>auth.ts</code>. Step through it, and see what a turn limit does:</p>
 
-  <h3>Where it runs out</h3>
-  <p>That last table row is the hard part. Two robot arms can each stay inside their own limits and still collide. The New Stack points to coordination in a shared workspace as a gap. In an AWS demonstration, two arms filling one container both moved at once unless the planning agent was told to take turns. That rule lived in the instructions, which is where we just said rules shouldn’t live.</p>
-  <p>Models also misread the physical world. At Genentech, Claude kept retrying a failed pipetting step, treating it as a software problem, until researchers explained that the liquid had bubbles in it. And if the limit written in the file is wrong, the driver will enforce the wrong limit faithfully.</p>
+  <figure class="stepper" id="al">
+    <div class="fig">
+      <ol class="timeline" style="margin-top:0">
+        <li data-step="1"><b>Turn 1</b>Runs <code>npm test</code>. Three tests fail.</li>
+        <li data-step="2"><b>Turn 2</b>Reads <code>auth.ts</code> and <code>auth.test.ts</code>.</li>
+        <li data-step="3"><b>Turn 3</b>Edits <code>auth.ts</code>, reruns the tests. All three pass.</li>
+        <li data-step="4"><b>Turn 4</b>Replies with no tool call: “Fixed the auth bug, all three tests pass now.”</li>
+      </ol>
+      <div class="controls">
+        <span>Turn limit</span>
+        <button type="button" class="btn" data-max="1">1</button>
+        <button type="button" class="btn" data-max="2">2</button>
+        <button type="button" class="btn" data-max="3">3</button>
+        <button type="button" class="btn" data-max="4">4</button>
+        <button type="button" class="btn solid" data-max="0">None</button>
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="al-title"></h4>
+        <p id="al-note"></p>
+      </div>
+    </div>
+    <figcaption>The example from the Claude Agent SDK’s agent-loop page. The result names (<code>success</code>, <code>error_max_turns</code>) are the SDK’s.</figcaption>
+  </figure>
 
-  <h3>How much to believe</h3>
-  <p>The strongest results come from the partners and Anthropic, without published methods. QuEra, which builds quantum computers from neutral atoms, reported that automatic recovery of a laser went from working 58% of the time to 99.3% over 700 blind trials. It is an encouraging figure, and it ties neatly to the December 9 story about an agent tuning a quantum chip. It is still self-reported.</p>
-  <p>The specification isn’t public either, so outsiders can’t check how the limits are enforced. Anthropic says it will open-source MHS but gives no date. It also says 46 times more groups asked to join than it expected, without saying how many it expected. Factories already have standards of their own, such as OPC UA, and analysts at ABI Research argue that AI’s unpredictability sits badly with the repeatable results a factory needs. They expect MHS to start as a communications layer with people still in the loop.</p>
+  <p>Notice what drives each step. The article says an agent must get “ground truth” from its environment at every turn: real test output, real file contents. The model doesn’t guess whether the fix worked; it reruns the tests and reads the answer. That is why coding was one of the first places agents worked well. Tests give an objective signal after every change.</p>
+
+  <h3>Knowing when to stop</h3>
+  <p>Left alone, the loop runs until the model decides it’s finished. That is fine for a narrow task and risky for “improve this codebase.” So you add limits. The SDK has a maximum number of turns and a maximum spend in dollars; hitting either ends the run with an error result instead of an answer. The spending check happens after each reply arrives, so a run can go over the cap by the cost of one reply. The docs suggest a budget as a sensible default for any agent in production.</p>
+  <p>Errors are the other reason for care. Illustratively, if each step has a 95% chance of being right and nothing checks the work, a 20-step run is fully right only about 36% of the time. The article names cost and compounding errors as the price of autonomy, and recommends testing agents in a sandbox with guardrails. Checking against real results each turn is what stops small mistakes from piling up.</p>
+
+  <h3>The context keeps growing</h3>
+  <p>Day 3’s context window matters more here than anywhere else. Nothing resets between turns: every tool call and every result stays in the conversation, and one verbose command can add thousands of tokens. When the window nears its limit, the SDK <em>compacts</em> it, replacing older history with a summary. The catch is that an instruction you gave at the start might not survive the summary, so the docs suggest keeping lasting rules in a file such as <code>CLAUDE.md</code>, which is reloaded on every request. Handing a subtask to a <em>subagent</em> also helps: it does the work in its own context and returns only its final answer.</p>
+
+  <h3>Design the tools like an interface</h3>
+  <p>The article’s most practical advice is to put as much effort into the agent–computer interface as you would into a user interface. Its example: while building a coding agent, the team found the model made mistakes with relative file paths once it had moved out of the root folder. They changed the tool to require absolute paths, and the mistakes stopped. They call this <em>poka-yoke</em>, the Japanese term for designing something so it is hard to use wrongly. Write tool descriptions like a good docstring for a new teammate, with examples and edge cases, and choose formats the model sees often. Code inside JSON, with every quote and newline escaped, is harder for a model than the same code in Markdown.</p>
+  <p>Permissions belong to the tools too. The SDK lets you pre-approve safe tools, block others, and require a person to approve the rest. Tools marked read-only, using the same <code>readOnlyHint</code> from day 15, can run side by side; tools that change things run one at a time. This is day 16’s point about robots again: put limits in code the model can’t talk its way around, not in the prompt. Day 15’s lethal trifecta also gets riskier with autonomy, since an agent can read untrusted content and act on it with no one watching each step.</p>
+  <p>You are reading an example. This brief is put together each morning by an agent running on a schedule, with search and fetch tools, a shell, a turn-by-turn check of its own work, and a written checklist it follows.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>The Model Hardware Standard is a common driver that lets AI agents read, write and discover physical devices; it sits beneath MCP, which is one of three ways to reach it.</li>
-      <li>Safety limits belong in the driver, not the prompt, for the same reason input checks belong on the server: they hold no matter which model asks or what it was told.</li>
-      <li>It is still a gated preview with an unpublished spec and self-reported results, and per-device limits don’t stop two machines that are each within bounds from colliding.</li>
+      <li>In a workflow your code decides the steps; in an agent the model does, calling tools in a loop until it replies without one. Use the simplest pattern that works.</li>
+      <li>Each turn should get ground truth from the environment, like test results; cap runs with a turn limit and a budget, since errors and costs compound over many steps.</li>
+      <li>Context grows every turn and gets compacted, so keep lasting rules in a reloaded file; design tools to be hard to misuse, such as requiring absolute file paths.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://thenewstack.io/anthropic-arm-hardware-standard/">Anthropic wants AI agents to control physical hardware</a>
-    <span class="by">Amanda Caswell, The New Stack, December 16, 2026</span>
-    <p>The clearest account of the announcement, including the coordination gap. The site discloses that its owner, Insight Partners, has invested in Anthropic.</p>
-    <p class="more">For how the driver works and the lab results, read <a href="https://datanorth.ai/blog/model-hardware-standard-mhs-what-it-is-how-it-works-and-why-it-matters">DataNorth’s guide</a>. For partner status and the doubters, see <a href="https://www.techtimes.com/articles/332687/20261217/anthropic-arm-extend-ai-agent-control-physical-devices-sensor-chips-robot-fleets.htm">Tech Times</a>.</p>
+    <a class="t" href="https://www.anthropic.com/engineering/building-effective-agents">Building effective agents</a>
+    <span class="by">Erik Schluntz and Barry Zhang, Anthropic Engineering, December 2024</span>
+    <p>Workflows versus agents, five workflow patterns with diagrams, and two appendices on agents in practice and on designing tools.</p>
+    <p class="more">The Claude Agent SDK’s <a href="https://code.claude.com/docs/en/agent-sdk/agent-loop">How the agent loop works</a> covers turns, limits, result types, compaction and permissions in detail.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop:</b> fine-tuning in practice with LoRA and QLoRA: changing the model itself, instead of what you wrap around it.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>Two worms split 450 million years ago, and their chromosomes still match</h2>
-  <p class="dek">Priapulids, better known as penis worms, burrow in the seabed and look much like their Cambrian ancestors. Their first full genomes show the inside has barely been rearranged either, which makes them a rare window on the ancestor of every insect, spider and crab.</p>
+  <h2>A shrew lighter than a nickel is the first new US land mammal since 1938</h2>
+  <p class="dek">Only nine have ever been found, all in one thin band of Colorado’s San Juan Mountains.</p>
 
-  <p>The nickname is about the shape. Priapulids are marine worms, from 0.2 millimetres to 39 centimetres long, that push through the sediment hunting slow prey such as bristle worms. They first appear in the fossil record about 540 million years ago, and only 22 living species are known. Yesterday, in <i>Nature</i>, an international team published the first priapulid genomes assembled all the way to whole chromosomes.</p>
+  <p>New mammal species still turn up regularly in tropical forests. In the United States, one of the best-surveyed countries on Earth, they almost never do. On December 14 the <em>Journal of Mammalogy</em> published the description of <i>Sorex miipuvuchi</i>, the Miipʉvʉchi shrew, from southwestern Colorado. According to the University of Colorado Boulder, it is the first new US land mammal described from newly collected animals since a pocket mouse, <i>Perognathus collis</i>, was found in Texas in 1938.</p>
+  <p>The name, pronounced roughly “me-poo-vooch,” is the Ute word for “tiny.” Christy McCain, the CU Boulder ecologist who led the work, said the team chose it to recognise the Ute people, who have looked after the land and the shrew’s habitat for centuries.</p>
 
-  <h3>What they found</h3>
-  <p>The team sequenced two species from Swedish waters: <i>Halicryptus spinulosus</i> from the east coast, and <i>Priapulus caudatus</i>, trawled from a fjord on the west. Collecting them meant winter boat trips that might yield a handful of worms in two or three hours.</p>
-  <p>The two lineages have been separate for about 450 million years, roughly twice as long as there have been dinosaurs or birds. One has 13 chromosomes and the other 14. Eight of them still pair off one to one.</p>
-  <p>That is unusual. Over time chromosomes break, fuse and swap pieces, and genes that were neighbours drift apart. Arthropods (insects and their kin) and roundworms have done so much of this that their chromosomes look shuffled. The priapulids have kept large groups of genes together, and the same groups turn up in jellyfish, molluscs and sponges.</p>
+  <h3>Small even for a shrew</h3>
+  <p>Shrews are already among the smallest mammals, and this one is small among shrews. It is about 3 inches long, roughly the length of a thumb. CU Boulder says it weighs less than a nickel, which is 5 grams; ScienceAlert puts the average at about 2 grams. The skull is about half an inch long, noticeably smaller than those of other known shrews, with a long, pointed snout and teeth of an unusual shape.</p>
+  <p>Those details are what tipped McCain off. She had trapped shrews in the area as part of her fieldwork, and in 2012 one skull among her specimens stood out. “The specimen looked so distinctive, I knew instantly that we were looking at something we hadn’t seen before,” she said. Telling shrews apart is notoriously hard, since many look alike from the outside, so the case had to rest on the skull, the teeth and the genes.</p>
 
+  <ol class="timeline">
+    <li><b>2012</b>McCain notices an unusually small skull among shrews she had collected in the San Juan Mountains.</li>
+    <li><b>2024</b>She returns and traps for a month. She catches just two more.</li>
+    <li><b>Then</b>With new funding, the team scans the skull in 3D with micro-CT and sequences the genome. Both point to a species no one had described.</li>
+    <li class="hl"><b>Dec 14, 2026</b>The species is formally described in the <em>Journal of Mammalogy</em>.</li>
+  </ol>
+
+  <h3>A very small address</h3>
+  <p>Nine individuals have been found so far. On current evidence the shrew lives only between about 7,600 and 8,500 feet in the San Juan Mountains, and ScienceAlert reports two sites. McCain thinks that gives it the smallest range of any mammal in Colorado.</p>
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 300" role="img" aria-label="Schematic of gene groups A, B, C and D. In the ancient ancestor each group sits on its own chromosome. In both priapulids the groups are still intact. In many insects and roundworms pieces of all four groups are mixed across chromosomes.">
-        <defs>
-          <pattern id="wp1" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" class="svg-paper"/><rect width="2.4" height="6" class="svg-c"/></pattern>
-          <pattern id="wp2" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" class="svg-paper"/><circle cx="3.5" cy="3.5" r="1.7" class="svg-c"/></pattern>
-        </defs>
-        <g font-size="13">
-          <text x="8" y="18" class="svg-ink" font-weight="700">Ancient ancestor</text>
-          <g id="wset">
-            <rect x="8" y="28" width="74" height="22" rx="11" class="svg-c"/>
-            <rect x="91" y="28" width="74" height="22" rx="11" fill="url(#wp1)" class="svg-stroke-c" stroke-width="1.4"/>
-            <rect x="174" y="28" width="74" height="22" rx="11" fill="url(#wp2)" class="svg-stroke-c" stroke-width="1.4"/>
-            <rect x="257" y="28" width="74" height="22" rx="11" class="svg-paper svg-stroke-c" stroke-width="1.4"/>
-          </g>
-          <text x="8" y="84" class="svg-ink" font-weight="700">Priapulid one</text>
-          <use href="#wset" y="66"/>
-          <text x="8" y="150" class="svg-ink" font-weight="700">Priapulid two, 450 million years apart</text>
-          <use href="#wset" y="132"/>
-          <text x="8" y="216" class="svg-ink" font-weight="700">Many insects and roundworms</text>
-          <g class="svg-stroke-c" stroke-width="1.4">
-            <rect x="8" y="226" width="26" height="22" class="svg-c"/><rect x="34" y="226" width="30" height="22" fill="url(#wp2)"/><rect x="64" y="226" width="20" height="22" class="svg-paper"/><rect x="84" y="226" width="22" height="22" fill="url(#wp1)"/>
-            <rect x="120" y="226" width="24" height="22" fill="url(#wp1)"/><rect x="144" y="226" width="22" height="22" class="svg-c"/><rect x="166" y="226" width="30" height="22" class="svg-paper"/><rect x="196" y="226" width="22" height="22" fill="url(#wp2)"/>
-            <rect x="232" y="226" width="22" height="22" class="svg-paper"/><rect x="254" y="226" width="26" height="22" fill="url(#wp1)"/><rect x="280" y="226" width="24" height="22" class="svg-c"/><rect x="304" y="226" width="27" height="22" fill="url(#wp2)"/>
-          </g>
-          <text x="8" y="274" class="svg-muted" font-size="12">Each fill is one group of genes that began</text>
-          <text x="8" y="291" class="svg-muted" font-size="12">together on the same chromosome.</text>
-        </g>
+      <svg viewBox="0 0 340 250" role="img" aria-label="Elevation scale from sea level to 15,000 feet. San Juan summits reach above 14,000 feet. The shrew is known only from a thin band between 7,600 and 8,500 feet. For comparison, the top of Grouse Mountain in North Vancouver is about 4,000 feet.">
+        <path d="M70 226 L110 170 L135 150 L160 110 L180 128 L205 60 L222 40 L240 72 L262 98 L280 78 L300 120 L330 226 Z" class="svg-c" opacity=".12"/>
+        <line x1="60" y1="226" x2="60" y2="20" class="svg-stroke-muted" stroke-width="1.2"/>
+        <g font-size="10.5" class="svg-muted" text-anchor="end"><text x="54" y="229">0 ft</text><text x="54" y="160">5,000</text><text x="54" y="92">10,000</text><text x="54" y="23">15,000</text></g>
+        <g class="svg-stroke-rule" stroke-width="1"><line x1="56" y1="157" x2="64" y2="157"/><line x1="56" y1="89" x2="64" y2="89"/><line x1="56" y1="20" x2="64" y2="20"/></g>
+        <rect x="60" y="109.5" width="275" height="12.4" class="svg-c"/>
+        <text x="72" y="104" font-size="11.5" font-weight="700" class="svg-ink">The shrew: 7,600 to 8,500 ft</text>
+        <line x1="60" y1="33" x2="335" y2="33" class="svg-stroke-ink" stroke-width="1.2" stroke-dasharray="4 4"/>
+        <text x="72" y="28" font-size="11" class="svg-ink">San Juan summits: above 14,000 ft</text>
+        <line x1="60" y1="171" x2="200" y2="171" class="svg-stroke-muted" stroke-width="1.2" stroke-dasharray="4 4"/>
+        <text x="72" y="166" font-size="11" class="svg-muted">Grouse Mountain, Vancouver: ~4,000 ft</text>
+        <text x="4" y="246" font-size="11" class="svg-muted">Drawn to scale vertically; the mountain is decorative.</text>
       </svg>
     </div>
-    <figcaption>Schematic only: four invented groups, not real chromosome maps. It leaves out the duplication described below.</figcaption>
+    <figcaption>The whole known range is a band about 900 feet tall. Elevations from CU Boulder.</figcaption>
   </figure>
+  <p>That makes it vulnerable. The area is warming, and it faces grazing and wildfire. “Even a relatively localized disturbance in their ecosystem could have a big impact,” McCain said. The team’s next step is wider surveys to learn how many there are and where else they might live.</p>
 
-  <h3>Why a tidy worm is useful</h3>
-  <p>Priapulids belong to the Ecdysozoa, the animals that grow by shedding their skin. The group holds insects, spiders, crabs and roundworms, and so includes most known animal species. Two of biology’s favourite lab animals, the fruit fly and the worm <i>C. elegans</i>, are in it too.</p>
-  <p>If you only compare flies with roundworms, you find two scrambled genomes and can’t tell who scrambled what, or when. It is like working out a codebase’s original design from two forks that were both heavily refactored. A third fork that hardly changed settles it. Where priapulids agree with jellyfish and molluscs, the arrangement must be the old one. By that test, the shuffling and gene loss in insects and roundworms mostly happened separately in each line, again and again, and wasn’t inherited from a shared messy ancestor.</p>
-
-  <h3>The twist: a big change that changed little</h3>
-  <p>The worms are not frozen in time, though. The genomes also show that an early priapulid duplicated its entire genome. The evidence is that some of those ancient gene groups now sit on more than one chromosome.</p>
-  <p>Copying a whole genome hands evolution a set of spare parts, and the same thing happened early in our own vertebrate line. It has long been a popular explanation for why vertebrates became so varied. Priapulids had the spare parts too, and half a billion years later there are 22 known species, all still recognisably the same sort of worm. Alexandre de Mendoza of Queen Mary University of London, one of the authors, says the extra material is probably useful but not enough by itself. Opportunity matters as well.</p>
-
-  <table class="compare">
-    <thead><tr><th></th><th>Vertebrates</th><th>Priapulids</th></tr></thead>
-    <tbody>
-      <tr><td>Copied whole genome</td><td>Yes, early on</td><td>Yes, early on</td></tr>
-      <tr><td>Known living species</td><td>Tens of thousands</td><td>22</td></tr>
-      <tr><td>Body plans</td><td>Fish to bats to whales</td><td>Burrowing worm</td></tr>
-    </tbody>
-  </table>
-
-  <p>Nobody knows why they changed so little. De Mendoza suggests a mix of lifestyle, generation time and the way they develop. One caution on the headlines: some say the genome has been “stable for 540 million years”. That figure is the age of the group’s fossils. What the genomes show directly is two species keeping matching chromosomes for about 450 million years, with a duplication somewhere further back.</p>
-  <p>Next the team wants to see how the worms’ genes switch on and off as they grow, and to study their nervous systems for hints about how complex brains began.</p>
+  <h3>The caveats</h3>
+  <p>Nine animals is a small sample, and the range is based on limited data; shrews are hard to catch, so it may turn out to be wider. The shrew has no formal conservation status yet. The 1938 comparison also comes with fine print: other US mammals have been named more recently by splitting known species apart on genetic grounds, and CU Boulder doesn’t count those. Coverage so far doesn’t say which shrew is its closest relative, and we couldn’t open the paper to check.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Two priapulid worms separated for about 450 million years still have eight chromosomes that match one to one, in the first chromosome-scale genomes for the group.</li>
-      <li>Because their gene groups match those in jellyfish and molluscs, they show that the scrambled genomes of insects and roundworms arose separately, not from a shared ancestor.</li>
-      <li>An early priapulid duplicated its whole genome, yet only 22 living species are known, so spare genes alone don’t guarantee a burst of new forms.</li>
+      <li><i>Sorex miipuvuchi</i>, named from the Ute word for “tiny,” is about 3 inches long and lighter than a nickel; it was described on December 14 in the <em>Journal of Mammalogy</em>.</li>
+      <li>CU Boulder calls it the first new US land mammal from newly collected specimens since a Texas pocket mouse in 1938; a distinctive skull from 2012, micro-CT scans and genome sequencing made the case.</li>
+      <li>Only nine are known, all between about 7,600 and 8,500 feet in the San Juan Mountains, so warming, grazing or a single wildfire could matter a lot.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://www.eurekalert.org/news-releases/1156268">Dune sandworms’ real-life counterparts are amazing “genetic vaults”</a>
-    <span class="by">Queen Mary University of London, December 16, 2026</span>
-    <p>The university’s account of the fieldwork, the chromosomes and the duplication. I worked from this and the release below; the paper itself wasn’t open to me.</p>
-    <p class="more">A partner university’s version is <a href="https://www.eurekalert.org/news-releases/1156106">from the University of St Andrews</a>. The paper is <a href="https://www.nature.com/articles/s41586-026-11425-3">Priapulids polarize the recurring genomic evolution of Ecdysozoa</a>, <i>Nature</i>, 2026.</p>
+    <a class="t" href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">CU scientists discover first new land mammal from the US in 8 decades</a>
+    <span class="by">Yvaine Ye, CU Boulder Today, December 15, 2026</span>
+    <p>The university’s account, with the discovery story, the range and McCain’s comments.</p>
+    <p class="more"><a href="https://www.sciencealert.com/after-more-than-80-years-researchers-have-discovered-a-new-land-mammal-from-the-us">ScienceAlert</a> adds the weight and the trapping details, and <a href="https://newatlas.com/biology/first-us-land-mammal">New Atlas</a> covers the 1938 comparison. The paper is <a href="https://doi.org/10.1093/jmammal/gyag112">in the <em>Journal of Mammalogy</em></a>.</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-16.html">Previous: Day 15</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-17.html">Previous: Day 16</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
+
 <script>
 (function () {
   "use strict";
   var el = function (id) { return document.getElementById(id); };
-  if (!el("era")) return;
-  var N = 5, mode = "flip", bits = [], cells = [], i;
-  var modeBtns = [].slice.call(el("era-mode").querySelectorAll("button"));
-  function words(n) { return ["none", "one", "two", "three", "four", "five"][n]; }
-
-  function render() {
-    var flips = 0, lost = 0;
-    modeBtns.forEach(function (b) {
-      var on = b.getAttribute("data-v") === mode;
-      b.classList.toggle("solid", on);
-      b.setAttribute("aria-pressed", on ? "true" : "false");
-    });
-    cells.forEach(function (c, k) {
-      var s = bits[k];
-      if (s === "flip") flips++;
-      if (s === "lost") lost++;
-      c.textContent = s === "flip" ? "0" : s === "lost" ? "?" : "1";
-      c.style.borderStyle = s === "lost" ? "dashed" : "solid";
-      c.style.background = s === "flip" ? "var(--c)" : "transparent";
-      c.style.color = s === "flip" ? "var(--surface)" : "var(--ink)";
-      c.setAttribute("aria-label", "Copy " + (k + 1) + ": " + (s === "flip" ? "flipped to 0" : s === "lost" ? "lost, flagged" : "correct, 1"));
-    });
-    var right = N - flips - lost, note;
-    el("era-votes").innerHTML = "Votes for 1: <b>" + right + "</b> &nbsp; Votes for 0: <b>" + flips + "</b> &nbsp; Ignored: <b>" + lost + "</b>";
-    if (!flips && !lost) note = "All five agree. Tap a copy to damage it.";
-    else if (right > flips) note = "Decoded as 1, which is correct. " + (flips ? "The wrong votes are outnumbered." : "The decoder skips the flagged copies and trusts what is left.");
-    else if (right === flips) note = right ? "A tie. The decoder can only guess." : "Nothing left to vote. At least you know the value is gone.";
-    else note = "Decoded as 0, which is wrong, and nothing warned you: " + words(flips) + " silent flips outvote the truth.";
-    el("era-note").textContent = note;
+  var NS = "http://www.w3.org/2000/svg";
+  function node(tag, attrs, text) {
+    var n = document.createElementNS(NS, tag);
+    for (var a in attrs) n.setAttribute(a, attrs[a]);
+    if (text != null) n.textContent = text;
+    return n;
   }
 
-  for (i = 0; i < N; i++) (function (k) {
-    var b = document.createElement("button");
-    b.type = "button";
-    b.style.cssText = "font:700 22px/1 var(--sans);height:54px;border:2px solid var(--c);border-radius:10px;cursor:pointer;padding:0";
-    b.addEventListener("click", function () { bits[k] = bits[k] === mode ? "ok" : mode; render(); });
-    bits.push("ok"); cells.push(b); el("era-bits").appendChild(b);
-  })(i);
-  modeBtns.forEach(function (b) {
-    b.addEventListener("click", function () { mode = b.getAttribute("data-v"); render(); });
-  });
-  el("era-reset").addEventListener("click", function () { bits = bits.map(function () { return "ok"; }); render(); });
-  render();
+  /* ---------- Factoring machine: the classical half of Shor ---------- */
+  if (el("fm")) {
+    var N = 15, a = 2;
+    function gcd(x, y) { while (y) { var t = y; y = x % y; x = t; } return x; }
+    function powmod(b, e, m) { var r = 1; b %= m; while (e > 0) { if (e & 1) r = (r * b) % m; b = (b * b) % m; e >>= 1; } return r; }
+    function sup(k) { return String(k).replace(/\d/g, function (c) { return "\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079".charAt(+c); }); }
+    function seq() { var s = [], v = 1; do { v = (v * a) % N; s.push(v); } while (v !== 1 && s.length < N); return s; }
+    function draw(s, ok) {
+      var svg = el("fm-svg");
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      svg.appendChild(node("text", { x: 2, y: 14, "font-size": 12, "font-weight": 700, "class": "svg-ink" }, "Powers of " + a + ", remainder after dividing by " + N));
+      var w = Math.min(26, 336 / s.length), cw = w - 3;
+      for (var i = 0; i < s.length; i++) {
+        var x = 2 + i * w, last = i === s.length - 1;
+        svg.appendChild(node("rect", { x: x, y: 26, width: cw, height: 28, rx: 5, "class": last ? "svg-c" : "svg-paper svg-stroke-ink", "stroke-width": last ? 0 : 1.2 }));
+        svg.appendChild(node("text", { x: x + cw / 2, y: 45, "font-size": s[i] > 9 ? 11 : 12.5, "font-weight": 700, "text-anchor": "middle", "class": last ? "svg-paper" : "svg-ink" }, String(s[i])));
+        svg.appendChild(node("text", { x: x + cw / 2, y: 70, "font-size": 9.5, "text-anchor": "middle", "class": "svg-muted" }, String(i + 1)));
+      }
+      svg.appendChild(node("text", { x: 2, y: 88, "font-size": 11, "class": "svg-muted" }, "Small numbers: the exponent. Back to 1 after " + s.length + " steps,"));
+      svg.appendChild(node("text", { x: 2, y: 104, "font-size": 11, "font-weight": 700, "class": ok ? "svg-c" : "svg-ink" }, "so the period r = " + s.length + "."));
+    }
+    function render() {
+      var t, n, g = gcd(a, N);
+      if (g > 1) {
+        var sv = el("fm-svg");
+        while (sv.firstChild) sv.removeChild(sv.firstChild);
+        sv.appendChild(node("text", { x: 2, y: 14, "font-size": 12, "font-weight": 700, "class": "svg-ink" }, "a = " + a + " and " + N + " share a factor"));
+        sv.appendChild(node("text", { x: 2, y: 50, "font-size": 22, "font-weight": 700, "class": "svg-c" }, "gcd(" + a + ", " + N + ") = " + g));
+        sv.appendChild(node("text", { x: 2, y: 88, "font-size": 11, "class": "svg-muted" }, "No period needed this time."));
+        t = "Lucky: " + a + " already shares a factor with " + N;
+        n = "gcd(" + a + ", " + N + ") = " + g + ", so " + N + " = " + g + " × " + (N / g) + " without any quantum help. For a real RSA key this almost never happens.";
+      } else {
+        var s = seq(), r = s.length;
+        if (r % 2) {
+          draw(s, false);
+          t = "a = " + a + ": the period is " + r + ", which is odd";
+          n = "There is no halfway point to use, so this a is no help. Try another.";
+        } else {
+          var x = powmod(a, r / 2, N);
+          if (x === N - 1) {
+            draw(s, false);
+            t = "a = " + a + ": period " + r + ", but the halfway value is " + x;
+            n = a + sup(r / 2) + " leaves " + x + ", which is " + N + " − 1. Then x + 1 is a multiple of " + N + " and the gcd only returns " + N + " itself. Try another a.";
+          } else {
+            draw(s, true);
+            var p = gcd(x - 1, N), q = gcd(x + 1, N);
+            t = "a = " + a + ": " + N + " = " + Math.min(p, q) + " × " + Math.max(p, q);
+            n = "The period " + r + " is even. Halfway, " + a + sup(r / 2) + " leaves x = " + x + ". Then gcd(" + (x - 1) + ", " + N + ") = " + p + " and gcd(" + (x + 1) + ", " + N + ") = " + q + ".";
+          }
+        }
+      }
+      el("fm-title").textContent = t;
+      el("fm-note").textContent = n;
+    }
+    var nb = el("fm").querySelectorAll("[data-n]");
+    Array.prototype.forEach.call(nb, function (b) {
+      b.addEventListener("click", function () {
+        N = +b.getAttribute("data-n"); a = 2;
+        Array.prototype.forEach.call(nb, function (o) { o.classList.toggle("solid", o === b); });
+        render();
+      });
+    });
+    el("fm-next").addEventListener("click", function () { a = a + 1 >= N ? 2 : a + 1; render(); });
+    el("fm-rand").addEventListener("click", function () { var o = a; while (a === o) a = 2 + Math.floor(Math.random() * (N - 3)); render(); });
+    render();
+  }
+
+  /* ---------- Agent loop with a turn limit ---------- */
+  if (el("al")) {
+    var root = el("al"), items = root.querySelectorAll("[data-step]"), mb = root.querySelectorAll("[data-max]");
+    function show(m) {
+      var run = m === 0 ? 4 : Math.min(m, 4);
+      root.classList.add("focus");
+      Array.prototype.forEach.call(items, function (li) { li.classList.toggle("on", +li.getAttribute("data-step") <= run); });
+      Array.prototype.forEach.call(mb, function (b) { b.classList.toggle("solid", +b.getAttribute("data-max") === m); });
+      var t, n;
+      if (m === 0 || m >= 4) {
+        t = "Result: success, after 4 turns";
+        n = m === 0 ? "With no limit the model ends the loop itself, by replying without a tool call. Fine here; risky for an open-ended task." : "Exactly enough: three turns with tool calls, plus one for the final text reply. The docs say to count that last turn.";
+      } else {
+        t = "Result: error_max_turns, after " + m + (m === 1 ? " turn" : " turns");
+        n = m === 3 ? "The tests now pass, but the run stops before the model can say so, so you get no final answer." :
+          m === 2 ? "Stopped before the edit. The model has read the files but changed nothing." :
+          "Stopped after the first test run. All you learn is that three tests fail.";
+      }
+      el("al-title").textContent = t;
+      el("al-note").textContent = n;
+    }
+    Array.prototype.forEach.call(mb, function (b) { b.addEventListener("click", function () { show(+b.getAttribute("data-max")); }); });
+    show(0);
+  }
 })();
 </script>
 </body>

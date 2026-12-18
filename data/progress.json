@@ -1640,6 +1640,103 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "day": 17,
+      "mode": "learn",
+      "title": "Day 17: a rhythm that breaks codes, a model that runs its own loop, a shrew lighter than a nickel",
+      "file": "editions/2026-12-18.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "shor",
+          "anchor": "quantum",
+          "title": "Shor’s algorithm factors numbers by finding a rhythm, and that is what breaks RSA",
+          "takeaways": [
+            "Factoring N reduces to finding the period r of a, a², a³ … with remainders mod N; if r is even, gcd(a^(r/2) ± 1, N) usually gives the factors, and a random a works at least half the time.",
+            "The quantum part puts every exponent in superposition, computes the powers, and applies a quantum Fourier transform so wrong frequencies cancel; results cluster near multiples of 1/r, and continued fractions recover r.",
+            "Shor breaks RSA, Diffie–Hellman and elliptic curves, but needs error-corrected qubits; estimates for RSA-2048 fell from 20 million physical qubits (2019) to under one million (2025), and a 2026 preprint claims under 100,000."
+          ],
+          "sources": [
+            {
+              "title": "Shor, I’ll do it",
+              "by": "Scott Aaronson, Shtetl-Optimized",
+              "url": "https://scottaaronson.blog/?p=208"
+            },
+            {
+              "title": "Shor’s algorithm",
+              "by": "IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/modules/computer-science/shors-algorithm"
+            },
+            {
+              "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits",
+              "by": "Craig Gidney, 2025",
+              "url": "https://arxiv.org/abs/2505.15917"
+            },
+            {
+              "title": "On reducing the cost of breaking RSA-2048 to 100,000 physical qubits",
+              "by": "Scott Aaronson, Shtetl-Optimized",
+              "url": "https://scottaaronson.blog/?p=9564"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "agents",
+          "anchor": "ai",
+          "title": "An agent is a model calling tools in a loop until it decides it’s done",
+          "takeaways": [
+            "In a workflow your code decides the steps; in an agent the model does, calling tools in a loop until it replies without one. Use the simplest pattern that works.",
+            "Each turn should get ground truth from the environment, like test results; cap runs with a turn limit and a budget, since errors and costs compound over many steps.",
+            "Context grows every turn and gets compacted, so keep lasting rules in a reloaded file; design tools to be hard to misuse, such as requiring absolute file paths."
+          ],
+          "sources": [
+            {
+              "title": "Building effective agents",
+              "by": "Erik Schluntz and Barry Zhang, Anthropic",
+              "url": "https://www.anthropic.com/engineering/building-effective-agents"
+            },
+            {
+              "title": "How the agent loop works",
+              "by": "Claude Agent SDK documentation",
+              "url": "https://code.claude.com/docs/en/agent-sdk/agent-loop"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A shrew lighter than a nickel is the first new US land mammal since 1938",
+          "takeaways": [
+            "Sorex miipuvuchi, named from the Ute word for “tiny,” is about 3 inches long and lighter than a nickel; it was described on December 14 in the Journal of Mammalogy.",
+            "CU Boulder calls it the first new US land mammal from newly collected specimens since a Texas pocket mouse in 1938; a distinctive skull from 2012, micro-CT scans and genome sequencing made the case.",
+            "Only nine are known, all between about 7,600 and 8,500 feet in the San Juan Mountains, so warming, grazing or a single wildfire could matter a lot."
+          ],
+          "sources": [
+            {
+              "title": "CU scientists discover first new land mammal from the US in 8 decades",
+              "by": "Yvaine Ye, CU Boulder Today",
+              "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades"
+            },
+            {
+              "title": "After more than 80 years, researchers have discovered a new land mammal from the US",
+              "by": "ScienceAlert",
+              "url": "https://www.sciencealert.com/after-more-than-80-years-researchers-have-discovered-a-new-land-mammal-from-the-us"
+            },
+            {
+              "title": "The US has its first new land mammal species since 1938",
+              "by": "New Atlas",
+              "url": "https://newatlas.com/biology/first-us-land-mammal"
+            },
+            {
+              "title": "Sorex miipuvuchi, Journal of Mammalogy",
+              "by": "McCain et al., 2026",
+              "url": "https://doi.org/10.1093/jmammal/gyag112"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
