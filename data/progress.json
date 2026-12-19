@@ -1737,6 +1737,96 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "day": 18,
+      "mode": "news",
+      "title": "Day 18: a shorter recipe for breaking RSA, a to-do list for biologists written by agents, maggots that make the wine",
+      "file": "editions/2026-12-19.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "Alice & Bob trims the recipe for breaking RSA-2048, and shows what each saving costs",
+          "takeaways": [
+            "Alice & Bob’s “Shor Cuts” paper (arXiv, December 17) lowers the logical cost of factoring RSA-2048 to 1,388 qubits and 5.54 billion expected Toffoli gates, or about 1,200 qubits at nearly four times the gates.",
+            "Its tricks: exploit the size rules for RSA primes, keep intermediate results in the quantum phase instead of a 33-qubit register, and combine runs with better classical post-processing.",
+            "Logical counts are not machines: at 0.1% physical error RSA-2048 needs around a million physical qubits, at 0.5% tens of millions, and at 1% no amount works."
+          ],
+          "sources": [
+            {
+              "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots",
+              "by": "Chailloux, Goudarzi, Joux, de La Vieuville and Pappalardo, arXiv",
+              "url": "https://arxiv.org/pdf/2612.28634"
+            },
+            {
+              "title": "Alice & Bob cuts the cost of factoring RSA-2048 with Shor's algorithm",
+              "by": "Alice & Bob (press release)",
+              "url": "https://www.einpresswire.com/article/963336007/alice-bob-cuts-the-cost-of-factoring-rsa-2048-with-shor-s-algorithm"
+            },
+            {
+              "title": "EigenOrbit reruns quantum resource estimates for RSA-2048 and lattice attacks",
+              "by": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "Thousands of Claude agents combed biology data, and Anthropic will pay labs to test what they found",
+          "takeaways": [
+            "Claude Conjectures is an open catalog of several hundred untested biology hypotheses found by thousands of Claude agents in public data, with up to $100 million in grants to test them.",
+            "From an estimated 2.3 million leads, critic, checker and grader agents and then 17 scientists left 270 conjectures, about 0.012%; four have early lab support.",
+            "Nothing is confirmed: Anthropic curated the list and funds the tests, the success rate is unknown, and grantees are asked to publish results, null ones included, within six months."
+          ],
+          "sources": [
+            {
+              "title": "Introducing Claude Conjectures",
+              "by": "Anthropic",
+              "url": "https://www.anthropic.com/conjectures"
+            },
+            {
+              "title": "Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+              "by": "Latent Space",
+              "url": "https://latent.space/p/ainews-claude-conjectures/"
+            },
+            {
+              "title": "Anthropic’s AI agents make tens of thousands of possible breakthroughs in biology",
+              "by": "Fortune",
+              "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Fruit-fly maggots turn a single grape into a yeast factory for wine",
+          "takeaways": [
+            "INRAE researchers found that grapes with fruit-fly larvae inside held an estimated 100,000 to one million times more yeast than healthy grapes, in lab experiments published December 9.",
+            "Adult flies carry yeast to fruit, but the larvae appear to do the amplifying, so one infested grape could seed a 100-litre vat with yeast.",
+            "Infested grapes look nearly normal eight days after egg-laying, so hand sorting can’t remove them, which may help explain spontaneous fermentation."
+          ],
+          "sources": [
+            {
+              "title": "The importance of fly larvae in winemaking",
+              "by": "INRAE",
+              "url": "https://www.eurekalert.org/news-releases/1155292"
+            },
+            {
+              "title": "Fruit fly larvae can boost yeast counts in grapes a millionfold",
+              "by": "Vinetur",
+              "url": "https://www.vinetur.com/en/20261210112963/fruit-fly-larvae-can-boost-yeast-counts-in-grapes-a-millionfold.html"
+            },
+            {
+              "title": "The ecology of the Drosophila-yeast mutualism in wineries",
+              "by": "Quan and Eisen, PLoS ONE",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5955509/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

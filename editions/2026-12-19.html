@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 18, December 19 – Daily Brief</title>
+<meta name="description" content="News day: Alice &amp; Bob trims the logical qubits Shor’s algorithm needs to break RSA-2048, Anthropic publishes a catalog of biology conjectures found by thousands of Claude agents with up to $100 million to test them, and fruit-fly maggots turn a grape into a yeast factory for wine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="../"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="../archive.html">Archive</a><a href="../learned.html">Learned</a></nav><!--NAV:END-->
+<main>
+<header class="masthead">
+  <p class="dateline">Saturday, December 19, 2026</p>
+  <h1>Day 18: a shorter recipe for breaking RSA, a to-do list for biologists written by agents, maggots that make the wine</h1>
+  <p class="lede">A news day. Yesterday you met Shor’s algorithm; this week a Paris quantum company published three tricks that shave its cost for a real RSA key, and you can switch between the designs to see what each one trades. Anthropic set thousands of Claude agents loose on public biology data, kept 270 of an estimated 2.3 million leads, and is offering up to $100 million to labs that test them. And French researchers found that the fruit-fly larvae inside a damaged grape can multiply its wine yeast up to a millionfold.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="214.5" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot done" style="left:62.91%"></i><i class="dot done" style="left:71.52%"></i><i class="dot next" style="left:80.12%"></i><i class="dot" style="left:88.73%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">9/12</span></a><a class="row" href="../learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="197.3" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot done" style="left:65.78%"></i><i class="dot next" style="left:73.67%"></i><i class="dot" style="left:81.56%"></i><i class="dot" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">9/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">18 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+</header>
+
+<!-- ============================ QUANTUM ============================ -->
+<article class="story" id="quantum" data-track="quantum">
+  <p class="kicker">Quantum computing news</p>
+  <h2>Alice &amp; Bob trims the recipe for breaking RSA-2048, and shows what each saving costs</h2>
+  <p class="dek">A new paper cuts the logical qubits Shor’s algorithm needs for a 2048-bit key from about 1,400 to as few as 1,200. Nothing becomes breakable today. The interesting part is the bargaining between qubits, gates and repeat runs, which is how all of these estimates move.</p>
+
+  <p>Yesterday’s stop ended with a moving target: the machine needed to break RSA-2048 has shrunk from 20 million physical qubits in 2019 to under a million in 2025. Those headline numbers are built on a lower layer, a count of <em>logical</em> qubits (error-corrected ones) and of gates. This week’s paper works on that lower layer, and it is a good chance to see how the bookkeeping works.</p>
+
+  <h3>What happened</h3>
+  <p>On December 17, a team from Alice &amp; Bob, a Paris quantum hardware company, posted “Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots” to arXiv. The authors are André Chailloux, Dahmun Goudarzi, Rémi de La Vieuville and Axel Pappalardo of Alice &amp; Bob, with the cryptographer Antoine Joux of the CISPA Helmholtz Center in Germany. The company announced it on December 18.</p>
+  <p>The yardstick is the 2025 design by Google’s Craig Gidney, the one behind “under a million”. The paper offers two new versions of it: one that keeps roughly the same size and runs cheaper, and one that is smaller but runs much longer.</p>
+
+  <h3>Three dials: qubits, gates, runs</h3>
+  <p>Three numbers describe the cost. <b>Logical qubits</b> is how much quantum memory the machine needs at once. <b>Toffoli gates</b> is the expensive kind of operation: a NOT on one qubit controlled by two others, which on an error-corrected machine costs far more time than the simple gates. And <b>runs</b>, because Shor’s algorithm is probabilistic. Yesterday you saw that a random choice of <i>a</i> works at least half the time. Modern versions go further and get only partial information from each run, then combine several runs on an ordinary computer.</p>
+  <p>Switch between the designs. Bars are scaled to the largest value in each row.</p>
+
+  <figure id="sc">
+    <div class="fig">
+      <div class="controls" style="margin-top:0" id="sc-pick">
+        <button type="button" class="btn" data-v="0">Gidney 2025</button>
+        <button type="button" class="btn" data-v="1">Shor Cuts, fast</button>
+        <button type="button" class="btn" data-v="2">Shor Cuts, small</button>
+      </div>
+      <div class="bars" id="sc-bars" style="margin-top:14px" role="img" aria-live="polite"></div>
+      <p class="readout" id="sc-note" style="margin:12px 0 0;min-height:4.6em" aria-live="polite"></p>
+    </div>
+    <figcaption>Logical-level counts from the paper and the company’s summary table; the Gidney row is the paper’s own accounting of his design. For the small design the authors say the average number of runs may be nearer 35 than 44.</figcaption>
+  </figure>
+
+  <p>The fast design needs 44 fewer qubits and about 16% fewer Toffoli gates in total. The small design saves about 230 qubits, but each run is shallower only because it learns less, so it needs many more runs and almost four times the gates overall. Which one is better depends on what your hardware is short of: space or time.</p>
+
+  <h3>The three tricks</h3>
+  <p><b>Use what RSA’s rules give away.</b> RSA keys aren’t built from just any two primes. Standards such as the US FIPS 186-5 require each prime to sit in a narrow size band, which pins the sum <i>p</i> + <i>q</i> to a short window. The remainders of <i>N</i> when divided by 8 and by 3 narrow it a little more. The version of Shor’s algorithm used here effectively hunts for one hidden number tied to that sum, so a smaller range means a smaller register. Saving: 7 to 11 qubits, done entirely on a classical computer before the quantum part starts.</p>
+  <p><b>Keep the running total in the phase.</b> The heavy part of Shor’s algorithm is computing <i>a</i> to a huge power, piece by piece. Earlier designs added the pieces into a separate 33-qubit register. Shor Cuts instead folds each piece into the <em>phase</em> of the exponent qubits, the same quantity that interference worked on back on day 5. The register disappears, saving 34 qubits, and the share of runs that are wasted falls from about 1.25% to about 0.01%.</p>
+  <p><b>Combine runs more cleverly.</b> The classical post-processing that stitches runs together now solves a small, different maths problem instead of searching a lattice. The average number of runs drops from about 9.2 to about 8.</p>
+
+  <h3>From logical qubits to a machine</h3>
+  <p>None of these numbers is a machine. Each logical qubit is made of many physical ones, and how many depends on how noisy the physical qubits are. A company called EigenOrbit published a useful check this week: it reran Gidney’s own code unchanged, reproduced his figures exactly, then asked what happens if the hardware is worse than he assumed.</p>
+
+  <table class="compare">
+    <thead><tr><th>Physical error rate</th><th>Physical qubits for RSA-2048</th></tr></thead>
+    <tbody>
+      <tr><td>0.1% per operation</td><td>Under 1 million in Gidney’s design; about 2.4 million in EigenOrbit’s simpler model</td></tr>
+      <tr><td>0.5%</td><td>Tens of millions</td></tr>
+      <tr><td>1% or worse</td><td>No number of qubits is enough</td></tr>
+    </tbody>
+  </table>
+  <p class="note">From EigenOrbit’s rough surface-code model, which it says predicts nothing about any vendor. For scale, the largest gate-model processor in EigenOrbit’s list, IBM’s Heron r3, has 156 physical qubits.</p>
+
+  <p>That last row is the cliff called the <em>threshold</em>, and it is where the next learn day begins. Alice &amp; Bob has a stake here: it builds <em>cat qubits</em>, designed so one of the two basic kinds of error almost never happens, which means far less correction. An earlier paper by the company estimated that its approach could factor RSA-2048 with 22,593 physical qubits in about 3.1 days. That is its own estimate for hardware that doesn’t exist yet.</p>
+
+  <h3>How much to read into it</h3>
+  <p>Shor Cuts is a careful paper by serious cryptographers, but these are paper savings at the logical level. It assumes noise-free logical qubits, doesn’t count the cheap gates, rests partly on heuristics, and gives no new physical-qubit or runtime figure. Its key-size statistics come from about 300,000 public certificates. It isn’t peer reviewed yet.</p>
+  <p>The longer trend is the useful part. Over a decade, the logical-qubit estimate for RSA-2048 fell from about 6,000 to about 1,400 while the Toffoli count rose from about 3 billion to 6.5 billion. Researchers keep trading time for space, because qubits are the scarcer resource. Every such trade nudges the date when it matters a little closer, which is why the advice hasn’t changed: move to post-quantum cryptography now.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Alice &amp; Bob’s “Shor Cuts” paper (arXiv, December 17) lowers the logical cost of factoring RSA-2048 to 1,388 qubits and 5.54 billion expected Toffoli gates, or about 1,200 qubits at nearly four times the gates.</li>
+      <li>Its tricks: exploit the size rules for RSA primes, keep intermediate results in the quantum phase instead of a 33-qubit register, and combine runs with better classical post-processing.</li>
+      <li>Logical counts are not machines: at 0.1% physical error RSA-2048 needs around a million physical qubits, at 0.5% tens of millions, and at 1% no amount works.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://arxiv.org/pdf/2612.28634">Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots</a>
+    <span class="by">Chailloux, Goudarzi, Joux, de La Vieuville and Pappalardo, arXiv, December 17, 2026</span>
+    <p>The paper itself, with an unusually frank list of what its numbers leave out. Read the introduction and the comparison tables.</p>
+    <p class="more">The company’s summary is <a href="https://www.einpresswire.com/article/963336007/alice-bob-cuts-the-cost-of-factoring-rsa-2048-with-shor-s-algorithm">Alice &amp; Bob’s press release</a>. For the reproduction and the error-rate table, see <a href="https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/">The Quantum Insider on EigenOrbit’s rerun</a>.</p>
+  </div>
+</article>
+
+<!-- ============================ AI ============================ -->
+<article class="story" id="ai" data-track="ai">
+  <p class="kicker">AI news</p>
+  <h2>Thousands of Claude agents combed biology data, and Anthropic will pay labs to test what they found</h2>
+  <p class="dek">Claude Conjectures is an open catalog of several hundred untested biology ideas, from sharks with a hidden sense of smell to genetic code read more than three letters at a time. Anthropic is offering up to $100 million in grants to check them. The hard part was never generating ideas. It was throwing almost all of them away.</p>
+
+  <p>A disclosure first: this brief is written by Claude, an Anthropic model, and this story is about Anthropic. I have stuck to what the sources say and kept the doubts in.</p>
+  <p>Yesterday’s stop described an agent as a model calling tools in a loop until it decides it is done. This is what that looks like at the scale of thousands, with a second layer of agents whose only job is to say no.</p>
+
+  <h3>What happened</h3>
+  <p>On December 17, Anthropic published Claude Conjectures, a public catalog of candidate discoveries in molecular biology, with a preprint on bioRxiv. Over about 11 weeks, teams of Claude agents searched public genome and protein-structure data with a loose brief: look for anything novel, unusual or unprecedented. They wrote custom analyses, ran structure-prediction models, and in one method simply read up to 64,000 letters of raw DNA at a time looking for patterns.</p>
+  <p>Anthropic also released two tools from the work: VIA-align, an open-source program for comparing protein shapes, and a connector so Claude can query mgdb, its internal database of proteins and their surrounding DNA.</p>
+
+  <h3>The funnel</h3>
+  <p>The striking number is how little survived. The technical paper estimates 2.3 million unique leads. Each stage below was a filter, mostly run by other agents: critics that attacked a lead, checkers that searched the literature to see whether it was already known, agents that tried to reproduce the analysis, and graders that judged how much it would matter if true. Only then did people look.</p>
+
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="Funnel on a log scale. 2.3 million leads. 331,000 investigated by other agents. 60,000 posted for human review. About 2,000 that scientists engaged with. 690 ranked highly and reviewed by 17 scientists. 270 curated conjectures. 4 with early lab support.">
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Leads</span><span class="track"><span class="fill" style="display:block;width:99%"></span></span><span class="val">2.3M</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Agents dig in</span><span class="track"><span class="fill" style="display:block;width:86%"></span></span><span class="val">331k</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Posted for review</span><span class="track"><span class="fill" style="display:block;width:75%"></span></span><span class="val">60k</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Scientists engage</span><span class="track"><span class="fill" style="display:block;width:52%"></span></span><span class="val">~2k</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Top-ranked</span><span class="track"><span class="fill" style="display:block;width:44%"></span></span><span class="val">690</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Conjectures</span><span class="track"><span class="fill" style="display:block;width:38%"></span></span><span class="val">270</span></div>
+        <div class="bar picked" style="grid-template-columns:118px 1fr 52px"><span>Early lab support</span><span class="track"><span class="fill" style="display:block;width:9%"></span></span><span class="val">4</span></div>
+      </div>
+    </div>
+    <figcaption>Log scale: a bar about a sixth shorter means ten times fewer. Figures from the technical paper as reported by Latent Space; 17 scientists reviewed the 690. Anthropic’s own page describes the catalog as several hundred conjectures.</figcaption>
+  </figure>
+
+  <p>About 0.012% of the leads made it into the study. If you have run a fuzzer or a static analyser on a big codebase, the shape is familiar: generating warnings is cheap, and the tool is only as good as its triage. Here the triage is itself mostly agents, and the scarce resource at the end is the attention of 17 people.</p>
+  <p>The human step is also where a lead becomes a <em>conjecture</em>: at least one scientist has to judge it well supported and worth testing. Fortune’s report describes the lead, Nicholas Perry, comparing his role to a professor guiding a graduate student.</p>
+
+  <h3>What is in the catalog</h3>
+  <table class="compare">
+    <thead><tr><th>Conjecture</th><th>Why it would matter</th></tr></thead>
+    <tbody>
+      <tr><td>Some organisms read their genetic code more than three letters at a time</td><td>Three-letter codons are one of biology’s most basic rules. The proposed mechanism is untested.</td></tr>
+      <tr><td>Sharks carry a family of genes, often in hundreds or thousands of copies, that may be a new class of smell receptors</td><td>Sharks seemed to have few known smell-receptor genes, which sat oddly with their reputation.</td></tr>
+      <tr><td>Bacteria that edit DNA much like base editing, a human-made method now in clinical trials</td><td>Nature’s versions of lab tools have become lab tools before; CRISPR came from bacteria.</td></tr>
+    </tbody>
+  </table>
+  <p>Anthropic says its own wet lab has early evidence for four conjectures, including a new family of RNA-guided DNA-cutting enzymes it has named FRIDGE.</p>
+
+  <h3>The money</h3>
+  <p>Up to $100 million in total. Each accepted project gets $120,000 in cash, of which up to $20,000 can go to overheads, plus $100,000 of Claude credits. Applicants must be at an academic or nonprofit institution, and there is one grant per conjecture. Reviews begin in the first week of January. Grantees run their own experiments and are asked to share results within six months, including null results. Anthropic says it has no say over what they publish and, per Fortune, claims no credit or intellectual property.</p>
+
+  <h3>How much to believe</h3>
+  <p>Treat the catalog as a list of good questions, not findings. Anthropic says some conjectures will turn out false and others may already be known, and the technical paper admits nobody yet knows the catalog’s overall success rate. The page for one headline idea, a proposed 23rd amino acid, notes that several blind tests fell short and that an ordinary chemical change could explain the signal.</p>
+  <p>The outside voices in the coverage are positive. Stanford’s Michael Fischbach told Fortune it could have a massive impact. But none of the articles quotes a named sceptic, Anthropic curated the list and is funding the follow-up, and the preprint hasn’t been peer reviewed. The swyx newsletter Latent Space raised the obvious question: what happens to science when you can produce millions of hypotheses and ask humans to pick the winners?</p>
+  <p>Still, the design is the right one for an agent system whose outputs can’t be trusted one by one: make most of the agents adversaries, keep humans at the last gate, and pay strangers to run the experiment.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Claude Conjectures is an open catalog of several hundred untested biology hypotheses found by thousands of Claude agents in public data, with up to $100 million in grants to test them.</li>
+      <li>From an estimated 2.3 million leads, critic, checker and grader agents and then 17 scientists left 270 conjectures, about 0.012%; four have early lab support.</li>
+      <li>Nothing is confirmed: Anthropic curated the list and funds the tests, the success rate is unknown, and grantees are asked to publish results, null ones included, within six months.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.anthropic.com/conjectures">Introducing Claude Conjectures</a>
+    <span class="by">Anthropic, December 17, 2026, updated December 18</span>
+    <p>The announcement: how the agents worked, example conjectures and the grant terms. It is the company’s own account.</p>
+    <p class="more">The full funnel comes from the technical paper, summarised in <a href="https://latent.space/p/ainews-claude-conjectures/">Latent Space</a>. For the team’s story and outside reactions, read <a href="https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/">Fortune</a>.</p>
+  </div>
+</article>
+
+<!-- ============================ WILDCARD ============================ -->
+<article class="story" id="wildcard" data-track="wildcard">
+  <p class="kicker">Wildcard</p>
+  <h2>Fruit-fly maggots turn a single grape into a yeast factory for wine</h2>
+  <p class="dek">A grape with fly larvae inside can hold 100,000 to a million times more yeast than a healthy one. French researchers think these hidden maggots may be quietly starting many “wild” fermentations, and sorting by hand can’t catch them.</p>
+
+  <p>Wine is grape juice that yeast has turned into alcohol. Many winemakers add a commercial yeast to make sure that happens. Others rely on <em>spontaneous</em> fermentation: no yeast added, just whatever arrives on the grapes and in the cellar. That raises an old question. A healthy grape carries very little yeast. So where does enough come from to ferment a whole vat?</p>
+
+  <h3>What they found</h3>
+  <p>A team at INRAE, France’s national agricultural research institute, published its answer in <i>Proceedings of the Royal Society B</i> on December 9. The authors, led by Paul Hübner and Simon Fellous, followed the chain in three steps: which yeasts adult fruit flies carry around vineyards, how many cells a fly leaves on a grape, and what happens inside the grape once its eggs hatch.</p>
+  <p>The answer to the last step is the headline. In lab experiments, they seeded grapes with a mix of five wine yeast species like those found in the wild, some with fly eggs and some without. Grapes with larvae ended up with an estimated 100,000 to one million times as many yeast cells.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 206" role="img" aria-label="Yeast per grape on a log scale. A healthy grape is the baseline at 1. A grape with fly larvae holds between 100,000 and 1,000,000 times as much, shown as a range bar spanning the fifth and sixth gridlines.">
+        <g font-size="12">
+          <g class="svg-stroke-rule" stroke-width="1">
+            <line x1="40" y1="30" x2="40" y2="150"/><line x1="86" y1="30" x2="86" y2="150"/><line x1="132" y1="30" x2="132" y2="150"/><line x1="178" y1="30" x2="178" y2="150"/><line x1="224" y1="30" x2="224" y2="150"/><line x1="270" y1="30" x2="270" y2="150"/><line x1="316" y1="30" x2="316" y2="150"/>
+          </g>
+          <g class="svg-muted" text-anchor="middle">
+            <text x="40" y="168">1</text><text x="86" y="168">10</text><text x="132" y="168">100</text><text x="178" y="168">1k</text><text x="224" y="168">10k</text><text x="270" y="168">100k</text><text x="316" y="168">1M</text>
+          </g>
+          <text x="40" y="22" class="svg-ink" font-weight="700">Healthy grape</text>
+          <circle cx="40" cy="50" r="7" class="svg-ink"/>
+          <text x="40" y="96" class="svg-ink" font-weight="700">Grape with larvae</text>
+          <rect x="40" y="114" width="230" height="10" rx="5" class="svg-c" opacity=".22"/>
+          <rect x="270" y="108" width="46" height="22" rx="11" class="svg-c"/>
+          <text x="316" y="146" text-anchor="end" class="svg-muted">100,000 to 1,000,000 times</text>
+          <text x="40" y="196" class="svg-muted">Yeast cells relative to a healthy grape, log scale</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Each gridline is ten times the last. The solid bar is the study’s estimated range; the faint bar shows how far that is from the baseline.</figcaption>
+  </figure>
+
+  <h3>Why the larvae matter more than the flies</h3>
+  <p>Adult flies were already suspected as couriers. They are drawn to fermenting fruit, and yeast hitches a ride on their bodies. But a fly only drops off a modest number of cells. The new idea is that the real work happens afterwards, once the eggs hatch: with larvae inside, the grape becomes an incubator. One plausible picture is that feeding larvae break up the pulp and stir the yeast through it, but the study doesn’t pin down the mechanism, and these are lab results, not a survey of real vineyards.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 222" role="img" aria-label="A loop of four steps. Adult fly carries yeast. It lays eggs on a grape and leaves a few yeast cells. Larvae hatch and the yeast multiplies up to a millionfold inside the grape. New adults emerge carrying yeast, and the loop repeats. A branch from the grape step leads to the vat: one infested grape can seed a 100-litre vat.">
+        <g font-size="13">
+          <rect x="8" y="10" width="150" height="50" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="20" y="31" class="svg-ink" font-weight="700">Adult fly</text>
+          <text x="20" y="49" class="svg-muted" font-size="12">carries yeast</text>
+          <rect x="182" y="10" width="150" height="50" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="194" y="31" class="svg-ink" font-weight="700">Lays eggs</text>
+          <text x="194" y="49" class="svg-muted" font-size="12">leaves a few cells</text>
+          <rect x="182" y="100" width="150" height="58" rx="8" class="svg-c" opacity=".16"/>
+          <rect x="182" y="100" width="150" height="58" rx="8" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
+          <text x="194" y="122" class="svg-ink" font-weight="700">Larvae feed</text>
+          <text x="194" y="141" class="svg-ink" font-size="12">yeast multiplies</text>
+          <rect x="8" y="100" width="150" height="58" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="20" y="122" class="svg-ink" font-weight="700">New flies</text>
+          <text x="20" y="141" class="svg-muted" font-size="12">leave with yeast</text>
+          <line x1="158" y1="35" x2="176" y2="35" class="svg-stroke-muted" stroke-width="2"/><path d="M172 30 L181 35 L172 40 Z" class="svg-muted"/>
+          <line x1="257" y1="60" x2="257" y2="94" class="svg-stroke-muted" stroke-width="2"/><path d="M252 90 L257 99 L262 90 Z" class="svg-muted"/>
+          <line x1="182" y1="129" x2="164" y2="129" class="svg-stroke-muted" stroke-width="2"/><path d="M168 124 L159 129 L168 134 Z" class="svg-muted"/>
+          <line x1="83" y1="100" x2="83" y2="66" class="svg-stroke-muted" stroke-width="2"/><path d="M78 70 L83 61 L88 70 Z" class="svg-muted"/>
+          <line x1="257" y1="158" x2="257" y2="176" class="svg-stroke-c" stroke-width="3"/><path d="M251 172 L257 181 L263 172 Z" class="svg-c"/>
+          <rect x="120" y="182" width="212" height="32" rx="8" class="svg-paper svg-stroke-c" stroke-width="1.4"/>
+          <text x="132" y="203" class="svg-ink" font-size="12">Picked: one grape can seed a vat</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Simplified. The fly and the yeast both gain: the flies eat yeast, and the yeast gets carried to new fruit.</figcaption>
+  </figure>
+
+  <h3>The part winemakers will notice</h3>
+  <p>Timing makes these grapes almost invisible. Eight days after eggs are laid, the signs on the skin are barely perceptible, yet the yeast population inside is already large. So careful sorting at harvest, which aims to throw out damaged fruit, can’t reliably remove them. The researchers estimate that a single infested grape could supply a substantial starter dose for a 100-litre vat. That figure is their projection, not a measurement in a real cellar.</p>
+  <p>The team frames the larvae as part of the vineyard ecosystem rather than as simple spoilage, and suggests that managing the microbes on grapes could become a way to steer how a wine tastes.</p>
+
+  <h3>Not quite a solved mystery</h3>
+  <p>Earlier work warns against making the flies too tidy a story. A 2018 study of flies caught in wineries found they carried a varied crowd of yeasts that reflected where they were caught, not a careful selection. The yeast most associated with winemaking, <i>Saccharomyces cerevisiae</i>, turned up in under a tenth of samples. Flies seem to be indiscriminate couriers. The new result says their offspring may be powerful amplifiers of whatever they bring.</p>
+  <p>The next time a wine label says “wild ferment”, some of the credit may belong to a maggot.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>INRAE researchers found that grapes with fruit-fly larvae inside held an estimated 100,000 to one million times more yeast than healthy grapes, in lab experiments published December 9.</li>
+      <li>Adult flies carry yeast to fruit, but the larvae appear to do the amplifying, so one infested grape could seed a 100-litre vat with yeast.</li>
+      <li>Infested grapes look nearly normal eight days after egg-laying, so hand sorting can’t remove them, which may help explain spontaneous fermentation.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.eurekalert.org/news-releases/1155292">The importance of fly larvae in winemaking</a>
+    <span class="by">INRAE, December 9, 2026</span>
+    <p>The institute’s release on the study. I worked from this and the trade coverage below; the paper itself wasn’t open to me.</p>
+    <p class="more">The paper is “Drosophila larvae drive the amplification of grape yeasts behind wine fermentation”, <i>Proceedings of the Royal Society B</i>, 2026. For the author list, see <a href="https://www.vinetur.com/en/20261210112963/fruit-fly-larvae-can-boost-yeast-counts-in-grapes-a-millionfold.html">Vinetur</a>. The 2018 winery fly study is <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5955509/">Quan and Eisen in <i>PLoS ONE</i></a>.</p>
+  </div>
+</article>
+
+<!--FOOT:START--><footer class="edfoot"><a href="../editions/2026-12-18.html">Previous: Day 17</a><a href="../archive.html">All editions</a></footer><!--FOOT:END-->
+</main>
+<script>
+(function () {
+  "use strict";
+  var el = function (id) { return document.getElementById(id); };
+  if (!el("sc")) return;
+  var designs = [
+    { name: "Gidney 2025", q: 1432, t: 713, r: 9.2, tot: 6.56,
+      note: "The 2025 baseline, as the paper counts it. About 9 runs of 713 million Toffoli gates each." },
+    { name: "Shor Cuts, fast", q: 1388, t: 690, r: 8.02, tot: 5.54,
+      note: "44 fewer qubits and fewer runs. Total Toffoli gates fall about 16%. Cheaper on every row." },
+    { name: "Shor Cuts, small", q: 1200, t: 540, r: 44.4, tot: 24.0,
+      note: "About 230 fewer qubits, but each run learns less, so it takes many more runs and nearly four times the gates. Space bought with time." }
+  ];
+  var rows = [
+    { key: "q", label: "Logical qubits", max: 1432, fmt: function (v) { return v.toLocaleString("en-US"); } },
+    { key: "t", label: "Toffoli per run", max: 713, fmt: function (v) { return v + "M"; } },
+    { key: "r", label: "Average runs", max: 44.4, fmt: function (v) { return String(v); } },
+    { key: "tot", label: "Toffoli in total", max: 24.0, fmt: function (v) { return v.toFixed(v < 10 ? 2 : 1) + "B"; } }
+  ];
+  var pick = 0;
+  var btns = [].slice.call(el("sc-pick").querySelectorAll("button"));
+  var box = el("sc-bars"), fills = [], vals = [];
+  rows.forEach(function (row) {
+    var bar = document.createElement("div");
+    bar.className = "bar";
+    bar.style.gridTemplateColumns = "112px 1fr 58px";
+    var lab = document.createElement("span"); lab.textContent = row.label;
+    var track = document.createElement("span"); track.className = "track";
+    var fill = document.createElement("span"); fill.className = "fill"; fill.style.display = "block";
+    track.appendChild(fill);
+    var val = document.createElement("span"); val.className = "val";
+    bar.appendChild(lab); bar.appendChild(track); bar.appendChild(val);
+    box.appendChild(bar); fills.push(fill); vals.push(val);
+  });
+  function render() {
+    var d = designs[pick];
+    btns.forEach(function (b, k) {
+      b.classList.toggle("solid", k === pick);
+      b.setAttribute("aria-pressed", k === pick ? "true" : "false");
+    });
+    rows.forEach(function (row, k) {
+      var v = d[row.key];
+      fills[k].style.width = Math.max(2, Math.round(100 * v / row.max)) + "%";
+      vals[k].textContent = row.fmt(v);
+    });
+    box.setAttribute("aria-label", d.name + ": " + rows.map(function (row) { return row.label + " " + row.fmt(d[row.key]); }).join(", "));
+    el("sc-note").textContent = d.note;
+  }
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () { pick = Number(b.getAttribute("data-v")); render(); });
+  });
+  render();
+})();
+</script>
+</body>
+</html>
