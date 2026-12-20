@@ -1827,6 +1827,93 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "day": 19,
+      "mode": "learn",
+      "title": "Day 19: why qubits forget, a small patch on a big model, an amoeba that likes it hot",
+      "file": "editions/2026-12-20.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "noise",
+          "anchor": "quantum",
+          "title": "Qubits forget in microseconds, so error correction checks whether they agree without asking what they hold",
+          "takeaways": [
+            "Decoherence is the environment unintentionally measuring a qubit: energy relaxation (T1) acts like bit flips and dephasing (T2) like phase flips; Willow’s average T1 was 68 µs, and today’s operations fail around once in a thousand.",
+            "Qubits can’t be copied or read without collapse, so codes spread one qubit across several (α|000⟩ + β|111⟩) and measure only parity checks; the syndrome locates an error without revealing α or β.",
+            "Fixing bit and phase flips fixes every single-qubit error; codes help only below a threshold error rate, and Google’s Willow showed errors falling 2.14 times per step from a 3×3 to a 7×7 surface code."
+          ],
+          "sources": [
+            {
+              "title": "Repetition codes",
+              "by": "IBM Quantum Learning, Foundations of quantum error correction",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/correcting-quantum-errors/repetition-codes"
+            },
+            {
+              "title": "Making quantum error correction work",
+              "by": "Michael Newman and Kevin Satzinger, Google Research",
+              "url": "https://research.google/blog/making-quantum-error-correction-work/"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "fine-tuning",
+          "anchor": "ai",
+          "title": "LoRA fine-tunes a big model by training a thin patch next to each weight matrix",
+          "takeaways": [
+            "LoRA freezes each weight matrix W and trains a low-rank patch BA beside it (B starts at zero, scaled by α/r); the original paper cut trainable parameters 10,000-fold and GPU memory threefold for GPT-3.",
+            "Thinking Machines found LoRA matches full fine-tuning on small and medium datasets if applied to all layers, especially MLPs, with a learning rate about 10 times higher; for reinforcement learning even rank 1 was enough.",
+            "QLoRA stores the frozen model in 4-bit NF4 with double quantization and trains a 16-bit LoRA patch on top, which let its authors fine-tune a 65B model on one 48 GB GPU."
+          ],
+          "sources": [
+            {
+              "title": "LoRA Without Regret",
+              "by": "John Schulman and Thinking Machines Lab",
+              "url": "https://thinkingmachines.ai/blog/lora/"
+            },
+            {
+              "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+              "by": "Edward J. Hu et al., 2021",
+              "url": "https://arxiv.org/abs/2106.09685"
+            },
+            {
+              "title": "Making LLMs even more accessible with bitsandbytes, 4-bit quantization and QLoRA",
+              "by": "Hugging Face",
+              "url": "https://huggingface.co/blog/4bit-transformers-bitsandbytes"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "An amoeba from a Californian hot spring keeps dividing at 63 °C, a record for complex cells",
+          "takeaways": [
+            "Incendiamoeba cascadensis, from hot-spring streams in Lassen Volcanic National Park, grows and divides at up to 63 °C, beating the old eukaryote limit of about 60 °C; it was described in Cell in September 2026.",
+            "It needs heat, growing between about 42 and 63 °C; at 64 °C it forms a cyst, it survived five minutes at 70 °C, and it died at 80 °C.",
+            "Its genome is rich in chaperone and DNA-repair genes, and its proteins carry more positive charge on their surfaces, a trick heat-loving bacteria and archaea also use."
+          ],
+          "sources": [
+            {
+              "title": "Hot spring organism breaks record for heat tolerance of complex life",
+              "by": "Cell Press, via EurekAlert!",
+              "url": "https://www.eurekalert.org/news-releases/1143919"
+            },
+            {
+              "title": "Meet the ‘fire amoeba,’ a record-breaking survivor of extreme heat",
+              "by": "Jake Buehler, Science News",
+              "url": "https://sciencenews.org/article/fire-amoeba-record-breaking-heat"
+            },
+            {
+              "title": "Newfound ‘fire amoeba from the Cascades’ sets record for the hottest temperature complex life can survive at",
+              "by": "Skyler Ware, Live Science",
+              "url": "https://www.livescience.com/planet-earth/evolution/newfound-fire-amoeba-from-the-cascades-sets-record-for-the-hottest-temperature-complex-life-can-survive-at"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
