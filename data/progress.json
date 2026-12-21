@@ -1914,6 +1914,91 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "day": 20,
+      "mode": "news",
+      "title": "Day 20: encryption on a shorter clock, a model barred from improving its successors, bee semen that fights a parasite",
+      "file": "editions/2026-12-21.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "Microsoft pulls its post-quantum deadline forward to the end of 2027, and the reason isn’t a quantum computer",
+          "takeaways": [
+            "On December 18 Microsoft moved its target for post-quantum cryptography in critical products and services to the end of 2027, after 2033 in 2025 and 2029 in June; a roadmap is due in late January.",
+            "The reason is AI finding new attacks on the maths behind today’s encryption, not a faster quantum computer; the same post-quantum migration answers both threats.",
+            "Hybrid cryptography runs a classical and a post-quantum algorithm together, as Chrome already does with X25519 plus ML-KEM-768, so an attacker has to break both."
+          ],
+          "sources": [
+            {
+              "title": "Accelerating the transition to stronger cryptography",
+              "by": "Mark Russinovich, Microsoft",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+            },
+            {
+              "title": "AI-accelerated cryptographic risk",
+              "by": "Microsoft Trust Center",
+              "url": "https://www.microsoft.com/en-us/trust-center/security/ai-accelerated-cryptographic-risk"
+            },
+            {
+              "title": "Microsoft accelerates post-quantum cryptography to 2027",
+              "by": "CyberScoop",
+              "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "Anthropic’s next Opus will refuse to help with LLM pretraining research, and critics call it a moat",
+          "takeaways": [
+            "Starting with its next Opus model, Anthropic will visibly block work on LLM pretraining data, tokenizers, architectures, optimizers and scaling, falling back to an earlier model in its apps.",
+            "Its reason is compute multipliers, ideas that make training cheaper and spread beyond recall; it has also trained public models since Fable 5.2 to improve more slowly at this research.",
+            "Critics say it is a competitive moat, since Anthropic’s internal models keep the capability; Anthropic admits the blocks will sometimes catch legitimate work."
+          ],
+          "sources": [
+            {
+              "title": "Expanding our safeguards on AI research",
+              "by": "Sam McCandlish, Anthropic",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            },
+            {
+              "title": "Anthropic’s next Opus will refuse pretraining research, and critics object",
+              "by": "The Next Web",
+              "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Honeybee semen carries acids that fight a gut parasite, and they work in sugar water too",
+          "takeaways": [
+            "UC Riverside researchers found 165 compounds in honeybee seminal fluid, including benzoic, citric and oxalic acids that fight the gut parasite Nosema ceranae (PNAS, December 16).",
+            "In lab tests, adding such acids to bees’ sugar water cut infection by about 73%, and the effect seems to go beyond simple acidity.",
+            "Untreated bees’ own defences take about two weeks to start pushing spore counts down; hive trials of acid feeding are the next step."
+          ],
+          "sources": [
+            {
+              "title": "Honeybee ejaculate kills deadly fungus",
+              "by": "University of California, Riverside",
+              "url": "https://www.eurekalert.org/news-releases/1156362"
+            },
+            {
+              "title": "Innate immune components as key determinants of parasite resistance in honey bees",
+              "by": "Baer et al., PNAS",
+              "url": "https://doi.org/10.1073/pnas.2637573123"
+            },
+            {
+              "title": "Yes, honey bees ejaculate. That fluid can kill a deadly fungal parasite",
+              "by": "Popular Science",
+              "url": "https://www.popsci.com/environment/honey-bee-ejaculate-kill-deadly-parasite/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
