@@ -1999,6 +1999,93 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "day": 21,
+      "mode": "learn",
+      "title": "Day 21: four ways to build a qubit, how to know your AI got better, a worm that throws away most of its DNA",
+      "file": "editions/2026-12-22.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "hardware",
+          "anchor": "quantum",
+          "title": "A qubit can be a circuit, an ion, an atom or a photon, and each one buys something by giving something up",
+          "takeaways": [
+            "Superconducting qubits are microwave-driven circuits cooled near absolute zero: fastest gates (tens of nanoseconds) and chip manufacturing, but fixed neighbours, short memory (Willow averaged 68 µs) and per-qubit calibration.",
+            "Ions and neutral atoms are real, identical atoms moved and driven by lasers: Quantinuum’s 98-ion Helios reached 99.921% two-qubit fidelity across all pairs, and Caltech held 6,100 cesium atoms in superposition for about 13 seconds, but both are much slower.",
+            "Photons travel well and barely decohere but rarely interact and get lost; across all platforms, fidelity and connectivity decide how many physical qubits each logical qubit costs, so raw qubit counts mislead."
+          ],
+          "sources": [
+            {
+              "title": "Understanding the quantum computing hardware landscape",
+              "by": "Mohib Ur Rehman, The Quantum Insider",
+              "url": "https://thequantuminsider.com/?p=2385263"
+            },
+            {
+              "title": "Introducing Helios: the most accurate quantum computer in the world",
+              "by": "Quantinuum",
+              "url": "https://quantinuum.com/blog/introducing-helios-the-most-accurate-quantum-computer-in-the-world"
+            },
+            {
+              "title": "Caltech team sets record with 6,100-qubit array",
+              "by": "Caltech",
+              "url": "https://www.pma.caltech.edu/news/caltech-team-sets-record-with-6100-qubit-array"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "evals",
+          "anchor": "ai",
+          "title": "Evals are the test suite for an AI product, and most teams skip them until things stop improving",
+          "takeaways": [
+            "Product evals are tests for your own task, not public benchmarks; Husain’s three levels are code assertions run on every change, human and LLM-judge review of logged traces, and A/B tests for mature products.",
+            "Trust an LLM judge only after checking it against human labels with precision and recall, and keep reading transcripts, because graders have bugs; Anthropic saw a 42% score become 95% after fixing grading and setup problems.",
+            "Run several trials: pass@k is the chance at least one of k tries succeeds, pass^k that all succeed; at 75% per try, only about 42% of three-try runs pass every time."
+          ],
+          "sources": [
+            {
+              "title": "Your AI product needs evals",
+              "by": "Hamel Husain",
+              "url": "https://hamel.dev/blog/posts/evals/"
+            },
+            {
+              "title": "Demystifying evals for AI agents",
+              "by": "Anthropic Engineering",
+              "url": "https://anthropic.com/engineering/demystifying-evals-for-ai-agents"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A tiny roundworm cuts away 61% of its DNA as it grows, and keeps the full copy only for its eggs and sperm",
+          "takeaways": [
+            "The roundworm Auanema rhodense removes about 61% of its DNA from body cells during early development, keeping the full 180 million letters only in the germline; body cells keep about 60 million.",
+            "Cuts at 28 sites remove each chromosome’s ends and middle, turning seven chromosomes into 14; the discarded DNA is mostly repeats and old jumping genes, holding only about 3% of genes.",
+            "Related worms discard 0.6% to 2.3%; why this one discards so much is unknown, and the team suggests the cutting came first and let repeats accumulate in regions destined to be thrown away."
+          ],
+          "sources": [
+            {
+              "title": "Scientists discover a worm that deletes most of its own DNA",
+              "by": "University of Warwick",
+              "url": "https://warwick.ac.uk/news/pressreleases/scientists-discover-a"
+            },
+            {
+              "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+              "by": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+            },
+            {
+              "title": "To defend the genome, these cells destroy their own DNA",
+              "by": "Quanta Magazine",
+              "url": "https://www.quantamagazine.org/to-defend-the-genome-these-cells-destroy-their-own-dna-20230926/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
