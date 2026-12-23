@@ -2086,6 +2086,96 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "day": 22,
+      "mode": "news",
+      "title": "Day 22: Canada doubles down on four kinds of qubit, Claude Opus 5.6 ships with locks on, fish that grow joints when they walk",
+      "file": "editions/2026-12-23.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "Canada proposes up to $200 million more for its four quantum champions, and only those that hit their milestones get a shot at it",
+          "takeaways": [
+            "Canada has proposed up to $200 million for phase 2 of its Quantum Champions Program, open only to companies that complete phase 1; intake is expected in early 2027.",
+            "Phase 1 gave up to $23 million each to Anyon Systems, Nord Quantique, Photonic and Xanadu, spanning superconducting, silicon-spin and photonic qubits.",
+            "Payments are tied to technical milestones checked independently by the National Research Council of Canada, an attempt to make hardware claims verifiable."
+          ],
+          "sources": [
+            {
+              "title": "Canada announces proposed $200M CAD phase 2 of the Canadian Quantum Champions Program",
+              "by": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/canada-announces-proposed-200m-cad-139-2m-usd-phase-2-of-the-canadian-quantum-champions-program/"
+            },
+            {
+              "title": "Minister Solomon announces major new quantum initiative",
+              "by": "Innovation, Science and Economic Development Canada",
+              "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/minister-solomon-announces-major-new-quantum-initiative.html"
+            },
+            {
+              "title": "Linking silicon T centres with light offers a route to fault-tolerant quantum computing",
+              "by": "Physics World",
+              "url": "https://physicsworld.com/a/linking-silicon-t-centres-with-light-offers-a-route-to-fault-tolerant-quantum-computing/"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "Claude Opus 5.6 and Sonnet 5.6 arrive at the same price, with stronger safeguards and two API changes that can break your code",
+          "takeaways": [
+            "Claude Opus 5.6 and Sonnet 5.6 launched on December 21 at unchanged prices, $4 and $20 per million tokens for Opus, $2 and $10 for Sonnet; most benchmark numbers are Anthropic’s own.",
+            "Two breaking API changes: structured outputs no longer guarantee a schema match, so validate them, and thinking is always on with summaries that no longer stream.",
+            "Opus 5.6 reroutes LLM pretraining requests to Opus 5.5, and both models reroute most cryptography and quantum-algorithm research to older models."
+          ],
+          "sources": [
+            {
+              "title": "Claude Opus 5.6",
+              "by": "Anthropic",
+              "url": "https://www.anthropic.com/news/claude-opus-5-6"
+            },
+            {
+              "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+              "by": "Claude changelog",
+              "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+            },
+            {
+              "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+              "by": "Duncan Riley, SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Fish made to push off the ground start growing the kind of joint that cushions your knees",
+          "takeaways": [
+            "Synovial joints are the fluid-filled kind in knees and fingers; a Nature Communications study published December 21 suggests fish already had the capacity to build them.",
+            "Bichirs raised for five to eight months in shallow water, pushing along on their fins, began forming joint-like cavities that water-raised bichirs lacked.",
+            "The results are early: the changes are partial, the bowfin evidence rests on one fish, and the link to the first land animals is an interpretation."
+          ],
+          "sources": [
+            {
+              "title": "Mechanical forces unlock a hidden ability to form joints in fish fins",
+              "by": "Institute of Science Tokyo",
+              "url": "https://www.eurekalert.org/news-releases/1156451"
+            },
+            {
+              "title": "Mechanical loading reveals a latent capacity for synovial joints",
+              "by": "Tanaka et al., Nature Communications",
+              "url": "https://doi.org/10.1038/s41467-026-80327-9"
+            },
+            {
+              "title": "A fish reared out of water walks better",
+              "by": "Science News",
+              "url": "https://www.sciencenews.org/article/fish-reared-out-water-walks-better"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

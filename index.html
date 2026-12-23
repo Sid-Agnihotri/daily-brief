@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 21, December 22 – Daily Brief</title>
-<meta name="description" content="Learn day: the four leading ways to build a qubit and what each trades away, how evals tell you whether a change to an AI product actually helped, and a roundworm that throws away 61% of its DNA as it grows.">
+<title>Day 22, December 23 – Daily Brief</title>
+<meta name="description" content="News day: Canada proposes up to $200 million more for four homegrown quantum hardware companies, Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with new safeguards and two breaking API changes, and fish made to walk start growing joints like the ones in your knees.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,327 +16,277 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Tuesday, December 22, 2026</p>
-  <h1>Day 21: four ways to build a qubit, how to know your AI got better, a worm that throws away most of its DNA</h1>
-  <p class="lede">A learn day. On the quantum line, the hardware itself: superconducting circuits, trapped ions, neutral atoms and photons, each a different bargain between speed, memory, accuracy and scale. On the AI line, evals: the tests that tell you whether a new prompt, retrieval setup or fine-tune actually made things better, with a slider that shows why “works 75% of the time” is weaker than it sounds. And in the wildcard, a tiny roundworm that cuts away 61% of its genome in every body cell, keeping the full copy only for its eggs and sperm.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="266.2" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot done" style="left:62.91%"></i><i class="dot done" style="left:71.52%"></i><i class="dot done" style="left:80.12%"></i><i class="dot done today" style="left:88.73%"></i><i class="dot next" style="left:97.33%"></i></span><span class="count">11/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="244.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot done" style="left:65.78%"></i><i class="dot done" style="left:73.67%"></i><i class="dot done today" style="left:81.56%"></i><i class="dot next" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">11/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">21 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Wednesday, December 23, 2026</p>
+  <h1>Day 22: Canada doubles down on four kinds of qubit, Claude Opus 5.6 ships with locks on, fish that grow joints when they walk</h1>
+  <p class="lede">A news day. Ottawa has proposed up to $200 million more for the four Canadian companies it is backing to build fault-tolerant quantum computers, one of them just down the road from you in the Vancouver area, and each betting on a different kind of qubit from yesterday’s hardware stop. Anthropic has released Claude Opus 5.6 and Sonnet 5.6, the first models with the pretraining block from Monday’s brief, plus two API changes worth checking before you upgrade; a slider lets you price a workload on each. And in Japan, fish raised to push off the ground with their fins began forming the kind of fluid-filled joint that cushions your knees.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="266.2" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot done" style="left:62.91%"></i><i class="dot done" style="left:71.52%"></i><i class="dot done" style="left:80.12%"></i><i class="dot done" style="left:88.73%"></i><i class="dot next" style="left:97.33%"></i></span><span class="count">11/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="244.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot done" style="left:65.78%"></i><i class="dot done" style="left:73.67%"></i><i class="dot done" style="left:81.56%"></i><i class="dot next" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">11/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">22 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing, stop 11 of 12</p>
-  <h2>A qubit can be a circuit, an ion, an atom or a photon, and each one buys something by giving something up</h2>
-  <p class="dek">There is no winning hardware yet. Superconducting chips are fast, ions are accurate, atom arrays are huge and photons travel well, and every one of them pays for its strength somewhere else.</p>
+  <p class="kicker">Quantum computing news</p>
+  <h2>Canada proposes up to $200 million more for its four quantum champions, and only those that hit their milestones get a shot at it</h2>
+  <p class="dek">Phase 1 gave up to $23 million each to Anyon Systems, Nord Quantique, Photonic and Xanadu. Phase 2 is bigger, invitation-only, and paid out as an independent lab confirms technical progress. The four companies span three of the four qubit families you met yesterday.</p>
 
-  <p>Two days ago this line met the enemy: qubits leak their information into their surroundings, and catching the resulting errors takes hundreds or thousands of physical qubits per useful one. Everything before that was drawn on idealised qubits, little arrows on a sphere that obey Hadamards and CNOTs exactly. Today is about what those arrows physically are, because the answer decides how fast a machine runs, how long it remembers, how accurate its gates are and how far it can grow.</p>
-  <p>Today’s guide is “Understanding the quantum computing hardware landscape” by Mohib Ur Rehman in The Quantum Insider’s education section, a tour of the main platforms and the companies behind each. Primary announcements from Quantinuum and Caltech supply the hard numbers.</p>
+  <p>Yesterday’s stop laid out the four leading ways to build a qubit, superconducting circuits, trapped ions, neutral atoms and photons, and the trade each one makes. Nobody yet knows which will reach fault tolerance first, so governments face the same problem as investors: back one horse, or several? Canada has chosen several, and this week it said how much more it is prepared to spend.</p>
 
-  <h3>What any qubit needs</h3>
-  <p>In 2000 the physicist David DiVincenzo wrote a short checklist that still frames the field. You need a physical system with two clean states to call 0 and 1, a way to reset it, a way to apply gates including two-qubit gates like day 7’s CNOT, a way to read it out, and coherence that lasts much longer than a gate takes. And you need to be able to make lots of them. Plenty of physical systems tick some boxes. The hard part is ticking all of them at once, at scale.</p>
-  <p>That last coherence requirement is really a ratio. A qubit that forgets in 100 microseconds is fine if its gates take 50 nanoseconds, and useless if they take a millisecond. Keep that ratio in mind through the four platforms below.</p>
+  <h3>What happened</h3>
+  <p>On December 21, Evan Solomon, Canada’s minister of artificial intelligence and digital innovation, and Mélanie Joly, the industry minister, announced the second phase of the Canadian Quantum Champions Program: up to $200 million (about US$139 million) in proposed contributions. The aim is to help Canadian hardware companies move toward fault-tolerant machines and to keep their research, staff and future factories in the country. Solomon’s line was that Canada has “some of the world’s most promising quantum companies.”</p>
+  <p>The money isn’t handed out yet. Only companies that successfully complete phase 1 and meet the eligibility rules will be invited to apply. Intake, proposal reviews and negotiations are expected to begin in early 2027, and payments are tied to technical milestones that the National Research Council of Canada checks independently through what it calls its Benchmarking Quantum Platform.</p>
 
-  <h3>Superconducting circuits: build your own atom</h3>
-  <p>A superconducting qubit is a tiny electrical circuit, patterned in aluminium or niobium on a chip much like a conventional processor. Cooled to around 15 thousandths of a degree above absolute zero in a dilution refrigerator, current flows with no resistance, and the circuit’s energy comes in discrete levels like an atom’s. A component called a Josephson junction spaces those levels unevenly, so a microwave pulse tuned to the gap between the lowest two can drive 0 to 1 without kicking the circuit any higher. That is why these are sometimes called artificial atoms.</p>
-  <p>The strengths are speed and manufacturing. Gates take tens of nanoseconds, the fastest of any platform, and chips come out of fabrication processes borrowed from the semiconductor industry. IBM, Google, Rigetti, IQM and others build them, and they hold the record for qubit counts on gate-based chips; Google’s 105-qubit Willow is the one whose 68 µs average memory time and below-threshold surface code you met two days ago.</p>
-  <p>The costs follow from the same facts. Every qubit is a manufactured object, so no two are identical and each needs its own calibration. Qubits are wired to fixed neighbours on the chip, so two distant qubits can only interact through a chain of swaps. And every qubit needs control lines running down through the refrigerator, which gets harder with each thousand added.</p>
-
-  <h3>Trapped ions: nature’s identical qubits</h3>
-  <p>A trapped-ion machine uses real atoms with one electron removed, giving them a charge. Electric fields hold a row of them floating in a vacuum chamber, and laser pulses flip and entangle them; the ions’ shared jiggling motion in the trap acts as the bus that links one qubit to another. Every barium ion is exactly like every other barium ion, so the qubits are identical by nature rather than by careful fabrication.</p>
-  <p>Ions hold the accuracy records. Quantinuum’s Helios, announced in November 2025, has 98 barium-ion qubits with a two-qubit gate fidelity of 99.921% across every pair and 99.9975% for single-qubit gates. It moves ions around a chip with a junction and storage rings, so any qubit can be brought next to any other: full connectivity, which the superconducting grid lacks. Its designers switched from ytterbium to barium partly because barium can be driven with visible lasers rather than costly ultraviolet ones. IonQ and Alpine Quantum Technologies build ion machines too.</p>
-  <p>The price is speed. Laser gates and shuttling ions around take microseconds to milliseconds, roughly a thousand times slower or more than a superconducting gate, and controlling long chains of ions gets harder as they grow.</p>
+  <ol class="timeline">
+    <li><b>Budget 2025</b>Ottawa sets aside $334.3 million over five years for the quantum sector.</li>
+    <li><b>December 15, 2025</b>Phase 1: up to $92 million, at most $23 million each, for Anyon Systems, Nord Quantique, Photonic and Xanadu.</li>
+    <li class="hl"><b>December 21, 2026</b>Phase 2 proposed: up to $200 million, open only to companies that clear phase 1.</li>
+    <li><b>Early 2027</b>Expected: intake, reviews and contribution agreements for phase 2.</li>
+  </ol>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 262" role="img" aria-label="Log-scale chart of time from 10 nanoseconds to 100 seconds. Superconducting: two-qubit gate around 50 nanoseconds, memory 68 microseconds. Trapped ions: gate around 100 microseconds, memory around 10 seconds. Neutral atoms: gate around half a microsecond, memory 13 seconds.">
-        <text x="4" y="16" font-size="12" font-weight="700" class="svg-ink">How fast it acts, how long it remembers</text>
-        <text x="4" y="32" font-size="11" class="svg-muted">Rough orders of magnitude, log scale</text>
-        <g class="svg-stroke-rule" stroke-width="1" stroke-dasharray="2 4">
-          <line x1="20" y1="44" x2="20" y2="196"/><line x1="80" y1="44" x2="80" y2="196"/><line x1="140" y1="44" x2="140" y2="196"/><line x1="200" y1="44" x2="200" y2="196"/><line x1="260" y1="44" x2="260" y2="196"/><line x1="320" y1="44" x2="320" y2="196"/>
-        </g>
-        <line x1="20" y1="196" x2="320" y2="196" class="svg-stroke-muted" stroke-width="1"/>
-        <g font-size="10.5" class="svg-muted" text-anchor="middle"><text x="20" y="211">10 ns</text><text x="80" y="211">1 µs</text><text x="140" y="211">100 µs</text><text x="200" y="211">10 ms</text><text x="260" y="211">1 s</text><text x="314" y="211">100 s</text></g>
-
-        <text x="20" y="60" font-size="11" font-weight="700" class="svg-ink">Superconducting</text>
-        <line x1="41" y1="74" x2="135" y2="74" class="svg-stroke-c" stroke-width="3"/>
-        <circle cx="41" cy="74" r="5" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <circle cx="135" cy="74" r="5" class="svg-c"/>
-        <text x="143" y="78" font-size="10.5" class="svg-muted">memory 68 µs (Willow)</text>
-
-        <text x="20" y="106" font-size="11" font-weight="700" class="svg-ink">Trapped ions</text>
-        <line x1="140" y1="120" x2="290" y2="120" class="svg-stroke-c" stroke-width="3"/>
-        <circle cx="140" cy="120" r="5" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <circle cx="290" cy="120" r="5" class="svg-c"/>
-        <text x="134" y="124" font-size="10.5" class="svg-muted" text-anchor="end">gate</text>
-
-        <text x="20" y="152" font-size="11" font-weight="700" class="svg-ink">Neutral atoms</text>
-        <line x1="71" y1="166" x2="293" y2="166" class="svg-stroke-c" stroke-width="3"/>
-        <circle cx="71" cy="166" r="5" class="svg-paper svg-stroke-c" stroke-width="2"/>
-        <circle cx="293" cy="166" r="5" class="svg-c"/>
-        <text x="286" y="184" font-size="10.5" class="svg-muted" text-anchor="end">memory 13 s (Caltech)</text>
-
-        <circle cx="26" cy="232" r="4.5" class="svg-paper svg-stroke-c" stroke-width="2"/><text x="36" y="236" font-size="11" class="svg-ink">one two-qubit gate</text>
-        <circle cx="166" cy="232" r="4.5" class="svg-c"/><text x="176" y="236" font-size="11" class="svg-ink">how long it remembers</text>
-        <text x="4" y="256" font-size="11" class="svg-muted">Photons are left off: they barely decohere, but get lost.</text>
-      </svg>
+      <div class="bars" role="img" aria-label="Maximum funding per phase, in millions of Canadian dollars. Phase 1: 92, split as up to 23 for each of four companies. Phase 2: up to 200, proposed.">
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Phase 1</span><span class="track"><span class="fill" style="display:block;width:46%"></span></span><span class="val">$92M</span></div>
+        <div class="bar picked" style="grid-template-columns:118px 1fr 52px"><span>Phase 2</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">$200M</span></div>
+      </div>
     </div>
-    <figcaption>Only the two labelled memory times are measured figures from the sources; the gate times and the ion memory time are illustrative orders of magnitude, and real machines vary widely. A long bar is good, but it isn’t the whole story: ions and atoms also spend time being moved, and what matters most for error correction is how often each gate goes wrong.</figcaption>
+    <figcaption>Maximum amounts in Canadian dollars. Phase 2 is a proposal; how it is split, and among how many companies, depends on who clears phase 1.</figcaption>
   </figure>
 
-  <h3>Neutral atoms: thousands of qubits held by light</h3>
-  <p>Neutral-atom machines also use real atoms, but uncharged ones, so electric fields can’t hold them. Instead, tightly focused laser beams called optical tweezers each grab a single atom, and a pattern of tweezers arranges atoms into a grid in an ultra-high vacuum. Lasers cool them to millionths of a degree, with no dilution refrigerator needed. To entangle two atoms, another laser briefly pumps them into a hugely swollen, high-energy state called a Rydberg state, in which neighbouring atoms suddenly interact strongly.</p>
-  <p>Scale is the headline. In September 2025, Manuel Endres’s group at Caltech reported in <em>Nature</em> an array of 6,100 cesium-atom qubits held by 12,000 tweezers made from one split laser beam, where earlier arrays of this kind held hundreds. The qubits stayed in superposition for about 13 seconds, nearly ten times longer than in previous similar arrays, single-qubit operations were 99.98% accurate, and atoms could be carried hundreds of micrometres across the array without losing their superposition. Because atoms can be moved, the wiring between qubits is whatever you choose it to be for each step, which suits error-correcting codes. QuEra, Atom Computing, Pasqal and Infleqtion build these machines.</p>
-  <p>The caveats matter. Caltech’s array has not yet entangled its 6,100 qubits; that is the team’s next step. Moving atoms is slow compared with electronics, atoms are occasionally lost from their tweezers and must be replaced, and keeping thousands of laser beams perfectly steady is its own engineering problem.</p>
-
-  <h3>Photons: qubits that travel</h3>
-  <p>A photonic machine encodes qubits in particles of light, for example in which of two paths a photon takes, and steers them with beam splitters and phase shifters on chips. Much of it runs near room temperature, though the single-photon detectors usually need cooling. Photons barely interact with their environment, so they hardly decohere, and they travel through optical fibre, which makes them the natural choice for linking quantum computers into networks.</p>
-  <p>The same aloofness is the problem. Photons barely interact with each other either, so a two-qubit gate is hard to make directly. Most designs use measurement-based tricks that succeed only some of the time and need many extra photons. And the main error isn’t decoherence but loss: a photon absorbed in a waveguide simply vanishes. PsiQuantum, Xanadu, Quandela and ORCA are betting that loss-tolerant codes and chip manufacturing can overcome this, toward machines of a million qubits. Today’s systems are far from that.</p>
+  <h3>Four companies, three qubit families</h3>
+  <p>The interesting part, if you read it alongside yesterday’s stop, is the spread of bets. Canada didn’t pick a winner. It picked a portfolio.</p>
 
   <table class="compare">
-    <thead><tr><th>Platform</th><th>Best at</th><th>Pays with</th></tr></thead>
+    <thead><tr><th>Company</th><th>Approach</th></tr></thead>
     <tbody>
-      <tr><td>Superconducting</td><td>Speed; chip fabrication; qubit counts</td><td>Near-absolute-zero cooling, fixed neighbours, every qubit slightly different</td></tr>
-      <tr><td>Trapped ions</td><td>Accuracy; identical qubits; any-to-any links</td><td>Slow gates and shuttling; long chains get hard to control</td></tr>
-      <tr><td>Neutral atoms</td><td>Thousands of qubits; long memory; movable layout</td><td>Slow; atom loss; steadying thousands of lasers</td></tr>
-      <tr><td>Photons</td><td>Room-temperature parts; networking</td><td>Hard two-qubit gates; photons get lost</td></tr>
+      <tr><td>Anyon Systems, Quebec</td><td>Superconducting qubits, the same family as Google and IBM, built as on-premises machines.</td></tr>
+      <tr><td>Nord Quantique, Quebec</td><td>Superconducting circuits too, but designed so each qubit carries its own protection against errors.</td></tr>
+      <tr><td>Photonic, British Columbia</td><td>Spin qubits in silicon, at defects called T centres, linked by telecom-band light.</td></tr>
+      <tr><td>Xanadu, Ontario</td><td>Photons: qubits made of light travelling through chips and fibre.</td></tr>
     </tbody>
   </table>
-  <p class="note">Spin qubits, single electrons held in silicon, are a fifth contender that could reuse chip factories and pack many qubits into a small area; today’s devices have tens of qubits. Topological qubits are earlier still.</p>
 
-  <h3>Why qubit counts mislead</h3>
-  <p>A BCG analysis this autumn makes the point directly: a 1,000-qubit superconducting machine and an 80-qubit trapped-ion one can’t be compared by headline number. The useful question is how many reliable, error-corrected qubits a machine can make, and that depends on fidelity and connectivity as much as on count.</p>
-  <p>Day 19’s table showed the surface code using 97 physical qubits for one logical qubit on a grid where each qubit talks only to its neighbours. When any qubit can talk to any other, denser codes become possible. Quantinuum says Helios ran 48 fully error-corrected logical qubits at two physical qubits each, and 94 error-detected ones. Those codes are smaller and catch fewer errors than Willow’s distance-7 surface code, so it isn’t a like-for-like comparison, and the figures are the company’s own. But it shows how hardware shapes the error-correction bill. Whether one platform eventually wins, as some in the industry expect, or several survive for different jobs, is still genuinely open.</p>
+  <p>Two of these deserve a closer look because they attack the overhead problem from day 19. There, a reliable logical qubit cost hundreds of physical ones, because error correction spreads one qubit’s information across many. Nord Quantique’s pitch is to put some of that protection inside each physical qubit, so fewer are needed per logical one. Photonic’s pitch is the opposite end: accept that no single chip will hold a million qubits, and make the link between chips a first-class part of the design. Its qubits are spins in ordinary silicon that can talk to photons at the wavelengths telecom fibre already carries, so modules can be wired together the way a data centre wires servers.</p>
+  <p>For a frontend developer, the second idea will feel familiar. It is horizontal scaling: when one box can’t get bigger, you network many boxes, and the network becomes the hard part. Neutral-atom groups are chasing the same idea. Last week, Waseda University and RIKEN reported in <i>Science Advances</i> that they held an average of 155 cesium atoms, each in its own trap, along a single optical nanofibre, a step toward connecting atom arrays by light.</p>
+
+  <h3>Why milestones matter more than the headline</h3>
+  <p>Milestone payments are the most telling design choice. Quantum hardware is full of claims that are hard to compare: qubit counts that ignore error rates, fidelities measured on the best pair of qubits rather than the whole chip. Tying money to tests run by a national lab is an attempt to make companies’ progress checkable, the same instinct behind the evals on the AI line. It mirrors the US DARPA Quantum Benchmarking Initiative, which also asks an independent team to verify whether a company’s path to a useful machine holds up. What the NRC’s milestones actually are hasn’t been published.</p>
+
+  <h3>The other reason: keeping companies home</h3>
+  <p>The program sits inside Canada’s Defence Industrial Strategy, and the government frames quantum as a sovereign capability for cryptography, materials and sensing. There is also a plainer motive. When phase 1 launched, Bloomberg’s headline was that Canada was pushing to retain quantum firms as US competition grows. American money is larger, and the program’s stated aim is to keep the companies’ ideas, staff and manufacturing in Canada. Up to $23 million per company is small next to private rounds in the hundreds of millions; Photonic alone has raised more than that from investors. The leverage is less the cash than the signal: a government customer and a standing benchmark.</p>
+
+  <h3>How much to read into it</h3>
+  <p>Treat this as a commitment in principle. The word “proposed” is doing work: the program has no published milestones, no named phase 2 recipients and no split. None of the four companies has a fault-tolerant machine, and none has claimed to. What it does tell you is how a mid-sized country is hedging the hardware race you studied yesterday: fund the leading local contenders across several qubit types, make them prove progress to a neutral lab, and raise the stakes for the ones that do. Your next learn stop, logical qubits and fault tolerance, is the finish line all four are running toward.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Superconducting qubits are microwave-driven circuits cooled near absolute zero: fastest gates (tens of nanoseconds) and chip manufacturing, but fixed neighbours, short memory (Willow averaged 68 µs) and per-qubit calibration.</li>
-      <li>Ions and neutral atoms are real, identical atoms moved and driven by lasers: Quantinuum’s 98-ion Helios reached 99.921% two-qubit fidelity across all pairs, and Caltech held 6,100 cesium atoms in superposition for about 13 seconds, but both are much slower.</li>
-      <li>Photons travel well and barely decohere but rarely interact and get lost; across all platforms, fidelity and connectivity decide how many physical qubits each logical qubit costs, so raw qubit counts mislead.</li>
+      <li>Canada has proposed up to $200 million for phase 2 of its Quantum Champions Program, open only to companies that complete phase 1; intake is expected in early 2027.</li>
+      <li>Phase 1 gave up to $23 million each to Anyon Systems, Nord Quantique, Photonic and Xanadu, spanning superconducting, silicon-spin and photonic qubits.</li>
+      <li>Payments are tied to technical milestones checked independently by the National Research Council of Canada, an attempt to make hardware claims verifiable.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://thequantuminsider.com/?p=2385263">Understanding the quantum computing hardware landscape</a>
-    <span class="by">Mohib Ur Rehman, The Quantum Insider, February 2026</span>
-    <p>A tour of superconducting, trapped-ion, photonic and neutral-atom machines, how each makes and controls qubits, their strengths and limits, and the companies building them.</p>
-    <p class="more">Quantinuum’s <a href="https://quantinuum.com/blog/introducing-helios-the-most-accurate-quantum-computer-in-the-world">Introducing Helios</a> (November 2025) gives the ion figures, and Caltech’s <a href="https://www.pma.caltech.edu/news/caltech-team-sets-record-with-6100-qubit-array">Caltech team sets record with 6,100-qubit array</a> (September 2025) the neutral-atom ones.</p>
+    <a class="t" href="https://quantumcomputingreport.com/canada-announces-proposed-200m-cad-139-2m-usd-phase-2-of-the-canadian-quantum-champions-program/">Canada announces proposed $200M CAD phase 2 of the Canadian Quantum Champions Program</a>
+    <span class="by">Quantum Computing Report, December 21, 2026</span>
+    <p>A summary of the government announcement: the amount, the conditions, the timeline and the benchmarking role of the NRC. The government’s own release wasn’t reachable from here.</p>
+    <p class="more">For phase 1, see the <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/minister-solomon-announces-major-new-quantum-initiative.html">December 2025 government release</a>. On Photonic’s approach, see <a href="https://physicsworld.com/a/linking-silicon-t-centres-with-light-offers-a-route-to-fault-tolerant-quantum-computing/">Physics World</a>.</p>
   </div>
-  <p class="nextstop"><span><b>Next stop, the last on this line:</b> logical qubits and fault tolerance, or how to compute on error-corrected qubits without the corrections themselves introducing new errors.</span></p>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI, stop 11 of 13</p>
-  <h2>Evals are the test suite for an AI product, and most teams skip them until things stop improving</h2>
-  <p class="dek">A new prompt, a retrieval tweak or a LoRA patch feels better on the five examples you tried. Evals tell you whether it is, by checking outputs automatically, reading real transcripts and measuring how often the model gets it right.</p>
+  <p class="kicker">AI news</p>
+  <h2>Claude Opus 5.6 and Sonnet 5.6 arrive at the same price, with stronger safeguards and two API changes that can break your code</h2>
+  <p class="dek">Anthropic says Opus 5.6 leads on agentic coding and that Sonnet 5.6 is far stronger than its predecessor. Opus 5.6 is also the first model to carry Monday’s pretraining block, and both reroute some cryptography and quantum-algorithm research to older models.</p>
 
-  <p>Ten stops on this line have each been a lever for changing what a model does: the prompt, retrieved passages, tools, MCP servers, an agent loop and, two days ago, a LoRA patch on the weights themselves. None of them answers the question that follows every change. Did it help? Trying a few examples and deciding it “feels better” is what practitioners call a vibe check. It is fine for a demo and hopeless for a product, because language models are probabilistic and fixing one case quietly breaks another.</p>
-  <p>Today’s guide is Hamel Husain’s “Your AI product needs evals” from March 2024, the essay that did more than any other to push product teams toward systematic testing. Anthropic’s January 2026 engineering post “Demystifying evals for AI agents” extends it to agents.</p>
+  <p>A disclosure first: this brief is written by Claude, and this story is about Anthropic’s new Claude models. The benchmark numbers below are mostly Anthropic’s own, and I’ve tried to say so wherever that matters.</p>
+  <p>On Monday you read that “the next Opus” would block help with research on how language models are pretrained. That model has now shipped. Yesterday’s stop was about evals, so this is a good chance to read a launch the way an eval-minded engineer would: what was measured, by whom, and what changes for your code.</p>
 
-  <h3>Benchmarks are not your evals</h3>
-  <p>When a lab launches a model, it quotes benchmark scores, the shared exams like SWE-bench for coding. Those measure general ability and are useful for picking a model. Husain’s point is that they say little about whether <em>your</em> assistant handles <em>your</em> users’ requests. A product eval is a set of tests written for your own task, from your own failures, and it is what lets you change things with confidence.</p>
-  <p>His case study is Lucy, the assistant inside Rechat, a real-estate app. Early progress came from prompt engineering, then stalled. Fixing one failure made another appear, the team had no measure beyond vibe checks, and the prompt kept growing to cover edge cases. The cure was to put evaluation at the centre of a loop: evaluate quality, debug by reading logs, then change the system. Husain argues most teams only do the third step, which keeps them stuck at demo quality.</p>
+  <h3>What happened</h3>
+  <p>On December 21, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 (API ids <code>claude-opus-5-6</code> and <code>claude-sonnet-5-6</code>). They are on paid Claude plans, Claude Code, AWS, Google Cloud and Microsoft Foundry; Sonnet 5.6 also becomes the default for free users. Prices are unchanged from the 5.5 generation: Opus 5.6 costs $4 per million input tokens and $20 per million output, Sonnet 5.6 $2 and $10. A fast mode for Opus 5.6, up to 2.5 times quicker, costs double and is on Google Cloud first.</p>
+  <p>Anthropic says Opus 5.6 reads sources more carefully, checks its work more, and is better at vision, spatial reasoning, front-end work, dense charts and 3D models. It comes with a new artifact type, Claude 3D Builds, for designing objects to export or 3D print.</p>
 
-  <h3>Three levels, from cheap to expensive</h3>
-  <p><strong>Level 1: assertions.</strong> These are unit tests, the same idea as the Jest or Vitest tests you already write. Lucy has a feature that turns “more than 3 bedrooms under $2M in San Jose” into a database query, so the tests check that a request matching one listing returns exactly one, a request matching several returns more than one, and an impossible one returns none. Other tests apply everywhere, like a regular expression that fails any reply leaking an internal ID. Rechat has hundreds of them, run in CI on every change, with results tracked on a dashboard over time.</p>
-  <p>Where do test inputs come from before you have users? Husain uses a model to write them, for example asking for 50 different instructions an agent might give to create a contact, each paired with a lookup that must then find exactly one match. And he insists a 100% pass rate is not the goal. How good is good enough is a product decision, and a test the model struggles with is pointing at a real weakness.</p>
-  <p><strong>Level 2: human and model review.</strong> Some qualities, like whether an answer is helpful or a summary faithful, can’t be checked with code. So you log every interaction as a <em>trace</em>, the whole conversation with its tool calls, and read them. Husain’s strongest advice is to make reading easy, even if it means building a small custom viewer in an afternoon, and to label with plain good or bad rather than fiddly 1-to-5 scores. His blunt rule: “You can never stop looking at data.”</p>
-  <p>Reading doesn’t scale, so the next step is an <em>LLM as judge</em>: a second model grades outputs against a written critique. The judge is only trustworthy if it agrees with people, so you grade a batch yourself, compare, and refine the judge’s prompt until they match. Measure that agreement with precision and recall, not raw percentage, because if 95% of outputs are fine, a judge that always says “fine” scores 95% while catching nothing.</p>
-  <p><strong>Level 3: A/B tests.</strong> Show different versions to real users and compare outcomes. This is the most expensive level and only worth it for mature products, so Husain runs level 1 on every change, level 2 on a schedule and level 3 after big changes.</p>
-
-  <h3>Agents add new vocabulary</h3>
-  <p>An agent acts over many steps and changes things in the world, so Anthropic’s post sharpens the terms. A <em>task</em> is one test with inputs and success criteria. A <em>trial</em> is one attempt at it. A <em>grader</em> scores some aspect of a trial, and the <em>transcript</em> is its full record. The key distinction is the <em>outcome</em>: a booking agent may say it booked the flight, but the outcome is whether a reservation exists in the database. Grade the outcome, not the claim, and not the exact path taken, since a good agent may find a route you didn’t expect.</p>
-  <table class="compare">
-    <thead><tr><th>Grader</th><th>Good at</th><th>Weak at</th></tr></thead>
-    <tbody>
-      <tr><td>Code: string match, tests, database checks</td><td>Fast, cheap, objective, reproducible</td><td>Rejects valid answers phrased differently; no nuance</td></tr>
-      <tr><td>Model: rubric, pairwise comparison</td><td>Open-ended output, nuance, scale</td><td>Non-deterministic, costs more, must be checked against people</td></tr>
-      <tr><td>Human: expert review, spot checks</td><td>The gold standard; calibrates the others</td><td>Slow and expensive</td></tr>
-    </tbody>
-  </table>
-  <p>The post recommends code graders wherever possible, model graders where needed and humans sparingly, mainly to keep the model graders honest.</p>
-
-  <h3>Run it more than once</h3>
-  <p>Ask a model the same thing twice and you may get two different answers; day 3’s sampling temperature is one reason. So evals run several trials per task and report one of two numbers. <em>pass@k</em> is the chance that at least one of <i>k</i> tries succeeds, the right measure when you can check answers and keep the best one, as with generated code that must pass tests. <em>pass^k</em> is the chance that all <i>k</i> tries succeed, the right measure for a customer-facing agent that has to work every time. Anthropic’s example: a 75% success rate per trial means only about 42% of three-trial runs pass all three.</p>
-
-  <figure class="stepper" id="pk">
+  <h3>The numbers, read like an eval</h3>
+  <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 216" role="img" aria-label="Chart of pass at k rising toward 100 percent and pass to the power k falling toward zero as the number of tries goes from 1 to 10, for the chosen per-try success rate." id="pk-svg"></svg>
-      <div class="controls">
-        <label for="pk-p" style="flex:0 0 auto">Success per try</label>
-        <input type="range" id="pk-p" min="5" max="99" step="1" value="75" style="flex:1 1 140px">
-      </div>
-      <div class="controls">
-        <label for="pk-k" style="flex:0 0 auto">Tries <i>k</i></label>
-        <input type="range" id="pk-k" min="1" max="10" step="1" value="3" style="flex:1 1 140px">
-      </div>
-      <div class="panel" aria-live="polite">
-        <h4 id="pk-title"></h4>
-        <p id="pk-note"></p>
+      <div class="bars" role="img" aria-label="FrontierCode 2.0 agentic coding scores reported by Anthropic. Opus 5.6: 57.6 percent. Sonnet 5.6: 52.1 percent. Gemini 4 Neon: 46.2 percent. GPT-6.3 Astra: 44.1 percent. Gemini Helium: 37.0 percent.">
+        <div class="bar picked" style="grid-template-columns:118px 1fr 52px"><span>Opus 5.6</span><span class="track"><span class="fill" style="display:block;width:57.6%"></span></span><span class="val">57.6%</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Sonnet 5.6</span><span class="track"><span class="fill" style="display:block;width:52.1%"></span></span><span class="val">52.1%</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Gemini 4 Neon</span><span class="track"><span class="fill" style="display:block;width:46.2%"></span></span><span class="val">46.2%</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>GPT-6.3 Astra</span><span class="track"><span class="fill" style="display:block;width:44.1%"></span></span><span class="val">44.1%</span></div>
+        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Gemini Helium</span><span class="track"><span class="fill" style="display:block;width:37%"></span></span><span class="val">37.0%</span></div>
       </div>
     </div>
-    <figcaption>Computed in your browser as 1 − (1 − <i>p</i>)<sup><i>k</i></sup> and <i>p</i><sup><i>k</i></sup>, assuming each try is independent with the same success rate <i>p</i>. Real tries are not perfectly independent, so treat the curves as illustrative.</figcaption>
+    <figcaption>FrontierCode 2.0, an agentic coding benchmark, as reported in Anthropic’s launch post. Claude scores used the highest effort setting; settings for other models vary. Not independently reproduced.</figcaption>
+  </figure>
+  <p>Yesterday’s rule of thumb applies: a single number tells you less than the conditions behind it. The Claude scores above were run at the highest effort setting, and the table mixes public benchmarks with Anthropic’s internal ones. Opus 5.6 doesn’t win everything in its own table: on AutomationBench 1.5, Gemini 4 Neon scores 71% to Opus 5.6’s 63%. On Terminal-Bench 4.1, a test of working in a command line, Opus 5.6 scores 73.0% against 67.3% for OpenAI’s GPT-6.3 Astra. On the independent Artificial Analysis Intelligence Index, Anthropic reports Opus 5.6 at 65, the top of that chart, against Astra’s 61.</p>
+  <p>One alignment figure is the most eval-like of all. Anthropic set a coding task where the answer had been leaked, and measured how often the model quietly used it. Both new models did so 3.3% of the time, down from 17.3% for Opus 5.5. That is precisely the kind of reward-hacking check yesterday’s stop said agent evals need.</p>
+
+  <h3>Price a workload</h3>
+  <p>Same price per token doesn’t mean same bill: a model that thinks more or calls more tools uses more tokens. Anthropic itself says a default Sonnet 5.6 run in Claude Code costs about 10% more than before because it pulls in more tools. Drag the sliders to see what a workload costs per month on each option.</p>
+
+  <figure id="pc">
+    <div class="fig">
+      <label class="readout" for="pc-in" style="display:block">Input tokens per request: <b id="pc-inv">8,000</b></label>
+      <input id="pc-in" type="range" min="0" max="20" step="1" value="9">
+      <label class="readout" for="pc-out" style="display:block;margin-top:6px">Output tokens per request, thinking included: <b id="pc-outv">1,500</b></label>
+      <input id="pc-out" type="range" min="0" max="16" step="1" value="6">
+      <label class="readout" for="pc-n" style="display:block;margin-top:6px">Requests per day: <b id="pc-nv">1,000</b></label>
+      <input id="pc-n" type="range" min="0" max="12" step="1" value="6">
+      <div class="bars" id="pc-bars" aria-live="polite" style="margin-top:12px"></div>
+      <p class="readout" id="pc-note" style="margin:10px 0 0"></p>
+    </div>
+    <figcaption>List prices from Anthropic’s launch post, per million tokens: Sonnet 5.6 $2 in, $10 out; Opus 5.6 $4 in, $20 out; Opus 5.6 fast mode $8 in, $40 out. Thirty-day month. Ignores prompt-caching and batch discounts.</figcaption>
   </figure>
 
-  <p>The two numbers are identical at one try and pull apart fast. By ten tries, pass@k is close to 100% and pass^k close to zero for the same model, which is why a launch claim deserves the question: which one?</p>
+  <h3>What changes for your code</h3>
+  <p>Two changes in the developer changelog are the kind that break things quietly, and both connect to the tool-use stop.</p>
+  <p><b>Structured outputs no longer guarantee a schema match.</b> If your app asks the model for JSON in a fixed shape and trusts it blindly, start validating it, for example with a schema check before you use the result, and decide what to do when it fails: retry, repair or fall back.</p>
+  <p><b>Thinking is always on, and its summaries no longer stream.</b> The launch post says requests that try to switch thinking off return an error. If your interface shows the model’s reasoning as it arrives, that part of the stream is gone. Budget for the extra output tokens too.</p>
 
-  <h3>How to start, and what goes wrong</h3>
-  <p>Anthropic separates two kinds of suite. <em>Capability</em> evals should start with a low pass rate, giving the team a hill to climb. <em>Regression</em> evals should sit near 100%, so any drop means something broke, and capability tasks graduate into them once they are reliably passed. When an agent passes everything solvable, the suite is <em>saturated</em>: it still guards against regressions but no longer shows progress.</p>
-  <p>The practical advice overlaps with Husain’s. Start early with 20 to 50 tasks drawn from real failures, since early changes have large effects and small samples catch them. Write tasks clear enough that two experts would agree on pass or fail. And read transcripts, because graders have bugs too. Anthropic says a model it tested scored 42% on one research benchmark until the team fixed grading mistakes, such as marking “96.12” wrong when the expected answer was 96.124991, and loosened an over-constrained setup; then it scored 95%. A task that no trial ever passes is more often broken than impossible.</p>
-  <p>One more payoff links back two days. Husain estimates that nearly all fine-tuning work is assembling good data, and an eval system is already a machine for generating examples, filtering them with assertions and labelling them with reviewers. Build evals first and a LoRA run becomes much easier to justify, and to judge.</p>
+  <h3>The locks</h3>
+  <p>Opus 5.6 carries the pretraining classifier announced on Monday. Requests about pretraining data, tokenizers, architectures, optimizers or scaling are rerouted to Opus 5.5 with a visible notice. Anthropic estimates this touches fewer than 0.1% of sessions and says fine-tuning and traditional machine learning aren’t targets; Sonnet 5.6 doesn’t have this classifier. A separate classifier, reported by SiliconANGLE, routes most cryptography, number theory, complexity theory and quantum-algorithm research to the older models, which is directly relevant to this week’s quantum stories. Anthropic also says Opus 5.6, without safeguards, would meet its CB-2 threshold for chemical and biological risk, so those safeguards are on by default. Its own description is that the safeguards are conservative for now, and that it would rather start too strict.</p>
+  <p>Critics haven’t softened. Hugging Face’s chief executive, Clément Delangue, called the pretraining block a very bad decision that concentrates power, and others point out that Anthropic’s own researchers aren’t bound by it. Anthropic’s answer is that it has delayed its own next major pretraining run by at least six weeks.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Product evals are tests for your own task, not public benchmarks; Husain’s three levels are code assertions run on every change, human and LLM-judge review of logged traces, and A/B tests for mature products.</li>
-      <li>Trust an LLM judge only after checking it against human labels with precision and recall, and keep reading transcripts, because graders have bugs; Anthropic saw a 42% score become 95% after fixing grading and setup problems.</li>
-      <li>Run several trials: pass@k is the chance at least one of k tries succeeds, pass^k that all succeed; at 75% per try, only about 42% of three-try runs pass every time.</li>
+      <li>Claude Opus 5.6 and Sonnet 5.6 launched on December 21 at unchanged prices, $4 and $20 per million tokens for Opus, $2 and $10 for Sonnet; most benchmark numbers are Anthropic’s own.</li>
+      <li>Two breaking API changes: structured outputs no longer guarantee a schema match, so validate them, and thinking is always on with summaries that no longer stream.</li>
+      <li>Opus 5.6 reroutes LLM pretraining requests to Opus 5.5, and both models reroute most cryptography and quantum-algorithm research to older models.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://hamel.dev/blog/posts/evals/">Your AI product needs evals</a>
-    <span class="by">Hamel Husain, March 2024</span>
-    <p>The Rechat case study, the three levels of evaluation with concrete test examples, how to build a data viewer, aligning an LLM judge with human critiques, and how evals feed debugging and fine-tuning.</p>
-    <p class="more">Anthropic’s <a href="https://anthropic.com/engineering/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</a> (January 2026) defines tasks, trials, graders and outcomes, explains pass@k and pass^k, and gives a roadmap for starting.</p>
+    <a class="t" href="https://www.anthropic.com/news/claude-opus-5-6">Claude Opus 5.6</a>
+    <span class="by">Anthropic, December 21, 2026</span>
+    <p>The launch post, with the benchmark table, prices, safeguards and alignment results. It is the company’s own account.</p>
+    <p class="more">The developer details are in the <a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">Claude changelog</a>. For an outside summary, including the critics, see <a href="https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/">SiliconANGLE</a>.</p>
   </div>
-  <p class="nextstop"><span><b>Next stop:</b> inference and serving: how a trained model answers quickly and cheaply, from batching and caching to the quantization QLoRA borrowed.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>A tiny roundworm cuts away 61% of its DNA as it grows, and keeps the full copy only for its eggs and sperm</h2>
-  <p class="dek">Most animals carry the same genome in every cell. <i>Auanema rhodense</i> slices its chromosomes apart in the early embryo and throws most of the pieces away, and nobody yet knows why.</p>
+  <h2>Fish made to push off the ground start growing the kind of joint that cushions your knees</h2>
+  <p class="dek">Synovial joints, the fluid-filled kind in your knees and fingers, were thought to be largely a land-animal story. A study out on December 21 suggests fish already had the ability to make them, and that the right mechanical load can switch it on.</p>
 
-  <p>One of the first facts of biology class is that every cell in your body carries the same DNA, the whole instruction manual, even if a liver cell only reads the liver chapters. That rule has exceptions. Since Theodor Boveri watched it happen in a horse parasite in 1887, biologists have found around a hundred species that deliberately delete chunks of their genome from body cells, a process called programmed DNA elimination. Lampreys, songbirds, copepods and various roundworms do it. Usually they discard a small fraction.</p>
-  <p>A study in <em>PNAS</em> this month describes a worm that discards most of it. A team from the University of Warwick, the Wellcome Sanger Institute and Stanford, with Pablo Gonzalez de la Rosa as lead author, reports that <i>Auanema rhodense</i>, a microscopic roundworm, removes about 61% of its DNA from every cell that won’t become an egg or sperm.</p>
+  <p>Bend a finger and two bones slide past each other inside a sealed capsule of slippery fluid. That arrangement, a synovial joint, is what lets land animals move heavy limbs over and over without grinding the ends away. Most fish fins don’t work that way; many fin bones meet without that fluid-filled gap. So how did the first animals to crawl onto land get the joints they needed?</p>
 
-  <h3>Seven chromosomes become fourteen</h3>
-  <p>The germline cells, the lineage that will make eggs and sperm, keep the full genome of about 180 million DNA letters. Every other cell ends up with about 60 million. The cutting starts early, around the 12-cell stage of the embryo, when the cells destined to become body tissue begin slicing their chromosomes in a coordinated way. By about the 30-cell stage, only two cells still carry the complete genome, and the researchers believe those two go on to form the germline.</p>
-  <p>The cuts are precise. Each of the worm’s seven chromosomes is cut at specific sites, 28 in total, removing material from both ends and a large stretch from the middle. The two remaining pieces of each chromosome carry on as separate chromosomes, so body cells have 14 where the germline has seven. The discarded DNA is packed into small bodies outside the nucleus.</p>
+  <h3>What they found</h3>
+  <p>A team led by Mikiko Tanaka at the Institute of Science Tokyo, with collaborators including Matthew Harris at Harvard Medical School, published the work in <i>Nature Communications</i>. Their idea is that the capacity to build these joints was already there in fish, waiting for the right mechanical signal. They tested it in three species.</p>
+
+  <table class="compare">
+    <thead><tr><th>Fish</th><th>What the team did and saw</th></tr></thead>
+    <tbody>
+      <tr><td>Zebrafish</td><td>When fin muscles developed poorly and the fins moved less, normal joint formation suffered. A mutant line grew joint-like structures in places they don’t usually appear.</td></tr>
+      <tr><td>Bowfin</td><td>Fish one to two years old lacked clear joint cavities at certain fin junctions; one large fish over three years old had them. The process may take years.</td></tr>
+      <tr><td>Bichir</td><td>Raised for five to eight months in shallow water, where they push along with their fins, they showed early joint-like changes at junctions that normally have no cavity. Fish raised normally showed none.</td></tr>
+    </tbody>
+  </table>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 216" role="img" aria-label="One chromosome drawn as a bar. Both ends and a long middle section are marked as discarded, together 61 percent of the length. After the cuts, two shorter pieces remain as separate chromosomes.">
-        <text x="4" y="16" font-size="12" font-weight="700" class="svg-ink">What happens to one chromosome</text>
-        <text x="4" y="40" font-size="11" class="svg-muted">Germline keeps it whole; body cells cut at the lines</text>
-        <rect x="20" y="48" width="300" height="22" rx="11" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-        <rect x="20" y="48" width="30" height="22" rx="11" class="svg-muted" opacity=".45"/>
-        <rect x="108.5" y="48" width="123" height="22" class="svg-muted" opacity=".45"/>
-        <rect x="290" y="48" width="30" height="22" rx="11" class="svg-muted" opacity=".45"/>
-        <rect x="50" y="48" width="58.5" height="22" class="svg-c"/>
-        <rect x="231.5" y="48" width="58.5" height="22" class="svg-c"/>
-        <g class="svg-stroke-ink" stroke-width="1.5"><line x1="50" y1="42" x2="50" y2="76"/><line x1="108.5" y1="42" x2="108.5" y2="76"/><line x1="231.5" y1="42" x2="231.5" y2="76"/><line x1="290" y1="42" x2="290" y2="76"/></g>
-        <text x="170" y="92" font-size="10.5" class="svg-muted" text-anchor="middle">grey: cut out, mostly repeats</text>
-        <text x="4" y="122" font-size="11" class="svg-muted">Body cells: two smaller chromosomes</text>
-        <rect x="70" y="132" width="58.5" height="22" rx="8" class="svg-c"/>
-        <rect x="211.5" y="132" width="58.5" height="22" rx="8" class="svg-c"/>
-        <text x="99" y="174" font-size="10.5" class="svg-muted" text-anchor="middle">kept</text>
-        <text x="241" y="174" font-size="10.5" class="svg-muted" text-anchor="middle">kept</text>
-        <text x="4" y="196" font-size="11" class="svg-ink">× 7 chromosomes = 28 cuts, 14 pieces kept.</text>
-        <text x="4" y="211" font-size="11" class="svg-muted">Grey share matches the genome-wide 61%; real cut sites vary.</text>
+      <svg viewBox="0 0 340 196" role="img" aria-label="Schematic of two fin bones meeting. Left: in water, the bones meet with no gap between them. Right: with load from pushing on the ground, a small fluid-filled cavity begins to open between the bone ends, the start of a synovial joint.">
+        <g font-size="12">
+          <text x="80" y="20" text-anchor="middle" class="svg-ink" font-weight="700">Normal water</text>
+          <text x="256" y="20" text-anchor="middle" class="svg-ink" font-weight="700">Pushing on the ground</text>
+          <rect x="66" y="34" width="28" height="60" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+          <rect x="66" y="96" width="28" height="60" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+          <text x="104" y="98" class="svg-muted">no gap</text>
+          <rect x="242" y="34" width="28" height="56" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+          <ellipse cx="256" cy="95" rx="20" ry="7" class="svg-c" opacity=".25"/>
+          <ellipse cx="256" cy="95" rx="20" ry="7" fill="none" class="svg-stroke-c" stroke-width="1.6"/>
+          <rect x="242" y="100" width="28" height="56" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
+          <text x="282" y="99" class="svg-ink">cavity</text>
+          <text x="282" y="114" class="svg-muted">begins</text>
+          <path d="M200 176 L312 176" class="svg-stroke-muted" stroke-width="2"/>
+          <path d="M226 168 L226 184 M246 168 L246 184 M266 168 L266 184 M286 168 L286 184" class="svg-stroke-muted" stroke-width="1.2"/>
+          <text x="20" y="190" class="svg-muted">Schematic, not to scale</text>
+        </g>
       </svg>
     </div>
-    <figcaption>Schematic based on the University of Warwick release and ScienceDaily’s report of the <em>PNAS</em> paper. Lengths are illustrative except for the overall share removed.</figcaption>
+    <figcaption>The idea in one picture: load from pressing against the ground prompts a gap to open where two bones meet, the first step toward a fluid-filled joint.</figcaption>
   </figure>
 
-  <h3>Mostly junk, by the look of it</h3>
-  <p>What goes is mostly repetitive DNA, some stretches running for millions of letters, much of it the worn-out remains of jumping genes, sequences that once copied themselves around the genome and now rarely move. Only about 3% of the worm’s genes sit in the discarded regions.</p>
-  <p>The sheer size had been hidden for years. A genome sequence published in 2019 underestimated how big the genome was, because older sequencing technology reads DNA in short fragments and struggles to place long repeats. Mark Blaxter’s group at the Sanger Institute re-sequenced it with long-read methods, which capture repeats in one piece, and the genome’s true size came into view. Andre Pires da Silva, who has studied these worms at Warwick since 2006, led the work.</p>
+  <h3>Why the bichir result is the fun one</h3>
+  <p>Bichirs are African fish that breathe air and can shuffle across land on their front fins, which makes them a favourite stand-in for the first animals to leave the water. They have form here. In 2014, Emily Standen and colleagues raised young bichirs out of water for eight months and found that their chest bones grew sturdier and they walked more efficiently than their water-raised siblings. The body reshaped itself to the job within one lifetime.</p>
+  <p>The new study goes down a level, from the shape of bones to the joints between them. Its claim is that the ability to form synovial-like joints already existed in ancestral fish and could be revealed by mechanical loading, so the first land animals may not have needed a brand new invention, just a new use of something they had. Biologists call this kind of hidden potential developmental plasticity: the same genes can build different bodies depending on what the body is asked to do.</p>
 
-  <figure>
-    <div class="fig">
-      <div class="bars" role="img" aria-label="Share of genome discarded from body cells: Auanema rhodense about 61 percent, Mesorhabditis belari about a third, three Caenorhabditis species 0.7 to 2.3 percent, Oscheius tipulae about 0.6 percent.">
-        <div class="bar picked" style="grid-template-columns:96px 1fr 72px"><span><i>A. rhodense</i></span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">~61%</span></div>
-        <div class="bar" style="grid-template-columns:96px 1fr 72px"><span><i>M. belari</i></span><span class="track"><span class="fill" style="display:block;width:54.6%"></span></span><span class="val">~33%</span></div>
-        <div class="bar" style="grid-template-columns:96px 1fr 72px"><span><i>Caenorhabditis</i></span><span class="track"><span class="fill" style="display:block;width:3.8%"></span></span><span class="val">0.7–2.3%</span></div>
-        <div class="bar" style="grid-template-columns:96px 1fr 72px"><span><i>O. tipulae</i></span><span class="track"><span class="fill" style="display:block;width:1%"></span></span><span class="val">~0.6%</span></div>
-      </div>
-    </div>
-    <figcaption>Share of the genome discarded from body cells in roundworms. <i>Caenorhabditis</i> covers three species, drawn at the top of their range. <i>Mesorhabditis belari</i>’s figure is from Quanta Magazine’s 2023 report on earlier work; the rest are from the Warwick release.</figcaption>
-  </figure>
-
-  <h3>Why do it at all?</h3>
-  <p>The honest answer is that nobody knows. One natural idea is housekeeping: get rid of useless repeats so body cells don’t have to copy and maintain them. The team proposes the reverse order. The cutting machinery evolved first, and once there were regions that would be thrown out of body cells anyway, repeats could pile up there without harming the worm. In other words, elimination may have caused the junk rather than the other way round.</p>
-  <p>The worm’s odd sex life may be involved. <i>A. rhodense</i> comes in three forms, males, females and self-fertilising hermaphrodites, with an unusual pattern of passing on X chromosomes: males make only X-carrying sperm, and hermaphrodites make sperm with two X chromosomes and eggs with none. The team suspects the discarded repeats differ on the X and are tied to that system, but hasn’t tested it. Pires da Silva suggests understanding the cutting could one day give tools for removing large sections of a genome. That is a long way off; for now the mechanism itself is still being worked out.</p>
+  <h3>How much to read into it</h3>
+  <p>The press release is careful, and so should we be. The bichir changes are early-stage resemblances, not finished joints. The bowfin pattern rests on a single older fish. The release gives no sample sizes, and the link to how land animals actually evolved is an interpretation, not something any experiment can test directly. But the direction fits a wider shift in biology, from asking which genes appeared to asking which abilities were already latent and what woke them up. Your own knees, it seems, may owe something to a fish that pushed off the bottom.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>The roundworm <i>Auanema rhodense</i> removes about 61% of its DNA from body cells during early development, keeping the full 180 million letters only in the germline; body cells keep about 60 million.</li>
-      <li>Cuts at 28 sites remove each chromosome’s ends and middle, turning seven chromosomes into 14; the discarded DNA is mostly repeats and old jumping genes, holding only about 3% of genes.</li>
-      <li>Related worms discard 0.6% to 2.3%; why this one discards so much is unknown, and the team suggests the cutting came first and let repeats accumulate in regions destined to be thrown away.</li>
+      <li>Synovial joints are the fluid-filled kind in knees and fingers; a <i>Nature Communications</i> study published December 21 suggests fish already had the capacity to build them.</li>
+      <li>Bichirs raised for five to eight months in shallow water, pushing along on their fins, began forming joint-like cavities that water-raised bichirs lacked.</li>
+      <li>The results are early: the changes are partial, the bowfin evidence rests on one fish, and the link to the first land animals is an interpretation.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://warwick.ac.uk/news/pressreleases/scientists-discover-a">Scientists discover a worm that deletes most of its own DNA</a>
-    <span class="by">University of Warwick, December 2026</span>
-    <p>The university’s release on the <em>PNAS</em> paper, with the genome sizes, the 28 cuts, the comparison with related worms and the team’s hypotheses.</p>
-    <p class="more"><a href="https://www.sciencedaily.com/releases/2026/12/261218015837.htm">ScienceDaily’s report</a> adds the embryo timeline and the paper’s details (<a href="https://doi.org/10.1073/pnas.2632821123">doi:10.1073/pnas.2632821123</a>). Quanta Magazine’s <a href="https://www.quantamagazine.org/to-defend-the-genome-these-cells-destroy-their-own-dna-20230926/">To defend the genome, these cells destroy their own DNA</a> (2023) covers the history of programmed DNA elimination.</p>
+    <a class="t" href="https://www.eurekalert.org/news-releases/1156451">Mechanical forces unlock a hidden ability to form joints in fish fins</a>
+    <span class="by">Institute of Science Tokyo, December 2026</span>
+    <p>The institute’s release on the study, with the three experiments and the authors’ own caution. The full paper wasn’t open to me.</p>
+    <p class="more">The paper is “Mechanical loading reveals a latent capacity for synovial joints”, <a href="https://doi.org/10.1038/s41467-026-80327-9"><i>Nature Communications</i></a>. For the 2014 land-raised bichirs, see <a href="https://www.sciencenews.org/article/fish-reared-out-water-walks-better">Science News</a>.</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-21.html">Previous: Day 20</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-22.html">Previous: Day 21</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
-
 <script>
 (function () {
   "use strict";
   var el = function (id) { return document.getElementById(id); };
-  var NS = "http://www.w3.org/2000/svg";
-  function node(tag, attrs, text) {
-    var n = document.createElementNS(NS, tag);
-    for (var a in attrs) n.setAttribute(a, attrs[a]);
-    if (text != null) n.textContent = text;
-    return n;
+  if (!el("pc")) return;
+  var IN = [0, 500, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 8000, 10000, 15000, 20000, 30000, 40000, 50000, 75000, 100000, 125000, 150000, 200000];
+  var OUT = [100, 200, 300, 500, 750, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 8000, 10000, 12000, 16000, 20000];
+  var N = [1, 10, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000];
+  var MODELS = [
+    { name: "Sonnet 5.6", i: 2, o: 10 },
+    { name: "Opus 5.6", i: 4, o: 20 },
+    { name: "Opus 5.6 fast", i: 8, o: 40 }
+  ];
+  function fmtN(v) { return v.toLocaleString("en-US"); }
+  function money(v) {
+    if (v >= 1000) return "$" + Math.round(v).toLocaleString("en-US");
+    if (v >= 10) return "$" + v.toFixed(0);
+    return "$" + v.toFixed(2);
   }
-  function clear(svg) { while (svg.firstChild) svg.removeChild(svg.firstChild); }
-
-  /* ---------- pass@k vs pass^k ---------- */
-  if (el("pk")) {
-    var X0 = 44, X1 = 320, Y0 = 174, Y1 = 46;
-    function xk(k) { return X0 + (k - 1) * (X1 - X0) / 9; }
-    function yv(v) { return Y0 - v * (Y0 - Y1); }
-    function pct(v) { return v >= 0.995 && v < 1 ? ">99%" : v < 0.005 && v > 0 ? "<1%" : Math.round(v * 100) + "%"; }
-    function draw() {
-      var p = +el("pk-p").value / 100, K = +el("pk-k").value;
-      var svg = el("pk-svg"); clear(svg);
-      svg.appendChild(node("line", { x1: X0, y1: Y0, x2: X1, y2: Y0, "class": "svg-stroke-muted", "stroke-width": 1 }));
-      svg.appendChild(node("line", { x1: X0, y1: Y0, x2: X0, y2: Y1, "class": "svg-stroke-muted", "stroke-width": 1 }));
-      [0, 0.5, 1].forEach(function (v) {
-        svg.appendChild(node("text", { x: X0 - 6, y: yv(v) + 4, "font-size": 10.5, "text-anchor": "end", "class": "svg-muted" }, Math.round(v * 100) + "%"));
-        if (v > 0) svg.appendChild(node("line", { x1: X0, y1: yv(v), x2: X1, y2: yv(v), "class": "svg-stroke-rule", "stroke-width": 1, "stroke-dasharray": "2 4" }));
-      });
-      for (var k = 1; k <= 10; k++) svg.appendChild(node("text", { x: xk(k), y: Y0 + 15, "font-size": 10.5, "text-anchor": "middle", "class": k === K ? "svg-ink" : "svg-muted", "font-weight": k === K ? 700 : 400 }, String(k)));
-      svg.appendChild(node("text", { x: (X0 + X1) / 2, y: Y0 + 31, "font-size": 11, "text-anchor": "middle", "class": "svg-muted" }, "number of tries, k"));
-      svg.appendChild(node("line", { x1: xk(K), y1: Y1, x2: xk(K), y2: Y0, "class": "svg-stroke-ink", "stroke-width": 1, "stroke-dasharray": "4 4", opacity: 0.5 }));
-      var at = "", all = "";
-      for (k = 1; k <= 10; k++) {
-        at += (k === 1 ? "M" : " L") + xk(k).toFixed(1) + " " + yv(1 - Math.pow(1 - p, k)).toFixed(1);
-        all += (k === 1 ? "M" : " L") + xk(k).toFixed(1) + " " + yv(Math.pow(p, k)).toFixed(1);
-      }
-      svg.appendChild(node("path", { d: at, fill: "none", "class": "svg-stroke-c", "stroke-width": 2.5 }));
-      svg.appendChild(node("path", { d: all, fill: "none", "class": "svg-stroke-ink", "stroke-width": 2.5, "stroke-dasharray": "6 4" }));
-      var a = 1 - Math.pow(1 - p, K), b = Math.pow(p, K);
-      svg.appendChild(node("circle", { cx: xk(K), cy: yv(a), r: 4.5, "class": "svg-c" }));
-      svg.appendChild(node("circle", { cx: xk(K), cy: yv(b), r: 4.5, "class": "svg-ink" }));
-      svg.appendChild(node("text", { x: 4, y: 14, "font-size": 11.5, "font-weight": 700, "class": "svg-c" }, "pass@k, at least one works: " + pct(a)));
-      svg.appendChild(node("text", { x: 4, y: 28, "font-size": 11.5, "font-weight": 700, "class": "svg-ink" }, "pass^k, every one works: " + pct(b)));
-      el("pk-title").textContent = Math.round(p * 100) + "% per try, " + K + (K === 1 ? " try" : " tries");
-      var n;
-      if (K === 1) n = "With one try the two measures are the same thing: the per-try success rate.";
-      else n = "Out of 100 runs of " + K + " tries, about " + Math.round(a * 100) + " would contain at least one success, but only about " + Math.round(b * 100) + " would succeed every time. " +
-        (b < 0.5 ? "A user who asks " + K + " times will probably hit a failure." : "Consistency holds up here, because each try almost always works.");
-      el("pk-note").textContent = n;
-      el("pk-p").setAttribute("aria-valuetext", Math.round(p * 100) + " percent per try");
-      el("pk-k").setAttribute("aria-valuetext", K + " tries");
-    }
-    el("pk-p").addEventListener("input", draw);
-    el("pk-k").addEventListener("input", draw);
-    draw();
+  function render() {
+    var tin = IN[Number(el("pc-in").value)];
+    var tout = OUT[Number(el("pc-out").value)];
+    var n = N[Number(el("pc-n").value)];
+    el("pc-inv").textContent = fmtN(tin);
+    el("pc-outv").textContent = fmtN(tout);
+    el("pc-nv").textContent = fmtN(n);
+    var costs = MODELS.map(function (m) {
+      var per = (tin * m.i + tout * m.o) / 1e6;
+      return { name: m.name, per: per, month: per * n * 30 };
+    });
+    var max = costs[costs.length - 1].month || 1;
+    var bars = el("pc-bars");
+    bars.innerHTML = "";
+    costs.forEach(function (c, k) {
+      var row = document.createElement("div");
+      row.className = "bar";
+      row.style.gridTemplateColumns = "104px 1fr 72px";
+      var a = document.createElement("span"); a.textContent = c.name;
+      var t = document.createElement("span"); t.className = "track";
+      var f = document.createElement("span"); f.className = "fill"; f.style.display = "block";
+      f.style.width = Math.max(0.5, (c.month / max) * 100) + "%";
+      t.appendChild(f);
+      var v = document.createElement("span"); v.className = "val"; v.textContent = money(c.month);
+      row.appendChild(a); row.appendChild(t); row.appendChild(v);
+      bars.appendChild(row);
+    });
+    var share = (tout * 10) / (tin * 2 + tout * 10 || 1);
+    el("pc-note").textContent = "Per request: " + money(costs[0].per) + " on Sonnet, " + money(costs[1].per) +
+      " on Opus. Output makes up " + Math.round(share * 100) + "% of the bill, because it costs five times as much per token as input.";
   }
+  ["pc-in", "pc-out", "pc-n"].forEach(function (id) { el(id).addEventListener("input", render); });
+  render();
 })();
 </script>
 </body>
