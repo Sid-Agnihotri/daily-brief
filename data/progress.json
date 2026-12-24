@@ -2176,6 +2176,111 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "day": 23,
+      "mode": "learn",
+      "title": "Day 23: computing on qubits you never unwrap, finding one row in a million, why AI answers arrive a word at a time, a thumb the brain adopts",
+      "file": "editions/2026-12-24.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "fault-tolerance",
+          "anchor": "quantum",
+          "title": "Fault tolerance means computing on qubits that stay wrapped in their code the whole time",
+          "takeaways": [
+            "Fault tolerance means computing on logical qubits without ever decoding them, using gadgets built so one fault causes at most a correctable amount of damage; transversal gates do this by pairing qubit i of one block only with qubit i of another.",
+            "Clifford gates alone are classically simulable, and the Eastin–Knill theorem rules out a universal transversal gate set, so the missing T gate is done by teleporting in a distilled magic state; 15-to-1 distillation cuts error to about 35p³.",
+            "The threshold theorem says that below a fixed error rate any computation can be made reliable at modest overhead: each concatenation level squares the error, and surface-code thresholds are estimated at about 0.1% to 1%."
+          ],
+          "sources": [
+            {
+              "title": "Fault-tolerant quantum computing: controlling error propagation",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/fault-tolerant-quantum-computing/controlling-error-propagation"
+            },
+            {
+              "title": "The threshold theorem",
+              "by": "John Watrous, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/courses/foundations-of-quantum-error-correction/fault-tolerant-quantum-computing/threshold-theorem"
+            }
+          ]
+        },
+        {
+          "track": "systems",
+          "stop": "databases",
+          "anchor": "systems",
+          "title": "A database is a promise about your data, and an index is how it finds one row in a million",
+          "takeaways": [
+            "Relational databases store typed tables linked by keys, joined with SQL and protected by ACID transactions; document, key-value, wide-column and graph stores trade that structure for flexible shapes designed around access patterns.",
+            "An index is sorted leaf nodes in a doubly linked list under a balanced B-tree; with hundreds of entries per node, millions of rows sit four or five levels deep, so finding one row takes a handful of reads instead of a full scan.",
+            "Only the tree walk is bounded: lookups matching many rows are slow because of the leaf chain and per-row table fetches; multi-column indexes help only from the leftmost column, and every index slows writes."
+          ],
+          "sources": [
+            {
+              "title": "Use The Index, Luke: the search tree (B-tree)",
+              "by": "Markus Winand",
+              "url": "https://use-the-index-luke.com/sql/anatomy/the-tree"
+            },
+            {
+              "title": "Slow indexes",
+              "by": "Markus Winand",
+              "url": "https://use-the-index-luke.com/sql/anatomy/slow-indexes"
+            },
+            {
+              "title": "Relational vs. non-relational databases",
+              "by": "Dionysia Lemonaki, freeCodeCamp",
+              "url": "https://www.freecodecamp.org/news/relational-vs-nonrelational-databases-difference-between-sql-db-and-nosql-db/"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "inference",
+          "anchor": "ai",
+          "title": "Serving a model is mostly moving its weights, so every output token costs a full read of memory",
+          "takeaways": [
+            "Serving has two phases: prefill reads the whole prompt in parallel and sets the time to first token; decode writes one token per step and sets the streaming speed, and output length dominates total latency.",
+            "At small batch sizes decode is limited by memory bandwidth, because each token reads every weight; batching shares that read (64 requests gave about 14 times the throughput for 4 times the latency) and continuous batching refills slots as requests finish.",
+            "The KV cache grows with batch and conversation length and competes with weights for GPU memory; quantizing 16-bit weights to 8 or 4 bits cuts memory and speeds decode, but must be checked with evals."
+          ],
+          "sources": [
+            {
+              "title": "LLM inference performance engineering: best practices",
+              "by": "Megha Agarwal et al., Databricks",
+              "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices"
+            },
+            {
+              "title": "Mastering LLM techniques: inference optimization",
+              "by": "Shashank Verma and Neal Vaidya, NVIDIA",
+              "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "The brain starts treating a robotic extra thumb like a finger within a week, even though it can’t feel anything",
+          "takeaways": [
+            "In a Nature Communications study published December 21, more than 100 people wore Cambridge’s Third Thumb, a 3D-printed extra digit driven by pressure sensors under the toes.",
+            "The thumb has no sensors, yet blindfolded wearers could tell soft from hard and rough from smooth through it almost at once, from forces passed through its mount into the skin.",
+            "After seven days of use, fMRI showed its brain representation had become more finger-like, which a piano-learning control group didn’t explain; no new brain region formed."
+          ],
+          "sources": [
+            {
+              "title": "Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds",
+              "by": "University of Cambridge",
+              "url": "https://www.eurekalert.org/news-releases/1156528"
+            },
+            {
+              "title": "Developing a sensory representation of an artificial body part",
+              "by": "Nature Communications",
+              "url": "https://doi.org/10.1038/s41467-026-79436-2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

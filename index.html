@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 22, December 23 – Daily Brief</title>
-<meta name="description" content="News day: Canada proposes up to $200 million more for four homegrown quantum hardware companies, Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with new safeguards and two breaking API changes, and fish made to walk start growing joints like the ones in your knees.">
+<title>Day 23, December 24 – Daily Brief</title>
+<meta name="description" content="Learn day: how a quantum computer can compute on error-corrected qubits without ever unwrapping them, how databases are organised and how an index finds one row in a million, why AI models write one token at a time and what that does to cost, and a robotic extra thumb the brain starts treating like a finger within a week.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,277 +16,500 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Wednesday, December 23, 2026</p>
-  <h1>Day 22: Canada doubles down on four kinds of qubit, Claude Opus 5.6 ships with locks on, fish that grow joints when they walk</h1>
-  <p class="lede">A news day. Ottawa has proposed up to $200 million more for the four Canadian companies it is backing to build fault-tolerant quantum computers, one of them just down the road from you in the Vancouver area, and each betting on a different kind of qubit from yesterday’s hardware stop. Anthropic has released Claude Opus 5.6 and Sonnet 5.6, the first models with the pretraining block from Monday’s brief, plus two API changes worth checking before you upgrade; a slider lets you price a workload on each. And in Japan, fish raised to push off the ground with their fins began forming the kind of fluid-filled joint that cushions your knees.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="266.2" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot done" style="left:62.91%"></i><i class="dot done" style="left:71.52%"></i><i class="dot done" style="left:80.12%"></i><i class="dot done" style="left:88.73%"></i><i class="dot next" style="left:97.33%"></i></span><span class="count">11/12</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="29.8" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot next" style="left:17.23%"></i><i class="dot" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">2/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="244.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot done" style="left:65.78%"></i><i class="dot done" style="left:73.67%"></i><i class="dot done" style="left:81.56%"></i><i class="dot next" style="left:89.44%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">11/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">22 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Thursday, December 24, 2026</p>
+  <h1>Day 23: computing on qubits you never unwrap, finding one row in a million, why AI answers arrive a word at a time, a thumb the brain adopts</h1>
+  <p class="lede">A learn day, with the weekly software story. The quantum line reaches its last stop: fault tolerance, the rules for computing on error-corrected qubits without the computation itself spreading errors, with a slider that shows why a threshold changes everything. The software line opens up the database behind every API: tables versus documents, and how an index finds one row among millions in a handful of reads. The AI line looks at serving models, where reading the weights for every single token, not the arithmetic, sets the speed and the bill. And in the wildcard, a 3D-printed extra thumb with no sensors that the brain begins to treat like a finger after a week of practice.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:11.27%"></i><i class="dot done" style="left:19.88%"></i><i class="dot done" style="left:28.48%"></i><i class="dot done" style="left:37.09%"></i><i class="dot done" style="left:45.70%"></i><i class="dot done" style="left:54.30%"></i><i class="dot done" style="left:62.91%"></i><i class="dot done" style="left:71.52%"></i><i class="dot done" style="left:80.12%"></i><i class="dot done" style="left:88.73%"></i><i class="dot done today" style="left:97.33%"></i></span><span class="count">12/12</span></a><a class="row" href="#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="51.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot done today" style="left:17.23%"></i><i class="dot next" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">3/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="268.3" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot done" style="left:65.78%"></i><i class="dot done" style="left:73.67%"></i><i class="dot done" style="left:81.56%"></i><i class="dot done today" style="left:89.44%"></i><i class="dot next" style="left:97.33%"></i></span><span class="count">12/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">23 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing news</p>
-  <h2>Canada proposes up to $200 million more for its four quantum champions, and only those that hit their milestones get a shot at it</h2>
-  <p class="dek">Phase 1 gave up to $23 million each to Anyon Systems, Nord Quantique, Photonic and Xanadu. Phase 2 is bigger, invitation-only, and paid out as an independent lab confirms technical progress. The four companies span three of the four qubit families you met yesterday.</p>
+  <p class="kicker">Quantum computing, stop 12 of 12</p>
+  <h2>Fault tolerance means computing on qubits that stay wrapped in their code the whole time</h2>
+  <p class="dek">Error correction protects a qubit that sits still. A real computation has to run gates on it, and gates are noisy too. The answer is a set of rules that keeps every error small, local and catchable, plus one expensive trick for the gate the rules can’t cover.</p>
 
-  <p>Yesterday’s stop laid out the four leading ways to build a qubit, superconducting circuits, trapped ions, neutral atoms and photons, and the trade each one makes. Nobody yet knows which will reach fault tolerance first, so governments face the same problem as investors: back one horse, or several? Canada has chosen several, and this week it said how much more it is prepared to spend.</p>
+  <p>Four days ago this line met error correction: spread one qubit over many, measure parity checks that reveal where an error is without revealing the data, and fix it. Google’s Willow showed errors falling about 2.14 times each time its surface-code patch grew a size. That protected a qubit sitting in memory. On Saturday, the Alice &amp; Bob story counted 1,388 <em>logical</em> qubits and billions of gates to break RSA-2048, which assumed something much harder: that you can run whole algorithms on those protected qubits.</p>
+  <p>That is what fault tolerance means. A <em>logical qubit</em> is one qubit of information encoded across many physical ones. A fault-tolerant computer never decodes it mid-computation, because the moment it is unwrapped it is unprotected. Every gate, measurement and even the error-correction circuits themselves must work on the encoded form, and must be built so that one fault anywhere causes at most a small, correctable amount of damage.</p>
+  <p>Today’s guide is the fault-tolerance lesson of <em>Foundations of quantum error correction</em>, John Watrous’s course for IBM Quantum Learning. It is the clearest free treatment of why the obvious approach fails and what replaces it.</p>
 
-  <h3>What happened</h3>
-  <p>On December 21, Evan Solomon, Canada’s minister of artificial intelligence and digital innovation, and Mélanie Joly, the industry minister, announced the second phase of the Canadian Quantum Champions Program: up to $200 million (about US$139 million) in proposed contributions. The aim is to help Canadian hardware companies move toward fault-tolerant machines and to keep their research, staff and future factories in the country. Solomon’s line was that Canada has “some of the world’s most promising quantum companies.”</p>
-  <p>The money isn’t handed out yet. Only companies that successfully complete phase 1 and meet the eligibility rules will be invited to apply. Intake, proposal reviews and negotiations are expected to begin in early 2027, and payments are tied to technical milestones that the National Research Council of Canada checks independently through what it calls its Benchmarking Quantum Platform.</p>
-
-  <ol class="timeline">
-    <li><b>Budget 2025</b>Ottawa sets aside $334.3 million over five years for the quantum sector.</li>
-    <li><b>December 15, 2025</b>Phase 1: up to $92 million, at most $23 million each, for Anyon Systems, Nord Quantique, Photonic and Xanadu.</li>
-    <li class="hl"><b>December 21, 2026</b>Phase 2 proposed: up to $200 million, open only to companies that clear phase 1.</li>
-    <li><b>Early 2027</b>Expected: intake, reviews and contribution agreements for phase 2.</li>
-  </ol>
+  <h3>Problem one: gates copy errors</h3>
+  <p>Take the CNOT from stop 4. If the control qubit picks up a bit flip just before the gate, the gate faithfully does its job and flips the target too. One error has become two. A phase flip on the target spreads the other way, back to the control. The gate isn’t broken; it is doing exactly what entangling gates do, which is make qubits depend on each other.</p>
+  <p>Inside a code block that is dangerous. A distance-3 code can fix one error per block. If a gate between two qubits of the same block turns one error into two, the code now “corrects” toward the wrong answer.</p>
 
   <figure>
     <div class="fig">
-      <div class="bars" role="img" aria-label="Maximum funding per phase, in millions of Canadian dollars. Phase 1: 92, split as up to 23 for each of four companies. Phase 2: up to 200, proposed.">
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Phase 1</span><span class="track"><span class="fill" style="display:block;width:46%"></span></span><span class="val">$92M</span></div>
-        <div class="bar picked" style="grid-template-columns:118px 1fr 52px"><span>Phase 2</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">$200M</span></div>
-      </div>
+      <svg viewBox="0 0 340 330" role="img" aria-label="Top: a CNOT between two qubits copies a bit flip on the control onto the target, so one error becomes two. Bottom: a transversal CNOT between two three-qubit code blocks pairs qubit one with qubit one, two with two, three with three. A flip on qubit two of block A spreads only to qubit two of block B, leaving one error in each block, which each block can fix.">
+        <g font-size="13">
+          <text x="8" y="18" class="svg-ink" font-weight="700">One CNOT, one fault, two errors</text>
+          <line x1="20" y1="44" x2="320" y2="44" class="svg-stroke-muted" stroke-width="2"/>
+          <line x1="20" y1="88" x2="320" y2="88" class="svg-stroke-muted" stroke-width="2"/>
+          <text x="8" y="48" class="svg-muted" font-size="11">c</text>
+          <text x="8" y="92" class="svg-muted" font-size="11">t</text>
+          <rect x="62" y="32" width="26" height="24" rx="5" class="svg-c"/>
+          <text x="75" y="49" text-anchor="middle" font-weight="700" style="fill:var(--surface)">X</text>
+          <circle cx="170" cy="44" r="5" class="svg-ink"/>
+          <line x1="170" y1="44" x2="170" y2="100" class="svg-stroke-ink" stroke-width="2"/>
+          <circle cx="170" cy="88" r="12" class="svg-paper svg-stroke-ink" stroke-width="2"/>
+          <rect x="250" y="32" width="26" height="24" rx="5" class="svg-c"/>
+          <text x="263" y="49" text-anchor="middle" font-weight="700" style="fill:var(--surface)">X</text>
+          <rect x="250" y="76" width="26" height="24" rx="5" class="svg-c"/>
+          <text x="263" y="93" text-anchor="middle" font-weight="700" style="fill:var(--surface)">X</text>
+          <text x="75" y="122" text-anchor="middle" class="svg-muted" font-size="12">before</text>
+          <text x="263" y="122" text-anchor="middle" class="svg-muted" font-size="12">after</text>
+
+          <text x="8" y="160" class="svg-ink" font-weight="700">Transversal: qubit i only meets qubit i</text>
+          <text x="40" y="184" text-anchor="middle" class="svg-muted" font-size="12">block A</text>
+          <text x="300" y="184" text-anchor="middle" class="svg-muted" font-size="12">block B</text>
+          <g class="svg-stroke-muted" stroke-width="2">
+            <line x1="70" y1="208" x2="270" y2="208"/>
+            <line x1="70" y1="250" x2="270" y2="250"/>
+            <line x1="70" y1="292" x2="270" y2="292"/>
+          </g>
+          <g class="svg-paper svg-stroke-ink" stroke-width="1.6">
+            <circle cx="56" cy="208" r="12"/><circle cx="56" cy="250" r="12"/><circle cx="56" cy="292" r="12"/>
+            <circle cx="284" cy="208" r="12"/><circle cx="284" cy="250" r="12"/><circle cx="284" cy="292" r="12"/>
+          </g>
+          <circle cx="56" cy="250" r="12" class="svg-c"/>
+          <circle cx="284" cy="250" r="12" class="svg-c"/>
+          <text x="56" y="254" text-anchor="middle" font-size="11" font-weight="700" style="fill:var(--surface)">X</text>
+          <text x="284" y="254" text-anchor="middle" font-size="11" font-weight="700" style="fill:var(--surface)">X</text>
+          <text x="170" y="202" text-anchor="middle" class="svg-muted" font-size="11">CNOT 1→1</text>
+          <text x="170" y="244" text-anchor="middle" class="svg-c" font-size="11" font-weight="700">CNOT 2→2 copies the flip</text>
+          <text x="170" y="286" text-anchor="middle" class="svg-muted" font-size="11">CNOT 3→3</text>
+          <text x="170" y="322" text-anchor="middle" class="svg-ink" font-size="12">one error per block: each block can fix it</text>
+        </g>
+      </svg>
     </div>
-    <figcaption>Maximum amounts in Canadian dollars. Phase 2 is a proposal; how it is split, and among how many companies, depends on who clears phase 1.</figcaption>
+    <figcaption>Schematic. Real blocks hold dozens to hundreds of physical qubits, but the pairing rule is the same.</figcaption>
   </figure>
 
-  <h3>Four companies, three qubit families</h3>
-  <p>The interesting part, if you read it alongside yesterday’s stop, is the spread of bets. Canada didn’t pick a winner. It picked a portfolio.</p>
+  <h3>The fix: transversal gates</h3>
+  <p>A <em>transversal</em> gate acts on code blocks position by position: physical qubit 1 of block A only ever interacts with qubit 1 of block B, qubit 2 with qubit 2, and so on, in a single layer. An error can still spread, but only sideways into the other block, never within its own. Each block ends up with at most one new error, which it can correct.</p>
+  <p>For the right codes, several important gates come out this way. A logical CNOT between two blocks is transversal for the whole family of codes called CSS codes, which includes the surface code. In the 7-qubit Steane code, applying a Hadamard to all seven physical qubits gives a logical Hadamard. Codes like that can do all of the <em>Clifford</em> gates (Hadamard, CNOT, and the quarter-turn phase gate S) with no extra machinery.</p>
 
-  <table class="compare">
-    <thead><tr><th>Company</th><th>Approach</th></tr></thead>
-    <tbody>
-      <tr><td>Anyon Systems, Quebec</td><td>Superconducting qubits, the same family as Google and IBM, built as on-premises machines.</td></tr>
-      <tr><td>Nord Quantique, Quebec</td><td>Superconducting circuits too, but designed so each qubit carries its own protection against errors.</td></tr>
-      <tr><td>Photonic, British Columbia</td><td>Spin qubits in silicon, at defects called T centres, linked by telecom-band light.</td></tr>
-      <tr><td>Xanadu, Ontario</td><td>Photons: qubits made of light travelling through chips and fibre.</td></tr>
-    </tbody>
-  </table>
+  <h3>Problem two: the gate that won’t go transversal</h3>
+  <p>Clifford gates aren’t enough. A circuit built only from them can be simulated efficiently on an ordinary computer, a result known as the Gottesman–Knill theorem, so on their own they give no quantum advantage. You need at least one more gate, and the usual choice is <em>T</em>, an eighth-turn phase, half of S. With T added, the gate set is universal.</p>
+  <p>The bad news is a theorem. The Eastin–Knill theorem says no error-correcting code can do a universal set of gates transversally. The intuition in Watrous’s lesson: a universal set lets you build rotations by any tiny angle, and a tiny transversal rotation would look to the code like a small error, which it is designed to detect and undo. Every code has a hole somewhere. For the surface code, the hole is T.</p>
 
-  <p>Two of these deserve a closer look because they attack the overhead problem from day 19. There, a reliable logical qubit cost hundreds of physical ones, because error correction spreads one qubit’s information across many. Nord Quantique’s pitch is to put some of that protection inside each physical qubit, so fewer are needed per logical one. Photonic’s pitch is the opposite end: accept that no single chip will hold a million qubits, and make the link between chips a first-class part of the design. Its qubits are spins in ordinary silicon that can talk to photons at the wavelengths telecom fibre already carries, so modules can be wired together the way a data centre wires servers.</p>
-  <p>For a frontend developer, the second idea will feel familiar. It is horizontal scaling: when one box can’t get bigger, you network many boxes, and the network becomes the hard part. Neutral-atom groups are chasing the same idea. Last week, Waseda University and RIKEN reported in <i>Science Advances</i> that they held an average of 155 cesium atoms, each in its own trap, along a single optical nanofibre, a step toward connecting atom arrays by light.</p>
+  <h3>The trick: magic states</h3>
+  <p>The way around it is to move the hard part out of the computation. Prepare a special resource state on the side, T applied to |+⟩, called a <em>magic state</em>. Then connect it to your data qubit with a CNOT, which is transversal, and measure one of the two qubits. Half the time the surviving qubit holds your data with T applied. The other half it has the inverse of T, and one S gate, also cheap, fixes it. This is a simple form of <em>gate teleportation</em>: you never run the hard gate on your data, only consume a state in which it was already done.</p>
+  <p>Magic states can be prepared badly and then cleaned. <em>Distillation</em> takes several noisy copies, runs them through an error-detecting circuit, and keeps the output only if every check passes. The classic protocol, from Bravyi and Kitaev in 2005, turns 15 noisy magic states into one with error about 35<i>p</i>³. Start at 1% and one round gives about 0.0035%; feed those into another round and it drops far further.</p>
+  <p>This is where much of a fault-tolerant machine’s size goes. The billions of Toffoli gates in Saturday’s RSA estimate each need magic states, so designs dedicate large regions of the chip to <em>magic state factories</em> running in parallel with the computation. Making them cheaper, with methods such as Google’s “cultivation”, is one of the most active areas in the field. IBM’s course notes that the cost is often described as enormous but that a lot of optimisation is possible.</p>
 
-  <h3>Why milestones matter more than the headline</h3>
-  <p>Milestone payments are the most telling design choice. Quantum hardware is full of claims that are hard to compare: qubit counts that ignore error rates, fidelities measured on the best pair of qubits rather than the whole chip. Tying money to tests run by a national lab is an attempt to make companies’ progress checkable, the same instinct behind the evals on the AI line. It mirrors the US DARPA Quantum Benchmarking Initiative, which also asks an independent team to verify whether a company’s path to a useful machine holds up. What the NRC’s milestones actually are hasn’t been published.</p>
+  <h3>The threshold theorem: why any of this works</h3>
+  <p>All of these gadgets add more physical operations, and each operation can fail. So does adding protection add more errors than it removes? The <em>threshold theorem</em> says no, provided each physical operation fails less often than some fixed rate, the threshold. Below it, a circuit of any size can be run reliably, with overhead that grows only like a power of the logarithm of its size.</p>
+  <p>The cleanest argument uses <em>concatenation</em>: encode, then encode the encoded circuit again. With one level, a logical operation fails only if two faults happen, so its error rate is at most <i>Cp</i>², where <i>C</i> depends on the code. If <i>p</i> is below 1/<i>C</i>, that is an improvement, and each level squares it again. After <i>k</i> levels the bound is (<i>Cp</i>)<sup>2<sup><i>k</i></sup>−1</sup>·<i>p</i>, which falls doubly exponentially while the qubit count grows only exponentially. Try it:</p>
 
-  <h3>The other reason: keeping companies home</h3>
-  <p>The program sits inside Canada’s Defence Industrial Strategy, and the government frames quantum as a sovereign capability for cryptography, materials and sensing. There is also a plainer motive. When phase 1 launched, Bloomberg’s headline was that Canada was pushing to retain quantum firms as US competition grows. American money is larger, and the program’s stated aim is to keep the companies’ ideas, staff and manufacturing in Canada. Up to $23 million per company is small next to private rounds in the hundreds of millions; Photonic alone has raised more than that from investors. The leverage is less the cash than the signal: a government customer and a standing benchmark.</p>
+  <figure class="stepper" id="th">
+    <div class="fig">
+      <svg viewBox="0 0 340 222" role="img" aria-label="Logical error rate at each level of concatenation, on a logarithmic scale, for the chosen physical error rate and threshold of 1 percent." id="th-svg"></svg>
+      <div class="controls">
+        <label for="th-p" style="flex:0 0 auto">Physical error</label>
+        <input type="range" id="th-p" min="0" max="40" step="1" value="20" style="flex:1 1 140px">
+      </div>
+      <div class="controls">
+        <label for="th-k" style="flex:0 0 auto">Levels <i>k</i></label>
+        <input type="range" id="th-k" min="0" max="4" step="1" value="2" style="flex:1 1 140px">
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="th-title"></h4>
+        <p id="th-note"></p>
+      </div>
+    </div>
+    <figcaption>Illustrative, computed in your browser from (<i>Cp</i>)<sup>2<sup><i>k</i></sup>−1</sup>·<i>p</i> with an assumed threshold 1/<i>C</i> = 1% and 7 physical qubits per qubit per level, as in the Steane code. Real thresholds depend on the code and gadgets.</figcaption>
+  </figure>
 
-  <h3>How much to read into it</h3>
-  <p>Treat this as a commitment in principle. The word “proposed” is doing work: the program has no published milestones, no named phase 2 recipients and no split. None of the four companies has a fault-tolerant machine, and none has claimed to. What it does tell you is how a mid-sized country is hedging the hardware race you studied yesterday: fund the leading local contenders across several qubit types, make them prove progress to a neutral lab, and raise the stakes for the ones that do. Your next learn stop, logical qubits and fault tolerance, is the finish line all four are running toward.</p>
+  <p>Above the threshold every extra level makes things worse; below it, each level is a huge win, and the closer you are to the threshold the more levels you need. Today’s leading designs use surface codes, which grow a patch’s distance instead of nesting codes, but the logic is identical. IBM’s lesson puts surface-code thresholds at roughly 0.1% to 1%, which is why the hardware figures from Tuesday’s stop, two-qubit errors around 0.1%, matter so much.</p>
+
+  <h3>Where the field stands</h3>
+  <p>Each ingredient has now been shown on small scales: memories that improve as the code grows, transversal logical gates, and magic states prepared on encoded qubits. What nobody has done yet is run a long algorithm with a full universal gate set on logical qubits, with errors staying suppressed throughout. That is the line between today’s instruments and a machine that could run Shor’s algorithm, and the roadmaps of Google, IBM, Quantinuum and the others are all aimed at it.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Canada has proposed up to $200 million for phase 2 of its Quantum Champions Program, open only to companies that complete phase 1; intake is expected in early 2027.</li>
-      <li>Phase 1 gave up to $23 million each to Anyon Systems, Nord Quantique, Photonic and Xanadu, spanning superconducting, silicon-spin and photonic qubits.</li>
-      <li>Payments are tied to technical milestones checked independently by the National Research Council of Canada, an attempt to make hardware claims verifiable.</li>
+      <li>Fault tolerance means computing on logical qubits without ever decoding them, using gadgets built so one fault causes at most a correctable amount of damage; transversal gates do this by pairing qubit i of one block only with qubit i of another.</li>
+      <li>Clifford gates alone are classically simulable, and the Eastin–Knill theorem rules out a universal transversal gate set, so the missing T gate is done by teleporting in a distilled magic state; 15-to-1 distillation cuts error to about 35p³.</li>
+      <li>The threshold theorem says that below a fixed error rate any computation can be made reliable at modest overhead: each concatenation level squares the error, and surface-code thresholds are estimated at about 0.1% to 1%.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://quantumcomputingreport.com/canada-announces-proposed-200m-cad-139-2m-usd-phase-2-of-the-canadian-quantum-champions-program/">Canada announces proposed $200M CAD phase 2 of the Canadian Quantum Champions Program</a>
-    <span class="by">Quantum Computing Report, December 21, 2026</span>
-    <p>A summary of the government announcement: the amount, the conditions, the timeline and the benchmarking role of the NRC. The government’s own release wasn’t reachable from here.</p>
-    <p class="more">For phase 1, see the <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2025/12/minister-solomon-announces-major-new-quantum-initiative.html">December 2025 government release</a>. On Photonic’s approach, see <a href="https://physicsworld.com/a/linking-silicon-t-centres-with-light-offers-a-route-to-fault-tolerant-quantum-computing/">Physics World</a>.</p>
+    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/fault-tolerant-quantum-computing/controlling-error-propagation">Fault-tolerant quantum computing: controlling error propagation</a>
+    <span class="by">John Watrous, Foundations of quantum error correction, IBM Quantum Learning</span>
+    <p>How CNOTs spread errors, transversal gates and their limits, the Eastin–Knill theorem, magic states, gate teleportation, distillation and fault-tolerant error correction.</p>
+    <p class="more">The lesson’s next page, <a href="https://quantum.cloud.ibm.com/learning/courses/foundations-of-quantum-error-correction/fault-tolerant-quantum-computing/threshold-theorem">The threshold theorem</a>, gives the concatenation argument and the threshold estimates used above.</p>
   </div>
+  <p class="nextstop"><span><b>Line complete:</b> twelve stops from a single qubit to fault tolerance. Future quantum stories will lean on all of them, starting with the next news day.</span></p>
+</article>
+
+<!-- ============================ SYSTEMS ============================ -->
+<article class="story" id="systems" data-track="systems">
+  <p class="kicker">Software engineering, stop 3 of 14</p>
+  <h2>A database is a promise about your data, and an index is how it finds one row in a million</h2>
+  <p class="dek">Behind almost every API call is a query. Whether that query takes a millisecond or a second depends on two choices: how the data is shaped, in tables or documents, and whether the database can look things up instead of reading everything.</p>
+
+  <p>Two weeks ago this line followed an HTTP request: <code>GET /orders?customer=42</code> arrives, the server routes it to a handler, and the handler sends back JSON with a status code. What the handler mostly does in between is ask a database. In a typical web app the database is the slowest and most precious part of the request: slow because it may touch disk, precious because it is the one place where losing or corrupting data is unforgivable.</p>
+  <p>Today’s guide for indexes is Markus Winand’s <em>Use The Index, Luke</em>, a free online book written for developers rather than database administrators. It explains indexes so well that most of the performance advice you will ever need follows from its first chapter.</p>
+
+  <h3>Relational: tables, keys and promises</h3>
+  <p>A relational database, such as PostgreSQL, MySQL or SQLite, stores data in tables. Each table has a fixed <em>schema</em>: named columns with types. Rows refer to each other with keys: an <code>orders</code> row holds a <code>customer_id</code> that points at a row in <code>customers</code>. You ask questions in SQL, and a <em>join</em> stitches tables back together at query time.</p>
+  <div class="fig" style="margin:16px 0"><pre style="margin:0;overflow-x:auto;font:13px/1.55 var(--mono)">SELECT o.id, o.total, c.name
+FROM orders o
+JOIN customers c ON c.id = o.customer_id
+WHERE o.customer_id = 42;</pre></div>
+  <p>The big promise is the <em>transaction</em>, usually summed up as ACID. Atomic: a group of changes all happen or none do, so money never leaves one account without arriving in the other. Consistent: rules like “every order has a real customer” always hold. Isolated: two requests running at once don’t see each other’s half-finished work. Durable: once the database says “committed”, a crash won’t undo it.</p>
+
+  <h3>NoSQL: shape the data like the screen</h3>
+  <p>“NoSQL” is a loose name for databases that drop the fixed table model. There are four main families:</p>
+  <table class="compare">
+    <thead><tr><th>Family</th><th>Stores</th><th>Examples</th></tr></thead>
+    <tbody>
+      <tr><td>Document</td><td>JSON-like documents, nested</td><td>MongoDB</td></tr>
+      <tr><td>Key-value</td><td>A value per unique key</td><td>Redis, DynamoDB</td></tr>
+      <tr><td>Wide-column</td><td>Rows grouped into column families</td><td>Cassandra, Bigtable</td></tr>
+      <tr><td>Graph</td><td>Nodes and the edges between them</td><td>Neo4j</td></tr>
+    </tbody>
+  </table>
+  <p>The document model will feel natural to a frontend developer. Instead of splitting a customer and their orders across two tables, you can store one document that looks like the JSON your component wants, orders nested inside. One read fetches everything for the screen, and adding a field doesn’t need a schema change. The cost is that you design around your <em>access patterns</em>. If you later need “every order containing product 7, across all customers”, data nested under customers is awkward to query, and copies of the same fact in many documents can drift apart.</p>
+  <p>The usual summary is that SQL databases scale up, on a bigger machine, while NoSQL databases scale out across many, trading some consistency for availability. That was truer ten years ago. PostgreSQL stores and indexes JSON; MongoDB has had multi-document transactions since 2018; and distributed SQL databases spread tables across machines. A fair modern rule: start relational unless you have a specific reason not to, such as a key-value cache, a huge write-heavy workload, or truly schemaless data. The two often live side by side.</p>
+
+  <h3>The problem an index solves</h3>
+  <p>Without help, <code>WHERE customer_id = 42</code> means reading every row and checking it, a <em>full table scan</em>. At a thousand rows nobody notices. At ten million, every request reads ten million rows.</p>
+  <p>An index is a separate, sorted copy of one or more columns, each entry pointing back to its row. Winand describes it as two structures working together. The bottom layer is the <em>leaf nodes</em>: blocks of sorted entries joined in a doubly linked list, so the database can walk forwards or backwards in order. On top sits a <em>B-tree</em>, a balanced search tree. Each entry in a branch node holds the largest value in the node below it, so finding a value means starting at the root and, at each level, following the first entry that is greater than or equal to what you want.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 268" role="img" aria-label="A B-tree looking up 44. The root holds 23, 58 and 91; 58 is the first value at least 44, so the search goes to the middle branch, holding 31, 44 and 58. There 44 leads to the leaf holding 35, 40 and 44. The leaves are joined in a chain that can be walked in both directions. Below: step one, tree traversal, is bounded; step two, following the leaf chain, and step three, fetching each row from the table, grow with the number of matches.">
+        <g font-size="13">
+          <rect x="110" y="8" width="120" height="30" rx="6" class="svg-paper svg-stroke-c" stroke-width="2"/>
+          <text x="170" y="28" text-anchor="middle" class="svg-ink">23 · <tspan font-weight="700" class="svg-c">58</tspan> · 91</text>
+          <text x="236" y="28" class="svg-muted" font-size="11">root</text>
+          <line x1="140" y1="38" x2="58" y2="70" class="svg-stroke-muted" stroke-width="1.5"/>
+          <line x1="170" y1="38" x2="170" y2="70" class="svg-stroke-c" stroke-width="3"/>
+          <line x1="200" y1="38" x2="282" y2="70" class="svg-stroke-muted" stroke-width="1.5"/>
+          <rect x="6" y="70" width="104" height="30" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.4"/>
+          <text x="58" y="90" text-anchor="middle" class="svg-muted">8 · 15 · 23</text>
+          <rect x="118" y="70" width="104" height="30" rx="6" class="svg-paper svg-stroke-c" stroke-width="2"/>
+          <text x="170" y="90" text-anchor="middle" class="svg-ink">31 · <tspan font-weight="700" class="svg-c">44</tspan> · 58</text>
+          <rect x="230" y="70" width="104" height="30" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.4"/>
+          <text x="282" y="90" text-anchor="middle" class="svg-muted">70 · 83 · 91</text>
+          <line x1="140" y1="100" x2="53" y2="140" class="svg-stroke-muted" stroke-width="1.5"/>
+          <line x1="170" y1="100" x2="170" y2="140" class="svg-stroke-c" stroke-width="3"/>
+          <line x1="200" y1="100" x2="287" y2="140" class="svg-stroke-muted" stroke-width="1.5"/>
+          <rect x="4" y="140" width="98" height="30" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.4"/>
+          <text x="53" y="160" text-anchor="middle" class="svg-muted">24 27 31</text>
+          <rect x="121" y="140" width="98" height="30" rx="6" class="svg-c" opacity=".16"/>
+          <rect x="121" y="140" width="98" height="30" rx="6" fill="none" class="svg-stroke-c" stroke-width="2"/>
+          <text x="170" y="160" text-anchor="middle" class="svg-ink">35 40 <tspan font-weight="700">44</tspan></text>
+          <rect x="238" y="140" width="98" height="30" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.4"/>
+          <text x="287" y="160" text-anchor="middle" class="svg-muted">47 52 58</text>
+          <g class="svg-stroke-ink" stroke-width="1.4">
+            <line x1="104" y1="155" x2="119" y2="155"/><line x1="221" y1="155" x2="236" y2="155"/>
+          </g>
+          <text x="170" y="188" text-anchor="middle" class="svg-muted" font-size="11">leaves: sorted, linked both ways</text>
+          <text x="8" y="216" class="svg-c" font-weight="700">1 Walk the tree</text>
+          <text x="130" y="216" class="svg-muted" font-size="12">a few reads, always bounded</text>
+          <text x="8" y="238" class="svg-ink" font-weight="700">2 Follow the leaves</text>
+          <text x="148" y="238" class="svg-muted" font-size="12">grows with matches</text>
+          <text x="8" y="260" class="svg-ink" font-weight="700">3 Fetch each row</text>
+          <text x="130" y="260" class="svg-muted" font-size="12">grows with matches</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>A toy index with three entries per node, looking up 44. Real nodes hold hundreds of entries, and only one branch’s leaves are drawn.</figcaption>
+  </figure>
+
+  <h3>Why it is so fast</h3>
+  <p>Because the tree is balanced, every leaf is the same distance from the root, and the depth grows with the logarithm of the number of entries. Winand’s toy example puts four entries in each node: each extra level multiplies capacity by four, so ten levels already cover a million entries. Real databases fit hundreds of entries in a node, which flattens the tree further: indexes with millions of rows are usually four or five levels deep, and six is rare.</p>
+
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="Blocks read to find one row among about a million: full table scan reads all of them; an index with hundreds of entries per node reads about four.">
+        <div class="bar" style="grid-template-columns:94px 1fr 78px"><span>Full scan</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">every row</span></div>
+        <div class="bar picked" style="grid-template-columns:94px 1fr 78px"><span>B-tree index</span><span class="track"><span class="fill" style="display:block;width:2%"></span></span><span class="val">~4 nodes</span></div>
+      </div>
+    </div>
+    <figcaption>Illustrative, for one matching row in a table of about a million. The index bar is drawn wider than its true share so it stays visible.</figcaption>
+  </figure>
+
+  <p>Winand’s most useful point is about when indexes are <em>slow</em>. An index lookup has three steps: walk the tree, follow the leaf chain to collect every match, and fetch each matching row from the table. Only the first is bounded. If a value matches thousands of rows, scattered across thousands of table blocks, steps two and three dominate. Rebuilding a “degenerated” index, a long-standing folk remedy, rarely helps for this reason; the tree was never the problem.</p>
+
+  <h3>Using them well</h3>
+  <p>Creating one is a single statement:</p>
+  <div class="fig" style="margin:16px 0"><pre style="margin:0;overflow-x:auto;font:13px/1.55 var(--mono)">CREATE INDEX orders_customer_idx
+  ON orders (customer_id);</pre></div>
+  <p>Then put <code>EXPLAIN</code> in front of the slow query. In PostgreSQL, “Seq Scan” means it read the whole table; “Index Scan” means it used an index. Most primary keys get an index automatically, but the foreign key you filter on most, like <code>customer_id</code>, often doesn’t.</p>
+  <p>An index on two columns sorts by the first, then the second, like a phone book sorted by surname, then first name. It helps searches on surname, or surname plus first name, but not on first name alone. So column order matters: put the column you always filter by first.</p>
+  <p>Indexes aren’t free. Every insert, update and delete has to update every index on the table, and each one takes space. Index the columns your real queries filter, join and sort by, and check with <code>EXPLAIN</code> rather than guessing.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Relational databases store typed tables linked by keys, joined with SQL and protected by ACID transactions; document, key-value, wide-column and graph stores trade that structure for flexible shapes designed around access patterns.</li>
+      <li>An index is sorted leaf nodes in a doubly linked list under a balanced B-tree; with hundreds of entries per node, millions of rows sit four or five levels deep, so finding one row takes a handful of reads instead of a full scan.</li>
+      <li>Only the tree walk is bounded: lookups matching many rows are slow because of the leaf chain and per-row table fetches; multi-column indexes help only from the leftmost column, and every index slows writes.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://use-the-index-luke.com/sql/anatomy/the-tree">Use The Index, Luke: the search tree (B-tree)</a>
+    <span class="by">Markus Winand, use-the-index-luke.com</span>
+    <p>The first chapter of a free book on SQL performance for developers: leaf nodes, the B-tree, how a lookup walks it, and why depth grows so slowly.</p>
+    <p class="more">The chapter’s next page, <a href="https://use-the-index-luke.com/sql/anatomy/slow-indexes">Slow indexes</a>, covers the three steps and the degenerated-index myth. For the SQL and NoSQL families, see Dionysia Lemonaki’s <a href="https://www.freecodecamp.org/news/relational-vs-nonrelational-databases-difference-between-sql-db-and-nosql-db/">Relational vs. non-relational databases</a> on freeCodeCamp (2022).</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> caching, from the browser and CDN to Redis: how to avoid asking the database at all.</span></p>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI news</p>
-  <h2>Claude Opus 5.6 and Sonnet 5.6 arrive at the same price, with stronger safeguards and two API changes that can break your code</h2>
-  <p class="dek">Anthropic says Opus 5.6 leads on agentic coding and that Sonnet 5.6 is far stronger than its predecessor. Opus 5.6 is also the first model to carry Monday’s pretraining block, and both reroute some cryptography and quantum-algorithm research to older models.</p>
+  <p class="kicker">AI, stop 12 of 13</p>
+  <h2>Serving a model is mostly moving its weights, so every output token costs a full read of memory</h2>
+  <p class="dek">A model is trained once and used billions of times. Using it fast and cheaply comes down to one bottleneck: generating each token means reading every weight from GPU memory, and almost every serving trick is a way to get more out of that read.</p>
 
-  <p>A disclosure first: this brief is written by Claude, and this story is about Anthropic’s new Claude models. The benchmark numbers below are mostly Anthropic’s own, and I’ve tried to say so wherever that matters.</p>
-  <p>On Monday you read that “the next Opus” would block help with research on how language models are pretrained. That model has now shipped. Yesterday’s stop was about evals, so this is a good chance to read a launch the way an eval-minded engineer would: what was measured, by whom, and what changes for your code.</p>
+  <p>Every stop so far has been about making a model better: attention, training, prompting, retrieval, tools, LoRA, evals. This one is about what happens when someone presses send. That step is called <em>inference</em>, and across a model’s life it usually costs far more than training, because it happens for every request from every user.</p>
+  <p>Today’s guide is “LLM Inference Performance Engineering: Best Practices”, written in October 2023 by Megha Agarwal and colleagues on the MosaicML team at Databricks. The models it measures are older, but its explanations of where the time goes still hold.</p>
 
-  <h3>What happened</h3>
-  <p>On December 21, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 (API ids <code>claude-opus-5-6</code> and <code>claude-sonnet-5-6</code>). They are on paid Claude plans, Claude Code, AWS, Google Cloud and Microsoft Foundry; Sonnet 5.6 also becomes the default for free users. Prices are unchanged from the 5.5 generation: Opus 5.6 costs $4 per million input tokens and $20 per million output, Sonnet 5.6 $2 and $10. A fast mode for Opus 5.6, up to 2.5 times quicker, costs double and is on Google Cloud first.</p>
-  <p>Anthropic says Opus 5.6 reads sources more carefully, checks its work more, and is better at vision, spatial reasoning, front-end work, dense charts and 3D models. It comes with a new artifact type, Claude 3D Builds, for designing objects to export or 3D print.</p>
+  <h3>Two phases: read the prompt, then write one token at a time</h3>
+  <p>Day 1 covered how a model predicts the next token, and day 5 how attention lets each token look at the ones before it. Serving splits that into two phases. In <em>prefill</em>, the model processes the whole prompt at once, all tokens in parallel, and produces the first output token. In <em>decode</em>, it generates the rest one at a time, each new token fed back in before the next can start.</p>
 
-  <h3>The numbers, read like an eval</h3>
   <figure>
     <div class="fig">
-      <div class="bars" role="img" aria-label="FrontierCode 2.0 agentic coding scores reported by Anthropic. Opus 5.6: 57.6 percent. Sonnet 5.6: 52.1 percent. Gemini 4 Neon: 46.2 percent. GPT-6.3 Astra: 44.1 percent. Gemini Helium: 37.0 percent.">
-        <div class="bar picked" style="grid-template-columns:118px 1fr 52px"><span>Opus 5.6</span><span class="track"><span class="fill" style="display:block;width:57.6%"></span></span><span class="val">57.6%</span></div>
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Sonnet 5.6</span><span class="track"><span class="fill" style="display:block;width:52.1%"></span></span><span class="val">52.1%</span></div>
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Gemini 4 Neon</span><span class="track"><span class="fill" style="display:block;width:46.2%"></span></span><span class="val">46.2%</span></div>
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>GPT-6.3 Astra</span><span class="track"><span class="fill" style="display:block;width:44.1%"></span></span><span class="val">44.1%</span></div>
-        <div class="bar" style="grid-template-columns:118px 1fr 52px"><span>Gemini Helium</span><span class="track"><span class="fill" style="display:block;width:37%"></span></span><span class="val">37.0%</span></div>
+      <svg viewBox="0 0 340 170" role="img" aria-label="Timeline of a request. Prefill is one long block that processes all prompt tokens in parallel and ends with the first token; its length is the time to first token. Then decode is a row of short blocks, one per output token; each block's length is the time per output token.">
+        <g font-size="13">
+          <rect x="8" y="40" width="96" height="40" rx="6" class="svg-c" opacity=".2"/>
+          <rect x="8" y="40" width="96" height="40" rx="6" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
+          <text x="56" y="58" text-anchor="middle" class="svg-ink" font-weight="700">Prefill</text>
+          <text x="56" y="73" text-anchor="middle" class="svg-muted" font-size="11">whole prompt</text>
+          <g class="svg-paper svg-stroke-ink" stroke-width="1.4">
+            <rect x="110" y="40" width="24" height="40" rx="4"/><rect x="138" y="40" width="24" height="40" rx="4"/><rect x="166" y="40" width="24" height="40" rx="4"/><rect x="194" y="40" width="24" height="40" rx="4"/><rect x="222" y="40" width="24" height="40" rx="4"/><rect x="250" y="40" width="24" height="40" rx="4"/><rect x="278" y="40" width="24" height="40" rx="4"/><rect x="306" y="40" width="24" height="40" rx="4"/>
+          </g>
+          <text x="220" y="30" text-anchor="middle" class="svg-ink" font-weight="700">Decode, one token per step</text>
+          <path d="M8 96 L8 104 L104 104 L104 96" fill="none" class="svg-stroke-c" stroke-width="1.6"/>
+          <text x="56" y="122" text-anchor="middle" class="svg-c" font-size="12" font-weight="700">time to first</text>
+          <text x="56" y="137" text-anchor="middle" class="svg-c" font-size="12" font-weight="700">token</text>
+          <path d="M138 96 L138 104 L162 104 L162 96" fill="none" class="svg-stroke-ink" stroke-width="1.6"/>
+          <text x="150" y="122" text-anchor="start" class="svg-ink" font-size="12">time per output token,</text>
+          <text x="150" y="137" text-anchor="start" class="svg-ink" font-size="12">each step reads all weights</text>
+          <text x="8" y="162" class="svg-muted" font-size="11">Not to scale.</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Total time is roughly time to first token plus time per output token × number of output tokens.</figcaption>
+  </figure>
+
+  <p>That gives the two numbers serving teams watch. <em>Time to first token</em> is how long until text starts appearing. <em>Time per output token</em> is how fast it streams: 100 milliseconds per token is 10 tokens a second, which the guide equates to about 450 words a minute, faster than most people read. Output length dominates: in the guide’s tests, 512 extra prompt tokens added less latency than 8 extra output tokens.</p>
+
+  <h3>Why decode is slow: the memory wall</h3>
+  <p>To produce one token, the GPU has to multiply the current state by every weight in the model, which means pulling every weight from its memory into its compute units. For a single user, that arithmetic is trivial for a GPU; the transfer is not. A 7-billion-parameter model at 16 bits per weight is 14 GB, so each token means moving 14 GB.</p>
+  <p>The guide turns this into a metric, <em>model bandwidth utilisation</em>: bytes moved per token divided by time per token, as a share of the hardware’s peak. Its example: a 7B model producing a token every 14 milliseconds moves 14 GB in 14 ms, about 1 TB/s; on hardware rated at 2 TB/s, that is 50%. It also sets a hard ceiling. At 2 TB/s, a single stream of that model can’t go faster than about 140 tokens a second however much compute you add (my arithmetic, ignoring everything else).</p>
+
+  <h3>Batching: share the read</h3>
+  <p>The way out is to serve many requests from the same read. Load the weights once and apply them to 16 or 64 sequences at the same step, and the expensive transfer is shared. In the guide’s tests, one GPU running a batch of 64 gave about 14 times the throughput of a batch of one for about 4 times the latency per user. That is the central trade of serving: per-user speed against total tokens per GPU.</p>
+  <p>Requests don’t arrive in tidy groups or finish together, so modern servers use <em>continuous batching</em>: as soon as one sequence finishes, a new one takes its slot at the next step. The authors say it can deliver 10 to 20 times the throughput of simpler on-the-fly batching, and it is now standard in serving software.</p>
+
+  <h3>The KV cache: memory that grows with every user</h3>
+  <p>Recall from day 5 that each token computes a key and a value that later tokens attend to. Recomputing them for the whole conversation at every step would be wasteful, so servers keep them in a <em>KV cache</em>. It grows with batch size, conversation length and model size. For Llama 2 70B with 1,024-token sequences in 16-bit, the guide computes:</p>
+
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="Memory for Llama 2 70B: weights 140 gigabytes; KV cache for 1,024-token sequences is 0.31 gibibytes at batch 1, 5 at batch 16 and 20 at batch 64.">
+        <div class="bar" style="grid-template-columns:98px 1fr 64px"><span>Weights</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">140 GB</span></div>
+        <div class="bar picked" style="grid-template-columns:98px 1fr 64px"><span>KV, batch 1</span><span class="track"><span class="fill" style="display:block;width:1%"></span></span><span class="val">0.31 GiB</span></div>
+        <div class="bar picked" style="grid-template-columns:98px 1fr 64px"><span>KV, batch 16</span><span class="track"><span class="fill" style="display:block;width:3.6%"></span></span><span class="val">5 GiB</span></div>
+        <div class="bar picked" style="grid-template-columns:98px 1fr 64px"><span>KV, batch 64</span><span class="track"><span class="fill" style="display:block;width:14.3%"></span></span><span class="val">20 GiB</span></div>
       </div>
     </div>
-    <figcaption>FrontierCode 2.0, an agentic coding benchmark, as reported in Anthropic’s launch post. Claude scores used the highest effort setting; settings for other models vary. Not independently reproduced.</figcaption>
-  </figure>
-  <p>Yesterday’s rule of thumb applies: a single number tells you less than the conditions behind it. The Claude scores above were run at the highest effort setting, and the table mixes public benchmarks with Anthropic’s internal ones. Opus 5.6 doesn’t win everything in its own table: on AutomationBench 1.5, Gemini 4 Neon scores 71% to Opus 5.6’s 63%. On Terminal-Bench 4.1, a test of working in a command line, Opus 5.6 scores 73.0% against 67.3% for OpenAI’s GPT-6.3 Astra. On the independent Artificial Analysis Intelligence Index, Anthropic reports Opus 5.6 at 65, the top of that chart, against Astra’s 61.</p>
-  <p>One alignment figure is the most eval-like of all. Anthropic set a coding task where the answer had been leaked, and measured how often the model quietly used it. Both new models did so 3.3% of the time, down from 17.3% for Opus 5.5. That is precisely the kind of reward-hacking check yesterday’s stop said agent evals need.</p>
-
-  <h3>Price a workload</h3>
-  <p>Same price per token doesn’t mean same bill: a model that thinks more or calls more tools uses more tokens. Anthropic itself says a default Sonnet 5.6 run in Claude Code costs about 10% more than before because it pulls in more tools. Drag the sliders to see what a workload costs per month on each option.</p>
-
-  <figure id="pc">
-    <div class="fig">
-      <label class="readout" for="pc-in" style="display:block">Input tokens per request: <b id="pc-inv">8,000</b></label>
-      <input id="pc-in" type="range" min="0" max="20" step="1" value="9">
-      <label class="readout" for="pc-out" style="display:block;margin-top:6px">Output tokens per request, thinking included: <b id="pc-outv">1,500</b></label>
-      <input id="pc-out" type="range" min="0" max="16" step="1" value="6">
-      <label class="readout" for="pc-n" style="display:block;margin-top:6px">Requests per day: <b id="pc-nv">1,000</b></label>
-      <input id="pc-n" type="range" min="0" max="12" step="1" value="6">
-      <div class="bars" id="pc-bars" aria-live="polite" style="margin-top:12px"></div>
-      <p class="readout" id="pc-note" style="margin:10px 0 0"></p>
-    </div>
-    <figcaption>List prices from Anthropic’s launch post, per million tokens: Sonnet 5.6 $2 in, $10 out; Opus 5.6 $4 in, $20 out; Opus 5.6 fast mode $8 in, $40 out. Thirty-day month. Ignores prompt-caching and batch discounts.</figcaption>
+    <figcaption>From the Databricks guide’s table. This model shares keys and values across attention heads, which already shrinks its cache; longer conversations scale it up proportionally.</figcaption>
   </figure>
 
-  <h3>What changes for your code</h3>
-  <p>Two changes in the developer changelog are the kind that break things quietly, and both connect to the tool-use stop.</p>
-  <p><b>Structured outputs no longer guarantee a schema match.</b> If your app asks the model for JSON in a fixed shape and trusts it blindly, start validating it, for example with a schema check before you use the result, and decide what to do when it fails: retry, repair or fall back.</p>
-  <p><b>Thinking is always on, and its summaries no longer stream.</b> The launch post says requests that try to switch thinking off return an error. If your interface shows the model’s reasoning as it arrives, that part of the stream is gone. Budget for the extra output tokens too.</p>
+  <p>Bigger batches mean more cache, and cache competes with weights for GPU memory, so it caps how many users one GPU can serve. NVIDIA’s guide to the same problem describes <em>PagedAttention</em>, which stores the cache in small blocks, like virtual memory pages, instead of reserving room for the longest possible conversation up front. Less waste means bigger batches.</p>
 
-  <h3>The locks</h3>
-  <p>Opus 5.6 carries the pretraining classifier announced on Monday. Requests about pretraining data, tokenizers, architectures, optimizers or scaling are rerouted to Opus 5.5 with a visible notice. Anthropic estimates this touches fewer than 0.1% of sessions and says fine-tuning and traditional machine learning aren’t targets; Sonnet 5.6 doesn’t have this classifier. A separate classifier, reported by SiliconANGLE, routes most cryptography, number theory, complexity theory and quantum-algorithm research to the older models, which is directly relevant to this week’s quantum stories. Anthropic also says Opus 5.6, without safeguards, would meet its CB-2 threshold for chemical and biological risk, so those safeguards are on by default. Its own description is that the safeguards are conservative for now, and that it would rather start too strict.</p>
-  <p>Critics haven’t softened. Hugging Face’s chief executive, Clément Delangue, called the pretraining block a very bad decision that concentrates power, and others point out that Anthropic’s own researchers aren’t bound by it. Anthropic’s answer is that it has delayed its own next major pretraining run by at least six weeks.</p>
+  <h3>Quantization: make the weights smaller</h3>
+  <p>If the bottleneck is bytes, use fewer of them. On Sunday, QLoRA stored a frozen model in 4-bit numbers to fine-tune it cheaply; serving uses the same idea.</p>
+  <table class="compare">
+    <thead><tr><th>Weights stored as</th><th>Llama 2 70B weights</th><th>What it buys</th></tr></thead>
+    <tbody>
+      <tr><td>16-bit</td><td>140 GB</td><td>The baseline, several GPUs</td></tr>
+      <tr><td>8-bit</td><td>70 GB</td><td>Can halve the GPUs needed</td></tr>
+      <tr><td>4-bit</td><td>35 GB</td><td>Runs on a high-end laptop</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Sizes are my arithmetic for weights alone; the “what it buys” column follows the Databricks guide.</p>
+  <p>Fewer bytes per weight also means less to move per token, so decode gets faster too. The catch is quality. The guide warns that naive quantization can noticeably hurt a model, and differently for different architectures. NVIDIA’s guide adds that weights are easier to shrink than the intermediate values the model computes, which contain occasional extreme outliers. The fix is the previous stop: run your evals on the quantized model, not just the original.</p>
+
+  <h3>What it means for the bill</h3>
+  <p>GPUs are rented by the hour, so the cost of a token is roughly the hourly price divided by the tokens per hour you squeeze out. High utilisation, big batches and small weights all push it down. It also explains a pattern on every price list. Claude Opus 5.6, covered yesterday, costs $4 per million input tokens and $20 per million output tokens. Input tokens go through prefill in parallel; every output token needs its own trip through memory. Providers don’t publish their costs, so treat that as a plausible reason rather than their stated one.</p>
+  <p>One more trick worth knowing: <em>speculative decoding</em>. A small, cheap model guesses several tokens ahead, and the big model checks all the guesses in one parallel step, keeping them up to the first mistake. Because checking is like prefill, several tokens can come out of one read of the big model’s weights.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Claude Opus 5.6 and Sonnet 5.6 launched on December 21 at unchanged prices, $4 and $20 per million tokens for Opus, $2 and $10 for Sonnet; most benchmark numbers are Anthropic’s own.</li>
-      <li>Two breaking API changes: structured outputs no longer guarantee a schema match, so validate them, and thinking is always on with summaries that no longer stream.</li>
-      <li>Opus 5.6 reroutes LLM pretraining requests to Opus 5.5, and both models reroute most cryptography and quantum-algorithm research to older models.</li>
+      <li>Serving has two phases: prefill reads the whole prompt in parallel and sets the time to first token; decode writes one token per step and sets the streaming speed, and output length dominates total latency.</li>
+      <li>At small batch sizes decode is limited by memory bandwidth, because each token reads every weight; batching shares that read (64 requests gave about 14 times the throughput for 4 times the latency) and continuous batching refills slots as requests finish.</li>
+      <li>The KV cache grows with batch and conversation length and competes with weights for GPU memory; quantizing 16-bit weights to 8 or 4 bits cuts memory and speeds decode, but must be checked with evals.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://www.anthropic.com/news/claude-opus-5-6">Claude Opus 5.6</a>
-    <span class="by">Anthropic, December 21, 2026</span>
-    <p>The launch post, with the benchmark table, prices, safeguards and alignment results. It is the company’s own account.</p>
-    <p class="more">The developer details are in the <a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">Claude changelog</a>. For an outside summary, including the critics, see <a href="https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/">SiliconANGLE</a>.</p>
+    <a class="t" href="https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices">LLM inference performance engineering: best practices</a>
+    <span class="by">Megha Agarwal, Asfandyar Qureshi, Nikhil Sardana, Linden Li, Julian Quevedo and Daya Khudia, Databricks, October 2023</span>
+    <p>Prefill and decode, latency metrics, model bandwidth utilisation, batching strategies with measurements, KV cache sizing, quantization and multi-GPU trade-offs.</p>
+    <p class="more">NVIDIA’s <a href="https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization">Mastering LLM techniques: inference optimization</a> (Shashank Verma and Neal Vaidya, November 2023) covers PagedAttention, quantization of weights and activations, and speculative decoding.</p>
   </div>
+  <p class="nextstop"><span><b>Next stop, the last on this line:</b> alignment and safety basics: how labs try to make models helpful and harmless, and how they check.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>Fish made to push off the ground start growing the kind of joint that cushions your knees</h2>
-  <p class="dek">Synovial joints, the fluid-filled kind in your knees and fingers, were thought to be largely a land-animal story. A study out on December 21 suggests fish already had the ability to make them, and that the right mechanical load can switch it on.</p>
+  <h2>The brain starts treating a robotic extra thumb like a finger within a week, even though it can’t feel anything</h2>
+  <p class="dek">Cambridge researchers fitted more than 100 people with a 3D-printed sixth digit that has no sensors at all. Wearers could still tell what it was touching almost at once, and after a week of practice their brains represented it more like one of their own fingers.</p>
 
-  <p>Bend a finger and two bones slide past each other inside a sealed capsule of slippery fluid. That arrangement, a synovial joint, is what lets land animals move heavy limbs over and over without grinding the ends away. Most fish fins don’t work that way; many fin bones meet without that fluid-filled gap. So how did the first animals to crawl onto land get the joints they needed?</p>
+  <p>The Third Thumb is a 3D-printed robotic digit, designed by Dani Clode, that straps to the side of the hand opposite your real thumb. You move it with your feet: pressure sensors under the big toes drive it. It has been used for years in Tamar Makin’s lab at the University of Cambridge to study a large question with practical stakes. Can the brain, which already holds a detailed map of the body, make room for a part it was never born with?</p>
+  <p>A study published on December 21 in <i>Nature Communications</i>, led by Lucy Dowdall of Cambridge’s MRC Cognition and Brain Sciences Unit, looked at the sensing side of that question. The answer was more yes than the team expected.</p>
 
-  <h3>What they found</h3>
-  <p>A team led by Mikiko Tanaka at the Institute of Science Tokyo, with collaborators including Matthew Harris at Harvard Medical School, published the work in <i>Nature Communications</i>. Their idea is that the capacity to build these joints was already there in fish, waiting for the right mechanical signal. They tested it in three species.</p>
-
-  <table class="compare">
-    <thead><tr><th>Fish</th><th>What the team did and saw</th></tr></thead>
-    <tbody>
-      <tr><td>Zebrafish</td><td>When fin muscles developed poorly and the fins moved less, normal joint formation suffered. A mutant line grew joint-like structures in places they don’t usually appear.</td></tr>
-      <tr><td>Bowfin</td><td>Fish one to two years old lacked clear joint cavities at certain fin junctions; one large fish over three years old had them. The process may take years.</td></tr>
-      <tr><td>Bichir</td><td>Raised for five to eight months in shallow water, where they push along with their fins, they showed early joint-like changes at junctions that normally have no cavity. Fish raised normally showed none.</td></tr>
-    </tbody>
-  </table>
+  <h3>Feeling through a device that has no feeling</h3>
+  <p>The thumb has no touch sensors and sends no signals to the body. Any information about what it touches has to travel mechanically: through the plastic, into the strap and mount, and into the skin of the hand. Blindfolded participants were asked to judge objects using only the robotic thumb, telling materials apart by how squishy they were and textures by how coarse. Others compared the timing of vibrations felt through the thumb with vibrations on their real fingers.</p>
+  <p>They managed almost immediately, with very little training. The brain was reading the faint pushes and vibrations passed on through the contact points and treating them as information about the tip of the device.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 196" role="img" aria-label="Schematic of two fin bones meeting. Left: in water, the bones meet with no gap between them. Right: with load from pushing on the ground, a small fluid-filled cavity begins to open between the bone ends, the start of a synovial joint.">
-        <g font-size="12">
-          <text x="80" y="20" text-anchor="middle" class="svg-ink" font-weight="700">Normal water</text>
-          <text x="256" y="20" text-anchor="middle" class="svg-ink" font-weight="700">Pushing on the ground</text>
-          <rect x="66" y="34" width="28" height="60" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
-          <rect x="66" y="96" width="28" height="60" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
-          <text x="104" y="98" class="svg-muted">no gap</text>
-          <rect x="242" y="34" width="28" height="56" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
-          <ellipse cx="256" cy="95" rx="20" ry="7" class="svg-c" opacity=".25"/>
-          <ellipse cx="256" cy="95" rx="20" ry="7" fill="none" class="svg-stroke-c" stroke-width="1.6"/>
-          <rect x="242" y="100" width="28" height="56" rx="10" class="svg-paper svg-stroke-ink" stroke-width="1.6"/>
-          <text x="282" y="99" class="svg-ink">cavity</text>
-          <text x="282" y="114" class="svg-muted">begins</text>
-          <path d="M200 176 L312 176" class="svg-stroke-muted" stroke-width="2"/>
-          <path d="M226 168 L226 184 M246 168 L246 184 M266 168 L266 184 M286 168 L286 184" class="svg-stroke-muted" stroke-width="1.2"/>
-          <text x="20" y="190" class="svg-muted">Schematic, not to scale</text>
+      <svg viewBox="0 0 340 232" role="img" aria-label="How touch reaches the brain from a sensorless thumb. An object presses on the robotic thumb. The force travels through the plastic and its mount into the skin of the hand. Nerves in the hand carry the signal to the touch map in the brain, which learns to read it as coming from the thumb. A separate control path runs from pressure sensors under the toes to the thumb's motors.">
+        <g font-size="13">
+          <rect x="8" y="10" width="144" height="44" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="20" y="30" class="svg-ink" font-weight="700">Object</text>
+          <text x="20" y="46" class="svg-muted" font-size="12">soft, hard, rough</text>
+          <line x1="80" y1="54" x2="80" y2="78" class="svg-stroke-c" stroke-width="3"/>
+          <path d="M74 72 L80 81 L86 72 Z" class="svg-c"/>
+          <rect x="8" y="82" width="144" height="44" rx="8" class="svg-c" opacity=".16"/>
+          <rect x="8" y="82" width="144" height="44" rx="8" fill="none" class="svg-stroke-c" stroke-width="1.6"/>
+          <text x="20" y="102" class="svg-ink" font-weight="700">Robotic thumb</text>
+          <text x="20" y="118" class="svg-muted" font-size="12">no sensors</text>
+          <line x1="80" y1="126" x2="80" y2="150" class="svg-stroke-c" stroke-width="3"/>
+          <path d="M74 144 L80 153 L86 144 Z" class="svg-c"/>
+          <text x="92" y="143" class="svg-muted" font-size="11">via the mount</text>
+          <rect x="8" y="154" width="144" height="44" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="20" y="174" class="svg-ink" font-weight="700">Skin of the hand</text>
+          <text x="20" y="190" class="svg-muted" font-size="12">ordinary nerves</text>
+          <path d="M152 176 C 200 176, 200 104, 188 70" fill="none" class="svg-stroke-c" stroke-width="3"/>
+          <path d="M182 76 L187 66 L194 75 Z" class="svg-c"/>
+          <rect x="188" y="10" width="144" height="56" rx="8" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="200" y="30" class="svg-ink" font-weight="700">Brain’s body map</text>
+          <text x="200" y="46" class="svg-muted" font-size="12">learns to read it as</text>
+          <text x="200" y="60" class="svg-muted" font-size="12">“at the thumb’s tip”</text>
+          <rect x="212" y="150" width="120" height="48" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.4" stroke-dasharray="5 4"/>
+          <text x="224" y="170" class="svg-ink" font-size="12" font-weight="700">Toe sensors</text>
+          <text x="224" y="186" class="svg-muted" font-size="12">move the thumb</text>
+          <path d="M212 160 L160 104" class="svg-stroke-muted" stroke-width="1.6" stroke-dasharray="4 4"/>
+          <text x="8" y="222" class="svg-muted" font-size="11">Schematic. Solid: the sensing path. Dashed: control.</text>
         </g>
       </svg>
     </div>
-    <figcaption>The idea in one picture: load from pressing against the ground prompts a gap to open where two bones meet, the first step toward a fluid-filled joint.</figcaption>
+    <figcaption>The brain gets no new nerve. It reinterprets signals from nerves it already has.</figcaption>
   </figure>
 
-  <h3>Why the bichir result is the fun one</h3>
-  <p>Bichirs are African fish that breathe air and can shuffle across land on their front fins, which makes them a favourite stand-in for the first animals to leave the water. They have form here. In 2014, Emily Standen and colleagues raised young bichirs out of water for eight months and found that their chest bones grew sturdier and they walked more efficiently than their water-raised siblings. The body reshaped itself to the job within one lifetime.</p>
-  <p>The new study goes down a level, from the shape of bones to the joints between them. Its claim is that the ability to form synovial-like joints already existed in ancestral fish and could be revealed by mechanical loading, so the first land animals may not have needed a brand new invention, just a new use of something they had. Biologists call this kind of hidden potential developmental plasticity: the same genes can build different bodies depending on what the body is asked to do.</p>
+  <h3>A week of practice, and a brain scan</h3>
+  <ol class="timeline">
+    <li><b>Before</b>Participants had an fMRI brain scan and filled in a questionnaire about how much the thumb felt like part of their body.</li>
+    <li><b>Seven days</b>The training group used the thumb alongside their real fingers to pick up and move objects of different shapes and sizes, in supervised sessions and at home, with cameras tracking their hands.</li>
+    <li><b>Same week</b>A control group learned the piano instead, to rule out changes that come from any week of intense hand practice.</li>
+    <li class="hl"><b>After</b>A second scan showed the brain’s representation of the thumb had become more similar to its representation of the biological fingers.</li>
+  </ol>
+  <p>The team is careful about what that means. No new patch of brain grew for a sixth digit. Instead, the patterns the brain uses for the thumb and for the real fingers became more closely tied together, as if the robotic part were being filed alongside them. The relevant region is the somatosensory cortex, which holds the body’s touch map.</p>
 
-  <h3>How much to read into it</h3>
-  <p>The press release is careful, and so should we be. The bichir changes are early-stage resemblances, not finished joints. The bowfin pattern rests on a single older fish. The release gives no sample sizes, and the link to how land animals actually evolved is an interpretation, not something any experiment can test directly. But the direction fits a wider shift in biology, from asking which genes appeared to asking which abilities were already latent and what woke them up. Your own knees, it seems, may owe something to a fish that pushed off the bottom.</p>
+  <h3>Why it matters</h3>
+  <p>Prosthetic limbs are usually thought of as tools the brain operates rather than parts it feels, and adding real touch sensors to them is expensive and hard. This result suggests some sensing comes free: the brain is ready to pull meaning out of whatever a device transmits through the skin it is attached to, and to fold the device into its map with practice. The researchers say this could matter for prosthetics and for brain-computer interfaces.</p>
+  <p>There are limits to what the public material shows. The university’s release gives no effect sizes, group sizes or questionnaire results, and the participants were healthy people adding a digit, not amputees replacing one. How the brain builds the new representation is the question the team says it is working on next.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Synovial joints are the fluid-filled kind in knees and fingers; a <i>Nature Communications</i> study published December 21 suggests fish already had the capacity to build them.</li>
-      <li>Bichirs raised for five to eight months in shallow water, pushing along on their fins, began forming joint-like cavities that water-raised bichirs lacked.</li>
-      <li>The results are early: the changes are partial, the bowfin evidence rests on one fish, and the link to the first land animals is an interpretation.</li>
+      <li>In a Nature Communications study published December 21, more than 100 people wore Cambridge’s Third Thumb, a 3D-printed extra digit driven by pressure sensors under the toes.</li>
+      <li>The thumb has no sensors, yet blindfolded wearers could tell soft from hard and rough from smooth through it almost at once, from forces passed through its mount into the skin.</li>
+      <li>After seven days of use, fMRI showed its brain representation had become more finger-like, which a piano-learning control group didn’t explain; no new brain region formed.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://www.eurekalert.org/news-releases/1156451">Mechanical forces unlock a hidden ability to form joints in fish fins</a>
-    <span class="by">Institute of Science Tokyo, December 2026</span>
-    <p>The institute’s release on the study, with the three experiments and the authors’ own caution. The full paper wasn’t open to me.</p>
-    <p class="more">The paper is “Mechanical loading reveals a latent capacity for synovial joints”, <a href="https://doi.org/10.1038/s41467-026-80327-9"><i>Nature Communications</i></a>. For the 2014 land-raised bichirs, see <a href="https://www.sciencenews.org/article/fish-reared-out-water-walks-better">Science News</a>.</p>
+    <a class="t" href="https://www.eurekalert.org/news-releases/1156528">Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds</a>
+    <span class="by">University of Cambridge, December 21, 2026</span>
+    <p>The university’s release on the study, with the design of the experiments and the researchers’ interpretation. I worked from it; the paper itself wasn’t open to me.</p>
+    <p class="more">The paper is “Developing a sensory representation of an artificial body part”, <i>Nature Communications</i>, 2026 (<a href="https://doi.org/10.1038/s41467-026-79436-2">doi:10.1038/s41467-026-79436-2</a>).</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-22.html">Previous: Day 21</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-23.html">Previous: Day 22</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
 <script>
 (function () {
   "use strict";
   var el = function (id) { return document.getElementById(id); };
-  if (!el("pc")) return;
-  var IN = [0, 500, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 8000, 10000, 15000, 20000, 30000, 40000, 50000, 75000, 100000, 125000, 150000, 200000];
-  var OUT = [100, 200, 300, 500, 750, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 8000, 10000, 12000, 16000, 20000];
-  var N = [1, 10, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000];
-  var MODELS = [
-    { name: "Sonnet 5.6", i: 2, o: 10 },
-    { name: "Opus 5.6", i: 4, o: 20 },
-    { name: "Opus 5.6 fast", i: 8, o: 40 }
-  ];
-  function fmtN(v) { return v.toLocaleString("en-US"); }
-  function money(v) {
-    if (v >= 1000) return "$" + Math.round(v).toLocaleString("en-US");
-    if (v >= 10) return "$" + v.toFixed(0);
-    return "$" + v.toFixed(2);
+  if (!el("th")) return;
+  var NS = "http://www.w3.org/2000/svg";
+  function node(tag, attrs, text) {
+    var n = document.createElementNS(NS, tag);
+    for (var a in attrs) n.setAttribute(a, attrs[a]);
+    if (text != null) n.textContent = text;
+    return n;
   }
-  function render() {
-    var tin = IN[Number(el("pc-in").value)];
-    var tout = OUT[Number(el("pc-out").value)];
-    var n = N[Number(el("pc-n").value)];
-    el("pc-inv").textContent = fmtN(tin);
-    el("pc-outv").textContent = fmtN(tout);
-    el("pc-nv").textContent = fmtN(n);
-    var costs = MODELS.map(function (m) {
-      var per = (tin * m.i + tout * m.o) / 1e6;
-      return { name: m.name, per: per, month: per * n * 30 };
-    });
-    var max = costs[costs.length - 1].month || 1;
-    var bars = el("pc-bars");
-    bars.innerHTML = "";
-    costs.forEach(function (c, k) {
-      var row = document.createElement("div");
-      row.className = "bar";
-      row.style.gridTemplateColumns = "104px 1fr 72px";
-      var a = document.createElement("span"); a.textContent = c.name;
-      var t = document.createElement("span"); t.className = "track";
-      var f = document.createElement("span"); f.className = "fill"; f.style.display = "block";
-      f.style.width = Math.max(0.5, (c.month / max) * 100) + "%";
-      t.appendChild(f);
-      var v = document.createElement("span"); v.className = "val"; v.textContent = money(c.month);
-      row.appendChild(a); row.appendChild(t); row.appendChild(v);
-      bars.appendChild(row);
-    });
-    var share = (tout * 10) / (tin * 2 + tout * 10 || 1);
-    el("pc-note").textContent = "Per request: " + money(costs[0].per) + " on Sonnet, " + money(costs[1].per) +
-      " on Opus. Output makes up " + Math.round(share * 100) + "% of the bill, because it costs five times as much per token as input.";
+  var PTH = 0.01, C = 1 / PTH, MINEXP = -24;
+  /* slider 0..40 maps to physical error 0.01% .. 10% on a log scale */
+  function pOf(v) { return Math.pow(10, -4 + v * 3 / 40); }
+  function logical(p, k) {
+    var e = Math.pow(C * p, Math.pow(2, k) - 1) * p;
+    return Math.min(e, 1);
   }
-  ["pc-in", "pc-out", "pc-n"].forEach(function (id) { el(id).addEventListener("input", render); });
-  render();
+  function fmtP(p) {
+    if (p >= 0.0995) return Math.round(p * 100) + "%";
+    if (p >= 0.00995) return (p * 100).toFixed(1).replace(/\.0$/, "") + "%";
+    return (p * 100).toPrecision(2) + "%";
+  }
+  function words(e) {
+    if (e >= 0.999) return "fails essentially every time";
+    var r = 1 / e;
+    if (r < 1000) return "fails about once in " + Math.round(r) + " operations";
+    var x = Math.floor(Math.log10(r));
+    if (x <= 6) return "fails about once in " + Math.pow(10, x).toLocaleString("en-US") + " operations";
+    if (x > -MINEXP) return "fails less than once in 10^" + (-MINEXP) + " operations";
+    return "fails about once in 10^" + x + " operations";
+  }
+  function draw() {
+    var p = pOf(+el("th-p").value), K = +el("th-k").value;
+    var svg = el("th-svg");
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    var X0 = 96, X1 = 330, top = 34, rowH = 36;
+    function xe(e) {
+      var lg = Math.max(Math.log10(Math.max(e, 1e-300)), MINEXP);
+      return X0 + (lg / MINEXP) * (X1 - X0);
+    }
+    svg.appendChild(node("text", { x: 4, y: 14, "font-size": 11.5, "class": "svg-muted" }, "logical error per operation (log scale, shorter is worse)"));
+    [0, -8, -16, -24].forEach(function (t) {
+      var x = X0 + (t / MINEXP) * (X1 - X0);
+      svg.appendChild(node("line", { x1: x, y1: top - 6, x2: x, y2: top + 5 * rowH - 8, "class": "svg-stroke-rule", "stroke-width": 1, "stroke-dasharray": "2 4" }));
+      svg.appendChild(node("text", { x: x, y: top + 5 * rowH + 6, "font-size": 10.5, "text-anchor": t === 0 ? "start" : (t === MINEXP ? "end" : "middle"), "class": "svg-muted" }, t === 0 ? "1" : "10^" + t));
+    });
+    for (var k = 0; k <= 4; k++) {
+      var y = top + k * rowH, e = logical(p, k), on = k === K, w = Math.max(xe(e) - X0, 2);
+      var q = Math.pow(7, k);
+      svg.appendChild(node("text", { x: 4, y: y + 12, "font-size": 12, "font-weight": on ? 700 : 400, "class": on ? "svg-ink" : "svg-muted" }, k === 0 ? "bare qubit" : "level " + k));
+      svg.appendChild(node("text", { x: 4, y: y + 25, "font-size": 10.5, "class": "svg-muted" }, q.toLocaleString("en-US") + (q === 1 ? " qubit" : " qubits")));
+      svg.appendChild(node("rect", { x: X0, y: y + 2, width: X1 - X0, height: 20, rx: 4, "class": "svg-paper svg-stroke-rule", "stroke-width": 1 }));
+      svg.appendChild(node("rect", { x: X0, y: y + 2, width: w, height: 20, rx: 4, "class": on ? "svg-c" : "svg-c", opacity: on ? 1 : 0.35 }));
+    }
+    var e = logical(p, K), above = p >= PTH;
+    el("th-title").textContent = "Physical error " + fmtP(p) + ", " + (K === 0 ? "no encoding" : K + (K === 1 ? " level" : " levels") + ", " + Math.pow(7, K).toLocaleString("en-US") + " physical qubits each");
+    var n;
+    if (K === 0) n = "An unprotected qubit " + words(p) + ". Add a level of encoding to see what happens.";
+    else if (above) n = "Above the 1% threshold. Each level adds more chances to fail than it removes, so the logical qubit " + words(e) + ", worse than a bare qubit.";
+    else if (p > PTH / 3) n = "Just below threshold. Each level helps only a little at first: the logical qubit " + words(e) + ". You would need many levels and many qubits.";
+    else n = "Comfortably below threshold. Each level roughly squares the error: the logical qubit now " + words(e) + ".";
+    el("th-note").textContent = n;
+    el("th-p").setAttribute("aria-valuetext", fmtP(p) + " physical error");
+    el("th-k").setAttribute("aria-valuetext", K + " levels");
+  }
+  el("th-p").addEventListener("input", draw);
+  el("th-k").addEventListener("input", draw);
+  draw();
 })();
 </script>
 </body>
