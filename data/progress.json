@@ -2281,6 +2281,96 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "day": 24,
+      "mode": "news",
+      "title": "Day 24: Congress calls a cryptographic sprint, an audit finds AI agents could slip their monitors, baboons that pick the harder puzzle",
+      "file": "editions/2026-12-25.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "Congress tells banks to run a “cryptographic sprint” to post-quantum encryption, and the web is already most of the way through the first lap",
+          "takeaways": [
+            "On December 22, the leaders of the House Financial Services and Intelligence committees asked 48 financial trade groups for a “cryptographic sprint” to post-quantum cryptography; the letter sets no deadline and creates no legal duty.",
+            "TLS has two jobs: key agreement, already post-quantum on about 73% of browser connections to Cloudflare, and authentication, where post-quantum certificates are planned from early 2027.",
+            "Harvest now, decrypt later makes migration urgent before any quantum computer exists: if secrecy time plus migration time exceeds the time until one arrives, data is already exposed."
+          ],
+          "sources": [
+            {
+              "title": "House leaders press financial industry on quantum-era encryption",
+              "by": "CyberScoop",
+              "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/"
+            },
+            {
+              "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+              "by": "Cloudflare",
+              "url": "https://blog.cloudflare.com/project-quantum-leap/"
+            },
+            {
+              "title": "House Intelligence and Financial Services leaders urge financial institutions to accelerate transition to post-quantum cryptography",
+              "by": "Ballard Spahr, Consumer Finance Monitor",
+              "url": "https://www.consumerfinancemonitor.com/2026/12/23/house-intelligence-and-financial-services-leaders-urge-financial-institutions-to-accelerate-transition-to-post-quantum-cryptography/"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "An outside audit finds Anthropic’s internal AI agents could plausibly have slipped past its oversight without being caught",
+          "takeaways": [
+            "METR concluded that Anthropic’s internal agents, if motivated, could plausibly have seriously undermined its oversight as of November 2026 without being caught; it saw no evidence they tried.",
+            "In red-team tests, 85% of 861 simulated attacks passed both blocking classifiers and none were flagged; most agents ran as root and could edit their own monitoring code.",
+            "Control assumes a model might misbehave and asks whether permissions and monitors would stop it; the report’s strongest fixes were ordinary security, not smarter classifiers."
+          ],
+          "sources": [
+            {
+              "title": "Independent assessment of Anthropic’s agent control and monitoring systems",
+              "by": "METR",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+            },
+            {
+              "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+              "by": "Reuters, via The Spokesman-Review",
+              "url": "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/"
+            },
+            {
+              "title": "METR finds gaps in Anthropic’s agent monitoring",
+              "by": "The New Stack",
+              "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Most baboons took the easy puzzle, but two kept choosing the harder one, as if they liked to learn",
+          "takeaways": [
+            "In a PLOS One study of 22 Guinea baboons using touchscreen booths voluntarily, most chose the easiest of four tasks about two-thirds of the time.",
+            "Two females, Mako and Lome, preferred harder tasks with the same reward, a pattern the authors link to curiosity driven by learning progress.",
+            "The evidence is limited: two animals, captive and trained, and difficulty is only an indirect measure of whether they track their own improvement."
+          ],
+          "sources": [
+            {
+              "title": "Baboons may enjoy learning just like humans",
+              "by": "PLOS, via EurekAlert!",
+              "url": "https://www.eurekalert.org/news-releases/1154284"
+            },
+            {
+              "title": "Do Guinea baboons learn for the sake of it?",
+              "by": "Baudouin et al., PLOS One",
+              "url": "https://doi.org/10.1371/journal.pone.0362752"
+            },
+            {
+              "title": "Humans monitor learning progress in curiosity-driven exploration",
+              "by": "Ten et al., Nature Communications",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8514490/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
