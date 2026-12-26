@@ -57,6 +57,10 @@
         {
           "id": "fault-tolerance",
           "title": "Logical qubits & fault tolerance"
+        },
+        {
+          "id": "simulation",
+          "title": "Quantum simulation: what the machines are for"
         }
       ]
     },
@@ -2367,6 +2371,93 @@
               "title": "Humans monitor learning progress in curiosity-driven exploration",
               "by": "Ten et al., Nature Communications",
               "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8514490/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "day": 25,
+      "mode": "learn",
+      "title": "Day 25: what quantum computers are really for, how an AI gets its values, fish skin that lases",
+      "file": "editions/2026-12-26.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "simulation",
+          "anchor": "quantum",
+          "title": "Quantum computers were first imagined to simulate nature, and that is still the job they are most likely to do first",
+          "takeaways": [
+            "Quantum computing began with Feynman’s 1981 argument that nature is quantum, so simulating it exactly takes a classical computer 2^n amplitudes, about 10^90 numbers for 300 particles, while a quantum computer just holds the state.",
+            "A simulation applies e^(−iHt) for the system’s Hamiltonian; when its terms don’t commute, Trotterization splits time into small alternating steps, trading accuracy against circuit depth.",
+            "Chemistry and materials are the prize, but Preskill estimates they need over 100,000 physical qubits at 0.1% error; dynamics of strongly entangled systems are the likeliest early wins, and classical methods remain a strong rival."
+          ],
+          "sources": [
+            {
+              "title": "Quantum simulation",
+              "by": "Yukio Kawashima, IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/quantum-simulation"
+            },
+            {
+              "title": "Quantum computing 40 years later",
+              "by": "John Preskill",
+              "url": "https://arxiv.org/pdf/2106.10522v3"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "safety",
+          "anchor": "ai",
+          "title": "Alignment is how a model gets its values, and safety is checking that it actually has them",
+          "takeaways": [
+            "Alignment means getting a model to do what was intended, not just what was asked; RLHF shows the core problems: rules can’t cover everything, models optimise the grader rather than the intent, and human labels don’t scale.",
+            "Constitutional AI (2022) replaces most human labels with written principles: the model critiques and revises its own answers, then a model’s preference judgements become the reward for reinforcement learning.",
+            "Anthropic’s January 2026 constitution explains reasons instead of listing rules, keeps a few hard constraints, and ranks broadly safe, ethical, guideline-following, then helpful; because training is imperfect, evals, safeguards and control still check the result."
+          ],
+          "sources": [
+            {
+              "title": "Claude’s new constitution",
+              "by": "Anthropic",
+              "url": "https://anthropic.com/news/claude-new-constitution"
+            },
+            {
+              "title": "Constitutional AI: harmlessness from AI feedback",
+              "by": "Yuntao Bai et al., Anthropic",
+              "url": "https://arxiv.org/abs/2212.08073v1"
+            },
+            {
+              "title": "Claude’s constitution",
+              "by": "Anthropic",
+              "url": "https://www.anthropic.com/constitution"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A neon tetra’s blue stripe can be turned into a laser, using mirrors the fish grew itself",
+          "takeaways": [
+            "A neon tetra’s blue stripe is structural colour from iridophore cells holding stacks of thin crystal plates, which act like a Bragg mirror.",
+            "In APL Photonics on December 22, a Florida Polytechnic team soaked tetra skin in dye and pumped it with laser pulses; it emitted directed, polarised yellow-green laser light, with the plates providing the feedback.",
+            "It isn’t the first laser built with living material, but it uses an animal cell’s own structure as the cavity; the tissue was dead and needed added dye and an external pump."
+          ],
+          "sources": [
+            {
+              "title": "This fish’s cells can be turned into tiny lasers",
+              "by": "Rachel Berkowitz, Science News",
+              "url": "https://sciencenews.org/article/neon-tetra-fish-cells-lasers-light"
+            },
+            {
+              "title": "Scientists turned fish cells into lasers",
+              "by": "AIP Publishing",
+              "url": "https://www.newswise.com/articles/scientists-turned-fish-cells-into-lasers/?ad2f=1&aid=860556"
+            },
+            {
+              "title": "Laser arrays from neon tetra iridophores with partially ordered distributed feedback architectures",
+              "by": "Hengzhou Liu et al., APL Photonics",
+              "url": "https://doi.org/10.1063/5.0345833"
             }
           ]
         }

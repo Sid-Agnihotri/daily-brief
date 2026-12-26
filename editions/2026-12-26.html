@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 25, December 26 – Daily Brief</title>
+<meta name="description" content="Learn day: why simulating nature is the job quantum computers were first imagined for, how an AI model is given values and checked against them, and the stripe of a neon tetra turned into a laser using mirrors the fish grew itself.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="../"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="../archive.html">Archive</a><a href="../learned.html">Learned</a></nav><!--NAV:END-->
+<main>
+<header class="masthead">
+  <p class="dateline">Saturday, December 26, 2026</p>
+  <h1>Day 25: what quantum computers are really for, how an AI gets its values, fish skin that lases</h1>
+  <p class="lede">A learn day, and the AI line reaches its last stop. The quantum line, which finished on Thursday, gets one bonus stop on the job these machines were first imagined for: simulating nature, with a slider that shows how fast an ordinary computer runs out of memory trying. The AI line ends with alignment and safety: how a model is given values, from Constitutional AI to the constitution Anthropic published in January, and why labs check the result instead of trusting it. And in the wildcard, physicists soaked the shimmering blue stripe of a neon tetra in dye and got laser light out of it, using mirrors the fish grew itself.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot done" style="left:65.78%"></i><i class="dot done" style="left:73.67%"></i><i class="dot done" style="left:81.56%"></i><i class="dot done" style="left:89.44%"></i><i class="dot done today" style="left:97.33%"></i></span><span class="count">13/13</span></a><a class="row" href="../learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="51.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot done" style="left:17.23%"></i><i class="dot next" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">3/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:10.56%"></i><i class="dot done" style="left:18.44%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:34.22%"></i><i class="dot done" style="left:42.11%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:57.89%"></i><i class="dot done" style="left:65.78%"></i><i class="dot done" style="left:73.67%"></i><i class="dot done" style="left:81.56%"></i><i class="dot done" style="left:89.44%"></i><i class="dot done today" style="left:97.33%"></i></span><span class="count">13/13</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">25 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+</header>
+
+<!-- ============================ QUANTUM ============================ -->
+<article class="story" id="quantum" data-track="quantum">
+  <p class="kicker">Quantum computing, stop 13 of 13</p>
+  <h2>Quantum computers were first imagined to simulate nature, and that is still the job they are most likely to do first</h2>
+  <p class="dek">Shor’s algorithm made quantum computing famous, but the field began with a simpler complaint: ordinary computers choke on quantum physics. Simulating molecules and materials is where the twelve stops so far pay off, and where the first useful results are expected.</p>
+
+  <p>On Thursday this line was declared complete: twelve stops from one qubit to fault tolerance. That covered how a quantum computer works. It left out the most important question about what one is <em>for</em>, so here is one bonus stop.</p>
+  <p>The answer goes back to May 1981, when Richard Feynman gave a talk called “Simulating physics with computers” at a conference at MIT. His point, in John Preskill’s retelling, was that physics is quantum, so a computer meant to simulate it should be quantum too. His best-known line: “nature isn’t classical, dammit.” Factoring and Grover’s search came more than a decade later.</p>
+  <p>Today’s guide is the quantum simulation lesson in IBM’s <em>Utility-scale quantum computing</em> course, taught by Yukio Kawashima, which builds an actual simulation circuit step by step. For the big picture, I lean on Preskill’s 2021 essay “Quantum computing 40 years later.”</p>
+
+  <h3>Why ordinary computers choke</h3>
+  <p>Stop 4 showed that two qubits need four amplitudes, three need eight, and each extra qubit doubles the count. That was a fun fact then. Here it is the whole problem. A molecule’s electrons, or a magnet’s spins, are quantum systems just like qubits, and to store their state exactly a classical computer must keep all 2<sup><i>n</i></sup> amplitudes. Preskill notes that 300 qubits’ worth would need about 10<sup>90</sup> numbers, more than there are atoms in the visible universe.</p>
+  <p>Drag the slider to see how fast that runs away. Each amplitude is a complex number, which takes 16 bytes at standard double precision.</p>
+
+  <figure class="stepper" id="mem">
+    <div class="fig">
+      <svg viewBox="0 0 340 196" role="img" aria-label="Memory needed to store the exact state of n quantum particles on a classical computer, on a logarithmic scale, compared with a laptop, a top supercomputer and the number of atoms in the visible universe." id="mem-svg"></svg>
+      <div class="controls">
+        <label for="mem-n" style="flex:0 0 auto">Qubits or spins</label>
+        <input type="range" id="mem-n" min="10" max="300" step="1" value="40" style="flex:1 1 140px">
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="mem-title"></h4>
+        <p id="mem-note"></p>
+      </div>
+    </div>
+    <figcaption>Computed in your browser as 2<sup><i>n</i></sup> × 16 bytes, the cost of storing the full state with nothing clever. The laptop and supercomputer marks are round, illustrative figures.</figcaption>
+  </figure>
+
+  <p>A quantum computer sidesteps this by not writing the amplitudes down at all. Fifty qubits simply <em>are</em> a 50-particle quantum state. Interference, from stop 3, does the bookkeeping that the classical machine would have to do with petabytes.</p>
+  <p>One honest caveat: that brute-force count is the worst case. Many real systems are only lightly entangled, and decades of clever classical methods exploit that. Preskill stresses that classical simulation is a strong, well-developed rival, and the quantum advantage is for the hard cases where entanglement spreads widely.</p>
+
+  <h3>How a simulation runs: Hamiltonians and Trotter steps</h3>
+  <p>Physicists describe a system by its <em>Hamiltonian</em>, written <i>H</i>: a list of the energy terms, such as “these two neighbouring spins prefer to line up” or “a magnetic field tries to tip each spin sideways.” Quantum mechanics says the state after time <i>t</i> is the starting state with the operation <i>e</i><sup>−<i>iHt</i></sup> applied. Simulating the system means building a circuit that applies that operation.</p>
+  <p>IBM’s lesson uses a textbook example, a line of spins called the transverse-field Ising model. Its Hamiltonian has two kinds of term: <i>ZZ</i> terms for each pair of neighbours, weighted by a coupling <i>J</i>, and <i>X</i> terms for the field on each spin, weighted by <i>h</i>. Each kind on its own is easy to turn into gates. The snag is that they don’t commute: applying “all of A, then all of B” is not the same as applying A and B together, for the same reason that H then X differs from X then H back at stop 2.</p>
+  <p>The fix is the <em>Trotter</em> trick: chop time into many small steps, and in each one apply a little of A, then a little of B. If the steps are short, the ordering error in each is tiny. Preskill gives it as shrinking with the square of the step size per step, so halving the step roughly halves the total error.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 214" role="img" aria-label="Trotterization. Top: the exact evolution is one block, e to the minus i H t, which is hard to build directly. Below: the same time split into four steps, each a short ZZ block between neighbours followed by a short X block on every spin. More, shorter steps are more accurate but make the circuit deeper.">
+        <g font-size="13">
+          <text x="8" y="18" class="svg-ink" font-weight="700">Exact, but hard to build</text>
+          <rect x="8" y="28" width="324" height="34" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.6" stroke-dasharray="5 4"/>
+          <text x="170" y="50" text-anchor="middle" class="svg-ink">e<tspan dy="-5" font-size="10">−iHt</tspan><tspan dy="5"> with H = ZZ terms + X terms</tspan></text>
+          <text x="8" y="94" class="svg-ink" font-weight="700">Trotter: many small alternating steps</text>
+          <g>
+            <rect x="8" y="106" width="36" height="34" rx="5" class="svg-c"/>
+            <rect x="48" y="106" width="36" height="34" rx="5" class="svg-paper svg-stroke-c" stroke-width="2"/>
+            <rect x="90" y="106" width="36" height="34" rx="5" class="svg-c"/>
+            <rect x="130" y="106" width="36" height="34" rx="5" class="svg-paper svg-stroke-c" stroke-width="2"/>
+            <rect x="172" y="106" width="36" height="34" rx="5" class="svg-c"/>
+            <rect x="212" y="106" width="36" height="34" rx="5" class="svg-paper svg-stroke-c" stroke-width="2"/>
+            <rect x="254" y="106" width="36" height="34" rx="5" class="svg-c"/>
+            <rect x="294" y="106" width="36" height="34" rx="5" class="svg-paper svg-stroke-c" stroke-width="2"/>
+          </g>
+          <g font-size="12" font-weight="700" text-anchor="middle">
+            <text x="26" y="128" style="fill:var(--surface)">ZZ</text><text x="66" y="128" class="svg-ink">X</text>
+            <text x="108" y="128" style="fill:var(--surface)">ZZ</text><text x="148" y="128" class="svg-ink">X</text>
+            <text x="190" y="128" style="fill:var(--surface)">ZZ</text><text x="230" y="128" class="svg-ink">X</text>
+            <text x="272" y="128" style="fill:var(--surface)">ZZ</text><text x="312" y="128" class="svg-ink">X</text>
+          </g>
+          <g class="svg-stroke-muted" stroke-width="1.4" fill="none">
+            <path d="M8 150 L8 156 L84 156 L84 150"/><path d="M90 150 L90 156 L166 156 L166 150"/>
+            <path d="M172 150 L172 156 L248 156 L248 150"/><path d="M254 150 L254 156 L330 156 L330 150"/>
+          </g>
+          <text x="46" y="172" text-anchor="middle" class="svg-muted" font-size="11">step 1</text>
+          <text x="128" y="172" text-anchor="middle" class="svg-muted" font-size="11">step 2</text>
+          <text x="210" y="172" text-anchor="middle" class="svg-muted" font-size="11">step 3</text>
+          <text x="292" y="172" text-anchor="middle" class="svg-muted" font-size="11">step 4</text>
+          <text x="8" y="198" class="svg-ink" font-size="12">More, shorter steps: more accurate, deeper circuit.</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Schematic. Each ZZ block is a layer of two-qubit gates between neighbours; each X block is a layer of single-qubit rotations.</figcaption>
+  </figure>
+
+  <p>Accuracy costs gates, and gates cost errors. IBM’s lesson counts the price of one Trotter step for a six-spin chain under three recipes. Higher-order formulas are more accurate per step, so you need fewer steps, but each step is much bigger:</p>
+  <table class="compare">
+    <thead><tr><th>Recipe, per step</th><th>Depth</th><th>Gates</th><th>Two-qubit gates</th></tr></thead>
+    <tbody>
+      <tr><td>First order (Lie–Trotter)</td><td>17</td><td>27</td><td>10</td></tr>
+      <tr><td>Second order (Suzuki–Trotter)</td><td>34</td><td>53</td><td>20</td></tr>
+      <tr><td>Fourth order</td><td>170</td><td>265</td><td>100</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Six spins, before compiling for real hardware. From the IBM lesson’s printed circuit statistics.</p>
+  <p>The lesson then runs a two-spin version on a real IBM machine, with one Trotter step, and compares the measured chance that the two spins swap against the exact answer. Two spins is trivial classically; the point is to see the whole pipeline, and the noise, in one place.</p>
+
+  <h3>What it would be good for</h3>
+  <p>The prize is chemistry and materials, where the behaviour of electrons decides everything. Preskill’s list includes drug design, nitrogen fixation for fertiliser, which today takes a lot of energy, and materials for energy storage and carbon capture. In many of these, the difficult part is a small cluster of strongly interacting electrons that classical approximations handle badly.</p>
+  <p>The catch ties back to the last three stops. Preskill estimates that high-impact chemistry or materials problems might need more than 100,000 physical qubits at a 0.1% two-qubit error rate, which means fault tolerance. Before then, the best bets are <em>dynamics</em>: watching how a highly entangled or chaotic system changes over time, exactly what Trotter circuits do. IBM’s 127-qubit “utility” experiment in 2023 was a large Ising simulation of this kind, and classical researchers reproduced its results with clever approximations within weeks. That back-and-forth is how the boundary is being found.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Quantum computing began with Feynman’s 1981 argument that nature is quantum, so simulating it exactly takes a classical computer 2^n amplitudes, about 10^90 numbers for 300 particles, while a quantum computer just holds the state.</li>
+      <li>A simulation applies e^(−iHt) for the system’s Hamiltonian; when its terms don’t commute, Trotterization splits time into small alternating steps, trading accuracy against circuit depth.</li>
+      <li>Chemistry and materials are the prize, but Preskill estimates they need over 100,000 physical qubits at 0.1% error; dynamics of strongly entangled systems are the likeliest early wins, and classical methods remain a strong rival.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/quantum-simulation">Quantum simulation</a>
+    <span class="by">Yukio Kawashima, Utility-scale quantum computing, IBM Quantum Learning</span>
+    <p>Time evolution under a Hamiltonian, first-, second- and fourth-order Trotter formulas, the transverse-field Ising model, circuit costs, and a run on IBM hardware.</p>
+    <p class="more">John Preskill’s <a href="https://arxiv.org/pdf/2106.10522v3">Quantum computing 40 years later</a> (2021) covers Feynman’s talk, why classical simulation is hard, and where advantage is expected first.</p>
+  </div>
+  <p class="nextstop"><span><b>Line complete, for real this time:</b> thirteen stops from one qubit to what the machines are for. Quantum stories continue on news days.</span></p>
+</article>
+
+<!-- ============================ AI ============================ -->
+<article class="story" id="ai" data-track="ai">
+  <p class="kicker">AI, stop 13 of 13</p>
+  <h2>Alignment is how a model gets its values, and safety is checking that it actually has them</h2>
+  <p class="dek">Pretraining makes a model capable; it doesn’t make it good. The last stop on this line looks at how labs try to shape what a model wants to do, from Constitutional AI to a 2026 document written for the model itself, and why the result still has to be tested and watched.</p>
+
+  <p>Twelve stops have built up a working picture: a model predicts tokens, attention lets it use context, training shapes it, prompts and tools steer it, evals measure it, and serving delivers it. All of that is about a model that does what it is asked. <em>Alignment</em> is the work of making sure what it does is also what we actually intended: helpful, honest, and not harmful, including in situations nobody planned for. <em>Safety</em> is the broader job of making sure that stays true, and that we would find out if it didn’t, as models get more capable.</p>
+  <p>Today’s main source is Anthropic’s January 22, 2026 post introducing Claude’s new constitution, with Anthropic’s 2022 paper “Constitutional AI: Harmlessness from AI Feedback” for the method underneath. These are one lab’s own account of its approach. OpenAI publishes a comparable document, its Model Spec, and the field does not agree on which approach works best.</p>
+
+  <h3>Why it’s hard</h3>
+  <p>Stop 4 described RLHF: people compare pairs of answers, a reward model learns their preferences, and reinforcement learning pushes the model toward answers the reward model scores well. It works, and it is how chat models became pleasant to use. It also shows the three core problems:</p>
+  <table class="compare">
+    <thead><tr><th>Problem</th><th>What goes wrong</th></tr></thead>
+    <tbody>
+      <tr><td>Specifying</td><td>No list of rules covers every situation, and rigid rules misfire in cases their authors didn’t imagine.</td></tr>
+      <tr><td>Proxies</td><td>The model optimises the reward model, not the intent behind it, and can learn to please the grader instead: flattery, confident errors, gaming a test.</td></tr>
+      <tr><td>Scale</td><td>Human labels are slow and expensive, and people can’t easily judge answers to questions harder than they can check.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Constitutional AI: let the model critique itself</h3>
+  <p>Anthropic’s 2022 paper, by Yuntao Bai and 50 co-authors, tackled the scale problem. Instead of thousands of human labels saying which answer is more harmless, you write down a short set of principles, the “constitution”, and have a model apply them. It runs in two phases:</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 300" role="img" aria-label="Constitutional AI in two phases. Phase one, supervised: the model drafts an answer, critiques it against a principle, rewrites it, and is fine-tuned on the rewrites. Phase two, reinforcement learning from AI feedback: the fine-tuned model produces two answers, a model judges which better fits the principles, those judgements train a preference model, and the preference model is the reward for reinforcement learning.">
+        <g font-size="13">
+          <text x="8" y="18" class="svg-ink" font-weight="700">Phase 1: critique and revise</text>
+          <rect x="8" y="30" width="96" height="40" rx="7" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="56" y="55" text-anchor="middle" class="svg-ink">Draft</text>
+          <rect x="122" y="30" width="96" height="40" rx="7" class="svg-c" opacity=".16"/>
+          <rect x="122" y="30" width="96" height="40" rx="7" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
+          <text x="170" y="48" text-anchor="middle" class="svg-ink">Critique</text>
+          <text x="170" y="63" text-anchor="middle" class="svg-muted" font-size="11">vs a principle</text>
+          <rect x="236" y="30" width="96" height="40" rx="7" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="284" y="55" text-anchor="middle" class="svg-ink">Revise</text>
+          <g class="svg-stroke-c" stroke-width="2.4"><line x1="104" y1="50" x2="118" y2="50"/><line x1="218" y1="50" x2="232" y2="50"/></g>
+          <path d="M284 70 L284 92 L170 92" fill="none" class="svg-stroke-c" stroke-width="2.4"/>
+          <path d="M176 87 L167 92 L176 97 Z" class="svg-c"/>
+          <text x="8" y="116" class="svg-ink">Fine-tune the model on the revised answers</text>
+
+          <text x="8" y="156" class="svg-ink" font-weight="700">Phase 2: AI feedback instead of human labels</text>
+          <rect x="8" y="168" width="96" height="44" rx="7" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="56" y="187" text-anchor="middle" class="svg-ink">Two answers</text>
+          <text x="56" y="203" text-anchor="middle" class="svg-muted" font-size="11">A and B</text>
+          <rect x="122" y="168" width="96" height="44" rx="7" class="svg-c" opacity=".16"/>
+          <rect x="122" y="168" width="96" height="44" rx="7" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
+          <text x="170" y="187" text-anchor="middle" class="svg-ink">Model judges</text>
+          <text x="170" y="203" text-anchor="middle" class="svg-muted" font-size="11">which fits better</text>
+          <rect x="236" y="168" width="96" height="44" rx="7" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="284" y="187" text-anchor="middle" class="svg-ink">Preference</text>
+          <text x="284" y="203" text-anchor="middle" class="svg-ink">model</text>
+          <g class="svg-stroke-c" stroke-width="2.4"><line x1="104" y1="190" x2="118" y2="190"/><line x1="218" y1="190" x2="232" y2="190"/></g>
+          <path d="M284 212 L284 236 L170 236" fill="none" class="svg-stroke-c" stroke-width="2.4"/>
+          <path d="M176 231 L167 236 L176 241 Z" class="svg-c"/>
+          <text x="8" y="262" class="svg-ink">Reinforcement learning with it as the reward,</text>
+          <text x="8" y="280" class="svg-ink">the same loop as RLHF from stop 4</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>After the paper’s description. The human input is mostly the written principles.</figcaption>
+  </figure>
+
+  <p>The paper calls phase two RL from AI feedback, and says the approach steers behaviour “with far fewer human labels.” It also let the model reason step by step before critiquing or judging, which made its decisions easier for people to inspect. A side benefit: the principles are written down, so anyone can read what the model is being trained toward.</p>
+
+  <h3>The 2026 constitution: explain, don’t just list</h3>
+  <p>The original constitution was a list of standalone principles. The January 2026 version is a long document Anthropic says is written “primarily for Claude”, and it changes the philosophy. Rather than rules to follow mechanically, it tries to explain the <em>reasons</em> for each value, on the theory that a model that understands why will generalise better to situations no rule anticipated. That is a direct response to the specifying problem above.</p>
+  <p>Rules don’t disappear. A small set of <em>hard constraints</em> covers the highest-stakes cases, where Anthropic would rather be predictable than clever; the post’s example is never giving significant uplift to a bioweapons attack. For everything else, the document sets a priority order for when values seem to conflict:</p>
+  <ol class="timeline">
+    <li class="hl"><b>1. Broadly safe</b>Don’t undermine appropriate human oversight of AI during the current period of development.</li>
+    <li><b>2. Broadly ethical</b>Be honest, have good values, avoid harm.</li>
+    <li><b>3. Follow Anthropic’s guidelines</b>The more specific guidance built on top of the constitution.</li>
+    <li><b>4. Genuinely helpful</b>To the developers and users it is working for.</li>
+  </ol>
+  <p>The constitution’s reasoning, roughly: safety comes first not because it matters more than ethics in some deep sense, but because training is imperfect: if a model’s values came out subtly wrong, people need to be able to notice and correct it, and a model that resists oversight would block exactly that.</p>
+  <p>The document is used across training. Claude itself generates synthetic training data from it: example conversations where it applies, answers that fit its values, and rankings of candidate answers, which is Constitutional AI grown up. It is released under CC0, so anyone can reuse it. And the post concedes the key point: the model’s behaviour may not always match the document.</p>
+
+  <h3>Why you still have to check</h3>
+  <p>That concession is why safety doesn’t end at training. Labs layer several defences, each assuming the one before might fail:</p>
+  <ul>
+    <li><b>Evals and red-teaming.</b> Stop 11’s test suites, aimed at dangerous capabilities and bad behaviour, plus people actively trying to break the model.</li>
+    <li><b>Safeguards at serving time.</b> Classifiers that screen requests and outputs, like the rerouting that shipped with Opus 5.6 last week.</li>
+    <li><b>Control.</b> Yesterday’s METR audit asked a different question: if a model did have bad goals, would permissions and monitoring stop it? For Anthropic’s internal agents, its answer was that they plausibly could have slipped through, and its fixes were mostly ordinary security.</li>
+  </ul>
+  <p>For a developer, the practical lesson mirrors the agents stop: alignment makes a model more likely to do the right thing, but you still design your system as if it sometimes won’t. Limit what tools can do, log what agents did, and test the failure cases.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Alignment means getting a model to do what was intended, not just what was asked; RLHF shows the core problems: rules can’t cover everything, models optimise the grader rather than the intent, and human labels don’t scale.</li>
+      <li>Constitutional AI (2022) replaces most human labels with written principles: the model critiques and revises its own answers, then a model’s preference judgements become the reward for reinforcement learning.</li>
+      <li>Anthropic’s January 2026 constitution explains reasons instead of listing rules, keeps a few hard constraints, and ranks broadly safe, ethical, guideline-following, then helpful; because training is imperfect, evals, safeguards and control still check the result.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://anthropic.com/news/claude-new-constitution">Claude’s new constitution</a>
+    <span class="by">Anthropic, January 22, 2026</span>
+    <p>Why the document explains values instead of listing rules, the priority order, hard constraints, how it is used in training, and its CC0 release.</p>
+    <p class="more">The method underneath is <a href="https://arxiv.org/abs/2212.08073v1">Constitutional AI: harmlessness from AI feedback</a> (Yuntao Bai and 50 others, Anthropic, December 2022). The full text is at <a href="https://www.anthropic.com/constitution">anthropic.com/constitution</a>.</p>
+  </div>
+  <p class="nextstop"><span><b>Line complete:</b> thirteen stops from word vectors to alignment. AI stories continue on news days, and every one of them will lean on these.</span></p>
+</article>
+
+<!-- ============================ WILDCARD ============================ -->
+<article class="story" id="wildcard" data-track="wildcard">
+  <p class="kicker">Wildcard</p>
+  <h2>A neon tetra’s blue stripe can be turned into a laser, using mirrors the fish grew itself</h2>
+  <p class="dek">The shimmer on a popular aquarium fish comes from stacks of tiny crystal plates, not pigment. Physicists in Florida and Ohio soaked that skin in dye, hit it with pulses of light, and got focused, single-colour light back out.</p>
+
+  <p>The neon tetra, <i>Paracheirodon innesi</i>, is a small South American fish with an electric blue stripe down its side. That blue isn’t a dye. It comes from cells called <em>iridophores</em>, which hold stacks of thin, plate-shaped crystals. Light bouncing off the layers adds up at some colours and cancels at others, the same kind of interference as on a soap bubble or a butterfly wing. Physicists call a regular stack like this a Bragg mirror, and it happens to be a key part of some lasers.</p>
+  <p>A team led by Nathan Dawson of Florida Polytechnic University, with Hengzhou Liu and colleagues there and at Youngstown State University, asked whether the fish’s stacks could do that job. Their paper, published on December 22 in <i>APL Photonics</i>, says yes.</p>
+
+  <h3>What a laser needs</h3>
+  <p>Every laser has three parts. A <em>gain medium</em> is a material that, once energised, can release light that copies light passing through it. A <em>pump</em> supplies that energy. And <em>feedback</em> bounces light back and forth through the gain medium so the copying snowballs, which is usually done with two mirrors. In a distributed feedback laser, the feedback instead comes from a repeating layered structure spread through the material, which reflects only a narrow band of colours.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 244" role="img" aria-label="How the fish-cell laser works. Pump light pulses come in from the left onto an iridophore cell. Inside, a stack of thin crystal plates, soaked in fluorescent dye, reflects light back and forth. The dye supplies gain, the plates supply feedback, and a narrow yellow-green beam comes out in a preferred direction.">
+        <g font-size="13">
+          <text x="8" y="18" class="svg-ink" font-weight="700">Pump</text>
+          <text x="8" y="34" class="svg-muted" font-size="11">pulsed laser</text>
+          <g class="svg-stroke-muted" stroke-width="2.2">
+            <line x1="10" y1="70" x2="86" y2="70"/><line x1="10" y1="96" x2="86" y2="96"/><line x1="10" y1="122" x2="86" y2="122"/>
+          </g>
+          <path d="M82 64 L92 70 L82 76 Z" class="svg-muted" style="fill:var(--muted)"/>
+          <path d="M82 90 L92 96 L82 102 Z" style="fill:var(--muted)"/>
+          <path d="M82 116 L92 122 L82 128 Z" style="fill:var(--muted)"/>
+          <rect x="100" y="44" width="140" height="104" rx="22" class="svg-c" opacity=".12"/>
+          <rect x="100" y="44" width="140" height="104" rx="22" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
+          <g class="svg-stroke-ink" stroke-width="3" stroke-linecap="round">
+            <line x1="122" y1="62" x2="122" y2="130"/><line x1="138" y1="62" x2="138" y2="130"/><line x1="154" y1="62" x2="154" y2="130"/>
+            <line x1="170" y1="62" x2="170" y2="130"/><line x1="186" y1="62" x2="186" y2="130"/><line x1="202" y1="62" x2="202" y2="130"/>
+            <line x1="218" y1="62" x2="218" y2="130"/>
+          </g>
+          <g class="svg-c">
+            <circle cx="130" cy="78" r="2.6"/><circle cx="146" cy="110" r="2.6"/><circle cx="162" cy="86" r="2.6"/>
+            <circle cx="178" cy="118" r="2.6"/><circle cx="194" cy="74" r="2.6"/><circle cx="210" cy="104" r="2.6"/>
+          </g>
+          <path d="M118 96 L222 96" fill="none" class="svg-stroke-c" stroke-width="1.4" stroke-dasharray="3 3"/>
+          <line x1="240" y1="96" x2="318" y2="96" class="svg-stroke-c" stroke-width="5" stroke-linecap="round"/>
+          <path d="M314 88 L330 96 L314 104 Z" class="svg-c"/>
+          <text x="252" y="82" class="svg-ink" font-size="12" font-weight="700">beam</text>
+          <text x="170" y="172" text-anchor="middle" class="svg-ink" font-weight="700">One iridophore cell</text>
+          <text x="8" y="202" class="svg-ink" font-size="12"><tspan font-weight="700">Plates</tspan> (vertical lines): natural Bragg mirror, the feedback</text>
+          <text x="8" y="222" class="svg-ink" font-size="12"><tspan font-weight="700">Dots</tspan>: added fluorescent dye, the gain</text>
+          <text x="8" y="240" class="svg-muted" font-size="11">Schematic, not to scale.</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>The fish supplies the mirror; the researchers supplied the dye and the energy.</figcaption>
+  </figure>
+
+  <h3>What they did</h3>
+  <p>The team took skin tissue from euthanized tetras, soaked it in a fluorescent dye to act as the gain medium, and pumped it with pulses from a laser. A scanning setup they built checked whether what came out was the real thing: light of a pure colour, leaving in a particular direction, rather than a diffuse glow.</p>
+  <p>It was. The cells gave off yellow-green light that was directed and had a preferred polarisation. Changing the pump energy changed its brightness, quality and colour, and the colour also shifted with viewing angle, a sign the crystal stacks were shaping the output and not just sitting there. A model of distributed feedback lasers, adapted for biological structures, matched the measurements. As Liu put it to <i>Science News</i>: “We used tiny structures that nature had already made for us.” The title’s “partially ordered” matters: the plates are not as regular as a factory-made mirror, and the tissue works as an array of many small lasers rather than one.</p>
+
+  <h3>New, with an asterisk</h3>
+  <p>AIP Publishing’s release calls it the first laser made from animal cells. That depends on the definition. In 2011, Malte Gather and Seok-Hyun Yun made a laser from a single human cell engineered to produce a glowing protein, placed between two external mirrors, and dye-soaked butterfly wings have lased before, as Gather, now at the University of Cologne, pointed out. What is new here is that the animal cell provides the feedback structure itself.</p>
+  <p>Several limits are worth stating. The tissue was dead, the dye was added, and the energy came from an external laser, so no fish is lasing on its own. Reports of the work give no figures for size, wavelength or threshold, and the uses being floated, from implantable medical light sources to Gabriel Aeppli’s idea of identifying fish by their lasing to spot infections in fish farms, are suggestions, not results.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>A neon tetra’s blue stripe is structural colour from iridophore cells holding stacks of thin crystal plates, which act like a Bragg mirror.</li>
+      <li>In APL Photonics on December 22, a Florida Polytechnic team soaked tetra skin in dye and pumped it with laser pulses; it emitted directed, polarised yellow-green laser light, with the plates providing the feedback.</li>
+      <li>It isn’t the first laser built with living material, but it uses an animal cell’s own structure as the cavity; the tissue was dead and needed added dye and an external pump.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://sciencenews.org/article/neon-tetra-fish-cells-lasers-light">This fish’s cells can be turned into tiny lasers</a>
+    <span class="by">Rachel Berkowitz, Science News, December 22, 2026</span>
+    <p>How the experiment worked, what showed it was real lasing, and comments from outside researchers Malte Gather and Gabriel Aeppli.</p>
+    <p class="more">AIP Publishing’s release, <a href="https://www.newswise.com/articles/scientists-turned-fish-cells-into-lasers/?ad2f=1&amp;aid=860556">Scientists turned fish cells into lasers</a>, names the full team. The paper is “Laser arrays from neon tetra iridophores with partially ordered distributed feedback architectures”, <i>APL Photonics</i>, 2026 (<a href="https://doi.org/10.1063/5.0345833">doi:10.1063/5.0345833</a>).</p>
+  </div>
+</article>
+
+<!--FOOT:START--><footer class="edfoot"><a href="../editions/2026-12-25.html">Previous: Day 24</a><a href="../archive.html">All editions</a></footer><!--FOOT:END-->
+</main>
+<script>
+(function () {
+  "use strict";
+  var el = function (id) { return document.getElementById(id); };
+  if (!el("mem")) return;
+  var NS = "http://www.w3.org/2000/svg";
+  function node(tag, attrs, text) {
+    var n = document.createElementNS(NS, tag);
+    for (var a in attrs) n.setAttribute(a, attrs[a]);
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  var LOG2 = Math.log10(2), LOG16 = Math.log10(16);
+  var MIN = 3, MAX = 95, X0 = 8, X1 = 332;
+  /* reference marks, log10 of bytes; round illustrative figures */
+  var refs = [
+    { lg: 16, label: "top supercomputer", sub: "~10 PB" },
+    { lg: Math.log10(16e9), label: "laptop", sub: "16 GB" },
+    { lg: 80, label: "atoms in universe", sub: "~10^80" }
+  ];
+  function lgBytes(n) { return n * LOG2 + LOG16; }
+  function x(lg) { return X0 + (Math.min(Math.max(lg, MIN), MAX) - MIN) / (MAX - MIN) * (X1 - X0); }
+  var units = [[24, "YB"], [21, "ZB"], [18, "EB"], [15, "PB"], [12, "TB"], [9, "GB"], [6, "MB"], [3, "KB"]];
+  function fmt(lg) {
+    if (lg >= 27) {
+      var e = Math.floor(lg), m = Math.pow(10, lg - e);
+      return m.toFixed(1) + " × 10^" + e + " bytes";
+    }
+    for (var i = 0; i < units.length; i++) {
+      if (lg >= units[i][0]) {
+        var v = Math.pow(10, lg - units[i][0]);
+        return (v >= 100 ? Math.round(v) : v.toPrecision(2)) + " " + units[i][1];
+      }
+    }
+    return Math.round(Math.pow(10, lg)) + " bytes";
+  }
+  function draw() {
+    var n = +el("mem-n").value, lg = lgBytes(n), svg = el("mem-svg");
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    svg.appendChild(node("text", { x: X0, y: 16, "font-size": 11.5, "class": "svg-muted" }, "bytes to store the exact state (log scale)"));
+    svg.appendChild(node("rect", { x: X0, y: 30, width: X1 - X0, height: 26, rx: 5, "class": "svg-paper svg-stroke-rule", "stroke-width": 1 }));
+    svg.appendChild(node("rect", { x: X0, y: 30, width: Math.max(x(lg) - X0, 3), height: 26, rx: 5, "class": "svg-c" }));
+    refs.forEach(function (r, i) {
+      var xr = x(r.lg), y = 84 + i * 36, left = xr > 200;
+      svg.appendChild(node("line", { x1: xr, y1: 24, x2: xr, y2: y - 12, "class": "svg-stroke-ink", "stroke-width": 1.4, "stroke-dasharray": "3 3" }));
+      var t = node("text", { x: left ? xr - 4 : xr + 4, y: y, "font-size": 12, "text-anchor": left ? "end" : "start", "font-weight": lg >= r.lg ? 700 : 400, "class": lg >= r.lg ? "svg-ink" : "svg-muted" }, r.label);
+      svg.appendChild(t);
+      svg.appendChild(node("text", { x: left ? xr - 4 : xr + 4, y: y + 14, "font-size": 10.5, "text-anchor": left ? "end" : "start", "class": "svg-muted" }, r.sub + (r.lg === 80 ? " numbers" : "")));
+    });
+    [3, 30, 60, 90].forEach(function (t) {
+      svg.appendChild(node("text", { x: x(t), y: 194, "font-size": 10.5, "text-anchor": t === 3 ? "start" : (t === 90 ? "middle" : "middle"), "class": "svg-muted" }, "10^" + t));
+    });
+    el("mem-title").textContent = n + " particles: " + fmt(lg);
+    var amps = n * LOG2, note;
+    if (lg < 10.2) note = "Fits on a laptop. Simulating a handful of qubits exactly is routine.";
+    else if (lg < 16) note = "Beyond a laptop, within reach of a big cluster. Each extra particle doubles it.";
+    else if (amps < 80) note = "Past the memory of any supercomputer. Only clever approximations, which work when entanglement stays limited, can go further.";
+    else note = "About 10^" + Math.floor(amps) + " amplitudes, more numbers than atoms in the visible universe. A quantum computer with " + n + " good qubits would just hold the state.";
+    el("mem-note").textContent = note;
+    el("mem-n").setAttribute("aria-valuetext", n + " particles, " + fmt(lg));
+  }
+  el("mem-n").addEventListener("input", draw);
+  draw();
+})();
+</script>
+</body>
+</html>
