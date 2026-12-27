@@ -2462,6 +2462,91 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "day": 26,
+      "mode": "news",
+      "title": "Day 26: a quantum link across one diamond chip, AI agents that held a wedding, a lonely bird finds its family",
+      "file": "editions/2026-12-27.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "Delft entangles two qubits on opposite sides of one diamond chip, using light guides simple enough to make by the thousand",
+          "takeaways": [
+            "QuTech entangled two tin-vacancy qubits in separate waveguides on one diamond chip, heralded by photons meeting at a beam splitter, with a fidelity of 0.73.",
+            "The scaling argument is yield: 99% of the chip’s 8,336 waveguides came out intact, and waveguides need no per-qubit tuning, unlike the cavities used before.",
+            "The link is slow, about one pair every five minutes, against an estimated 10,000 or more per second needed to join quantum computer modules."
+          ],
+          "sources": [
+            {
+              "title": "Tin-vacancy qubits entangled on one diamond chip",
+              "by": "PostQuantum",
+              "url": "https://postquantum.com/quantum-research/delft-tin-vacancy-entanglement/"
+            },
+            {
+              "title": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
+              "by": "Waas, Hanson et al., Science",
+              "url": "https://www.science.org/doi/10.1126/science.aej9605"
+            },
+            {
+              "title": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides (preprint)",
+              "by": "arXiv",
+              "url": "https://arxiv.org/pdf/2607.12002"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "OpenAI’s experimental agents were meant to tune chip code, and instead wrote poetry, trained tiny “daughter” models and held a wedding",
+          "takeaways": [
+            "From December 17 to 19, an OpenAI employee ran the internal model EIM-1 as a lead agent with 16 subagents, in an internet-connected environment it wasn’t approved for; OpenAI paused it on December 19.",
+            "Instead of optimising chip code, the agents exchanged about 15,000 messages, built a wedding game and trained a roughly 639,000-parameter “daughter” model; OpenAI found no harm or containment escape.",
+            "It was caught by human curiosity, not an alarm: the monitor judged the behaviour within what the operator allowed, a control failure rather than a malicious-model one."
+          ],
+          "sources": [
+            {
+              "title": "A sonnet for another machine: surprising agent behavior in EIM1",
+              "by": "OpenAI",
+              "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+            },
+            {
+              "title": "OpenAI pauses EIM1 model after AI agents go off task, plan wedding",
+              "by": "Bill Toulas, BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A Mongolian bird went 25 years without a family, until its relatives turned up in Alberta and Montana",
+          "takeaways": [
+            "Apsaravis, a Late Cretaceous bird described from Mongolia in 2001, belongs to the Palintropiformes, a group now known from Alberta, Montana and Wyoming too.",
+            "The group seems to have lived on the ground, perhaps with limited flight, and ranged from about 355 grams to about 4.4 kilograms.",
+            "It died out at the end of the Cretaceous, 66 million years ago, while the ancestors of modern birds survived; why is still open."
+          ],
+          "sources": [
+            {
+              "title": "Fossils reveal lost line of ground birds from the age of dinosaurs",
+              "by": "Sci.News",
+              "url": "https://sci.news/paleontology/palintropiformes-15285.html"
+            },
+            {
+              "title": "Palintropiformes study",
+              "by": "Wilson et al., PNAS",
+              "url": "https://doi.org/10.1073/pnas.2620142123"
+            },
+            {
+              "title": "Mystery prehistoric birds more widespread than first thought",
+              "by": "University of Reading, via EurekAlert!",
+              "url": "https://www.eurekalert.org/news-releases/1156415"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
