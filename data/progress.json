@@ -61,6 +61,14 @@
         {
           "id": "simulation",
           "title": "Quantum simulation: what the machines are for"
+        },
+        {
+          "id": "variational",
+          "title": "Variational algorithms: VQE"
+        },
+        {
+          "id": "advantage",
+          "title": "Quantum advantage: how claims are tested"
         }
       ]
     },
@@ -183,6 +191,14 @@
         {
           "id": "safety",
           "title": "Alignment & safety basics"
+        },
+        {
+          "id": "reasoning",
+          "title": "Reasoning models & test-time compute"
+        },
+        {
+          "id": "moe",
+          "title": "Mixture of experts"
         }
       ]
     },
@@ -2543,6 +2559,88 @@
               "title": "Mystery prehistoric birds more widespread than first thought",
               "by": "University of Reading, via EurekAlert!",
               "url": "https://www.eurekalert.org/news-releases/1156415"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "day": 27,
+      "mode": "learn",
+      "title": "Day 27: quantum chemistry with a classical coach, models that think before they answer, a metre-long scorpion",
+      "file": "editions/2026-12-28.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "variational",
+          "anchor": "quantum",
+          "title": "The variational quantum eigensolver lets a noisy quantum computer and an ordinary one take turns hunting for a molecule’s energy",
+          "takeaways": [
+            "VQE, proposed by Peruzzo and colleagues in 2013, finds a ground-state energy by using the variational principle: no trial state can have lower energy than the true ground state, so you tune a short circuit to push the energy down.",
+            "It has four parts, a Hamiltonian written as Pauli terms, a parametrised ansatz circuit, an estimator that measures the energy over many shots, and a classical optimiser that picks the next settings.",
+            "Its limits are shot noise that falls only as one over the square root of the shots, huge numbers of terms to measure, barren plateaus and hardware noise; IBM’s own demo reached about −0.53 against an exact −0.70."
+          ],
+          "sources": [
+            {
+              "title": "The variational quantum eigensolver (VQE)",
+              "by": "IBM Quantum Learning, Quantum diagonalization algorithms",
+              "url": "https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms/vqe"
+            },
+            {
+              "title": "A variational eigenvalue solver on a quantum processor",
+              "by": "Alberto Peruzzo, Jarrod McClean and others",
+              "url": "https://www.arxiv.org/abs/1304.3061"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "reasoning",
+          "anchor": "ai",
+          "title": "Reasoning models spend extra tokens thinking before they answer, and DeepSeek showed that habit can be learned from a right-or-wrong reward alone",
+          "takeaways": [
+            "A reasoning model writes a long chain of thought before answering, spending more tokens, and so more compute, at inference time; it helps on multi-step problems and is wasteful for simple ones.",
+            "DeepSeek-R1-Zero learned to reason from reinforcement learning alone, with rewards only for correct answers and the right format; using GRPO, which compares each answer with its group’s average, its AIME 2024 score rose from 15.6% to 71.0%.",
+            "R1 added readable fine-tuning data and a language-consistency reward; distilling it into small models works well, but it depends on a big reasoning model already existing."
+          ],
+          "sources": [
+            {
+              "title": "Understanding reasoning LLMs",
+              "by": "Sebastian Raschka, Ahead of AI",
+              "url": "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms"
+            },
+            {
+              "title": "DeepSeek-R1: incentivizing reasoning capability in LLMs via reinforcement learning",
+              "by": "DeepSeek-AI",
+              "url": "https://arxiv.org/html/2501.12948v1"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A fossil filed as a giant woodlouse for 150 years is the largest scorpion ever found, a metre long, from before the first trees",
+          "takeaways": [
+            "Praearcturus gigas, first described in 1871 as a giant crustacean, was confirmed in 2026 as a scorpion about a metre long with pincers over 16 cm, the largest scorpion known.",
+            "It lived about 415 million years ago in the Early Devonian, on floodplains in what is now England and Wales, before the first trees and long before the oxygen-rich Carboniferous giants.",
+            "The size is an estimate from fragments; a partly aquatic lifestyle and low competition as the reason for its size are suggestions from the authors, not settled results."
+          ],
+          "sources": [
+            {
+              "title": "World’s largest scorpion revealed from 415-million-year-old fossils",
+              "by": "University of Manchester",
+              "url": "https://www.manchester.ac.uk/about/news/worlds-largest-scorpion-revealed-from-415-million-year-old-fossils/"
+            },
+            {
+              "title": "A revision of Praearcturus gigas: a giant scorpion from the Lower Devonian (Lochkovian) of Britain",
+              "by": "Richard J. Howard and others, Palaeontology",
+              "url": "https://doi.org/10.1111/pala.70064"
+            },
+            {
+              "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+              "by": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
             }
           ]
         }

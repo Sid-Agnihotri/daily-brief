@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 27, December 28 – Daily Brief</title>
+<meta name="description" content="Learn day: how today’s noisy quantum computers try to do chemistry with a classical optimiser in the loop, how reasoning models learned to think before they answer, and a scorpion a metre long that lived before the first trees.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="../"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="../archive.html">Archive</a><a href="../learned.html">Learned</a></nav><!--NAV:END-->
+<main>
+<header class="masthead">
+  <p class="dateline">Monday, December 28, 2026</p>
+  <h1>Day 27: quantum chemistry with a classical coach, models that think before they answer, a metre-long scorpion</h1>
+  <p class="lede">A learn day, and both lines that finished last week get a short extension. The quantum line picks up where Saturday’s simulation stop left off, with the variational quantum eigensolver: the way today’s noisy machines try to find a molecule’s energy by letting an ordinary computer tune a short circuit, with a toy you can run yourself. The AI line turns to reasoning models, and how DeepSeek-R1 learned to write long chains of thought from nothing but a right-or-wrong reward. And in the wildcard, a fossil that sat in a London museum drawer for 150 years, filed as a giant woodlouse, turns out to be the largest scorpion ever found.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="271.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.43%"></i><i class="dot done" style="left:16.19%"></i><i class="dot done" style="left:22.95%"></i><i class="dot done" style="left:29.71%"></i><i class="dot done" style="left:36.48%"></i><i class="dot done" style="left:43.24%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:56.76%"></i><i class="dot done" style="left:63.52%"></i><i class="dot done" style="left:70.29%"></i><i class="dot done" style="left:77.05%"></i><i class="dot done" style="left:83.81%"></i><i class="dot done today" style="left:90.57%"></i><i class="dot next" style="left:97.33%"></i></span><span class="count">14/15</span></a><a class="row" href="../learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="51.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot done" style="left:17.23%"></i><i class="dot next" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">3/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="271.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.43%"></i><i class="dot done" style="left:16.19%"></i><i class="dot done" style="left:22.95%"></i><i class="dot done" style="left:29.71%"></i><i class="dot done" style="left:36.48%"></i><i class="dot done" style="left:43.24%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:56.76%"></i><i class="dot done" style="left:63.52%"></i><i class="dot done" style="left:70.29%"></i><i class="dot done" style="left:77.05%"></i><i class="dot done" style="left:83.81%"></i><i class="dot done today" style="left:90.57%"></i><i class="dot next" style="left:97.33%"></i></span><span class="count">14/15</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">27 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+</header>
+
+<!-- ============================ QUANTUM ============================ -->
+<article class="story" id="quantum" data-track="quantum">
+  <p class="kicker">Quantum computing, stop 14 of 15</p>
+  <h2>The variational quantum eigensolver lets a noisy quantum computer and an ordinary one take turns hunting for a molecule’s energy</h2>
+  <p class="dek">Saturday’s stop ended with a problem: the chemistry quantum computers are for seems to need fault tolerance. VQE is the main attempt to get useful answers sooner, with short circuits and a classical optimiser doing the steering. Here is how it works, and why it hasn’t delivered yet.</p>
+
+  <p>The simulation stop showed how a quantum computer can follow a system through time with Trotter steps, and that the circuits get deep fast. A deep circuit on today’s hardware is a noisy circuit, so the results drown before they arrive. Stop 12 said the cure is logical qubits, which are still being built.</p>
+  <p>In 2013, Alberto Peruzzo, Jarrod McClean, Alán Aspuru-Guzik, Jeremy O’Brien and colleagues proposed a workaround. Instead of one long, exact computation, run a short circuit many times and let a classical computer adjust it between runs. They called it a variational eigenvalue solver and used a small photonic chip to find the ground-state energy of the helium hydride ion, HeH<sup>+</sup>. The idea, now called VQE, became the standard first algorithm for noisy machines.</p>
+  <p>Today’s guide is the VQE lesson in IBM Quantum Learning’s course <em>Quantum diagonalization algorithms</em>, which builds the algorithm in Qiskit and runs it on real hardware.</p>
+
+  <h3>The one fact that makes it work</h3>
+  <p>The job is to find a system’s <em>ground state</em>: its lowest-energy arrangement, which decides how a molecule bonds and reacts. As on Saturday, the system is described by its Hamiltonian <i>H</i>, and the ground-state energy is the smallest number <i>H</i> can give.</p>
+  <p>The <em>variational principle</em> says that no trial state, however badly chosen, can have an energy below the true ground-state energy. Every guess is an overestimate. That turns physics into an optimisation problem: make a family of trial states, measure the energy of each, and keep going downhill. The lower you get, the closer you are.</p>
+
+  <h3>Four parts and a loop</h3>
+  <p>The IBM lesson splits VQE into four pieces:</p>
+  <ul>
+    <li><b>The Hamiltonian.</b> Rewritten as a weighted sum of Pauli strings such as <i>ZZ</i> or <i>XX</i>: a recipe of things the hardware can measure.</li>
+    <li><b>The ansatz.</b> A short circuit with adjustable rotation angles, the dials. Each setting of the dials prepares one trial state. In chemistry it often starts from a classical best guess called Hartree–Fock.</li>
+    <li><b>The estimator.</b> Runs the circuit many times, measures each group of Pauli terms, and adds them up into an energy. This is the cost.</li>
+    <li><b>The classical optimiser.</b> Looks at the energy and picks new dial settings, then asks again.</li>
+  </ul>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 236" role="img" aria-label="The VQE loop. A classical computer chooses dial settings, theta. The quantum computer runs a short ansatz circuit with those settings and measures it thousands of times. The measurements are combined into an estimated energy, which goes back to the classical optimiser, which picks new settings. The loop repeats until the energy stops falling.">
+        <g font-size="13">
+          <rect x="8" y="14" width="150" height="74" rx="9" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
+          <text x="83" y="38" text-anchor="middle" class="svg-ink" font-weight="700">Classical computer</text>
+          <text x="83" y="58" text-anchor="middle" class="svg-ink">optimiser picks</text>
+          <text x="83" y="76" text-anchor="middle" class="svg-ink">new dials θ</text>
+          <rect x="182" y="14" width="150" height="74" rx="9" class="svg-c" opacity=".14"/>
+          <rect x="182" y="14" width="150" height="74" rx="9" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
+          <text x="257" y="38" text-anchor="middle" class="svg-ink" font-weight="700">Quantum computer</text>
+          <text x="257" y="58" text-anchor="middle" class="svg-ink">runs short circuit</text>
+          <text x="257" y="76" text-anchor="middle" class="svg-ink">with dials θ</text>
+          <line x1="158" y1="40" x2="176" y2="40" class="svg-stroke-c" stroke-width="2.4"/>
+          <path d="M174 35 L182 40 L174 45 Z" class="svg-c"/>
+          <path d="M257 88 L257 128" fill="none" class="svg-stroke-c" stroke-width="2.4"/>
+          <path d="M252 124 L257 132 L262 124 Z" class="svg-c"/>
+          <text x="266" y="114" class="svg-muted" font-size="11">thousands</text>
+          <text x="266" y="127" class="svg-muted" font-size="11">of shots</text>
+          <rect x="182" y="134" width="150" height="56" rx="9" class="svg-paper svg-stroke-ink" stroke-width="1.5"/>
+          <text x="257" y="157" text-anchor="middle" class="svg-ink" font-weight="700">Estimate energy</text>
+          <text x="257" y="176" text-anchor="middle" class="svg-ink">add up Pauli terms</text>
+          <path d="M182 162 L83 162 L83 96" fill="none" class="svg-stroke-c" stroke-width="2.4"/>
+          <path d="M78 100 L83 92 L88 100 Z" class="svg-c"/>
+          <text x="92" y="184" class="svg-muted" font-size="11">noisy number</text>
+          <text x="8" y="222" class="svg-ink" font-size="12.5">Repeat until the energy stops going down.</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>The quantum part only ever runs a short circuit. The cleverness, and much of the time, is on the classical side.</figcaption>
+  </figure>
+
+  <p>Why bother with the quantum computer at all? Because of stop 4 and Saturday’s slider: the trial state can be entangled across many qubits, and writing it down classically would take 2<sup><i>n</i></sup> numbers. The quantum chip holds the state; the classical computer only ever sees one number per round.</p>
+  <p>The same pattern applied to optimisation problems, such as scheduling or routing, is called QAOA, the quantum approximate optimisation algorithm. Together they are known as variational algorithms.</p>
+
+  <h3>Try it: one qubit, one dial</h3>
+  <p>Here is the smallest possible VQE. The Hamiltonian is 0.6 <i>Z</i> + 0.8 <i>X</i>, and its true ground-state energy is −1. The ansatz is a single rotation by an angle θ. Drag the dial yourself, or let the optimiser take steps. Each energy is estimated from a limited number of shots, so it comes with noise, just like the real thing.</p>
+
+  <figure class="stepper" id="vqe">
+    <div class="fig">
+      <svg viewBox="0 0 340 200" role="img" aria-label="Energy of the trial state against the dial angle theta, a wave between minus one and plus one. A dot marks the current angle and its noisy estimated energy, with an error bar. The lowest point of the curve, minus one, is the ground-state energy." id="vqe-svg"></svg>
+      <div class="controls">
+        <label for="vqe-t" style="flex:0 0 auto">Dial θ</label>
+        <input type="range" id="vqe-t" min="0" max="360" step="1" value="40" style="flex:1 1 140px">
+      </div>
+      <div class="controls">
+        <span>Shots per term:</span>
+        <button class="btn" type="button" data-shots="100">100</button>
+        <button class="btn solid" type="button" data-shots="1000">1,000</button>
+        <button class="btn" type="button" data-shots="10000">10,000</button>
+      </div>
+      <div class="controls">
+        <button class="btn solid" type="button" id="vqe-step">Optimiser: one step</button>
+        <button class="btn" type="button" id="vqe-run">Ten steps</button>
+        <button class="btn" type="button" id="vqe-reset">Reset</button>
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="vqe-title"></h4>
+        <p id="vqe-note"></p>
+      </div>
+    </div>
+    <figcaption>Simulated in your browser. Each step estimates the slope from two extra noisy energy measurements, a trick called the parameter-shift rule, and moves the dial downhill. The Hamiltonian is illustrative.</figcaption>
+  </figure>
+
+  <p>Two things show up quickly. With 100 shots, the estimate jitters enough to fool the optimiser near the bottom. And the error only shrinks with the square root of the shots: ten times the shots buys about three times the precision. The IBM lesson puts it as needing on the order of 1/ε<sup>2</sup> samples for precision ε. Quantum phase estimation, the textbook alternative, needs far fewer repetitions but a circuit depth that only fault-tolerant machines can handle.</p>
+
+  <h3>What happened on real hardware</h3>
+  <p>The lesson’s hardware run is honest about the gap. It takes a two-qubit Hamiltonian with four Pauli terms, whose exact ground-state energy is about −0.703, and an ansatz with four dials. After 39 rounds, with the COBYLA optimiser stopping on its own, the best energy found was about −0.533. Along the way the estimates swung between roughly −0.31 and +0.60 as noise pushed the optimiser around.</p>
+  <p>Scale that up and the problems compound. The lesson lists them:</p>
+  <table class="compare">
+    <thead><tr><th>Problem</th><th>Why it hurts</th></tr></thead>
+    <tbody>
+      <tr><td>Measurement cost</td><td>Only terms that commute qubit by qubit can be measured together. Even hydrogen on four qubits has 15 Pauli terms; real chemistry Hamiltonians can have hundreds to millions.</td></tr>
+      <tr><td>Barren plateaus</td><td>In big ansatz circuits the energy landscape goes almost flat, so the optimiser can’t tell which way is down. Noise makes it worse.</td></tr>
+      <tr><td>No guarantee</td><td>VQE is a heuristic. A poor ansatz or a local dip can trap it above the true answer.</td></tr>
+      <tr><td>Noise</td><td>Errors bias every estimate, which is why it is paired with the error mitigation from stop 10.</td></tr>
+    </tbody>
+  </table>
+  <p>IBM’s own verdict is that VQE alone is unlikely to be enough for useful-scale problems. Its importance now is as a foundation: newer methods in the same course, such as sample-based quantum diagonalisation, keep the idea of a quantum chip feeding a classical computer but hand more of the work to classical linear algebra. Claims of useful chemistry from variational methods should be read with that in mind.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>VQE, proposed by Peruzzo and colleagues in 2013, finds a ground-state energy by using the variational principle: no trial state can have lower energy than the true ground state, so you tune a short circuit to push the energy down.</li>
+      <li>It has four parts, a Hamiltonian written as Pauli terms, a parametrised ansatz circuit, an estimator that measures the energy over many shots, and a classical optimiser that picks the next settings.</li>
+      <li>Its limits are shot noise that falls only as one over the square root of the shots, huge numbers of terms to measure, barren plateaus and hardware noise; IBM’s own demo reached about −0.53 against an exact −0.70.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms/vqe">The variational quantum eigensolver (VQE)</a>
+    <span class="by">Quantum diagonalization algorithms, IBM Quantum Learning</span>
+    <p>The variational principle, the four components, grouping Pauli terms for measurement, a run on IBM hardware, scaling, and limitations.</p>
+    <p class="more">The original paper is <a href="https://www.arxiv.org/abs/1304.3061">A variational eigenvalue solver on a quantum processor</a> (Peruzzo, McClean and others, <i>Nature Communications</i>, 2014).</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> quantum advantage, and how to judge the claims: what it takes to show a quantum computer beat every classical method.</span></p>
+</article>
+
+<!-- ============================ AI ============================ -->
+<article class="story" id="ai" data-track="ai">
+  <p class="kicker">AI, stop 14 of 15</p>
+  <h2>Reasoning models spend extra tokens thinking before they answer, and DeepSeek showed that habit can be learned from a right-or-wrong reward alone</h2>
+  <p class="dek">Most frontier models now have a “thinking” mode. It grew out of a simple observation: a model that writes out intermediate steps gets hard problems right more often. The new part is training models to do it on their own, and to keep doing it longer.</p>
+
+  <p>Stop 2 described a model producing one token at a time, each with a fixed amount of computation. That means a model answering in ten tokens has thought exactly as hard as ten tokens allow. A <em>reasoning model</em> is one trained to write a long working-out first, often hidden in a thinking section, and only then give its answer. More tokens means more computation spent on the problem, which is why this is called <em>inference-time</em> or <em>test-time compute</em>.</p>
+  <p>Today’s guide is Sebastian Raschka’s explainer “Understanding reasoning LLMs” from his <em>Ahead of AI</em> newsletter, first published in February 2025. For the mechanism, I lean on DeepSeek’s January 2025 paper on DeepSeek-R1, the first openly described recipe at this level. OpenAI’s o1, released in September 2024, came first, but OpenAI hasn’t published how it was trained; Raschka’s guesses about it are guesses.</p>
+
+  <h3>When it’s worth it</h3>
+  <p>Raschka defines reasoning as answering questions that need several intermediate steps. “What is the capital of France?” doesn’t; a puzzle, a proof or a tricky bug does. Reasoning models are better at the second kind and pointless for the first. They are also more expensive, slower, wordier, and sometimes worse, because they can talk themselves out of a right answer. For a developer, that is the stop 12 trade-off again: thinking tokens are billed and served like any other tokens.</p>
+
+  <h3>Four ways to get one</h3>
+  <table class="compare">
+    <thead><tr><th>Route</th><th>What it means</th></tr></thead>
+    <tbody>
+      <tr><td>Spend more at inference</td><td>No new training. Prompt for step-by-step working (stop 5), or sample many answers and take a majority vote.</td></tr>
+      <tr><td>Pure reinforcement learning</td><td>Reward correct final answers and let the model discover how to reason. DeepSeek-R1-Zero.</td></tr>
+      <tr><td>Fine-tuning, then RL</td><td>Teach the format on worked examples first, then reinforce. DeepSeek-R1, and Raschka’s guess for o1.</td></tr>
+      <tr><td>Distillation</td><td>Fine-tune a small model on a big reasoning model’s outputs. Cheap, but needs the big model to exist.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>How R1-Zero learned to think</h3>
+  <p>The striking experiment is R1-Zero. DeepSeek started from its 671-billion-parameter base model, DeepSeek-V3, and skipped the supervised fine-tuning step from stop 4 entirely. It gave the model a template: put your reasoning inside &lt;think&gt; tags, then your answer inside &lt;answer&gt; tags. Then it trained with reinforcement learning, using two rewards that a program can check:</p>
+  <ul>
+    <li><b>Accuracy.</b> Is the final maths answer right, or does the code pass its tests?</li>
+    <li><b>Format.</b> Did the model use the tags?</li>
+  </ul>
+  <p>There is no human judging the reasoning and no reward model learned from preferences, which sidesteps the “optimise the grader” problem from Saturday’s alignment stop, at least for problems with checkable answers. The RL algorithm, GRPO, is also simpler than the one behind RLHF. For each question it samples a group of answers, scores them, and pushes the model toward the ones that beat the group’s average, so no separate critic model is needed.</p>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 250" role="img" aria-label="GRPO training step. One maths question goes to the model, which writes four answers, each with its own thinking. A checker marks two right and two wrong. Answers better than the group average are reinforced and the others are discouraged. Over many steps, the model's thinking gets longer.">
+        <g font-size="13">
+          <rect x="8" y="12" width="96" height="40" rx="7" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
+          <text x="56" y="37" text-anchor="middle" class="svg-ink">Question</text>
+          <line x1="104" y1="32" x2="124" y2="32" class="svg-stroke-c" stroke-width="2.4"/>
+          <path d="M122 27 L130 32 L122 37 Z" class="svg-c"/>
+          <rect x="132" y="12" width="96" height="40" rx="7" class="svg-c" opacity=".14"/>
+          <rect x="132" y="12" width="96" height="40" rx="7" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
+          <text x="180" y="37" text-anchor="middle" class="svg-ink">Model</text>
+          <text x="244" y="30" class="svg-muted" font-size="11">samples a</text>
+          <text x="244" y="44" class="svg-muted" font-size="11">group of 4</text>
+          <g class="svg-stroke-c" stroke-width="1.8" fill="none">
+            <path d="M180 52 L180 66 L38 66 L38 78"/><path d="M180 66 L126 66 L126 78"/><path d="M180 66 L214 66 L214 78"/><path d="M180 66 L302 66 L302 78"/>
+          </g>
+          <g>
+            <rect x="8" y="80" width="62" height="54" rx="6" class="svg-paper svg-stroke-c" stroke-width="2"/>
+            <rect x="95" y="80" width="62" height="54" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.4" stroke-dasharray="4 3"/>
+            <rect x="183" y="80" width="62" height="54" rx="6" class="svg-paper svg-stroke-c" stroke-width="2"/>
+            <rect x="271" y="80" width="62" height="54" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.4" stroke-dasharray="4 3"/>
+          </g>
+          <g font-size="11" class="svg-muted" text-anchor="middle">
+            <text x="39" y="98">think…</text><text x="126" y="98">think…</text><text x="214" y="98">think…</text><text x="302" y="98">think…</text>
+          </g>
+          <g font-size="12.5" font-weight="700" text-anchor="middle">
+            <text x="39" y="122" class="svg-ink">right</text><text x="126" y="122" class="svg-muted">wrong</text>
+            <text x="214" y="122" class="svg-ink">right</text><text x="302" y="122" class="svg-muted">wrong</text>
+          </g>
+          <g font-size="12" text-anchor="middle">
+            <text x="39" y="154" class="svg-ink">reinforce</text><text x="126" y="154" class="svg-muted">discourage</text>
+            <text x="214" y="154" class="svg-ink">reinforce</text><text x="302" y="154" class="svg-muted">discourage</text>
+          </g>
+          <text x="8" y="186" class="svg-ink">Score each answer against the group’s average.</text>
+          <text x="8" y="206" class="svg-ink">Nobody grades the thinking, only the answer.</text>
+          <text x="8" y="236" class="svg-muted" font-size="11.5">Schematic, after DeepSeek’s description of GRPO.</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Because only the outcome is rewarded, whatever kind of thinking tends to lead to right answers gets reinforced.</figcaption>
+  </figure>
+
+  <p>What came out surprised the authors. Over training, the model’s answers grew from hundreds of thinking tokens to thousands, without anyone asking for longer answers: thinking longer simply got more rewards. It started checking its own work and backtracking. The paper shows an intermediate checkpoint stopping mid-solution to write “Wait, wait. Wait. That’s an aha moment I can flag here,” then re-evaluating its approach.</p>
+  <p>The scores, on the AIME 2024 maths competition, show how big the jump was:</p>
+
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="AIME 2024 accuracy, percentage of problems right on the first try. R1-Zero before RL 15.6, R1-Zero after RL 71.0, R1-Zero with a majority vote over 64 samples 86.7, DeepSeek-R1 79.8, the distilled 32-billion-parameter Qwen model 72.6, the distilled 7-billion-parameter Qwen model 55.5.">
+        <div class="bar" style="grid-template-columns:128px 1fr 46px"><span>R1-Zero, before</span><span class="track"><span class="fill" style="display:block;width:15.6%"></span></span><span class="val">15.6%</span></div>
+        <div class="bar" style="grid-template-columns:128px 1fr 46px"><span>R1-Zero, after RL</span><span class="track"><span class="fill" style="display:block;width:71%"></span></span><span class="val">71.0%</span></div>
+        <div class="bar" style="grid-template-columns:128px 1fr 46px"><span>…with 64-way vote</span><span class="track"><span class="fill" style="display:block;width:86.7%"></span></span><span class="val">86.7%</span></div>
+        <div class="bar picked" style="grid-template-columns:128px 1fr 46px"><span>DeepSeek-R1</span><span class="track"><span class="fill" style="display:block;width:79.8%"></span></span><span class="val">79.8%</span></div>
+        <div class="bar" style="grid-template-columns:128px 1fr 46px"><span>Distilled, 32B</span><span class="track"><span class="fill" style="display:block;width:72.6%"></span></span><span class="val">72.6%</span></div>
+        <div class="bar" style="grid-template-columns:128px 1fr 46px"><span>Distilled, 7B</span><span class="track"><span class="fill" style="display:block;width:55.5%"></span></span><span class="val">55.5%</span></div>
+      </div>
+    </div>
+    <figcaption>AIME 2024, share of problems solved on the first try, except the vote row. From the DeepSeek-R1 paper (January 2025); these are DeepSeek’s own numbers.</figcaption>
+  </figure>
+
+  <p>The majority-vote row is route one, inference-time compute, stacked on top of route two. R1-Zero had flaws, though: its thinking was hard to read and drifted between languages. So DeepSeek-R1 adds a little supervised fine-tuning on readable examples first, then RL with an extra reward for staying in one language, then a final round that mixes the checkable rewards with human preferences for everything else. Finally DeepSeek fine-tuned smaller Qwen and Llama models on about 800,000 examples generated by R1. That is route four, and it gave a 32-billion-parameter model a better first-try AIME score than R1-Zero.</p>
+
+  <h3>What it costs, and what it doesn’t prove</h3>
+  <p>Raschka points out that the widely quoted “$6 million” figure was DeepSeek’s estimate for the final training run of the V3 base model, not R1, whose cost was never disclosed. Cheaper replications followed: a 3-billion-parameter pure-RL project, TinyZero, for under $30, and Sky-T1, a 32-billion-parameter model fine-tuned on 17,000 examples for about $450, which its makers reported as roughly on par with o1 on their benchmarks.</p>
+  <p>Two cautions. The approach works best where answers can be checked automatically, such as maths and code; open-ended writing still needs preference-based rewards with all their problems. And a visible chain of thought is not guaranteed to be the model’s actual reasoning, which is why safety researchers treat it as useful evidence rather than a window. For everyday use: turn thinking on for hard, multi-step work, give it a budget, and use stop 11’s evals to check it is paying for itself.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>A reasoning model writes a long chain of thought before answering, spending more tokens, and so more compute, at inference time; it helps on multi-step problems and is wasteful for simple ones.</li>
+      <li>DeepSeek-R1-Zero learned to reason from reinforcement learning alone, with rewards only for correct answers and the right format; using GRPO, which compares each answer with its group’s average, its AIME 2024 score rose from 15.6% to 71.0%.</li>
+      <li>R1 added readable fine-tuning data and a language-consistency reward; distilling it into small models works well, but it depends on a big reasoning model already existing.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://magazine.sebastianraschka.com/p/understanding-reasoning-llms">Understanding reasoning LLMs</a>
+    <span class="by">Sebastian Raschka, Ahead of AI, February 5, 2025</span>
+    <p>What counts as reasoning, when to use a reasoning model, the four ways to build one, the DeepSeek-R1 pipeline, and low-budget replications.</p>
+    <p class="more">The primary source is <a href="https://arxiv.org/html/2501.12948v1">DeepSeek-R1: incentivizing reasoning capability in LLMs via reinforcement learning</a> (DeepSeek-AI, January 2025), with the rewards, GRPO, the “aha moment” and the benchmark tables.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> mixture of experts: how a model can have hundreds of billions of parameters but use only a slice of them for each token.</span></p>
+</article>
+
+<!-- ============================ WILDCARD ============================ -->
+<article class="story" id="wildcard" data-track="wildcard">
+  <p class="kicker">Wildcard</p>
+  <h2>A fossil filed as a giant woodlouse for 150 years is the largest scorpion ever found, a metre long, from before the first trees</h2>
+  <p class="dek">Praearcturus gigas lived on the floodplains of what is now England and Wales about 415 million years ago. Its pincers alone were as long as a phone. Nobody could tell what it was until better fossils of its relatives turned up.</p>
+
+  <p>In 1871, fragments of a large arthropod from Britain were described and named <i>Praearcturus gigas</i>. The pieces were odd and incomplete, missing the tail among other things, and they were taken to be from a crustacean, an outsized relative of the woodlouse. They went into the collections of what is now the Natural History Museum in London, where they have stayed ever since.</p>
+  <p>This year a team led by Richard Howard, the museum’s curator of fossil arthropods, with Russell Garwood of the University of Manchester, Greg Edgecombe of the museum and David Legg, published a full revision in the journal <i>Palaeontology</i>. Their conclusion: it is a scorpion, roughly a metre long, which would make it the largest scorpion known. The paper came out in June, and a fresh round of coverage this month has brought it back into view.</p>
+
+  <h3>How a woodlouse became a scorpion</h3>
+  <ol class="timeline">
+    <li><b>1871</b>First described from fragments and treated as a giant crustacean, similar to a woodlouse.</li>
+    <li><b>1980s</b>Re-described as a gigantic scorpion, but with few illustrations, so the case stayed unsettled.</li>
+    <li><b>Recent years</b>Better-preserved scorpion fossils from the same era are described elsewhere, showing what early scorpion anatomy looked like.</li>
+    <li class="hl"><b>2026</b>Howard and colleagues combine material from several collections, image it with modern methods, and match it against those new species. It is a scorpion.</li>
+  </ol>
+  <p>The press releases don’t list the exact features that settled it, only that the comparison revealed anatomy specific to scorpions. That is a common story in palaeontology: a puzzling fossil can wait decades for a better-preserved relative to make it readable. As Howard put it, specimens collected over a century ago can still hold entirely new insights.</p>
+
+  <h3>How big</h3>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 168" role="img" aria-label="Size to scale. A bar one metre long for the estimated length of Praearcturus gigas. Below it, a bar 16 centimetres long for one of its pincers, and a bar about 15 centimetres long for a typical phone.">
+        <g font-size="12.5">
+          <text x="8" y="16" class="svg-ink" font-weight="700">Drawn to scale</text>
+          <rect x="10" y="28" width="320" height="22" rx="4" class="svg-c"/>
+          <text x="10" y="68" class="svg-ink">Whole animal, estimated: about 1 m</text>
+          <rect x="10" y="84" width="51" height="18" rx="4" class="svg-c" opacity=".55"/>
+          <text x="70" y="98" class="svg-ink">One pincer: over 16 cm</text>
+          <rect x="10" y="114" width="48" height="18" rx="4" class="svg-muted" opacity=".6"/>
+          <text x="70" y="128" class="svg-ink">A phone: about 15 cm</text>
+          <text x="8" y="158" class="svg-muted" font-size="11">Length estimated from incomplete fossils.</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>The museum notes that one pincer is about the size of today’s largest scorpion.</figcaption>
+  </figure>
+  <p>The length is an estimate. The fossils are fragments, and the team worked it out by comparing them with other fossil scorpions and with the other animals of the time, so treat “about a metre” as a careful reconstruction rather than a measured body. It is also not to be confused with the sea scorpions, or eurypterids, a separate and larger group of the same era that were not true scorpions at all.</p>
+
+  <h3>Why the timing matters</h3>
+  <p>The usual explanation for giant arthropods points to the Carboniferous, when forests pushed oxygen levels high and dragonfly-like insects and huge millipedes thrived. <i>Praearcturus</i> lived at least 50 million years before those giants, and before trees existed, so that explanation doesn’t apply. The authors instead suggest that a lack of competition from other large predators may have let it grow so big. That is a suggestion, not a finding.</p>
+  <p>There is a second open question: whether it lived partly in water. Some specimens show flap-like structures on the abdomen that resemble those of lobsters, and scorpions are unusually common in rocks of this age, which fits animals living in or near fresh water, where fossils form more easily. Edgecombe raised the possibility that it was from a lineage that went back to the water after its ancestors had moved onto land. The team calls this tentative, and the evidence is circumstantial.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Praearcturus gigas, first described in 1871 as a giant crustacean, was confirmed in 2026 as a scorpion about a metre long with pincers over 16 cm, the largest scorpion known.</li>
+      <li>It lived about 415 million years ago in the Early Devonian, on floodplains in what is now England and Wales, before the first trees and long before the oxygen-rich Carboniferous giants.</li>
+      <li>The size is an estimate from fragments; a partly aquatic lifestyle and low competition as the reason for its size are suggestions from the authors, not settled results.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.manchester.ac.uk/about/news/worlds-largest-scorpion-revealed-from-415-million-year-old-fossils/">World’s largest scorpion revealed from 415-million-year-old fossils</a>
+    <span class="by">University of Manchester, June 3, 2026</span>
+    <p>The 1871 misidentification, the size estimate, the case for a partly aquatic lifestyle, and comments from Howard, Garwood and Edgecombe.</p>
+    <p class="more">The paper is “A revision of <i>Praearcturus gigas</i>: a giant scorpion from the Lower Devonian (Lochkovian) of Britain”, <i>Palaeontology</i> 69(3), 2026 (<a href="https://doi.org/10.1111/pala.70064">doi:10.1111/pala.70064</a>). ScienceDaily’s December summary is <a href="https://www.sciencedaily.com/releases/2026/12/261214203434.htm">here</a>.</p>
+  </div>
+</article>
+
+<!--FOOT:START--><footer class="edfoot"><a href="../editions/2026-12-27.html">Previous: Day 26</a><a href="../archive.html">All editions</a></footer><!--FOOT:END-->
+</main>
+<script>
+(function () {
+  "use strict";
+  var el = function (id) { return document.getElementById(id); };
+  var root = el("vqe");
+  if (!root) return;
+  var NS = "http://www.w3.org/2000/svg";
+  function node(tag, attrs, text) {
+    var n = document.createElementNS(NS, tag);
+    for (var a in attrs) n.setAttribute(a, attrs[a]);
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  /* H = A*Z + B*X, ansatz Ry(theta)|0>: <Z> = cos t, <X> = sin t. Illustrative. */
+  var A = 0.6, B = 0.8, LR = 0.6;
+  var X0 = 36, X1 = 330, Y0 = 20, Y1 = 160;
+  var shots = 1000, steps = 0, last = null;
+  function exact(t) { return A * Math.cos(t) + B * Math.sin(t); }
+  function gauss() {
+    var u = 1 - Math.random(), v = Math.random();
+    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+  }
+  /* sample each Pauli term with `shots` shots (normal approximation to the binomial) */
+  function term(mean) {
+    var p = (1 + mean) / 2;
+    var k = shots * p + Math.sqrt(shots * p * (1 - p)) * gauss();
+    k = Math.min(shots, Math.max(0, Math.round(k)));
+    return 2 * k / shots - 1;
+  }
+  function estimate(t) { return A * term(Math.cos(t)) + B * term(Math.sin(t)); }
+  function sigma(t) {
+    var z = Math.cos(t), x = Math.sin(t);
+    return Math.sqrt((A * A * (1 - z * z) + B * B * (1 - x * x)) / shots);
+  }
+  function px(deg) { return X0 + deg / 360 * (X1 - X0); }
+  function py(e) { return Y0 + (1.15 - e) / 2.3 * (Y1 - Y0); }
+  function rad(deg) { return deg * Math.PI / 180; }
+  var minDeg = (Math.atan2(-B, -A) * 180 / Math.PI + 360) % 360;
+  function draw() {
+    var deg = +el("vqe-t").value, t = rad(deg), svg = el("vqe-svg");
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    svg.appendChild(node("text", { x: 8, y: 12, "font-size": 11, "class": "svg-muted" }, "energy"));
+    [1, 0, -1].forEach(function (e) {
+      svg.appendChild(node("line", { x1: X0, y1: py(e), x2: X1, y2: py(e), "class": "svg-stroke-rule", "stroke-width": 1 }));
+      svg.appendChild(node("text", { x: X0 - 6, y: py(e) + 4, "font-size": 11, "text-anchor": "end", "class": "svg-muted" }, (e < 0 ? "−" : "") + Math.abs(e)));
+    });
+    var d = "";
+    for (var g = 0; g <= 360; g += 4) d += (g ? " L" : "M") + px(g).toFixed(1) + " " + py(exact(rad(g))).toFixed(1);
+    svg.appendChild(node("path", { d: d, fill: "none", "class": "svg-stroke-muted", "stroke-width": 2 }));
+    svg.appendChild(node("text", { x: px(minDeg), y: py(-1) + 16, "font-size": 11, "text-anchor": "middle", "class": "svg-ink" }, "ground state −1"));
+    var est = estimate(t), s = sigma(t);
+    last = est;
+    var xc = px(deg);
+    svg.appendChild(node("line", { x1: xc, y1: py(est + s), x2: xc, y2: py(est - s), "class": "svg-stroke-c", "stroke-width": 2.4 }));
+    svg.appendChild(node("circle", { cx: xc, cy: py(est), r: 6, "class": "svg-c" }));
+    [0, 90, 180, 270, 360].forEach(function (g) {
+      svg.appendChild(node("text", { x: px(g), y: 192, "font-size": 11, "text-anchor": g === 0 ? "start" : (g === 360 ? "end" : "middle"), "class": "svg-muted" }, g + "°"));
+    });
+    svg.appendChild(node("text", { x: X1, y: 12, "font-size": 11, "text-anchor": "end", "class": "svg-muted" }, "dial θ →"));
+    el("vqe-title").textContent = "θ = " + deg + "°: estimated energy " + est.toFixed(3).replace("-", "−") + " ± " + s.toFixed(3);
+    var gap = exact(t) + 1, note;
+    if (gap < 0.01) note = "Essentially at the ground state. The true energy here is " + exact(t).toFixed(3).replace("-", "−") + "; what you see is shot noise.";
+    else if (gap < 0.15) note = "Close. Near the bottom the slope is small, so noise in the estimate matters more.";
+    else note = "Above the ground state by " + gap.toFixed(2) + ". Every trial state is, which is the variational principle at work.";
+    if (steps) note += " Optimiser steps so far: " + steps + ".";
+    el("vqe-note").textContent = note;
+    el("vqe-t").setAttribute("aria-valuetext", deg + " degrees, energy about " + est.toFixed(2));
+  }
+  function step() {
+    var deg = +el("vqe-t").value, t = rad(deg);
+    /* parameter-shift rule: dE/dt = [E(t + pi/2) - E(t - pi/2)] / 2, each estimated with noise */
+    var grad = (estimate(t + Math.PI / 2) - estimate(t - Math.PI / 2)) / 2;
+    var nd = ((deg - LR * grad * 180 / Math.PI) % 360 + 360) % 360;
+    el("vqe-t").value = Math.round(nd);
+    steps++;
+    draw();
+  }
+  el("vqe-t").addEventListener("input", function () { steps = 0; draw(); });
+  el("vqe-step").addEventListener("click", step);
+  el("vqe-run").addEventListener("click", function () { for (var i = 0; i < 10; i++) step(); });
+  el("vqe-reset").addEventListener("click", function () { el("vqe-t").value = 40; steps = 0; draw(); });
+  var sb = root.querySelectorAll("button[data-shots]");
+  Array.prototype.forEach.call(sb, function (b) {
+    b.addEventListener("click", function () {
+      shots = +b.getAttribute("data-shots");
+      Array.prototype.forEach.call(sb, function (o) { o.classList.toggle("solid", o === b); o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      draw();
+    });
+    b.setAttribute("aria-pressed", b.classList.contains("solid") ? "true" : "false");
+  });
+  draw();
+})();
+</script>
+</body>
+</html>
