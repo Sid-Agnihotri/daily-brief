@@ -2645,6 +2645,96 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "day": 28,
+      "mode": "news",
+      "title": "Day 28: a decoder for vanishing atoms, Gemini told not to break codes, an anemone with a ring of neurons",
+      "file": "editions/2026-12-29.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "Atoms keep vanishing from neutral-atom quantum computers, and a new decoder from Carnegie Mellon and QuEra copes with it far better",
+          "takeaways": [
+            "Atom loss caused more than 40% of physical errors in earlier neutral-atom surface-code experiments, and it is hard to decode because you learn which atom went missing but not when.",
+            "BMPE adds one rule to belief propagation, that each atom can be lost at most once, then hands the sharpened probabilities to an ordinary matching decoder; it needs no training data.",
+            "In simulations it cut logical error rates by 18.7 times on memory and 78.1 times on repeated CNOTs against Envelope-Matching when loss was the only error, and ran in under a millisecond per round; it hasn’t run on hardware."
+          ],
+          "sources": [
+            {
+              "title": "Error-correction method cuts impact of atom loss in quantum computing simulations",
+              "by": "Matt Swayne, The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/"
+            },
+            {
+              "title": "Belief-Matching with Pauli Envelopes for Atom-Loss Decoding on Surface Codes",
+              "by": "Pengyu Liu, Steve Yueran Cao, Umut A. Acar and Yunong Shi, arXiv",
+              "url": "https://arxiv.org/abs/2612.40386"
+            },
+            {
+              "title": "Low-overhead surface code with delayed atom-loss detection via Pauli envelope",
+              "by": "Pengyu Liu and others, arXiv",
+              "url": "https://arxiv.org/abs/2603.04156"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "Google tells Gemini not to help break widely used cryptography, joining Anthropic and OpenAI in a month that started with the labs finding cracks",
+          "takeaways": [
+            "On December 27, Google DeepMind banned using its models to weaken widely used cryptography and began rolling out safeguards on Gemini 4 Carbon and Neon, matching rules Anthropic and OpenAI adopted earlier in December.",
+            "The ban covers breaking schemes, weakening their hardness assumptions and narrowing complexity-class gaps that matter for cryptography; defensive work, textbook study and proof checking stay allowed.",
+            "The guardrails are AI classifiers with unpublished error rates; Google admits they will sometimes refuse honest requests, and they do nothing about open-weight models run privately."
+          ],
+          "sources": [
+            {
+              "title": "Dedicated cryptanalysis safeguards for Gemini",
+              "by": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+              "by": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/"
+            },
+            {
+              "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+              "by": "Anthropic and OpenAI",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "The textbook animal with no brain has a dense ring of neurons around its mouth, and it seems to help it swallow",
+          "takeaways": [
+            "The starlet sea anemone, usually described as having only a diffuse nerve net, has a ring of enlarged, tightly clustered neurons around its mouth, seen by looking straight into it.",
+            "Two ring cell types lack sensory receptors but carry receptors for excitatory, inhibitory and modulating signals, the profile of interneurons that do processing.",
+            "The anemone has 40 GABA-A-like receptor genes; knocking out one left grabbing food normal but delayed swallowing, a hint the ring helps coordinate feeding."
+          ],
+          "sources": [
+            {
+              "title": "“Brainless” sea anemone reveals unexpected neural complexity around its mouth",
+              "by": "Stowers Institute for Medical Research, via EurekAlert!",
+              "url": "https://www.eurekalert.org/news-releases/1156947"
+            },
+            {
+              "title": "Research paper on the oral nerve ring of Nematostella vectensis",
+              "by": "Ruohan Zhong, Matt Gibson and others, Nature Communications",
+              "url": "https://doi.org/10.1038/s41467-026-79343-6"
+            },
+            {
+              "title": "Sea anemone neurons form a ring that may process information",
+              "by": "Biocompare",
+              "url": "https://www.biocompare.com/Life-Science-News/630052-Sea-Anemone-Neurons-Form-a-Ring-That-May-Process-Information/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
