@@ -2735,6 +2735,98 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "day": 29,
+      "mode": "learn",
+      "title": "Day 29: how to test a quantum claim, models that use a slice of themselves, a cancer that swims between catfish",
+      "file": "editions/2026-12-30.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "advantage",
+          "anchor": "quantum",
+          "title": "A quantum advantage claim is a hypothesis: it needs an answer you can check and a win over the best classical method, and many claims have lost the rematch",
+          "takeaways": [
+            "Quantum advantage needs two things, in IBM and Pasqal’s 2025 framework: an output whose correctness can be validated, and a clear edge in efficiency, cost or accuracy over the best classical methods.",
+            "Claims are tested by classical counter-attack: Google’s 2019 sampling task, billed at 10,000 years, was run in 86.4 seconds on GPUs by 2024, and IBM’s 2023 127-qubit experiment was matched in seconds on a laptop.",
+            "Treat each claim as a falsifiable hypothesis: ask how the answer was checked, which classical methods it beat, and whether runtimes were extrapolated; the open Quantum Advantage Tracker exists to run that contest in public."
+          ],
+          "sources": [
+            {
+              "title": "A framework for quantum advantage",
+              "by": "O. Lanes, J. M. Gambetta, A. Dauphin and others, IBM Quantum and Pasqal",
+              "url": "https://arxiv.org/pdf/2506.20658v2"
+            },
+            {
+              "title": "Quantum advantage: a tensor network perspective",
+              "by": "Augustine Kshetrimayum, Saeed S. Jahromi, Sukhbinder Singh, Román Orús",
+              "url": "https://arxiv.org/html/2603.18825v1"
+            },
+            {
+              "title": "Quantum Advantage Tracker update",
+              "by": "Jay Gambetta and Robert Davis, IBM Quantum",
+              "url": "https://www.ibm.com/quantum/blog/quantum-advantage-tracker"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "moe",
+          "anchor": "ai",
+          "title": "Mixture-of-experts models hold hundreds of billions of parameters but send each token through only a few small expert networks, so size and cost come apart",
+          "takeaways": [
+            "A mixture-of-experts layer swaps a transformer’s single feed-forward block for many expert blocks plus a small router that sends each token to only the top k, so total parameters and the compute per token come apart.",
+            "Mixtral 8x7B has 47B parameters but uses about 13B per token with two of eight experts; DeepSeek-V3 has 671B and uses 37B, picking 8 of 256 routed experts plus one shared expert.",
+            "The costs are keeping experts evenly loaded, with an auxiliary loss or DeepSeek’s routing bias, and memory: every expert must sit in GPU memory even though few run, so MoE saves compute, not VRAM."
+          ],
+          "sources": [
+            {
+              "title": "Mixture of experts explained",
+              "by": "Omar Sanseviero, Lewis Tunstall, Philipp Schmid and others, Hugging Face",
+              "url": "https://huggingface.co/blog/moe"
+            },
+            {
+              "title": "Mixtral of experts",
+              "by": "Mistral AI",
+              "url": "https://arxiv.org/abs/2401.04088"
+            },
+            {
+              "title": "DeepSeek-V3 technical report",
+              "by": "DeepSeek-AI",
+              "url": "https://arxiv.org/html/2412.19437v1"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "The black spots on catfish in a lake on the Vermont–Quebec border are a cancer that passes from fish to fish, the first contagious cancer found in a fish",
+          "takeaways": [
+            "Black skin tumours on brown bullhead catfish in Lake Memphremagog, on the Vermont–Quebec border, are a melanoma that passes from fish to fish, reported in Nature in July 2026.",
+            "The proof is genetic: tumours from different fish share hundreds of thousands of variants that their hosts lack, so they descend from one cancer lineage rather than arising anew in each fish.",
+            "It is the first transmissible cancer found in a fish or in fresh water; how it spreads, how old it is and what role arsenic plays are open questions, and it poses no known risk to people."
+          ],
+          "sources": [
+            {
+              "title": "More like parasites than tumors: Vermont scientists discover transmissible cancer in catfish",
+              "by": "Joshua Brown, University of Vermont",
+              "url": "https://www.uvm.edu/uvmnews/news/more-parasites-tumors-vermont-scientists-discover-transmissible-cancer-catfish"
+            },
+            {
+              "title": "Brown bullhead catfish melanoma represents a novel transmissible cancer",
+              "by": "Curd, Hart and others, Nature",
+              "url": "https://doi.org/10.1038/s41586-026-10828-6"
+            },
+            {
+              "title": "A bizarre contagious cancer is spreading from fish to fish",
+              "by": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
