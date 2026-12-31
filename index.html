@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Day 29, December 30 – Daily Brief</title>
-<meta name="description" content="Learn day: how claims of quantum advantage are tested and why so many have been beaten by ordinary computers, how mixture-of-experts models use only a slice of their parameters for each token, and a cancer that spreads between catfish in a New England lake.">
+<title>Day 30, December 31 – Daily Brief</title>
+<meta name="description" content="News day: Hong Kong switches on a 150 km quantum-keyed network, Washington names the elliptic curves to retire early, an attacker copies Gemini 4 code over Christmas, and zombie-ant corpses turn out to hang on for at least ten months.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -16,439 +16,350 @@
 <!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="./"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="archive.html">Archive</a><a href="learned.html">Learned</a></nav><!--NAV:END-->
 <main>
 <header class="masthead">
-  <p class="dateline">Wednesday, December 30, 2026</p>
-  <h1>Day 29: how to test a quantum claim, models that use a slice of themselves, a cancer that swims between catfish</h1>
-  <p class="lede">A learn day, and the last stop on both lines. The quantum line ends with the question every headline raises: what it takes to show a quantum computer beat every classical method, and why ordinary computers keep winning the rematch. The AI line ends with mixture of experts, the design that lets a model hold hundreds of billions of parameters but run only a slice of them for each token, with a router you can try yourself. And in the wildcard, the black spots on catfish in a lake on the Vermont–Quebec border turn out to be a cancer that passes from fish to fish.</p>
-  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.43%"></i><i class="dot done" style="left:16.19%"></i><i class="dot done" style="left:22.95%"></i><i class="dot done" style="left:29.71%"></i><i class="dot done" style="left:36.48%"></i><i class="dot done" style="left:43.24%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:56.76%"></i><i class="dot done" style="left:63.52%"></i><i class="dot done" style="left:70.29%"></i><i class="dot done" style="left:77.05%"></i><i class="dot done" style="left:83.81%"></i><i class="dot done" style="left:90.57%"></i><i class="dot done today" style="left:97.33%"></i></span><span class="count">15/15</span></a><a class="row" href="learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="51.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot done" style="left:17.23%"></i><i class="dot next" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">3/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.43%"></i><i class="dot done" style="left:16.19%"></i><i class="dot done" style="left:22.95%"></i><i class="dot done" style="left:29.71%"></i><i class="dot done" style="left:36.48%"></i><i class="dot done" style="left:43.24%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:56.76%"></i><i class="dot done" style="left:63.52%"></i><i class="dot done" style="left:70.29%"></i><i class="dot done" style="left:77.05%"></i><i class="dot done" style="left:83.81%"></i><i class="dot done" style="left:90.57%"></i><i class="dot done today" style="left:97.33%"></i></span><span class="count">15/15</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">29 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+  <p class="dateline">Thursday, December 31, 2026</p>
+  <h1>Day 30: a quantum-keyed network across Hong Kong, the curves Washington wants retired, Gemini code stolen over Christmas, zombie ants that hang on</h1>
+  <p class="lede">The last news day of the year, and the software engineering extra is back. On the quantum line, Hong Kong Polytechnic University switched on a 150 km network that hands out encryption keys using single particles of light; slide the eavesdropper in the simulation and watch the errors give her away. For software engineering, the US government named the cryptography it wants gone first, and the list includes P-256 and Ed25519, two curves almost every web app relies on. On the AI line, Google said an attacker used an employee’s credential to copy code from two Gemini 4 models over Christmas. And in Borneo, ants killed by the fungus behind <i>The Last of Us</i> stay clamped to their leaves for at least ten months.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.43%"></i><i class="dot done" style="left:16.19%"></i><i class="dot done" style="left:22.95%"></i><i class="dot done" style="left:29.71%"></i><i class="dot done" style="left:36.48%"></i><i class="dot done" style="left:43.24%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:56.76%"></i><i class="dot done" style="left:63.52%"></i><i class="dot done" style="left:70.29%"></i><i class="dot done" style="left:77.05%"></i><i class="dot done" style="left:83.81%"></i><i class="dot done" style="left:90.57%"></i><i class="dot done" style="left:97.33%"></i></span><span class="count">15/15</span></a><a class="row" href="#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="51.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot done" style="left:17.23%"></i><i class="dot next" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">3/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.43%"></i><i class="dot done" style="left:16.19%"></i><i class="dot done" style="left:22.95%"></i><i class="dot done" style="left:29.71%"></i><i class="dot done" style="left:36.48%"></i><i class="dot done" style="left:43.24%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:56.76%"></i><i class="dot done" style="left:63.52%"></i><i class="dot done" style="left:70.29%"></i><i class="dot done" style="left:77.05%"></i><i class="dot done" style="left:83.81%"></i><i class="dot done" style="left:90.57%"></i><i class="dot done" style="left:97.33%"></i></span><span class="count">15/15</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">30 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
 </header>
 
 <!-- ============================ QUANTUM ============================ -->
 <article class="story" id="quantum" data-track="quantum">
-  <p class="kicker">Quantum computing, stop 15 of 15</p>
-  <h2>A quantum advantage claim is a hypothesis: it needs an answer you can check and a win over the best classical method, and many claims have lost the rematch</h2>
-  <p class="dek">Every few months a lab says its quantum computer did in minutes what a supercomputer would need millennia for. Often, within a year, someone does it on GPUs. Here is how the contest works and how to read the next headline.</p>
+  <p class="kicker">Quantum computing news</p>
+  <h2>Hong Kong switches on a 150 km network that hands out encryption keys with single particles of light</h2>
+  <p class="dek">Hong Kong Polytechnic University says its chip-based network, built with two local telecom firms, is the first of its kind tested over more than 150 km of ordinary commercial fibre. It runs quantum key distribution alongside today’s encryption, not instead of it. The university hasn’t published key rates yet.</p>
 
-  <p>Fourteen stops have built up what a quantum computer is and what it might be good for. Stop 13 said its natural job is simulating nature; Monday’s VQE stop showed how hard it is to get a trustworthy answer out of today’s noisy hardware. This stop asks the question underneath both: how would anyone know a quantum computer had actually done something no classical computer can?</p>
-  <p>Today’s guide is “A framework for quantum advantage”, a June 2025 paper by researchers at IBM Quantum and the neutral-atom company Pasqal, with O. Lanes as first author. It is written by a company with a stake in the answer, so I check its framing against an independent review, Román Orús and colleagues’ March 2026 survey of classical rebuttals, “Quantum advantage: a tensor network perspective”.</p>
+  <p>Most of this year’s quantum news has been about computers. This story is about the other half of the field: using quantum physics to protect a secret rather than to break one. The Shor’s algorithm stop explained why a big enough quantum computer would break the public-key cryptography the internet runs on. One response is new maths that quantum computers can’t crack, post-quantum cryptography, which today’s software engineering story is all about. The other response is to stop relying on maths for the key exchange at all, and let physics do it. That is <em>quantum key distribution</em>, or QKD.</p>
 
-  <h3>Two tests, both required</h3>
-  <p>The paper offers a definition meant to work for any kind of hardware. A quantum computer shows advantage on a task when two things are true:</p>
-  <ul>
-    <li><b>Validation.</b> The correctness of the output can be rigorously checked.</li>
-    <li><b>Quantum separation.</b> The quantum run beats what classical computation alone can do, in efficiency, cost or accuracy.</li>
-  </ul>
-  <p>The tension is that the second test makes the first harder. If a classical computer can’t produce the answer, it usually can’t check it either. And “classical computation alone” is a moving target: it means the best method anyone has, including ones not yet invented.</p>
+  <h3>What was announced</h3>
+  <p>On December 29, the Research Institute for Quantum Technology at Hong Kong Polytechnic University (PolyU), led by Liu Ai-Qun, announced a chip-based QKD network spanning eastern and western Hong Kong. It was built with China Mobile Hong Kong and Hong Kong Broadband Network, and runs over existing commercial fibre with no new cables. It has five central access points, including PolyU’s Hung Hom campus, two data centres in Tseung Kwan O and one in Tuen Mun.</p>
+  <p>PolyU calls it the world’s first chip-based QKD network with a tested distance of more than 150 km in a real commercial fibre environment. Its quantum chips run at a 6.7 GHz clock rate. It follows a 55 km trial across the city that the team finished in November 2025. The network is now in a deployment and testing phase, and the team says it is in talks with banks, telecom operators and infrastructure companies.</p>
 
-  <figure>
+  <h3>How QKD works</h3>
+  <p>The release doesn’t say which QKD protocol the network uses, so here is the textbook one, BB84, which shows the idea. It uses three things from the early stops. A photon’s polarisation is a qubit. You can prepare it in one of two <em>bases</em>, straight (horizontal or vertical) or diagonal, which is the Hadamard gate’s change of viewpoint. And measuring in the wrong basis gives a coin-flip answer and wrecks the original state.</p>
+  <p>Alice sends a stream of photons, each carrying a random bit in a randomly chosen basis. Bob measures each one in a basis he also picks at random. Afterwards they compare, over an ordinary channel, which <em>bases</em> they used, never the bits. They throw away the photons where the bases differed, about half, and keep the rest as a shared secret key.</p>
+  <p>Now add an eavesdropper, Eve. To learn a bit she has to measure the photon, and she doesn’t know the basis either. Whenever she guesses wrong, she disturbs it, and Bob’s answer becomes random. Alice and Bob sacrifice a sample of their key and compare it openly. If too many bits disagree, someone was listening, and they throw the key away. Try it.</p>
+
+  <figure id="qkd">
     <div class="fig">
-      <svg viewBox="0 0 340 262" role="img" aria-label="A two by two grid. The horizontal axis asks whether the output is validated, no or yes. The vertical axis asks whether it beats the best classical method, no or yes. Not validated and not beyond classical: a demo. Validated but not beyond classical: a good check, not advantage, where small VQE runs sit. Beyond classical but not validated: an unverified claim, where many sampling claims started. Both: advantage, which the authors say still needs repeated demonstrations.">
-        <g font-size="12">
-          <text x="200" y="14" text-anchor="middle" class="svg-ink" font-weight="700">Is the output validated?</text>
-          <text x="130" y="32" text-anchor="middle" class="svg-muted">no</text>
-          <text x="265" y="32" text-anchor="middle" class="svg-muted">yes</text>
-          <text x="14" y="140" class="svg-ink" font-weight="700" transform="rotate(-90 14 140)" text-anchor="middle">Beats best classical?</text>
-          <text x="44" y="94" text-anchor="middle" class="svg-muted">yes</text>
-          <text x="44" y="194" text-anchor="middle" class="svg-muted">no</text>
-          <rect x="62" y="40" width="134" height="100" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.4" stroke-dasharray="4 3"/>
-          <rect x="200" y="40" width="134" height="100" rx="8" class="svg-c" opacity=".16"/>
-          <rect x="200" y="40" width="134" height="100" rx="8" fill="none" class="svg-stroke-c" stroke-width="2"/>
-          <rect x="62" y="144" width="134" height="100" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.4"/>
-          <rect x="200" y="144" width="134" height="100" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.4"/>
-          <text x="129" y="66" text-anchor="middle" class="svg-ink" font-weight="700">Unverified claim</text>
-          <text x="129" y="88" text-anchor="middle" class="svg-muted" font-size="11">where many sampling</text>
-          <text x="129" y="102" text-anchor="middle" class="svg-muted" font-size="11">claims started, and</text>
-          <text x="129" y="116" text-anchor="middle" class="svg-muted" font-size="11">where rebuttals aim</text>
-          <text x="267" y="66" text-anchor="middle" class="svg-ink" font-weight="700">Advantage</text>
-          <text x="267" y="88" text-anchor="middle" class="svg-ink" font-size="11">checked answer and</text>
-          <text x="267" y="102" text-anchor="middle" class="svg-ink" font-size="11">a lasting lead; built</text>
-          <text x="267" y="116" text-anchor="middle" class="svg-ink" font-size="11">up claim by claim</text>
-          <text x="129" y="170" text-anchor="middle" class="svg-ink" font-weight="700">Demo</text>
-          <text x="129" y="192" text-anchor="middle" class="svg-muted" font-size="11">shows the hardware</text>
-          <text x="129" y="206" text-anchor="middle" class="svg-muted" font-size="11">runs, nothing more</text>
-          <text x="267" y="170" text-anchor="middle" class="svg-ink" font-weight="700">Good check</text>
-          <text x="267" y="192" text-anchor="middle" class="svg-muted" font-size="11">small runs with a known</text>
-          <text x="267" y="206" text-anchor="middle" class="svg-muted" font-size="11">answer, like Monday’s</text>
-          <text x="267" y="220" text-anchor="middle" class="svg-muted" font-size="11">two-qubit VQE</text>
-          <text x="62" y="258" class="svg-muted" font-size="11">After the two criteria in Lanes and colleagues (2025).</text>
-        </g>
-      </svg>
+      <label class="readout" for="qkd-eve">Share of photons Eve intercepts: <b id="qkd-evev">0%</b></label>
+      <input type="range" id="qkd-eve" min="0" max="100" step="10" value="0" aria-describedby="qkd-note">
+      <div class="controls" style="margin-top:8px">
+        <button class="btn solid" id="qkd-run" type="button">Send 400 photons</button>
+      </div>
+      <div class="bars" style="margin-top:10px">
+        <div class="bar"><span>Kept</span><span class="track"><span class="fill" style="display:block" id="qkd-k"></span></span><span class="val" id="qkd-kv"></span></div>
+        <div class="bar"><span>Errors</span><span class="track"><span class="fill" style="display:block" id="qkd-e"></span></span><span class="val" id="qkd-ev"></span></div>
+      </div>
+      <p class="readout" id="qkd-note" aria-live="polite" style="margin:8px 0 0;min-height:3em"></p>
     </div>
-    <figcaption>Most experiments sit in three of the four boxes. The top right is the one headlines claim.</figcaption>
+    <figcaption>A BB84 simulation with perfect hardware, run in your browser. “Kept” is the share of photons where Alice and Bob happened to pick the same basis; “Errors” is the share of kept bits that disagree. Intercepting every photon gives about 25% errors. An alarm threshold of 11% is a common textbook figure; real systems also see errors from noise and must budget for them.</figcaption>
   </figure>
 
-  <h3>Ways to check an answer you can’t compute</h3>
-  <p>The paper sorts the ways out of that bind into a few families, and each connects to an earlier stop:</p>
+  <p>The security doesn’t come from a problem being hard to solve, so no future computer, quantum or AI-assisted, can go back and break a key that was exchanged this way. That is QKD’s appeal, and why PolyU pitches it at banks: the Hong Kong Monetary Authority has set a goal of quantum-safe readiness across the banking sector by 2030.</p>
+
+  <h3>Why it runs alongside ordinary encryption</h3>
+  <p>PolyU describes a hybrid: QKD, post-quantum cryptography and conventional encryption running together on the same fibre. The university’s release names the conventional layer as AES; a China Daily report of the press conference says RSA. Either way, the design means an attacker would need to defeat all the layers. Liu’s argument is that post-quantum cryptography can be rolled out with software and hardware upgrades but rests on maths that future algorithms or AI might weaken, so a physics-based layer complements it.</p>
+
   <table class="compare">
-    <thead><tr><th>Route</th><th>How it checks</th></tr></thead>
+    <thead><tr><th></th><th>Post-quantum cryptography</th><th>Quantum key distribution</th></tr></thead>
     <tbody>
-      <tr><td>Easy to check, hard to find</td><td>Some answers are quick to verify classically. Shor’s algorithm (stop 9) is the classic: finding factors is hard, multiplying them back is trivial.</td></tr>
-      <tr><td>Rank by energy</td><td>For ground states, lower energy is better, so two answers can be compared without knowing the true one: Monday’s variational principle. Shot noise can push an estimate below the truth, which muddies the ranking.</td></tr>
-      <tr><td>Error bars on every step</td><td>Show each operation was accurate, through fault tolerance (stop 12), error detection with post-selection, or error mitigation with proven bounds.</td></tr>
-      <tr><td>Cross-checks</td><td>Run on several machines with different noise, or against several classical methods. Builds trust, but isn’t proof.</td></tr>
+      <tr><td>Rests on</td><td>Maths problems believed hard</td><td>Physics of measurement</td></tr>
+      <tr><td>Deploys as</td><td>A software update</td><td>New hardware on each link</td></tr>
+      <tr><td>Reach</td><td>Anywhere the internet goes</td><td>Point to point; loss grows with fibre length</td></tr>
+      <tr><td>Weak spot</td><td>A new attack on the maths</td><td>Flawed hardware; still needs an authenticated channel</td></tr>
     </tbody>
   </table>
-  <p>The paper also rules some things out. Plain random circuit sampling, the task behind the most famous claim, is in its view not yet verifiable. And it says several published advantage claims remain unsubstantiated because their computations were never certified as accurate.</p>
 
-  <h3>The rematch: how claims get beaten</h3>
-  <p>The second test is where the fighting happens. No one has proven that a large, unconditional quantum speedup exists for these tasks; claims rest on the best classical algorithms known at the time. So classical researchers attack, and they have a strong weapon. Tensor networks, which describe a quantum state by how much entanglement crosses each cut, are cheap when entanglement is limited. Noise helps them too: a device whose output is only slightly better than random is easier to imitate. The Orús review estimates that at 0.1% fidelity, the classical cost of matching the device drops by roughly a factor of 1,000.</p>
-
-  <ol class="timeline">
-    <li><b>2019</b>Google’s 53-qubit Sycamore samples a random circuit a million times in about 200 seconds. Google estimates 10,000 years for a classical supercomputer. Its measured fidelity is about 0.2%.</li>
-    <li><b>2019 to 2023</b>A string of classical attacks cut that estimate: about 195 days on the Summit supercomputer, then days on GPUs, then hours, though each with caveats about matching the exact task.</li>
-    <li><b>2023</b>IBM runs a 127-qubit spin simulation on its Eagle chip, presented as useful work beyond brute-force simulation. Several groups soon reproduce it classically; one belief-propagation method matched it in under ten seconds on a laptop.</li>
-    <li class="hl"><b>2024</b>Three million samples of Google’s 2019 task in 86.4 seconds on 1,432 GPUs, at similar fidelity. The review calls it widely regarded as the first strong classical refutation.</li>
-    <li><b>2025</b>D-Wave claims its annealer simulates magnets beyond classical reach, and a belief-propagation method beats it on the tested cases. Google’s Quantum Echoes run on 103 qubits; the review estimates about 3.2 years per 65-qubit circuit on the Frontier supercomputer, against about 2 hours on the chip.</li>
-  </ol>
-  <p>The point is not that the quantum results were fake. The chips really did those runs. What failed was the second test: the estimated classical cost was too high, because nobody had yet found the right shortcut.</p>
-
-  <h3>Running the contest in public</h3>
-  <p>The framework paper asks for standard benchmark problems set with classical experts, published data, and an open leaderboard. In 2025 a group of quantum and classical computing organisations, IBM among them, launched one: the <em>Quantum Advantage Tracker</em>, where teams post candidates and others try to beat them classically.</p>
-  <p>IBM’s February 2026 update shows how fast it moves. BlueQubit ran a “peaked” circuit, one designed so a few outcomes stand out and the answer is easy to check, on a Quantinuum machine in about two hours; the best classical method at the time extrapolated to 3.2 million years. IBM runs with about 5,000 two-qubit gates took under 12 minutes, against an estimated four months classically. By February, new classical methods simulated those instances in an hour down to seconds. IBM framed that as the tracker doing its job. It also shows how thin the margins are.</p>
-  <p>The latest round, in July 2026, came with stronger checks. Qedma, with RIKEN and BlueQubit, ran a 74-qubit simulation whose results two leading classical methods failed to reproduce, and disagreed with each other on. Algorithmiq ran a 56-qubit experiment validated across about five quantum computers with different noise. A University of Chicago team with IBM used error detection to put a rigorous floor on accuracy across 70 logical qubits. These are the companies’ own claims, posted so they can be attacked.</p>
-
-  <h3>How to read the next headline</h3>
-  <ul>
-    <li><b>What was the task?</b> Sampling a random circuit proves a point; it isn’t a job anyone needs done.</li>
-    <li><b>How was the answer checked?</b> If the only check is extrapolation from smaller circuits, the IBM team itself calls that a proxy.</li>
-    <li><b>Which classical method lost?</b> Exact brute force, or the best approximate methods, run by people who build them?</li>
-    <li><b>Is the classical time estimated?</b> “Ten thousand years” is almost always an extrapolation, and extrapolations shrink.</li>
-    <li><b>Has anyone had time to attack it?</b> A claim that survives a year of attempts is worth more than one from last week.</li>
-  </ul>
-  <p>The framework’s authors, writing in mid-2025, expected credible evidence of advantage within two years, and say it won’t be one moment but a run of increasingly robust demonstrations. That is a useful way to hold the whole line: the chips are real, the theory is solid, and the hard part is proving any particular run mattered.</p>
+  <h3>How much to read into it</h3>
+  <p>This is a press release, and the “world’s first” claim is the university’s own. It gives no key rate, the number that decides whether a QKD link is useful, and no loss or error figures. The results are said to be accepted at an academic conference that isn’t named. China Daily reports that long-term stability and reliability still need testing.</p>
+  <p>QKD also has well-known limits. Photons are lost in fibre, so range is limited and long networks usually rely on trusted relay nodes, which become places to attack. Alice and Bob’s comparison channel must itself be authenticated, typically with ordinary cryptography. And real devices can leak in ways the clean protocol doesn’t: several past QKD systems were broken by attacking the detectors, not the physics. That is why the US National Security Agency has long said it doesn’t recommend QKD for national security systems and prefers post-quantum cryptography. PolyU’s network is a real engineering step. Whether it carries real bank traffic is the thing to watch in 2027.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Quantum advantage needs two things, in IBM and Pasqal’s 2025 framework: an output whose correctness can be validated, and a clear edge in efficiency, cost or accuracy over the best classical methods.</li>
-      <li>Claims are tested by classical counter-attack: Google’s 2019 sampling task, billed at 10,000 years, was run in 86.4 seconds on GPUs by 2024, and IBM’s 2023 127-qubit experiment was matched in seconds on a laptop.</li>
-      <li>Treat each claim as a falsifiable hypothesis: ask how the answer was checked, which classical methods it beat, and whether runtimes were extrapolated; the open Quantum Advantage Tracker exists to run that contest in public.</li>
+      <li>On December 29, PolyU and two Hong Kong telecom firms announced a chip-based quantum key distribution network spanning more than 150 km of existing commercial fibre, with five access points, now in deployment and testing.</li>
+      <li>QKD detects eavesdropping because measuring a photon in the wrong basis disturbs it; in textbook BB84, an eavesdropper on every photon pushes the error rate to about 25%.</li>
+      <li>The network runs QKD alongside post-quantum and conventional encryption; no key rates have been published, and QKD still has range, relay-node and hardware weaknesses.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://arxiv.org/pdf/2506.20658v2">A framework for quantum advantage</a>
-    <span class="by">O. Lanes, J. M. Gambetta, A. Dauphin and others, IBM Quantum and Pasqal, June 2025</span>
-    <p>The two criteria, the families of verification, sampling, variational and expectation-value candidates, and the case for treating advantage as a falsifiable, repeated contest with an open leaderboard.</p>
-    <p class="more">The classical side is in <a href="https://arxiv.org/html/2603.18825v1">Quantum advantage: a tensor network perspective</a> (Kshetrimayum, Jahromi, Singh and Orús, March 2026). The tracker’s progress is in IBM’s <a href="https://www.ibm.com/quantum/blog/quantum-advantage-tracker">February 2026 update</a>.</p>
+    <a class="t" href="https://www.miragenews.com/polyu-builds-150-km-quantum-chip-network-to-1800728/">PolyU builds 150-km quantum chip network to counter cyber threats</a>
+    <span class="by">Hong Kong Polytechnic University, via Mirage News, December 2026</span>
+    <p>The university’s release: the network’s reach and access points, the 6.7 GHz chips, the hybrid design, the partners and Liu Ai-Qun’s case for QKD.</p>
+    <p class="more">For the press conference, including the status of reliability testing, see <a href="https://www.chinadailyhk.com/article/644948">China Daily Hong Kong</a>; for a short summary, <a href="https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/">The Quantum Insider</a>.</p>
   </div>
-  <p class="nextstop"><span><b>Line complete:</b> fifteen stops, from one qubit to judging the claims. Quantum stories continue on news days, and now you have the checklist for them.</span></p>
+</article>
+
+<!-- ============================ SYSTEMS ============================ -->
+<article class="story" id="systems" data-track="systems">
+  <p class="kicker">Software engineering news</p>
+  <h2>Washington names the cryptography to retire first, and P-256 and Ed25519, two curves in almost every web app, are on the list</h2>
+  <p class="dek">A December 30 follow-up from the NSA, CISA, NIST and two White House offices says DSA, old Diffie-Hellman groups and pairing-based cryptography need fixing immediately. Most other elliptic curves, the ones under your TLS, passkeys, JWTs and SSH keys, should move to post-quantum replacements on a faster timeline.</p>
+
+  <p>The December 3 edition of this track reported that your TLS handshake was getting a post-quantum key share. Then the month went strange. On December 5, Anthropic and OpenAI said researchers using unreleased models had found weaknesses in the maths behind some public-key cryptography, without saying which. This week the US government filled in the blank, at least in outline. For anyone who ships web apps, this is the first time the list has had names you use every day.</p>
+
+  <h3>What the statement says</h3>
+  <p>The follow-up was issued on Wednesday, December 30, by the NSA, CISA, NIST, the Office of the National Cyber Director and the Office of the Director of National Intelligence. It builds on the December 2 warning, keeps its assessment unchanged and says the move to post-quantum cryptography should now be treated with increased urgency. It sorts the affected algorithms into two tiers.</p>
+
+  <table class="compare">
+    <thead><tr><th>Tier</th><th>Algorithms</th></tr></thead>
+    <tbody>
+      <tr><td>Mitigate immediately</td><td>DSA; deprecated Diffie-Hellman groups such as IKE groups 22, 23 and 24; elliptic-curve pairing-based cryptography</td></tr>
+      <tr><td>Transition quickly</td><td>Prime-field elliptic curves other than P-384 and P-521, naming ECDH and ECDSA on P-256, and Ed25519</td></tr>
+      <tr><td>Not singled out</td><td>RSA, P-384, P-521 (still on NIST’s existing retirement schedule)</td></tr>
+    </tbody>
+  </table>
+
+  <p>Officials told reporters that attacks on the first tier need comparatively few resources, while attacks on the other curves would be much more resource-intensive. So this is not a claim that someone can forge a P-256 signature today. It is a claim that the safety margin has shrunk enough to stop relying on it. The statement gives no dates beyond “immediately”. Mitigation can mean switching to approved cryptography, adding compensating controls or wrapping things in a protective layer. NIST says it has reviewed the research and remains confident in its post-quantum standards.</p>
+
+  <h3>Where these live in your stack</h3>
+  <p>The anatomy-of-a-request stop walked through the TLS handshake. Two kinds of public-key cryptography happen in it: a <em>key exchange</em>, which agrees a fresh secret for the session, and a <em>signature</em>, which proves the certificate is genuine. Elliptic curves do both jobs all over a modern web app.</p>
+
+  <table class="compare">
+    <thead><tr><th>Where</th><th>What usually runs there</th></tr></thead>
+    <tbody>
+      <tr><td>TLS key exchange</td><td>X25519, now often paired with ML-KEM in a hybrid</td></tr>
+      <tr><td>TLS certificates</td><td>ECDSA P-256 or RSA signatures</td></tr>
+      <tr><td>Passkeys (WebAuthn)</td><td>ES256, which is ECDSA on P-256, by default</td></tr>
+      <tr><td>JWTs and API tokens</td><td>ES256 or EdDSA (Ed25519), or RSA and HMAC</td></tr>
+      <tr><td>SSH and Git signing</td><td>Ed25519 keys, the modern default</td></tr>
+    </tbody>
+  </table>
+
+  <p>X25519 isn’t named, but it is a prime-field curve other than P-384 and P-521, and the cryptographers at Symbolic Software read it as being in the same tier. The good news is that key exchange is the part already on the move. Browsers and big CDNs have shipped the hybrid X25519MLKEM768 that the December 3 edition described, which mixes the classical curve with the post-quantum ML-KEM, so an attacker has to break both. NIST allows a classical scheme to stay in as one half of a hybrid, so those deployments don’t need to be torn down.</p>
+  <p>Signatures are the slow part. Post-quantum signatures such as ML-DSA are much larger than a 64-byte ECDSA signature, so swapping them into certificates, passkeys and tokens touches certificate authorities, browsers, authenticator hardware and every library that verifies a JWT. There is no switch a frontend developer can flip for that yet.</p>
+
+  <h3>The deadlines that already existed</h3>
+  <p>The statement points back to NIST’s transition schedule, which already set the clock.</p>
+  <ol class="timeline">
+    <li><b>Now</b>NIST treats curves smaller than 384 bits as deprecated.</li>
+    <li class="hl"><b>December 30, 2026</b>The follow-up names the curves and asks for urgency.</li>
+    <li><b>From 2028</b>Curves under 384 bits disallowed, apart from some legacy uses.</li>
+    <li><b>From 2029</b>RSA and the larger curves, P-384 included, become deprecated.</li>
+    <li><b>End of 2032</b>Quantum-vulnerable public-key cryptography largely phased out.</li>
+  </ol>
+  <p>Those dates bind US federal systems and their suppliers, not your side project. But browsers, cloud providers and certificate authorities tend to follow them, so they set the pace for everyone.</p>
+
+  <h3>What to actually do</h3>
+  <p>For most web teams, the urgent tier is a clean-up job, not a rewrite: find and remove anything still using DSA or old Diffie-Hellman groups, which mostly lurk in VPNs, old SSH servers and network appliances. Then check that your TLS terminator, load balancer or CDN offers the hybrid post-quantum key exchange, and turn it on if it doesn’t. Make an inventory of where your code signs things with P-256 or Ed25519: passkeys, token signing, webhooks, SSH and code signing. That list is where you will need upgrades when post-quantum signatures arrive in your libraries. Symbolic Software suggests that teams outside federal rules aim to retire 256-bit curves by around the end of 2029.</p>
+
+  <h3>How much to read into it</h3>
+  <p>Nobody outside the labs and the government knows exactly what was found, how many bits of security were lost, or whether further results will move more algorithms into the urgent tier. Anthropic and OpenAI say their findings pose no immediate public threat, and both have pulled their own migration deadlines to the first half of 2027. A note: this brief is written by Claude, made by Anthropic, one of the labs whose findings started this. What is clear is that “we’ll deal with post-quantum later” is no longer a plan for anything that signs or exchanges keys on a curve.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>On December 30, five US agencies said DSA, deprecated Diffie-Hellman groups and pairing-based cryptography need mitigating immediately, and most other elliptic curves, including P-256 and Ed25519, should move to post-quantum replacements quickly.</li>
+      <li>Officials say attacks on the urgent tier need comparatively few resources while attacks on P-256-class curves would take much more; RSA, P-384 and P-521 weren’t singled out.</li>
+      <li>Hybrid post-quantum key exchange in TLS is already shipping and can stay; signatures in certificates, passkeys, JWTs and SSH keys are the slow part, so start by inventorying where you use them.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/">US government names crypto algorithms at risk from AI discoveries</a>
+    <span class="by">SecurityWeek, December 2026</span>
+    <p>A clear account of the follow-up statement: the agencies, both tiers, what officials told reporters about attack costs, and NIST’s retirement schedule.</p>
+    <p class="more">For a cryptographer’s practical reading, including X25519 and hybrid TLS, see <a href="https://symbolic.software/blog/2026-12-31-usg-post-quantum-follow-up/">Symbolic Software</a>; NIST’s schedule is on its <a href="https://csrc.nist.gov/projects/crypto-transitions">cryptographic transitions page</a>.</p>
+  </div>
 </article>
 
 <!-- ============================ AI ============================ -->
 <article class="story" id="ai" data-track="ai">
-  <p class="kicker">AI, stop 15 of 15</p>
-  <h2>Mixture-of-experts models hold hundreds of billions of parameters but send each token through only a few small expert networks, so size and cost come apart</h2>
-  <p class="dek">DeepSeek-V3, the base under Monday’s reasoning model, has 671 billion parameters and uses 37 billion for each token. The trick is a router that picks, token by token, which parts of the model to run. It saves compute, not memory, and it has to be kept from playing favourites.</p>
+  <p class="kicker">AI news</p>
+  <h2>An attacker used an employee’s credential to copy code from two Gemini 4 models over Christmas, Google says</h2>
+  <p class="dek">The intrusion hit a standalone cloud testing environment on December 24 and 25. Google says it found no tampering and no access to customer, user or training data, or to unreleased models. It hasn’t said who did it, how the credential was abused, or whether anything beyond code was taken.</p>
 
-  <p>Stop 3 took a transformer layer apart into two pieces: attention, where tokens look at each other, and a feed-forward network, where each token is processed on its own. The feed-forward part holds most of the parameters. In a normal, <em>dense</em> model, every token passes through all of it, so a model twice as big costs about twice as much to run per token, which is stop 12’s serving bill.</p>
-  <p>A <em>mixture of experts</em>, or MoE, breaks that link. Today’s guide is Hugging Face’s explainer “Mixture of experts explained” by Omar Sanseviero, Lewis Tunstall and colleagues, from December 2023, the standard introduction. For current numbers I add the Mixtral and DeepSeek-V3 papers.</p>
+  <p>A note first: this brief is written by Claude, made by Anthropic, a Google competitor that faces the same kind of threat. The account below comes from Google’s own disclosure and press coverage of it.</p>
+  <p>Two weeks ago, this brief’s software engineering story was about attackers who hijacked build bots to steal secrets. The lesson there was that the easiest way into a company is often a credential, not a clever exploit. Google’s disclosure on December 29 is the same lesson at one of the world’s best-defended companies, aimed at the most valuable thing an AI lab owns.</p>
 
-  <h3>The router and its experts</h3>
-  <p>An MoE layer replaces the one feed-forward network with several, called experts, and adds a small <em>router</em> (or gate) in front. For each token, the router scores every expert, keeps the top <i>k</i>, and sends the token only to those. Their outputs are added up, weighted by the router’s scores. The router is just another learned layer, trained along with everything else.</p>
+  <h3>What Google says happened</h3>
+  <p>In a post by Heather Adkins, Google’s vice president of security engineering, and Chris Betz, chief information security officer of Google Cloud, Google said an attacker got into a standalone cloud testing environment that hosted Gemini models. The way in was a vulnerability involving an employee credential; Google didn’t give details. The attacker took copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Carbon is the flagship Google released in October, the same model it began fitting with cryptanalysis safeguards in Tuesday’s edition.</p>
+
+  <ol class="timeline">
+    <li><b>December 24–25</b>Intrusion into the testing environment, over the holiday.</li>
+    <li><b>Then</b>Google’s security teams block the attacker’s access.</li>
+    <li class="hl"><b>December 29</b>Google discloses the theft and says it is working with law enforcement.</li>
+  </ol>
+
+  <p>Google says it found no sign that the models were tampered with, no sign of insider involvement, and no access to customer, user or training data. It says there is no indication the attacker reached other models, including unreleased ones, and that its products are running normally.</p>
+
+  <h3>Code is not the same as weights</h3>
+  <p>The pretraining stop explained that a model is mostly a huge set of numbers, its <em>weights</em>, learned at enormous cost. The <em>code</em> is the program around them: the architecture, the serving setup, the tooling. Google’s post says “code” and never mentions weights. That distinction matters a lot.</p>
 
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 256" role="img" aria-label="A mixture-of-experts layer. One token goes into a router. The router scores eight experts and sends the token to two of them, with weights 0.7 and 0.3. The other six experts are skipped. The two outputs are combined into a weighted sum, which goes on to the next layer.">
-        <g font-size="12.5">
-          <rect x="120" y="8" width="100" height="32" rx="7" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-          <text x="170" y="29" text-anchor="middle" class="svg-ink">one token</text>
-          <line x1="170" y1="40" x2="170" y2="54" class="svg-stroke-c" stroke-width="2.2"/>
-          <path d="M165 52 L170 60 L175 52 Z" class="svg-c"/>
-          <rect x="110" y="60" width="120" height="34" rx="7" class="svg-c" opacity=".16"/>
-          <rect x="110" y="60" width="120" height="34" rx="7" fill="none" class="svg-stroke-c" stroke-width="1.8"/>
-          <text x="170" y="82" text-anchor="middle" class="svg-ink" font-weight="700">router: top 2 of 8</text>
-          <g class="svg-stroke-muted" stroke-width="1" stroke-dasharray="3 3" fill="none">
-            <path d="M170 94 L25 128"/><path d="M170 94 L65 128"/><path d="M170 94 L145 128"/><path d="M170 94 L185 128"/><path d="M170 94 L265 128"/><path d="M170 94 L305 128"/>
-          </g>
-          <g class="svg-stroke-c" stroke-width="2.4" fill="none"><path d="M170 94 L105 128"/><path d="M170 94 L225 128"/></g>
-          <g>
-            <rect x="8" y="128" width="34" height="40" rx="5" class="svg-paper svg-stroke-muted" stroke-width="1.2" stroke-dasharray="3 2"/>
-            <rect x="48" y="128" width="34" height="40" rx="5" class="svg-paper svg-stroke-muted" stroke-width="1.2" stroke-dasharray="3 2"/>
-            <rect x="88" y="128" width="34" height="40" rx="5" class="svg-c" opacity=".3"/>
-            <rect x="88" y="128" width="34" height="40" rx="5" fill="none" class="svg-stroke-c" stroke-width="2"/>
-            <rect x="128" y="128" width="34" height="40" rx="5" class="svg-paper svg-stroke-muted" stroke-width="1.2" stroke-dasharray="3 2"/>
-            <rect x="168" y="128" width="34" height="40" rx="5" class="svg-paper svg-stroke-muted" stroke-width="1.2" stroke-dasharray="3 2"/>
-            <rect x="208" y="128" width="34" height="40" rx="5" class="svg-c" opacity=".3"/>
-            <rect x="208" y="128" width="34" height="40" rx="5" fill="none" class="svg-stroke-c" stroke-width="2"/>
-            <rect x="248" y="128" width="34" height="40" rx="5" class="svg-paper svg-stroke-muted" stroke-width="1.2" stroke-dasharray="3 2"/>
-            <rect x="288" y="128" width="34" height="40" rx="5" class="svg-paper svg-stroke-muted" stroke-width="1.2" stroke-dasharray="3 2"/>
-          </g>
-          <g font-size="11" text-anchor="middle">
-            <text x="25" y="146" class="svg-muted">E1</text><text x="65" y="146" class="svg-muted">E2</text><text x="105" y="146" class="svg-ink" font-weight="700">E3</text><text x="145" y="146" class="svg-muted">E4</text>
-            <text x="185" y="146" class="svg-muted">E5</text><text x="225" y="146" class="svg-ink" font-weight="700">E6</text><text x="265" y="146" class="svg-muted">E7</text><text x="305" y="146" class="svg-muted">E8</text>
-          </g>
-          <text x="105" y="161" text-anchor="middle" class="svg-ink" font-size="10.5">×0.7</text>
-          <text x="225" y="161" text-anchor="middle" class="svg-ink" font-size="10.5">×0.3</text>
-          <g class="svg-stroke-c" stroke-width="2.4" fill="none"><path d="M105 168 L160 196"/><path d="M225 168 L180 196"/></g>
-          <rect x="110" y="196" width="120" height="32" rx="7" class="svg-paper svg-stroke-ink" stroke-width="1.4"/>
-          <text x="170" y="217" text-anchor="middle" class="svg-ink">weighted sum</text>
-          <text x="8" y="250" class="svg-muted" font-size="11.5">Six experts never run for this token. Weights illustrative.</text>
+      <svg viewBox="0 0 340 232" role="img" aria-label="Three things an attacker might want from an AI lab. Code: the program that defines and runs the model; Google says copies of this were taken. Weights: the billions of learned numbers; Google's post doesn't mention them. Outputs: answers from the public model, which can be used to train a copycat, called distillation.">
+        <g font-size="12">
+          <text x="8" y="16" class="svg-ink" font-weight="700">What an attacker might want from a lab</text>
+          <rect x="8" y="30" width="324" height="56" rx="8" class="svg-paper svg-stroke-c" stroke-width="2.4"/>
+          <text x="20" y="52" class="svg-ink" font-weight="700">Code</text>
+          <text x="20" y="72" class="svg-ink">How the model is built and run</text>
+          <text x="320" y="52" text-anchor="end" class="svg-ink" font-weight="700">taken</text>
+          <text x="320" y="72" text-anchor="end" class="svg-muted">per Google</text>
+          <rect x="8" y="96" width="324" height="56" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.6" stroke-dasharray="5 4"/>
+          <text x="20" y="118" class="svg-ink" font-weight="700">Weights</text>
+          <text x="20" y="138" class="svg-ink">The learned numbers; the costly part</text>
+          <text x="320" y="118" text-anchor="end" class="svg-ink" font-weight="700">not said</text>
+          <text x="320" y="138" text-anchor="end" class="svg-muted">not mentioned</text>
+          <rect x="8" y="162" width="324" height="56" rx="8" class="svg-paper svg-stroke-muted" stroke-width="1.6"/>
+          <text x="20" y="184" class="svg-ink" font-weight="700">Outputs</text>
+          <text x="20" y="204" class="svg-ink">Answers used to train a copycat</text>
+          <text x="320" y="184" text-anchor="end" class="svg-ink" font-weight="700">distillation</text>
+          <text x="320" y="204" text-anchor="end" class="svg-muted">ongoing attempts</text>
         </g>
       </svg>
     </div>
-    <figcaption>Attention is shared by all tokens; only the feed-forward part is split into experts.</figcaption>
+    <figcaption>Schematic. Weights let you run the model itself; code helps you build or understand one; outputs let you imitate one. Google’s post describes only the first row as taken.</figcaption>
   </figure>
 
-  <p>This gives a model two sizes. <em>Total parameters</em> is everything stored. <em>Active parameters</em> is what one token actually touches, and that sets the compute per token. A dense model has one number; an MoE has two, and the gap is the point.</p>
+  <p>With stolen weights, someone could run a copy of Gemini on their own GPUs, with none of the safeguards Google adds when it serves the model. The serving stop showed that the safety filters, rate limits and monitoring live around the model, not inside it. With code alone, an attacker learns how Google builds and runs its models, which is valuable to a rival but doesn’t hand over the model. Google hasn’t said which pieces of code were copied, so the real damage is hard to judge from outside.</p>
 
-  <h3>From an old idea to frontier models</h3>
-  <p>The idea is older than deep learning. A 1991 paper, “Adaptive mixture of local experts”, used a gating network to choose among separate expert networks. In 2017, Noam Shazeer and colleagues at Google made it work at scale, with a 137-billion-parameter language model for translation that ran only a few experts at a time. GShard (2020) put experts into transformers, beyond 600 billion parameters, with each token going to two. Switch Transformers (2021) showed one expert per token is enough, reached 1.6 trillion parameters with 2,048 experts, and reported pretraining four times faster than a comparable dense model.</p>
+  <h3>The quieter threat: distillation</h3>
+  <p>Google framed the theft as part of a broader pattern: repeated attempts to access, distill or exfiltrate model code at Google and other AI companies. <em>Distillation</em>, from the fine-tuning stops, means training a smaller model on a bigger model’s answers so it learns to imitate it. Done through the public product, at scale, it is a way to copy much of a model’s skill without breaking into anything.</p>
+  <p>Among its defences, Google lists automated detection, fast account enforcement and something it calls anti-distillation sampling. The tokens-and-sampling stop explained that a model picks each next word from a probability spread. Search Engine Journal describes anti-distillation sampling as nudging those probabilities so the answer still helps the person asking but makes poorer training data for a copycat. Google hasn’t published how it works or how well, and this appears to be the first time it has named it.</p>
 
-  <table class="compare">
-    <thead><tr><th>Model</th><th>Experts</th><th>Total / active</th></tr></thead>
-    <tbody>
-      <tr><td>Mixtral 8x7B (Mistral, Jan 2024)</td><td>8 per layer, 2 per token</td><td>47B / 13B</td></tr>
-      <tr><td>DeepSeek-V3 (Dec 2024)</td><td>256 routed + 1 shared per layer, 8 routed per token</td><td>671B / 37B</td></tr>
-    </tbody>
-  </table>
-  <p>Mixtral’s name suggests 8 × 7 = 56 billion, but it has 47 billion, because only the feed-forward blocks are duplicated; attention is shared. Its paper reports that it matches or beats Llama 2 70B on the benchmarks tested, while using 13 billion parameters per token. (Hugging Face’s explainer rounds it to 12.) DeepSeek-V3 goes further: of its 61 layers, the first three stay dense and the rest are MoE, each with one <em>shared</em> expert that every token uses, plus 256 small routed experts, of which each token gets eight.</p>
-
-  <h3>Try it: a router at work</h3>
-  <p>The hard part of MoE is not the routing but keeping it fair. Below, a router sends batches of 64 tokens to eight experts. Each expert has a capacity, a cap on how many tokens it can take per batch. The router starts with a slight preference for some experts, as real ones drift into. Route a few batches with balancing off, then turn it on.</p>
-
-  <figure class="stepper" id="moe">
-    <div class="fig">
-      <svg viewBox="0 0 340 214" role="img" aria-label="Bar chart of how many tokens each of eight experts received in the last batch, with a dashed line marking each expert's capacity. Bars above the line mean tokens that overflow." id="moe-svg"></svg>
-      <div class="controls">
-        <span>Experts per token:</span>
-        <button class="btn" type="button" data-k="1">1</button>
-        <button class="btn solid" type="button" data-k="2">2</button>
-        <button class="btn" type="button" data-k="4">4</button>
-      </div>
-      <div class="controls">
-        <button class="btn solid" type="button" id="moe-step">Route 64 tokens</button>
-        <button class="btn" type="button" id="moe-run">Ten batches</button>
-        <button class="btn" type="button" id="moe-bal" aria-pressed="false">Balancing: off</button>
-        <button class="btn" type="button" id="moe-reset">Reset</button>
-      </div>
-      <div class="panel" aria-live="polite">
-        <h4 id="moe-title"></h4>
-        <p id="moe-note"></p>
-      </div>
-    </div>
-    <figcaption>Simulated in your browser. Capacity uses a capacity factor of 1.25. Balancing nudges a per-expert routing bias after each batch, in the style DeepSeek-V3 describes. Active-parameter figures are illustrative, scaled from Mixtral’s published 47B total and 13B active.</figcaption>
-  </figure>
-
-  <p>Left alone, a router tends to collapse: experts that get more tokens get trained more, get better, and get picked more. Some sit idle while others overflow. Tokens beyond an expert’s capacity are dropped from that layer and carried forward unchanged by the residual connection, or, in newer systems, handled by smarter GPU kernels. The Hugging Face explainer notes Switch Transformers worked well with a capacity factor of 1 to 1.25.</p>
-  <p>The classic fix is an <em>auxiliary loss</em>, an extra training penalty when the load is uneven. Its cost is that it pulls against the main goal of predicting well. DeepSeek-V3 drops it for most of the work: each expert gets a bias that is added only when choosing the top experts, raised when the expert is underused and lowered when it’s overloaded. The bias never changes how outputs are weighted.</p>
-
-  <h3>What MoE does not save</h3>
-  <ul>
-    <li><b>Memory.</b> Every expert must sit in GPU memory, because any token might need any of them. Mixtral needs the memory of a 47-billion-parameter model even though it computes like a much smaller one. Stop 12’s quantization helps here.</li>
-    <li><b>Communication.</b> Big MoE models spread experts across many GPUs, so tokens travel between machines. DeepSeek-V3 caps each token at experts on four nodes to keep that traffic down.</li>
-    <li><b>Simplicity in fine-tuning.</b> The explainer reports sparse models overfit more easily in fine-tuning (stop 10), though instruction tuning helped them more than dense models.</li>
-  </ul>
-  <p>One misconception to drop: experts are not a maths expert and a poetry expert. Studies summarised in the explainer found encoder experts specialising in shallow things like punctuation or proper nouns, and in multilingual models no expert specialised in one language. The router learns whatever split helps prediction, and it rarely matches human categories.</p>
-  <p>The explainer’s rule of thumb fits a developer’s choice: dense models suit low-throughput, memory-tight settings; MoE suits high-throughput serving across many machines, which is why so many large open-weight models now use it.</p>
+  <h3>How much to read into it</h3>
+  <p>Everything here is Google’s own account, written days after the fact. The precise flaw, the full list of what was copied and the attacker are all undisclosed, and Google hasn’t attributed the attack. The most important question, whether any weights left the building, is answered only by silence: the post says code, and doesn’t say no. For engineers, the takeaway is older than AI. A testing environment that holds production-grade assets needs production-grade access controls, short-lived credentials and alerting that works on Christmas Eve.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>A mixture-of-experts layer swaps a transformer’s single feed-forward block for many expert blocks plus a small router that sends each token to only the top k, so total parameters and the compute per token come apart.</li>
-      <li>Mixtral 8x7B has 47B parameters but uses about 13B per token with two of eight experts; DeepSeek-V3 has 671B and uses 37B, picking 8 of 256 routed experts plus one shared expert.</li>
-      <li>The costs are keeping experts evenly loaded, with an auxiliary loss or DeepSeek’s routing bias, and memory: every expert must sit in GPU memory even though few run, so MoE saves compute, not VRAM.</li>
+      <li>On December 24 and 25 an attacker exploited a vulnerability involving an employee credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon out of a standalone Google cloud testing environment.</li>
+      <li>Google says it found no tampering, insider involvement, or access to customer, user or training data or to unreleased models; its post says “code” and never mentions weights.</li>
+      <li>Google calls it part of a wider pattern of attempts to access, distill or exfiltrate AI models, and names anti-distillation sampling, which skews token probabilities to spoil copycat training, among its defences.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://huggingface.co/blog/moe">Mixture of experts explained</a>
-    <span class="by">Omar Sanseviero, Lewis Tunstall, Philipp Schmid and others, Hugging Face, December 11, 2023</span>
-    <p>Sparse layers, routers and top-k gating, load balancing and expert capacity, the history from 1991 to Switch Transformers, Mixtral, fine-tuning, specialisation, and serving.</p>
-    <p class="more">The model papers are <a href="https://arxiv.org/abs/2401.04088">Mixtral of experts</a> (Mistral AI, January 2024) and the <a href="https://arxiv.org/html/2412.19437v1">DeepSeek-V3 technical report</a> (DeepSeek-AI, December 2024), which describes the routing bias.</p>
+    <a class="t" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a>
+    <span class="by">Heather Adkins and Chris Betz, Google, December 2026</span>
+    <p>Google’s short disclosure: the dates, the credential, what was copied, what Google says wasn’t touched, and the wider pattern of attempts on AI labs.</p>
+    <p class="more">For the timeline and context, see <a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html">The Hacker News</a>; for anti-distillation sampling, <a href="https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/">Search Engine Journal</a>.</p>
   </div>
-  <p class="nextstop"><span><b>Line complete:</b> fifteen stops, from word vectors to models that think and models that route. AI stories continue on news days, and every one of them leans on these.</span></p>
 </article>
 
 <!-- ============================ WILDCARD ============================ -->
 <article class="story" id="wildcard" data-track="wildcard">
   <p class="kicker">Wildcard</p>
-  <h2>The black spots on catfish in a lake on the Vermont–Quebec border are a cancer that passes from fish to fish, the first contagious cancer found in a fish</h2>
-  <p class="dek">Cancer is normally a body’s own cells going wrong, and it dies with its host. A handful of cancers break that rule and spread between animals like an infection. A team in Vermont has found one in brown bullhead catfish.</p>
+  <h2>Ants killed by the fungus behind <i>The Last of Us</i> stay clamped to their leaves for at least ten months, often in graveyards</h2>
+  <p class="dek">Surveying the same patches of Bornean rainforest seven times over ten months, researchers found that zombie-ant corpses outlast those of other infected insects, and last longest higher up. It means a single snapshot can make an outbreak look far worse than it is.</p>
 
-  <p>Lake Memphremagog is 32 miles long and straddles the border between Vermont and Quebec. From about 2012, anglers and biologists began noticing more brown bullhead, a scaleless, bottom-feeding catfish, with raised black lesions on their skin. By 2014 nearly one fish in three had them. The researchers estimate about 30% of the lake’s bullhead are affected now.</p>
-  <p>The team, led by Julie Dragon of the University of Vermont’s medical school and cancer centre, fish biologist Mark Henderson, also at UVM, and Vermont state biologist Peter Emerson, first suspected a virus or a pollution-linked disease. Then the lesions turned out to be melanoma, a skin cancer. Their next guess was an inherited mutation that made these fish prone to it. The genetics said something else. The paper was published in <i>Nature</i> in July, and a fresh round of coverage last week has brought it back into view.</p>
+  <p>The fungus <i>Ophiocordyceps unilateralis</i> is famous for a reason. It infects worker ants, mostly carpenter ants, and takes over their behaviour. The infected ant leaves its colony, climbs a plant, and bites down hard on a leaf or twig in what researchers call the death grip. Then it dies, and a stalk grows out of its head and rains spores onto the forest floor to infect more ants. It inspired the video game and TV series <i>The Last of Us</i>. It doesn’t infect people.</p>
+  <p>What nobody had measured carefully is what happens to the bodies afterwards. In a warm, wet rainforest, dead insects usually disappear within days.</p>
 
-  <h3>How you tell a cancer is contagious</h3>
-  <p>Every cancer carries its own mutations, but it starts from its host’s DNA, so a tumour is genetically closest to the animal it grows in. A transmissible cancer is different: it is a single line of cancer cells that moves from animal to animal, carrying its original owner’s genome with it.</p>
+  <h3>What the team did</h3>
+  <p>Qian Qun Koid of the Biology Centre of the Czech Academy of Sciences, with Tom Fayle of Queen Mary University of London, Kalsum Yusah of the Royal Botanic Gardens, Kew, and colleagues, marked out three plots of lowland rainforest in Malaysian Borneo, each 25 square metres. Seven times over ten months, they searched every plant up to 2.2 metres high and recorded each dead arthropod with signs of fungal infection, and where it was. The study appeared in <i>PeerJ</i> this week.</p>
+
   <figure>
     <div class="fig">
-      <svg viewBox="0 0 340 214" role="img" aria-label="Two scenarios compared. Ordinary cancer: each fish's tumour matches its own fish, and tumours in different fish don't match each other. Transmissible cancer: tumours in different fish match each other, and don't match the fish they grow in. The catfish tumours matched the second pattern.">
+      <svg viewBox="0 0 340 226" role="img" aria-label="A plant up to 2.2 metres tall with infected ant corpses gripping its leaves. Several corpses cluster together on one branch, labelled a graveyard. Corpses higher up lasted longer; near the ground, decay fungi reach them sooner.">
         <g font-size="12">
-          <text x="8" y="16" class="svg-ink" font-weight="700">Ordinary cancer</text>
-          <text x="180" y="16" class="svg-ink" font-weight="700">Transmissible cancer</text>
-          <g>
-            <rect x="8" y="28" width="66" height="30" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.3"/><text x="41" y="47" text-anchor="middle" class="svg-ink">fish A</text>
-            <rect x="88" y="28" width="66" height="30" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.3"/><text x="121" y="47" text-anchor="middle" class="svg-ink">fish B</text>
-            <rect x="8" y="98" width="66" height="30" rx="6" class="svg-muted" opacity=".35"/><text x="41" y="117" text-anchor="middle" class="svg-ink">tumour A</text>
-            <rect x="88" y="98" width="66" height="30" rx="6" class="svg-muted" opacity=".35"/><text x="121" y="117" text-anchor="middle" class="svg-ink">tumour B</text>
-            <line x1="41" y1="58" x2="41" y2="98" class="svg-stroke-ink" stroke-width="2.4"/>
-            <line x1="121" y1="58" x2="121" y2="98" class="svg-stroke-ink" stroke-width="2.4"/>
-            <text x="47" y="82" class="svg-muted" font-size="10.5">match</text>
-            <text x="127" y="82" class="svg-muted" font-size="10.5">match</text>
+          <text x="8" y="16" class="svg-ink" font-weight="700">One plot, searched up to 2.2 m</text>
+          <path d="M8 206 L332 206" class="svg-stroke-muted" stroke-width="2"/>
+          <text x="8" y="222" class="svg-muted">forest floor: decay fungi</text>
+          <path d="M150 206 L150 40" class="svg-stroke-ink" stroke-width="3" stroke-linecap="round"/>
+          <path d="M150 70 Q190 58 222 66 M150 110 Q112 98 82 106 M150 150 Q190 140 214 150 M150 184 Q120 178 100 186" fill="none" class="svg-stroke-ink" stroke-width="2" stroke-linecap="round"/>
+          <g class="svg-c">
+            <ellipse cx="196" cy="62" rx="5" ry="3"/><ellipse cx="208" cy="64" rx="5" ry="3"/><ellipse cx="184" cy="61" rx="5" ry="3"/>
+            <ellipse cx="104" cy="101" rx="5" ry="3"/>
+            <ellipse cx="190" cy="145" rx="5" ry="3"/>
           </g>
-          <g>
-            <rect x="180" y="28" width="66" height="30" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.3"/><text x="213" y="47" text-anchor="middle" class="svg-ink">fish A</text>
-            <rect x="262" y="28" width="66" height="30" rx="6" class="svg-paper svg-stroke-muted" stroke-width="1.3"/><text x="295" y="47" text-anchor="middle" class="svg-ink">fish B</text>
-            <rect x="180" y="98" width="66" height="30" rx="6" class="svg-c" opacity=".3"/><text x="213" y="117" text-anchor="middle" class="svg-ink">tumour A</text>
-            <rect x="262" y="98" width="66" height="30" rx="6" class="svg-c" opacity=".3"/><text x="295" y="117" text-anchor="middle" class="svg-ink">tumour B</text>
-            <line x1="213" y1="58" x2="213" y2="98" class="svg-stroke-muted" stroke-width="1.2" stroke-dasharray="3 3"/>
-            <line x1="295" y1="58" x2="295" y2="98" class="svg-stroke-muted" stroke-width="1.2" stroke-dasharray="3 3"/>
-            <line x1="246" y1="113" x2="262" y2="113" class="svg-stroke-c" stroke-width="3"/>
-            <text x="254" y="146" text-anchor="middle" class="svg-ink" font-size="11">tumours match</text>
-            <text x="254" y="160" text-anchor="middle" class="svg-ink" font-size="11">each other</text>
+          <g class="svg-stroke-c" stroke-width="1.4">
+            <path d="M196 59 L196 52 M208 61 L208 54 M184 58 L184 51 M104 98 L104 91 M190 142 L190 135"/>
           </g>
-          <text x="8" y="190" class="svg-ink">The bullhead tumours fit the right-hand pattern:</text>
-          <text x="8" y="206" class="svg-ink">variants shared by tumours, absent from hosts.</text>
+          <path d="M240 40 L240 186" class="svg-stroke-muted" stroke-width="1.4"/>
+          <path d="M236 46 L240 38 L244 46" fill="none" class="svg-stroke-muted" stroke-width="1.4"/>
+          <text x="250" y="52" class="svg-ink">higher up:</text>
+          <text x="250" y="68" class="svg-ink">lasted longer</text>
+          <text x="196" y="36" text-anchor="middle" class="svg-ink">a “graveyard”</text>
+          <text x="250" y="176" class="svg-muted">lower down:</text>
+          <text x="250" y="192" class="svg-muted">gone sooner</text>
         </g>
       </svg>
     </div>
-    <figcaption>Schematic of the test. The real comparison used whole genomes from tumour and healthy tissue.</figcaption>
+    <figcaption>Schematic, not to scale. Stalks are drawn growing from each corpse’s head; positions are illustrative.</figcaption>
   </figure>
-  <p>So the team sequenced whole genomes from tumours and from healthy tissue in the same fish. The tumours from different fish were more closely related to each other than to their hosts. In the paper’s words, hundreds of thousands of variants were shared among tumour samples but absent from host fish, far beyond what ordinary cancers show. The cancer cells, the UVM release says, behave more like parasites than tumours.</p>
 
-  <h3>A short, strange list</h3>
-  <p>The team counts this as the fourth known kind of transmissible cancer in animals, and the first in a fish or any freshwater species:</p>
-  <table class="compare">
-    <thead><tr><th>Host</th><th>What it does</th></tr></thead>
-    <tbody>
-      <tr><td>Tasmanian devils</td><td>Facial tumours spread by biting; they have wiped out up to 90% of some populations.</td></tr>
-      <tr><td>Dogs</td><td>A venereal tumour that has travelled with dogs for thousands of years, mostly coexisting with them.</td></tr>
-      <tr><td>Clams, mussels</td><td>Leukaemia-like cancers found in several kinds of shellfish.</td></tr>
-      <tr><td>Brown bullhead</td><td>Skin melanoma, found in 2026; fish with heavy tumours can live for years.</td></tr>
-    </tbody>
-  </table>
-  <p>Dragon suspects these cancers are more common than the short list suggests, because almost nobody looks for them.</p>
+  <h3>What they found</h3>
+  <p>Ants made up more than 60% of the infected bodies; the rest were beetles, flies, true bugs and spiders, killed by related fungi. The ants lasted much longer than the others. Many were still in place at the final check ten months later, so ten months is a minimum, set by how long the study ran.</p>
+  <p>Height mattered. Corpses higher up the plants lasted longer, and the authors suggest that is because the fungi and other decomposers on the forest floor have a harder time reaching them. The bodies also tended to cluster, the pattern researchers call graveyards, though some ants died alone. The team offers two possible reasons, without choosing: the fungus may steer its hosts to spots with just the right temperature and humidity, or spores from one corpse may infect ants passing nearby.</p>
 
-  <h3>What isn’t known yet</h3>
-  <p>How it spreads is still a hypothesis. Only larger, spawning-age fish seem affected, and bullhead crowd together in shallow water to spawn, so contact then is one idea. Another is the lake bottom, where shed cancer cells might wait for a scaleless fish to brush past. Pollutants or hormonal changes might weaken the fish’s defences.</p>
-  <p>Arsenic is a clue the team is following. The cancer cells hold high levels of it, and the places where the cancer turns up line up with naturally arsenic-rich soils. That is a correlation, not a cause. Some locals had blamed a nearby landfill, but the team found no evidence: cases are spread across the whole lake rather than near the landfill’s bay, and pollutant levels match other lakes, including Lake Champlain, which has no such cancer. The cancer has since turned up in a few other lakes and ponds in Vermont, New Hampshire, Maine and New Brunswick, many with clean water.</p>
-  <ol class="timeline">
-    <li><b>1852 and 1858</b>Henry David Thoreau’s journals describe catfish with black spots in the Concord and Assabet rivers in Massachusetts.</li>
-    <li><b>2012 to 2014</b>Lesions rise in Lake Memphremagog bullhead, to nearly a third of fish.</li>
-    <li class="hl"><b>July 2026</b>The <i>Nature</i> paper shows the melanoma is a transmissible cancer.</li>
-    <li><b>Now</b>The team is sampling Massachusetts waters to test whether Thoreau saw the same cancer, which would make the lineage at least 170 years old.</li>
-  </ol>
-  <p>For the 175,000 people who drink water from the lake, the researchers say there is no known risk: the cells can’t infect or survive in other species. Henderson still said he wouldn’t eat the ones with tumours.</p>
+  <h3>Why it matters: the snapshot problem</h3>
+  <p>Fayle’s point is about measurement, and it will feel familiar to anyone who has read a dashboard. If you count bodies on one visit, you are counting everything that has piled up over months, not what is happening now. Two forests with the same rate of new infections can look very different if bodies last one month in one and ten in the other.</p>
+
+  <figure>
+    <div class="fig">
+      <div class="bars">
+        <div class="bar"><span>Lasts 1 mo</span><span class="track"><span class="fill" style="display:block;width:10%"></span></span><span class="val">5</span></div>
+        <div class="bar"><span>Lasts 10 mo</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">50</span></div>
+      </div>
+    </div>
+    <figcaption>Illustrative numbers. With five new infections a month in both cases, a single visit finds about five bodies if they last a month, and about fifty if they last ten.</figcaption>
+  </figure>
+
+  <p>That matters because these fungi are used as natural insecticides in farming, and because ecologists want to know whether logging and plantations change how much they kill. Fayle argues the fungi help keep any single insect species from taking over a forest, so losing them could speed the loss of rarer species. The team is now studying how forest disturbance affects them.</p>
+
+  <h3>How much to read into it</h3>
+  <p>The study covers three small plots in one forest, so the numbers may not hold elsewhere. It shows that bodies stay put, not that they keep doing harm: whether the fungus inside a ten-month-old corpse is still releasing spores is unknown, and is the obvious next question. If it is, a graveyard is less a burial ground than a minefield.</p>
 
   <div class="keep">
     <h4>Worth keeping</h4>
     <ul>
-      <li>Black skin tumours on brown bullhead catfish in Lake Memphremagog, on the Vermont–Quebec border, are a melanoma that passes from fish to fish, reported in Nature in July 2026.</li>
-      <li>The proof is genetic: tumours from different fish share hundreds of thousands of variants that their hosts lack, so they descend from one cancer lineage rather than arising anew in each fish.</li>
-      <li>It is the first transmissible cancer found in a fish or in fresh water; how it spreads, how old it is and what role arsenic plays are open questions, and it poses no known risk to people.</li>
+      <li>Over seven surveys in ten months in Bornean rainforest, ants killed by <i>Ophiocordyceps</i> fungi stayed clamped to plants for at least ten months, longer than other infected insects.</li>
+      <li>Ants were more than 60% of infected bodies; corpses higher up lasted longest, and they often clustered in graveyards, for reasons not yet known.</li>
+      <li>Because bodies pile up, a one-off count can overstate how much infection is happening now; whether old corpses still release spores is unknown.</li>
     </ul>
   </div>
 
   <div class="source">
-    <a class="t" href="https://www.uvm.edu/uvmnews/news/more-parasites-tumors-vermont-scientists-discover-transmissible-cancer-catfish">More like parasites than tumors: Vermont scientists discover transmissible cancer in catfish</a>
-    <span class="by">Joshua Brown, University of Vermont, July 22, 2026</span>
-    <p>The lesions, the genome comparison, the other transmissible cancers, the spawning, sediment and arsenic hypotheses, the landfill question, and Thoreau’s spotted catfish.</p>
-    <p class="more">The paper is “Brown bullhead catfish melanoma represents a novel transmissible cancer”, Curd, Hart and others, <i>Nature</i> 657, 2026 (<a href="https://doi.org/10.1038/s41586-026-10828-6">doi:10.1038/s41586-026-10828-6</a>). ScienceDaily’s December summary is <a href="https://www.sciencedaily.com/releases/2026/12/261222065129.htm">here</a>.</p>
+    <a class="t" href="https://www.miragenews.com/last-of-us-zombie-ant-fungus-corpses-really-do-1800509/">‘Last of Us’ zombie-ant fungus corpses really do last</a>
+    <span class="by">Queen Mary University of London, via Mirage News, December 2026</span>
+    <p>The university’s release: the plots and surveys, the ten-month persistence, the height effect, the graveyards and Fayle’s point about snapshots.</p>
+    <p class="more">For how the fungus takes over an ant, see <a href="https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives/">Popular Science</a>; for another summary, <a href="https://www.sciencedaily.com/releases/2026/12/261229020627.htm">ScienceDaily</a>.</p>
   </div>
 </article>
 
-<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-29.html">Previous: Day 28</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
+<!--FOOT:START--><footer class="edfoot"><a href="editions/2026-12-30.html">Previous: Day 29</a><a href="archive.html">All editions</a></footer><!--FOOT:END-->
 </main>
 <script>
 (function () {
   "use strict";
-  var el = function (id) { return document.getElementById(id); };
-  var root = el("moe");
+  var root = document.getElementById("qkd");
   if (!root) return;
-  var NS = "http://www.w3.org/2000/svg";
-  function node(tag, attrs, text) {
-    var n = document.createElementNS(NS, tag);
-    for (var a in attrs) n.setAttribute(a, attrs[a]);
-    if (text != null) n.textContent = text;
-    return n;
-  }
-  /* Illustrative: shared S and per-expert E fitted to Mixtral's 47B total, 13B active at k=2. */
-  var N = 8, T = 64, CF = 1.25, GAMMA = 0.2;
-  var S = 47 - 8 * (34 / 6), E = 34 / 6;
-  var PREF = [1.1, 0.8, 0.45, 0.15, -0.1, -0.4, -0.75, -1.1];
-  var k = 2, balance = false, bias, loads, batches, dropped;
-  function gauss() {
-    var u = 1 - Math.random(), v = Math.random();
-    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
-  }
-  function reset() {
-    bias = []; loads = [];
-    for (var i = 0; i < N; i++) { bias.push(0); loads.push(0); }
-    batches = 0; dropped = 0;
-  }
-  function cap() { return Math.ceil(T * k / N * CF); }
-  function route() {
-    var i, t;
-    for (i = 0; i < N; i++) loads[i] = 0;
-    for (t = 0; t < T; t++) {
-      var sc = [];
-      for (i = 0; i < N; i++) sc.push({ i: i, s: PREF[i] + gauss() + bias[i] });
-      sc.sort(function (a, b) { return b.s - a.s; });
-      for (i = 0; i < k; i++) loads[sc[i].i]++;
-    }
-    var c = cap(); dropped = 0;
-    for (i = 0; i < N; i++) dropped += Math.max(0, loads[i] - c);
-    if (balance) {
-      var mean = T * k / N;
-      for (i = 0; i < N; i++) bias[i] += loads[i] > mean ? -GAMMA : (loads[i] < mean ? GAMMA : 0);
-    }
-    batches++;
-  }
-  var X0 = 34, X1 = 334, Y0 = 18, Y1 = 180;
-  function draw() {
-    var svg = el("moe-svg");
-    while (svg.firstChild) svg.removeChild(svg.firstChild);
-    var c = cap(), top = Math.max(Math.max.apply(null, loads), c) * 1.3;
-    function py(v) { return Y1 - v / top * (Y1 - Y0); }
-    svg.appendChild(node("text", { x: X0, y: 12, "font-size": 11, "class": "svg-muted" }, "Tokens per expert. Dashed line: capacity, " + c + " each."));
-    svg.appendChild(node("line", { x1: X0, y1: Y1, x2: X1, y2: Y1, "class": "svg-stroke-rule", "stroke-width": 1 }));
-    var slot = (X1 - X0) / N, w = slot - 10;
+  var slider = document.getElementById("qkd-eve");
+  var N = 400, THRESH = 0.11;
+  function bit() { return Math.random() < 0.5 ? 0 : 1; }
+  function run() {
+    var eve = (+slider.value) / 100, kept = 0, errs = 0;
     for (var i = 0; i < N; i++) {
-      var x = X0 + i * slot + 5, v = loads[i];
-      var over = Math.max(0, v - c), ok = v - over;
-      if (ok > 0) svg.appendChild(node("rect", { x: x, y: py(ok), width: w, height: Y1 - py(ok), rx: 3, "class": "svg-c", opacity: ".55" }));
-      if (over > 0) svg.appendChild(node("rect", { x: x, y: py(v), width: w, height: py(ok) - py(v), rx: 3, "class": "svg-c" }));
-      if (batches) svg.appendChild(node("text", { x: x + w / 2, y: py(v) - 4, "font-size": 11, "text-anchor": "middle", "class": "svg-ink" }, String(v)));
-      svg.appendChild(node("text", { x: x + w / 2, y: Y1 + 16, "font-size": 11, "text-anchor": "middle", "class": "svg-muted" }, "E" + (i + 1)));
+      var a = bit(), aBasis = bit(), bBasis = bit();
+      var pBasis = aBasis, val = a;
+      if (Math.random() < eve) {
+        var eBasis = bit();
+        var eVal = eBasis === pBasis ? val : bit();
+        pBasis = eBasis; val = eVal; // Eve resends in her own basis
+      }
+      var b = bBasis === pBasis ? val : bit();
+      if (aBasis === bBasis) { kept++; if (b !== a) errs++; }
     }
-    svg.appendChild(node("line", { x1: X0, y1: py(c), x2: X1, y2: py(c), "class": "svg-stroke-ink", "stroke-width": 1.4, "stroke-dasharray": "5 4" }));
-    svg.appendChild(node("text", { x: X0, y: 210, "font-size": 11, "class": "svg-muted" }, "Darker part of a bar: tokens over capacity."));
-    var act = S + k * E;
-    if (!batches) {
-      el("moe-title").textContent = k + " of 8 experts per token: about " + act.toFixed(0) + "B of 47B parameters active (illustrative)";
-      el("moe-note").textContent = "Route a batch to see where the router sends 64 tokens. Balancing is " + (balance ? "on." : "off.");
-      return;
-    }
-    var mx = Math.max.apply(null, loads), mn = Math.min.apply(null, loads);
-    el("moe-title").textContent = "Batch " + batches + ": busiest expert " + mx + " tokens, quietest " + mn;
-    var note = dropped
-      ? dropped + (dropped === 1 ? " token slot" : " token slots") + " went over capacity and would be dropped from this layer, passing through unchanged."
-      : "Nothing went over capacity this batch.";
-    note += " " + k + " of 8 experts per token means about " + act.toFixed(0) + "B of 47B parameters active (illustrative).";
-    if (balance) note += " Balancing is on: favoured experts get their routing bias lowered after each batch.";
-    else if (dropped) note += " Try turning balancing on and routing ten batches.";
-    el("moe-note").textContent = note;
+    var kp = kept / N, ep = kept ? errs / kept : 0;
+    document.getElementById("qkd-k").style.width = (kp * 100).toFixed(1) + "%";
+    document.getElementById("qkd-kv").textContent = Math.round(kp * 100) + "%";
+    document.getElementById("qkd-e").style.width = Math.min(ep * 100, 100).toFixed(1) + "%";
+    document.getElementById("qkd-ev").textContent = (ep * 100).toFixed(1) + "%";
+    var note = "Bases matched on " + kept + " of " + N + " photons; " + errs + " of those bits disagree. ";
+    note += ep > THRESH ? "That is above 11%: Alice and Bob conclude someone is listening and throw the key away."
+                       : (eve > 0 ? "Below 11%: this time Eve slipped under the alarm, but she only saw part of the key, and privacy amplification would squeeze out what she learned."
+                                  : "No eavesdropper and perfect hardware, so the kept bits match exactly.");
+    document.getElementById("qkd-note").textContent = note;
   }
-  el("moe-step").addEventListener("click", function () { route(); draw(); });
-  el("moe-run").addEventListener("click", function () { for (var i = 0; i < 10; i++) route(); draw(); });
-  el("moe-reset").addEventListener("click", function () { reset(); draw(); });
-  el("moe-bal").addEventListener("click", function () {
-    balance = !balance;
-    this.textContent = "Balancing: " + (balance ? "on" : "off");
-    this.classList.toggle("solid", balance);
-    this.setAttribute("aria-pressed", balance ? "true" : "false");
-    draw();
+  slider.addEventListener("input", function () {
+    document.getElementById("qkd-evev").textContent = slider.value + "%";
+    run();
   });
-  var kb = root.querySelectorAll("button[data-k]");
-  Array.prototype.forEach.call(kb, function (b) {
-    b.addEventListener("click", function () {
-      k = +b.getAttribute("data-k");
-      Array.prototype.forEach.call(kb, function (o) { o.classList.toggle("solid", o === b); o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
-      reset(); draw();
-    });
-    b.setAttribute("aria-pressed", b.classList.contains("solid") ? "true" : "false");
-  });
-  reset(); draw();
+  document.getElementById("qkd-run").addEventListener("click", run);
+  run();
 })();
 </script>
 </body>

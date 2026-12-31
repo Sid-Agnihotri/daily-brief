@@ -2827,6 +2827,123 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "day": 30,
+      "mode": "news",
+      "title": "Day 30: a quantum-keyed network across Hong Kong, the curves Washington wants retired, Gemini code stolen over Christmas, zombie ants that hang on",
+      "file": "editions/2026-12-31.html",
+      "items": [
+        {
+          "track": "quantum",
+          "anchor": "quantum",
+          "title": "Hong Kong switches on a 150 km network that hands out encryption keys with single particles of light",
+          "takeaways": [
+            "On December 29, PolyU and two Hong Kong telecom firms announced a chip-based quantum key distribution network spanning more than 150 km of existing commercial fibre, with five access points, now in deployment and testing.",
+            "QKD detects eavesdropping because measuring a photon in the wrong basis disturbs it; in textbook BB84, an eavesdropper on every photon pushes the error rate to about 25%.",
+            "The network runs QKD alongside post-quantum and conventional encryption; no key rates have been published, and QKD still has range, relay-node and hardware weaknesses."
+          ],
+          "sources": [
+            {
+              "title": "PolyU builds 150-km quantum chip network to counter cyber threats",
+              "by": "Hong Kong Polytechnic University, via Mirage News",
+              "url": "https://www.miragenews.com/polyu-builds-150-km-quantum-chip-network-to-1800728/"
+            },
+            {
+              "title": "PolyU quantum network press conference",
+              "by": "Lu Wanqing, China Daily Hong Kong",
+              "url": "https://www.chinadailyhk.com/article/644948"
+            },
+            {
+              "title": "Hong Kong PolyU establishes 150-kilometer quantum encryption network",
+              "by": "Matt Swayne, The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/"
+            }
+          ]
+        },
+        {
+          "track": "systems",
+          "anchor": "systems",
+          "title": "Washington names the cryptography to retire first, and P-256 and Ed25519, two curves in almost every web app, are on the list",
+          "takeaways": [
+            "On December 30, five US agencies said DSA, deprecated Diffie-Hellman groups and pairing-based cryptography need mitigating immediately, and most other elliptic curves, including P-256 and Ed25519, should move to post-quantum replacements quickly.",
+            "Officials say attacks on the urgent tier need comparatively few resources while attacks on P-256-class curves would take much more; RSA, P-384 and P-521 weren’t singled out.",
+            "Hybrid post-quantum key exchange in TLS is already shipping and can stay; signatures in certificates, passkeys, JWTs and SSH keys are the slow part, so start by inventorying where you use them."
+          ],
+          "sources": [
+            {
+              "title": "US government names crypto algorithms at risk from AI discoveries",
+              "by": "SecurityWeek",
+              "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
+            },
+            {
+              "title": "How to interpret the NSA’s follow-up guidance on post-quantum migration",
+              "by": "Symbolic Software",
+              "url": "https://symbolic.software/blog/2026-12-31-usg-post-quantum-follow-up/"
+            },
+            {
+              "title": "Cryptographic transitions",
+              "by": "NIST",
+              "url": "https://csrc.nist.gov/projects/crypto-transitions"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "anchor": "ai",
+          "title": "An attacker used an employee’s credential to copy code from two Gemini 4 models over Christmas, Google says",
+          "takeaways": [
+            "On December 24 and 25 an attacker exploited a vulnerability involving an employee credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon out of a standalone Google cloud testing environment.",
+            "Google says it found no tampering, insider involvement, or access to customer, user or training data or to unreleased models; its post says “code” and never mentions weights.",
+            "Google calls it part of a wider pattern of attempts to access, distill or exfiltrate AI models, and names anti-distillation sampling, which skews token probabilities to spoil copycat training, among its defences."
+          ],
+          "sources": [
+            {
+              "title": "Unauthorized exfiltration from a testing environment",
+              "by": "Heather Adkins and Chris Betz, Google",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            },
+            {
+              "title": "Google confirms hackers stole Gemini 4 AI model code in Christmas cyberattack",
+              "by": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+            },
+            {
+              "title": "Google confirms Gemini code theft and anti-distillation sampling",
+              "by": "Search Engine Journal",
+              "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "Ants killed by the fungus behind The Last of Us stay clamped to their leaves for at least ten months, often in graveyards",
+          "takeaways": [
+            "Over seven surveys in ten months in Bornean rainforest, ants killed by Ophiocordyceps fungi stayed clamped to plants for at least ten months, longer than other infected insects.",
+            "Ants were more than 60% of infected bodies; corpses higher up lasted longest, and they often clustered in graveyards, for reasons not yet known.",
+            "Because bodies pile up, a one-off count can overstate how much infection is happening now; whether old corpses still release spores is unknown."
+          ],
+          "sources": [
+            {
+              "title": "‘Last of Us’ zombie-ant fungus corpses really do last",
+              "by": "Queen Mary University of London, via Mirage News",
+              "url": "https://www.miragenews.com/last-of-us-zombie-ant-fungus-corpses-really-do-1800509/"
+            },
+            {
+              "title": "‘Zombie-ant fungus’ is even more gruesome than we thought",
+              "by": "Sarah Durn, Popular Science",
+              "url": "https://www.popsci.com/environment/how-long-zombie-ant-fungus-cordyceps-lives/"
+            },
+            {
+              "title": "The zombie fungus that inspired The Last of Us has a disturbing new secret",
+              "by": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
