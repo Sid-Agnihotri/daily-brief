@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day 31, January 1 – Daily Brief</title>
+<meta name="description" content="Learn day: how quantum key distribution (BB84) turns eavesdropping into errors you can count, how distillation teaches a small model from a big model's full probability spread, and a Brazilian 'blind snake' that is a new legless amphibian, first collected in 1902.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Daily Brief">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!--NAV:START--><nav class="topbar" aria-label="Site"><a class="brand" href="../"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15 L18 15" stroke="var(--s)" stroke-width="3" stroke-linecap="round"/><path d="M2 10 L18 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/><path d="M2 5 L18 5" stroke="var(--q)" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="10" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/></svg>Daily Brief</a><a href="../archive.html">Archive</a><a href="../learned.html">Learned</a></nav><!--NAV:END-->
+<main>
+<header class="masthead">
+  <p class="dateline">Friday, January 1, 2027</p>
+  <h1>Day 31: a key that shows it was read, a big model’s hunches taught to a small one, a “blind snake” that isn’t a snake</h1>
+  <p class="lede">A learn day, and the start of a second leg on both lines, which each ended at fifteen stops on Wednesday. The quantum line picks up where yesterday’s Hong Kong network left off: BB84, the 1984 recipe that makes an eavesdropper leave fingerprints in the key, with a simulator where you can play the spy. The AI line turns to distillation, how a small model learns from a big one’s full spread of guesses rather than just its answers, and why that made anti-distillation sampling news this week. And in the wildcard, a legless burrowing amphibian from the hills above Rio turns out to be a new species, though a museum had one in a jar since 1902.</p>
+  <!--MAP:START--><div class="linemap" aria-label="Progress on each topic"><a class="row" href="#quantum" style="--c:var(--q)"><span class="name">Quantum</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="274.2" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:8.58%"></i><i class="dot done" style="left:14.50%"></i><i class="dot done" style="left:20.42%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:32.25%"></i><i class="dot done" style="left:38.17%"></i><i class="dot done" style="left:44.08%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:55.92%"></i><i class="dot done" style="left:61.83%"></i><i class="dot done" style="left:67.75%"></i><i class="dot done" style="left:73.67%"></i><i class="dot done" style="left:79.58%"></i><i class="dot done" style="left:85.50%"></i><i class="dot done today" style="left:91.42%"></i><i class="dot next" style="left:97.33%"></i></span><span class="count">16/17</span></a><a class="row" href="../learned.html#systems" style="--c:var(--s)"><span class="name">Systems</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="51.7" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:9.95%"></i><i class="dot done" style="left:17.23%"></i><i class="dot next" style="left:24.51%"></i><i class="dot" style="left:31.79%"></i><i class="dot" style="left:39.08%"></i><i class="dot" style="left:46.36%"></i><i class="dot" style="left:53.64%"></i><i class="dot" style="left:60.92%"></i><i class="dot" style="left:68.21%"></i><i class="dot" style="left:75.49%"></i><i class="dot" style="left:82.77%"></i><i class="dot" style="left:90.05%"></i><i class="dot" style="left:97.33%"></i></span><span class="count">3/14</span></a><a class="row" href="#ai" style="--c:var(--a)"><span class="name">AI</span><span class="rail"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8.0" y1="11" x2="292.0" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" opacity=".22" vector-effect="non-scaling-stroke"/><line x1="8.0" y1="11" x2="274.2" y2="11" stroke="var(--c)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.67%"></i><i class="dot done" style="left:8.58%"></i><i class="dot done" style="left:14.50%"></i><i class="dot done" style="left:20.42%"></i><i class="dot done" style="left:26.33%"></i><i class="dot done" style="left:32.25%"></i><i class="dot done" style="left:38.17%"></i><i class="dot done" style="left:44.08%"></i><i class="dot done" style="left:50.00%"></i><i class="dot done" style="left:55.92%"></i><i class="dot done" style="left:61.83%"></i><i class="dot done" style="left:67.75%"></i><i class="dot done" style="left:73.67%"></i><i class="dot done" style="left:79.58%"></i><i class="dot done" style="left:85.50%"></i><i class="dot done today" style="left:91.42%"></i><i class="dot next" style="left:97.33%"></i></span><span class="count">16/17</span></a><a class="row" href="#wildcard" style="--c:var(--w)"><span class="name">Wildcard</span><span class="rail free"><svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><line x1="8" y1="11" x2="292" y2="11" stroke="var(--c)" stroke-width="3" stroke-dasharray="6 6" opacity=".35" vector-effect="non-scaling-stroke"/></svg><i class="dot done" style="left:2.7%"></i><i class="dot done" style="left:8.7%"></i><i class="dot done" style="left:14.7%"></i><i class="dot done" style="left:20.7%"></i><i class="dot done" style="left:26.7%"></i><i class="dot done" style="left:32.7%"></i><i class="dot done" style="left:38.7%"></i><i class="dot done" style="left:44.7%"></i><i class="dot done" style="left:50.7%"></i><i class="dot done" style="left:56.7%"></i><i class="dot done" style="left:62.7%"></i><i class="dot done" style="left:68.7%"></i><i class="dot done" style="left:74.7%"></i><i class="dot done" style="left:80.7%"></i><i class="dot done" style="left:86.7%"></i><i class="dot done" style="left:92.7%"></i><i class="dot done today" style="left:97.0%"></i></span><span class="count">31 detours</span></a><p class="legend"><i class="dot done today"></i>today <i class="dot done"></i>learned <i class="dot next"></i>next stop</p></div><!--MAP:END-->
+</header>
+
+<!-- ============================ QUANTUM ============================ -->
+<article class="story" id="quantum" data-track="quantum">
+  <p class="kicker">Quantum computing, stop 16 of 17</p>
+  <h2>Quantum key distribution sends a key one photon at a time, so anyone who reads it in transit scrambles about a quarter of the bits and gets caught</h2>
+  <p class="dek">Shor’s algorithm threatens the maths that protects keys today. BB84 answers with physics: measuring a qubit disturbs it. Here is how two people turn that into a shared secret, what an eavesdropper costs them, and why the NSA still isn’t buying it.</p>
+
+  <p>Stop 9 showed why a big enough quantum computer would break RSA and elliptic-curve cryptography: both rest on maths problems that Shor’s algorithm makes easy. Yesterday’s news was the other half of the response, a 150 km network in Hong Kong handing out keys with single photons. This second leg of the line covers the two answers to Shor in turn. Today is the quantum one, quantum key distribution, or QKD. The next stop is the mathematical one.</p>
+  <p>Today’s guide is IBM Quantum Learning’s module “Quantum key distribution”, part of its Qiskit in Classrooms series, which walks through the protocol and then runs it on IBM hardware. For the case against, I add Renato Renner and Ramona Wolf’s 2023 paper answering the NSA’s objections, which lists those objections point by point.</p>
+
+  <h3>The problem QKD solves</h3>
+  <p>There is one cipher that can’t be broken at all: the one-time pad. You combine your message with a random key as long as the message, and never reuse the key. Without the key, every possible message is equally likely. The catch is obvious. You need to get a fresh, secret, random key to the other person first, and if you had a safe way to send that, you could send the message that way too.</p>
+  <p>Today that key exchange is done with public-key maths, which is exactly what Shor attacks. QKD does the exchange with quantum states instead, and its security rests on two things from earlier stops. Measuring a qubit in the wrong basis gives a random result and leaves the qubit changed (stops 1 and 2). And no-cloning: nobody can copy an unknown quantum state to measure the copy and pass on the original.</p>
+
+  <h3>BB84, step by step</h3>
+  <p>Charles Bennett and Gilles Brassard published the protocol in 1984, hence the name. Alice wants to share a key with Bob. She has two ways to encode a bit, called bases. In the Z basis, 0 is |0⟩ and 1 is |1⟩. In the X basis, 0 is |+⟩ and 1 is |−⟩, the states a Hadamard gate makes. In practice each qubit is a photon and the basis is a direction of polarisation.</p>
+  <ol>
+    <li><b>Alice sends.</b> For each photon she picks a random bit and a random basis, and prepares that state.</li>
+    <li><b>Bob measures.</b> He picks his own random basis for each photon. When his basis matches Alice’s, he reads her bit exactly. When it doesn’t, his result is a coin flip.</li>
+    <li><b>They sift.</b> Over an ordinary public channel they announce which basis each of them used, but not the bits. They keep only the positions where the bases matched, about half.</li>
+    <li><b>They check.</b> They publicly compare a random sample of the kept bits, then throw that sample away. If too many disagree, someone was listening, and they abandon the key.</li>
+    <li><b>They clean up.</b> Error correction fixes the few mismatches that noise causes, and privacy amplification hashes the key down to a shorter one, squeezing out whatever partial knowledge a spy might have.</li>
+  </ol>
+
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 340 208" role="img" aria-label="Eight example photons. For each, Alice's bit and basis, Bob's basis and result, and whether it is kept. Photons 1, 3, 4, 6 and 8 had matching bases and are kept; Bob's result equals Alice's bit for all of them. Photons 2, 5 and 7 had different bases; Bob's result was random, and they are dropped. The kept key is 1, 1, 0, 1, 0.">
+        <g font-size="12">
+          <text x="4" y="16" class="svg-muted" font-size="11">photon</text>
+          <g class="svg-muted" text-anchor="middle" font-size="11">
+            <text x="117" y="16">1</text><text x="147" y="16">2</text><text x="177" y="16">3</text><text x="207" y="16">4</text><text x="237" y="16">5</text><text x="267" y="16">6</text><text x="297" y="16">7</text><text x="327" y="16">8</text>
+          </g>
+          <text x="4" y="42" class="svg-ink">Alice’s bit</text>
+          <text x="4" y="66" class="svg-ink">Alice’s basis</text>
+          <text x="4" y="90" class="svg-ink">Bob’s basis</text>
+          <text x="4" y="114" class="svg-ink">Bob reads</text>
+          <text x="4" y="144" class="svg-ink" font-weight="700">Kept?</text>
+          <g text-anchor="middle" class="svg-ink" font-size="13">
+            <text x="117" y="42">1</text><text x="147" y="42">0</text><text x="177" y="42">1</text><text x="207" y="42">0</text><text x="237" y="42">1</text><text x="267" y="42">1</text><text x="297" y="42">0</text><text x="327" y="42">0</text>
+            <text x="117" y="66">Z</text><text x="147" y="66">X</text><text x="177" y="66">X</text><text x="207" y="66">Z</text><text x="237" y="66">Z</text><text x="267" y="66">X</text><text x="297" y="66">Z</text><text x="327" y="66">X</text>
+            <text x="117" y="90">Z</text><text x="147" y="90">Z</text><text x="177" y="90">X</text><text x="207" y="90">Z</text><text x="237" y="90">X</text><text x="267" y="90">X</text><text x="297" y="90">X</text><text x="327" y="90">X</text>
+          </g>
+          <g text-anchor="middle" font-size="13">
+            <text x="117" y="114" class="svg-ink">1</text><text x="147" y="114" class="svg-muted">1?</text><text x="177" y="114" class="svg-ink">1</text><text x="207" y="114" class="svg-ink">0</text><text x="237" y="114" class="svg-muted">0?</text><text x="267" y="114" class="svg-ink">1</text><text x="297" y="114" class="svg-muted">0?</text><text x="327" y="114" class="svg-ink">0</text>
+          </g>
+          <g class="svg-c" opacity=".2">
+            <rect x="104" y="126" width="26" height="28" rx="5"/><rect x="164" y="126" width="26" height="28" rx="5"/><rect x="194" y="126" width="26" height="28" rx="5"/><rect x="254" y="126" width="26" height="28" rx="5"/><rect x="314" y="126" width="26" height="28" rx="5"/>
+          </g>
+          <g text-anchor="middle" font-size="13">
+            <text x="117" y="145" class="svg-ink" font-weight="700">1</text><text x="147" y="145" class="svg-muted">–</text><text x="177" y="145" class="svg-ink" font-weight="700">1</text><text x="207" y="145" class="svg-ink" font-weight="700">0</text><text x="237" y="145" class="svg-muted">–</text><text x="267" y="145" class="svg-ink" font-weight="700">1</text><text x="297" y="145" class="svg-muted">–</text><text x="327" y="145" class="svg-ink" font-weight="700">0</text>
+          </g>
+          <line x1="4" y1="164" x2="336" y2="164" class="svg-stroke-rule" stroke-width="1"/>
+          <text x="4" y="184" class="svg-ink">Shared key: <tspan font-weight="700">11010</tspan></text>
+          <text x="4" y="201" class="svg-muted" font-size="11">“?” means a coin flip: the bases didn’t match. Illustrative bits.</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>Sifting in miniature. Only the bases are said out loud, so a listener on the public channel learns which positions were kept, not what is in them.</figcaption>
+  </figure>
+
+  <h3>Why the spy gets caught</h3>
+  <p>Suppose Eve cuts into the fibre. She can’t copy a photon, so to learn a bit she has to measure it and send Bob a replacement. She doesn’t know Alice’s basis either, so she guesses. Half the time she guesses right, learns the bit and sends a perfect copy. The other half she guesses wrong, gets a random result, and sends Bob a photon in the wrong basis.</p>
+  <p>Now look only at the bits Alice and Bob keep, where their own bases matched. On a photon Eve measured in the wrong basis, Bob’s result is a coin flip, so it is wrong half the time. Half of a half: Eve’s meddling flips about <b>25%</b> of the kept key. The IBM module leaves that number as an exercise, and the simulator below lets you check it.</p>
+  <p>The check step turns that into near-certainty. Each compared bit has a three-in-four chance of looking clean if Eve was there, so the chance she slips past 20 compared bits is 0.75 to the 20th power, about 0.3%. Past 100 bits it is effectively zero. If she listens to only some photons, she causes fewer errors but also learns less, and privacy amplification is there to wipe out that partial knowledge.</p>
+
+  <figure class="stepper" id="qkd">
+    <div class="fig">
+      <svg viewBox="0 0 340 150" role="img" aria-label="The first twelve photons of the latest run: Alice's bit and basis, Bob's basis and result, and whether each kept bit matched. Updated by the buttons below." id="qkd-svg"></svg>
+      <div class="controls">
+        <button class="btn solid" type="button" id="qkd-send">Send 200 photons</button>
+        <button class="btn" type="button" id="qkd-eve" aria-pressed="false">Eve: off</button>
+      </div>
+      <div class="controls">
+        <span>Line noise:</span>
+        <button class="btn solid" type="button" data-noise="0">0%</button>
+        <button class="btn" type="button" data-noise="0.03">3%</button>
+        <button class="btn" type="button" data-noise="0.08">8%</button>
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="qkd-title"></h4>
+        <p id="qkd-note"></p>
+      </div>
+    </div>
+    <figcaption>Simulated in your browser with random bits. Eve does an intercept-and-resend attack on every photon. Line noise flips each kept bit with the chance shown; the abort threshold is set at 11%, a common textbook limit for BB84, used here for illustration. In the grid, a filled square is a kept bit, and a ring marks one where Bob and Alice disagree.</figcaption>
+  </figure>
+
+  <h3>What the real hardware showed</h3>
+  <p>The IBM module runs the protocol on a chip rather than down a fibre, sending each state across the processor by teleportation, which it admits is not how long-distance QKD works. On a 127-qubit Eagle processor, about 55 of the photons’ bases matched. With no eavesdropper, the kept bits agreed about 97% of the time; the text says 100%, but its own printed output shows a 3% loss, which is what noise does. With Eve added, agreement fell to about 76%, close to the 25% error the argument predicts. The page calls that “very detectable.”</p>
+  <p>Noise is why the threshold matters. Real fibre and detectors make errors too, and Alice and Bob can’t tell a noisy line from a careful spy, so they must assume every error is Eve’s. The more noise the line has, the less key survives privacy amplification, until past some error rate nothing does. Try the 8% setting above: the key survives, but much of it is spent on cleanup.</p>
+
+  <h3>The catches</h3>
+  <p>The module is honest that the protocol took a long time to nail down: proposed in 1984, it wasn’t proven secure against every attack until 2000. The practical limits are what keep it niche. In 2020 the NSA said QKD was impractical for US national security networks and backed new mathematical cryptography instead. Renner and Wolf, both QKD researchers, summarise its five objections and answer each:</p>
+  <table class="compare">
+    <thead><tr><th>NSA objection</th><th>The reply</th></tr></thead>
+    <tbody>
+      <tr><td>Only a partial solution: it doesn’t prove who you’re talking to.</td><td>True of every scheme; authentication always needs some pre-shared secret or trusted party.</td></tr>
+      <tr><td>Needs special equipment.</td><td>Agreed, a main reason it isn’t widely used; expected to ease as optics improve.</td></tr>
+      <tr><td>Costs more and adds insider risk, because long links relay keys through trusted nodes.</td><td>Quantum repeaters should remove trusted relays, but aren’t here yet; it will likely stay costlier.</td></tr>
+      <tr><td>Hard to secure and validate real devices.</td><td>A problem for all cryptography; device-independent QKD is a long-term fix.</td></tr>
+      <tr><td>Easier to disrupt.</td><td>A property of today’s point-to-point links, not of QKD itself.</td></tr>
+    </tbody>
+  </table>
+  <p>The first row is the subtle one. If Eve can pretend to be Bob on the public channel, she can run BB84 with Alice herself and walk away with a key. So QKD still needs a way to authenticate messages, which today means classical cryptography. That is why even its backers, Renner and Wolf included, argue for a hybrid, and why yesterday’s Hong Kong network runs QKD alongside today’s encryption rather than instead of it.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>BB84 (Bennett and Brassard, 1984) sends each key bit as a photon in one of two random bases; Bob measures in his own random basis, and they keep only the positions where the bases matched, about half.</li>
+      <li>An eavesdropper can’t copy photons, so she must measure and resend them; guessing the wrong basis half the time, she flips about 25% of the kept bits, which a public spot-check of the key exposes.</li>
+      <li>QKD still needs classical authentication, special hardware and trusted relays over long distances, which is why the NSA rejected it for its networks in 2020 and even its supporters argue for running it alongside post-quantum cryptography.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://quantum.cloud.ibm.com/learning/en/modules/computer-science/quantum-key-distribution">Quantum key distribution</a>
+    <span class="by">IBM Quantum Learning, Qiskit in Classrooms module, with a video walkthrough by Katie McCormick</span>
+    <p>The one-time pad, the BB84 steps with Qiskit code, the eavesdropping exercise, simulated and hardware runs on IBM processors, and the limits on what the demonstration proves.</p>
+    <p class="more">The case against and the reply are in <a href="https://arxiv.org/pdf/2307.15116">The debate over QKD: a rebuttal to the NSA’s objections</a> (Renner and Wolf, 2023). The NSA’s own short statement is <a href="https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/2394053/nsa-cybersecurity-perspectives-on-quantum-key-distribution-and-quantum-cryptogr/">here</a> (October 2020).</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> post-quantum cryptography, the mathematical answer to Shor: lattice problems that no known quantum algorithm cracks, and the new standards yesterday’s Washington list tells everyone to move to.</span></p>
+</article>
+
+<!-- ============================ AI ============================ -->
+<article class="story" id="ai" data-track="ai">
+  <p class="kicker">AI, stop 16 of 17</p>
+  <h2>Distillation trains a small model to match a big model’s full spread of probabilities, not just its answers, and the small model learns far more from each example</h2>
+  <p class="dek">A big model that sees a BMW thinks “car”, but also “a bit like a truck, not at all like a carrot”. Those second guesses are the lesson. Hinton’s 2015 paper named the trick; Google’s small Gemma models were trained almost entirely this way; and it is why companies now try to spoil their models’ probabilities for copycats.</p>
+
+  <p>Stop 2 showed that a model doesn’t output a word; it outputs a probability for every token, and sampling picks from that spread. Stop 4 showed pretraining grades only one thing: how much probability the model gave the single word that actually came next. Everything else in the spread is ignored. Distillation is the idea that the rest of the spread is worth learning from too, if a bigger model produces it.</p>
+  <p>Today’s guide is the paper that set the recipe, “Distilling the knowledge in a neural network” by Geoffrey Hinton, Oriol Vinyals and Jeff Dean of Google, from March 2015. For how it is used on language models now, I add Google DeepMind’s Gemma 2 technical report from August 2024.</p>
+
+  <h3>Dark knowledge</h3>
+  <p>The setup: a big, expensive “teacher” model, or an ensemble of them, is already trained. You want a small “student” that is cheap to run. The paper’s first move is a change of view: what the teacher knows isn’t its particular weights, it is the mapping it has learned from inputs to outputs. Any model that reproduces that mapping has the knowledge.</p>
+  <p>A label says only “this is a BMW”. The teacher’s output says more. The paper’s example: a BMW image has only a small chance of being called a garbage truck, but that is still far more likely than being called a carrot. Those relative odds on the wrong answers encode how the teacher sees the world: which things resemble which. Hinton called it dark knowledge. A student trained on the teacher’s probabilities, which the paper calls soft targets, gets that similarity map for free on every example.</p>
+
+  <h3>Turning up the temperature</h3>
+  <p>One problem: a confident teacher puts nearly all its probability on the right answer, so “truck” versus “carrot” might be one in a million versus one in a billion, too small to teach anything. The fix is the same temperature dial from stop 2. The model’s raw scores, called logits, are divided by a temperature <i>T</i> before the softmax turns them into probabilities:</p>
+  <p class="formula"><span>q<sub>i</sub> = e<sup>z<sub>i</sub>/T</sup> ÷ Σ<sub>j</sub> e<sup>z<sub>j</sub>/T</sup></span></p>
+  <p>At <i>T</i> = 1 you get the usual sharp spread. Raise <i>T</i> and it flattens, so the small differences among the wrong answers become visible. Teacher and student both use the same high temperature during training, and the student is pushed to match the teacher’s softened spread. The paper’s best results came from mixing that with a second, smaller term for the true labels at <i>T</i> = 1, and it multiplies the soft term by <i>T</i>² so its pull doesn’t fade as the temperature rises.</p>
+
+  <figure class="stepper" id="temp">
+    <div class="fig">
+      <svg viewBox="0 0 340 192" role="img" aria-label="Bar chart of a teacher's probabilities for one image across five labels: car, truck, bus, dog and carrot, at the temperature chosen with the slider. At temperature 1, car takes almost everything. At higher temperatures, truck and bus become visible, dog less so, and carrot stays smallest." id="temp-svg"></svg>
+      <div class="controls" style="display:block">
+        <label for="temp-t" class="readout">Temperature: <b id="temp-val">1</b></label>
+        <input type="range" id="temp-t" min="1" max="10" step="0.5" value="1">
+      </div>
+      <div class="panel" aria-live="polite">
+        <h4 id="temp-title"></h4>
+        <p id="temp-note"></p>
+      </div>
+    </div>
+    <figcaption>Illustrative logits for a photo of a car, chosen to echo the paper’s BMW example, not taken from a real model. The ranking never changes with temperature; only how much of it you can see.</figcaption>
+  </figure>
+
+  <h3>What it bought</h3>
+  <p>On handwritten digits, a large, heavily regularised network made 67 test errors. A smaller network trained the normal way made 146. The same small network trained on the big one’s soft targets at <i>T</i> = 20 made 74, nearly closing the gap. In one striking test, the student never saw a single 3 during transfer and still recognised 98.6% of the 3s in the test set once one bias value was adjusted, purely from how the teacher’s other answers leaned towards 3.</p>
+  <p>On Google’s speech recogniser, an ensemble of ten models beat a single model, and one distilled model kept over 80% of that gain. The result that best shows what soft targets carry came from training on only 3% of the data:</p>
+  <figure>
+    <div class="fig">
+      <div class="bars" role="img" aria-label="Speech model test frame accuracy. Full data with normal labels: 58.9 percent. 3 percent of the data with normal labels: 44.5 percent. 3 percent of the data with soft targets: 57.0 percent.">
+        <div class="bar" style="grid-template-columns:112px 1fr 56px"><span>All data, labels</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="val">58.9%</span></div>
+        <div class="bar" style="grid-template-columns:112px 1fr 56px"><span>3%, labels</span><span class="track"><span class="fill" style="display:block;width:75.6%"></span></span><span class="val">44.5%</span></div>
+        <div class="bar picked" style="grid-template-columns:112px 1fr 56px"><span>3%, soft targets</span><span class="track"><span class="fill" style="display:block;width:96.8%"></span></span><span class="val">57.0%</span></div>
+      </div>
+    </div>
+    <figcaption>Test frame accuracy for the speech model in Hinton, Vinyals and Dean (2015). With normal labels, the 3% run overfit badly and needed early stopping; with soft targets it didn’t.</figcaption>
+  </figure>
+
+  <h3>Distilling language models</h3>
+  <p>For a language model, every next token is a classification over the whole vocabulary, so the same trick applies at every position in every sentence. Google’s Gemma 2 report, from August 2024, trained its 2B and 9B models this way “instead of next token prediction”. For each token, the student is graded against the teacher’s whole probability spread rather than the one word that appeared. The 27B model was trained from scratch and served as the teacher for the 9B.</p>
+  <p>The report gives two reasons. The richer signal helps directly: in its test on a 2B model trained on 500 billion tokens, a distilled version averaged 67.7 on three benchmarks against 60.3 for one trained from scratch. And it lets small models keep learning long after plain training would stop paying off. The 2B saw 2 trillion tokens and the 9B 8 trillion, over 50 times the amount usually considered compute-optimal for their size, which the authors describe as simulating training on more data than exists.</p>
+  <p>There is a cruder form that needs no probabilities at all: have the teacher write answers, and fine-tune the student on the text. That is how DeepSeek made the small distilled versions of its R1 reasoning model from stop 14, fine-tuning open models on reasoning traces R1 had written. It transfers less than matching full spreads, but it works through an ordinary API, and that is the link to this week’s news. Anyone who can query a model can harvest its outputs, and if the API also returns token probabilities, they get the richer signal. Yesterday’s Gemini story mentioned anti-distillation sampling, which skews the probabilities a model shows so that copies trained on them come out worse.</p>
+
+  <h3>Limits</h3>
+  <ul>
+    <li><b>The student needs room.</b> A small model can’t hold everything a big one knows; distillation gets more out of its size, not a bigger size.</li>
+    <li><b>It copies mistakes too.</b> The student learns the teacher’s mapping, including its errors and blind spots.</li>
+    <li><b>You need the teacher.</b> The strongest form needs the teacher’s probabilities for every token of training data, which means running a big model over trillions of tokens.</li>
+  </ul>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Distillation trains a small student model to match a larger teacher’s full probability spread, its soft targets, instead of only the correct label, so each example also teaches which wrong answers are nearly right.</li>
+      <li>A raised softmax temperature flattens the teacher’s spread so those small probabilities carry signal; in Hinton, Vinyals and Dean’s 2015 paper, soft targets from just 3% of the data got a speech model to 57.0% accuracy, against 44.5% with normal labels.</li>
+      <li>Google trained Gemma 2’s 2B and 9B models by distillation on up to 8 trillion tokens; the cruder version, fine-tuning on a teacher’s written outputs, needs only API access, which is why companies now guard or skew their models’ probabilities.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://ar5iv.labs.arxiv.org/html/1503.02531">Distilling the knowledge in a neural network</a>
+    <span class="by">Geoffrey Hinton, Oriol Vinyals and Jeff Dean, Google, March 2015</span>
+    <p>Soft targets, the temperature softmax and the <i>T</i>² scaling, the digit and speech experiments, the missing-3 test, and specialist models trained on groups of easily confused classes.</p>
+    <p class="more">The language-model version is in <a href="https://arxiv.org/html/2408.00118v2">Gemma 2: improving open language models at a practical size</a> (Gemma Team, Google DeepMind, August 2024), sections on pre-training and ablations.</p>
+  </div>
+  <p class="nextstop"><span><b>Next stop:</b> multimodal models, how a language model learns to read images by turning them into tokens it already knows how to attend to.</span></p>
+</article>
+
+<!-- ============================ WILDCARD ============================ -->
+<article class="story" id="wildcard" data-track="wildcard">
+  <p class="kicker">Wildcard</p>
+  <h2>A “blind snake” from the hills above Rio is a new species of legless amphibian, and a museum had one since 1902 under the wrong name</h2>
+  <p class="dek">Caecilians look like big earthworms, live underground and are relatives of frogs and salamanders. They are so rarely seen that one of the scientists behind the new species says he has met one in the wild exactly once. Its name is Maria.</p>
+
+  <p>In Brazil they are called <i>cobra-cega</i>, blind snakes, but caecilians aren’t snakes. They are amphibians, vertebrates with a skeleton, that gave up legs for a life of burrowing. Their eyes are reduced, and the group’s name comes from the Latin <i>caecus</i>, blind. They sense the world with organs on their heads and use those heads as shovels to dig tunnels and the chambers where they lay eggs. Because they stay below ground, even specialists rarely see them. Luís Felipe Toledo of the State University of Campinas, a co-author, says he has seen one in the field only once.</p>
+  <p>The new species, <i>Siphonops maria</i>, was described by a team led by Adriano Oliveira Maciel of the Emílio Goeldi Museum in Belém, in the <i>Zoological Journal of the Linnean Society</i>. It appears to live only in Rio de Janeiro state.</p>
+
+  <h3>Hiding in a look-alike</h3>
+  <p>Caecilian species look very alike from the outside, which is how this one went unnoticed. The reference specimen was collected in 2015 in Serra dos Órgãos National Park, in the mountains north of Rio, and filed as a known species, <i>Siphonops hardyi</i>. When Maciel looked closely, the details didn’t fit. The team then stacked up four kinds of evidence:</p>
+  <table class="compare">
+    <thead><tr><th>Evidence</th><th>What it showed</th></tr></thead>
+    <tbody>
+      <tr><td>Body rings</td><td>Caecilians are ringed like earthworms, and this one had a different count.</td></tr>
+      <tr><td>Teeth</td><td>Different from <i>S. hardyi</i>’s.</td></tr>
+      <tr><td>Genes</td><td>Sequencing put it on its own branch of the family tree.</td></tr>
+      <tr><td>Skull</td><td>Micro-CT scans, 3D X-ray images of the skeleton, showed small skull features that set it apart from close relatives.</td></tr>
+    </tbody>
+  </table>
+  <p>Then came the museum work. On visits in 2018 and 2022 to the Natural History Museum in Paris and the National Museum in Rio de Janeiro, Maciel found specimens labelled <i>S. hardyi</i> that had the new species’ traits. One had been collected in 1902, in the same Serra dos Órgãos mountains. Scientists had been holding the species for more than 120 years without knowing it.</p>
+
+  <ol class="timeline">
+    <li><b>1902</b>A caecilian is collected in Serra dos Órgãos and ends up in a museum, labelled as another species.</li>
+    <li><b>2015</b>A second specimen is collected in the national park there, and becomes the reference for the new species.</li>
+    <li><b>2018 and 2022</b>Maciel checks collections in Paris and Rio and finds older specimens that match.</li>
+    <li class="hl"><b>November 2026</b>The species is described as <i>Siphonops maria</i>.</li>
+  </ol>
+
+  <h3>Why “Maria”</h3>
+  <p>Maria is the most common woman’s name in Brazil, held by more than 12 million people, and the team chose it partly to make a little-known animal easier to remember. It also honours one particular Maria: one of 11 enslaved people who, between 1861 and 1874, planted more than 100,000 trees to regrow the Tijuca Forest in Rio. That forest, now Tijuca National Park, is described as the world’s largest replanted urban forest. Maciel says the name is meant as a tribute to Brazilian women too.</p>
+
+  <h3>More to find</h3>
+  <p>The same study tidied the family tree. A separate genus, <i>Luetkenotyphlus</i>, turned out to sit inside <i>Siphonops</i>, so its three species were renamed <i>S. brasiliensis</i>, <i>S. fredi</i> and <i>S. insulanus</i>. And two more lineages that resemble <i>S. hardyi</i>, one from Ubatuba in São Paulo state and one from Espírito Santo, may be new species as well. Proving it needs older comparison material. The team says the London Natural History Museum holds at least two <i>S. hardyi</i> specimens from Porto Real but declined a request to take a small tissue sample for DNA. So the researchers are back in the Atlantic Forest, digging.</p>
+  <p>The wider point is one the museum drawers keep making: many species aren’t discovered in the field but in collections, once someone looks with new tools. Here that took genes and a CT scanner, and the animal had been on a shelf all along.</p>
+
+  <div class="keep">
+    <h4>Worth keeping</h4>
+    <ul>
+      <li>Caecilians, called blind snakes in Brazil, are legless, burrowing amphibians with reduced eyes, related to frogs and salamanders, and so rarely seen that even specialists may meet one only once.</li>
+      <li><i>Siphonops maria</i>, from Rio de Janeiro state, was told apart from a look-alike by its body rings, teeth, genes and micro-CT scans of its skull; a museum specimen collected in 1902 turned out to be the same species.</li>
+      <li>Its name honours Brazil’s most common woman’s name and one Maria among 11 enslaved people who replanted Rio’s Tijuca Forest between 1861 and 1874; two more possible new species await DNA from older specimens.</li>
+    </ul>
+  </div>
+
+  <div class="source">
+    <a class="t" href="https://agencia.fapesp.br/named-maria-a-new-species-of-amphibian-pays-tribute-to-the-worlds-most-popular-name/59675">Named “Maria,” a new species of amphibian pays tribute to the world’s most popular name</a>
+    <span class="by">André Julião, Agência FAPESP, November 25, 2026</span>
+    <p>How caecilians live, the ring, tooth, gene and skull evidence, the 1902 museum specimen, the Tijuca Forest tribute, the renamed genus and the two lineages still to be described.</p>
+    <p class="more">The paper is Maciel and colleagues, <i>Zoological Journal of the Linnean Society</i> 208(1), 2026 (<a href="https://doi.org/10.1093/zoolinnean/zlag136">doi:10.1093/zoolinnean/zlag136</a>). ScienceDaily’s December summary is <a href="https://www.sciencedaily.com/releases/2026/12/261216074032.htm">here</a>.</p>
+  </div>
+</article>
+
+<!--FOOT:START--><footer class="edfoot"><a href="../editions/2026-12-31.html">Previous: Day 30</a><a href="../archive.html">All editions</a></footer><!--FOOT:END-->
+</main>
+<script>
+(function () {
+  "use strict";
+  var el = function (id) { return document.getElementById(id); };
+  var NS = "http://www.w3.org/2000/svg";
+  function node(tag, attrs, text) {
+    var n = document.createElementNS(NS, tag);
+    for (var a in attrs) n.setAttribute(a, attrs[a]);
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function clear(svg) { while (svg.firstChild) svg.removeChild(svg.firstChild); }
+
+  /* ---------- BB84 simulator ---------- */
+  (function () {
+    if (!el("qkd")) return;
+    var N = 200, CHECK = 0.5, LIMIT = 0.11;
+    var eve = false, noise = 0, last = null;
+    function bit() { return Math.random() < 0.5 ? 1 : 0; }
+    function run() {
+      var rows = [];
+      for (var i = 0; i < N; i++) {
+        var a = bit(), ab = bit(), bb = bit(), state = a, basis = ab;
+        if (eve) {
+          var eb = bit();
+          var er = (eb === basis) ? state : bit();
+          state = er; basis = eb;
+        }
+        var r = (bb === basis) ? state : bit();
+        var kept = ab === bb;
+        if (kept && noise && Math.random() < noise) r = 1 - r;
+        rows.push({ a: a, ab: ab, bb: bb, r: r, kept: kept, err: kept && r !== a });
+      }
+      return rows;
+    }
+    function draw() {
+      var svg = el("qkd-svg");
+      clear(svg);
+      var labels = ["Alice bit", "Alice basis", "Bob basis", "Bob reads", "kept"];
+      for (var j = 0; j < labels.length; j++)
+        svg.appendChild(node("text", { x: 4, y: 20 + j * 24, "font-size": 11.5, "class": j === 4 ? "svg-ink" : "svg-muted" }, labels[j]));
+      if (!last) {
+        svg.appendChild(node("text", { x: 90, y: 68, "font-size": 12, "class": "svg-muted" }, "Press send to run the protocol."));
+        el("qkd-title").textContent = "Eve is " + (eve ? "listening" : "away") + ", line noise " + Math.round(noise * 100) + "%";
+        el("qkd-note").textContent = "Each run sends 200 photons with random bits and bases.";
+        return;
+      }
+      var X0 = 84, W = 21;
+      for (var i = 0; i < 12; i++) {
+        var p = last[i], x = X0 + i * W + W / 2;
+        svg.appendChild(node("text", { x: x, y: 20, "font-size": 12.5, "text-anchor": "middle", "class": "svg-ink" }, String(p.a)));
+        svg.appendChild(node("text", { x: x, y: 44, "font-size": 12.5, "text-anchor": "middle", "class": "svg-ink" }, p.ab ? "X" : "Z"));
+        svg.appendChild(node("text", { x: x, y: 68, "font-size": 12.5, "text-anchor": "middle", "class": "svg-ink" }, p.bb ? "X" : "Z"));
+        svg.appendChild(node("text", { x: x, y: 92, "font-size": 12.5, "text-anchor": "middle", "class": p.kept ? "svg-ink" : "svg-muted" }, String(p.r)));
+        if (p.kept) {
+          svg.appendChild(node("rect", { x: x - 7, y: 106, width: 14, height: 14, rx: 3, "class": "svg-c", opacity: p.err ? ".35" : ".9" }));
+          if (p.err) svg.appendChild(node("circle", { cx: x, cy: 113, r: 9.5, fill: "none", "class": "svg-stroke-ink", "stroke-width": 2 }));
+        } else {
+          svg.appendChild(node("text", { x: x, y: 118, "font-size": 12, "text-anchor": "middle", "class": "svg-muted" }, "–"));
+        }
+      }
+      svg.appendChild(node("text", { x: 4, y: 144, "font-size": 11, "class": "svg-muted" }, "First 12 of 200 photons from the latest run."));
+      var kept = last.filter(function (p) { return p.kept; });
+      var nCheck = Math.round(kept.length * CHECK);
+      var sample = kept.slice(0, nCheck);
+      var bad = sample.filter(function (p) { return p.err; }).length;
+      var rate = nCheck ? bad / nCheck : 0;
+      var pct = (rate * 100).toFixed(1);
+      var abort = rate > LIMIT;
+      el("qkd-title").textContent = abort
+        ? "Abort: " + pct + "% of checked bits disagree"
+        : "Key accepted: " + pct + "% of checked bits disagree";
+      var note = kept.length + " of 200 photons had matching bases. Alice and Bob compared " + nCheck + " of them in public, found " + bad + " mismatches, and ";
+      note += abort ? "threw the key away. " : "kept the other " + (kept.length - nCheck) + " bits for error correction and privacy amplification. ";
+      if (eve) note += "Eve measured every photon, so expect roughly 25% errors, plus any line noise.";
+      else if (noise) note += "Without Eve, the only errors are line noise, which Alice and Bob must still treat as if a spy caused it.";
+      else note += "With no spy and no noise, every kept bit matches.";
+      el("qkd-note").textContent = note;
+    }
+    el("qkd-send").addEventListener("click", function () { last = run(); draw(); });
+    el("qkd-eve").addEventListener("click", function () {
+      eve = !eve;
+      this.textContent = "Eve: " + (eve ? "on" : "off");
+      this.classList.toggle("solid", eve);
+      this.setAttribute("aria-pressed", eve ? "true" : "false");
+      last = null; draw();
+    });
+    var nb = el("qkd").querySelectorAll("button[data-noise]");
+    Array.prototype.forEach.call(nb, function (b) {
+      b.setAttribute("aria-pressed", b.classList.contains("solid") ? "true" : "false");
+      b.addEventListener("click", function () {
+        noise = +b.getAttribute("data-noise");
+        Array.prototype.forEach.call(nb, function (o) { o.classList.toggle("solid", o === b); o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+        last = null; draw();
+      });
+    });
+    draw();
+  })();
+
+  /* ---------- Temperature slider ---------- */
+  (function () {
+    if (!el("temp")) return;
+    /* Illustrative logits, not from a real model. */
+    var L = [["car", 12], ["truck", 5], ["bus", 4.2], ["dog", 0.5], ["carrot", -3]];
+    var input = el("temp-t");
+    function draw() {
+      var T = +input.value, svg = el("temp-svg");
+      clear(svg);
+      var ex = L.map(function (d) { return Math.exp(d[1] / T); });
+      var sum = ex.reduce(function (a, b) { return a + b; }, 0);
+      var p = ex.map(function (v) { return v / sum; });
+      var X0 = 60, X1 = 270, Y = 14, H = 24, G = 8;
+      for (var i = 0; i < L.length; i++) {
+        var y = Y + i * (H + G), w = Math.max(1.5, p[i] * (X1 - X0));
+        svg.appendChild(node("text", { x: 4, y: y + 16, "font-size": 12.5, "class": "svg-ink" }, L[i][0]));
+        svg.appendChild(node("rect", { x: X0, y: y, width: X1 - X0, height: H, rx: 4, "class": "svg-c", opacity: ".1" }));
+        svg.appendChild(node("rect", { x: X0, y: y, width: w, height: H, rx: 4, "class": "svg-c", opacity: i === 0 ? ".9" : ".6" }));
+        var v = p[i] * 100, txt = v >= 10 ? v.toFixed(0) + "%" : (v >= 0.1 ? v.toFixed(1) + "%" : "<0.1%");
+        svg.appendChild(node("text", { x: 336, y: y + 16, "font-size": 12, "text-anchor": "end", "class": "svg-muted" }, txt));
+      }
+      svg.appendChild(node("text", { x: 4, y: 188, "font-size": 11, "class": "svg-muted" }, "Teacher’s probabilities for one photo of a car (illustrative)."));
+      el("temp-val").textContent = String(T);
+      var ratio = p[1] / p[4];
+      el("temp-title").textContent = "T = " + T + ": “car” gets " + (p[0] * 100).toFixed(p[0] > 0.995 ? 1 : 0) + "%";
+      el("temp-note").textContent = T === 1
+        ? "At normal temperature the teacher is almost certain, and the wrong answers are too small to teach anything. Slide right."
+        : "The wrong answers are now visible: “truck” is " + (ratio >= 100 ? Math.round(ratio) : ratio.toFixed(1)) + " times as likely as “carrot”. That ordering is the dark knowledge a student learns from.";
+    }
+    input.addEventListener("input", draw);
+    draw();
+  })();
+})();
+</script>
+</body>
+</html>

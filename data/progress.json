@@ -69,6 +69,14 @@
         {
           "id": "advantage",
           "title": "Quantum advantage: how claims are tested"
+        },
+        {
+          "id": "qkd",
+          "title": "Quantum key distribution: BB84"
+        },
+        {
+          "id": "pqc",
+          "title": "Post-quantum cryptography: lattices"
         }
       ]
     },
@@ -199,6 +207,14 @@
         {
           "id": "moe",
           "title": "Mixture of experts"
+        },
+        {
+          "id": "distillation",
+          "title": "Distillation: small models taught by big ones"
+        },
+        {
+          "id": "multimodal",
+          "title": "Multimodal models: how LLMs see images"
         }
       ]
     },
@@ -2940,6 +2956,93 @@
               "title": "The zombie fungus that inspired The Last of Us has a disturbing new secret",
               "by": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "day": 31,
+      "mode": "learn",
+      "title": "Day 31: a key that shows it was read, a big model’s hunches taught to a small one, a “blind snake” that isn’t a snake",
+      "file": "editions/2027-01-01.html",
+      "items": [
+        {
+          "track": "quantum",
+          "stop": "qkd",
+          "anchor": "quantum",
+          "title": "Quantum key distribution sends a key one photon at a time, so anyone who reads it in transit scrambles about a quarter of the bits and gets caught",
+          "takeaways": [
+            "BB84 (Bennett and Brassard, 1984) sends each key bit as a photon in one of two random bases; Bob measures in his own random basis, and they keep only the positions where the bases matched, about half.",
+            "An eavesdropper can’t copy photons, so she must measure and resend them; guessing the wrong basis half the time, she flips about 25% of the kept bits, which a public spot-check of the key exposes.",
+            "QKD still needs classical authentication, special hardware and trusted relays over long distances, which is why the NSA rejected it for its networks in 2020 and even its supporters argue for running it alongside post-quantum cryptography."
+          ],
+          "sources": [
+            {
+              "title": "Quantum key distribution",
+              "by": "IBM Quantum Learning",
+              "url": "https://quantum.cloud.ibm.com/learning/en/modules/computer-science/quantum-key-distribution"
+            },
+            {
+              "title": "The debate over QKD: a rebuttal to the NSA's objections",
+              "by": "Renato Renner and Ramona Wolf",
+              "url": "https://arxiv.org/pdf/2307.15116"
+            },
+            {
+              "title": "NSA cybersecurity perspectives on quantum key distribution and quantum cryptography",
+              "by": "NSA",
+              "url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/2394053/nsa-cybersecurity-perspectives-on-quantum-key-distribution-and-quantum-cryptogr/"
+            }
+          ]
+        },
+        {
+          "track": "ai",
+          "stop": "distillation",
+          "anchor": "ai",
+          "title": "Distillation trains a small model to match a big model’s full spread of probabilities, not just its answers, and the small model learns far more from each example",
+          "takeaways": [
+            "Distillation trains a small student model to match a larger teacher’s full probability spread, its soft targets, instead of only the correct label, so each example also teaches which wrong answers are nearly right.",
+            "A raised softmax temperature flattens the teacher’s spread so those small probabilities carry signal; in Hinton, Vinyals and Dean’s 2015 paper, soft targets from just 3% of the data got a speech model to 57.0% accuracy, against 44.5% with normal labels.",
+            "Google trained Gemma 2’s 2B and 9B models by distillation on up to 8 trillion tokens; the cruder version, fine-tuning on a teacher’s written outputs, needs only API access, which is why companies now guard or skew their models’ probabilities."
+          ],
+          "sources": [
+            {
+              "title": "Distilling the knowledge in a neural network",
+              "by": "Geoffrey Hinton, Oriol Vinyals and Jeff Dean",
+              "url": "https://ar5iv.labs.arxiv.org/html/1503.02531"
+            },
+            {
+              "title": "Gemma 2: improving open language models at a practical size",
+              "by": "Gemma Team, Google DeepMind",
+              "url": "https://arxiv.org/html/2408.00118v2"
+            }
+          ]
+        },
+        {
+          "track": "wildcard",
+          "anchor": "wildcard",
+          "title": "A “blind snake” from the hills above Rio is a new species of legless amphibian, and a museum had one since 1902 under the wrong name",
+          "takeaways": [
+            "Caecilians, called blind snakes in Brazil, are legless, burrowing amphibians with reduced eyes, related to frogs and salamanders, and so rarely seen that even specialists may meet one only once.",
+            "Siphonops maria, from Rio de Janeiro state, was told apart from a look-alike by its body rings, teeth, genes and micro-CT scans of its skull; a museum specimen collected in 1902 turned out to be the same species.",
+            "Its name honours Brazil’s most common woman’s name and one Maria among 11 enslaved people who replanted Rio’s Tijuca Forest between 1861 and 1874; two more possible new species await DNA from older specimens."
+          ],
+          "sources": [
+            {
+              "title": "Named “Maria,” a new species of amphibian pays tribute to the world’s most popular name",
+              "by": "André Julião, Agência FAPESP",
+              "url": "https://agencia.fapesp.br/named-maria-a-new-species-of-amphibian-pays-tribute-to-the-worlds-most-popular-name/59675"
+            },
+            {
+              "title": "Zoological Journal of the Linnean Society paper",
+              "by": "Adriano Oliveira Maciel and colleagues",
+              "url": "https://doi.org/10.1093/zoolinnean/zlag136"
+            },
+            {
+              "title": "ScienceDaily summary",
+              "by": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
             }
           ]
         }
